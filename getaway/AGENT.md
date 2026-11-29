@@ -1,18 +1,21 @@
-# The Getaway Case: production agent (runs every day at 8:07 Brasília)
+# The Getaway Case: production agent (runs every day at 8:07 Brasília, makes 1 long + 4 Shorts per day)
 
 Channel: **The Getaway Case**, @thegetawaycase, ID `UCr_vWFky1S1NzTMWirhhEIQ`
 (Studio: https://studio.youtube.com/channel/UCr_vWFky1S1NzTMWirhhEIQ). English, US audience.
 Owner talks Portuguese: every message to the owner is in Portuguese, short.
 Separate from **You Were There POV** (`agent/AGENT.md`, ID `UCqNclACz0xvuvrYg3RP6BkQ`): never touch that channel's videos or files.
 
-## Cadence (owner's decision, 2026-11-28)
-- **One long video every 2 days** (8 to 10 min, 16:9) + **4 vertical cuts (Shorts)** of it, so there are **2 Shorts every day**.
-- Every run starts by reading `getaway/state.json`. If `today - last_long < 2 days` (America/Sao_Paulo dates), **stop quietly** (no notification).
-  The Shorts of those days were already scheduled by the previous run.
-- On a production day everything is uploaded in this run, scheduled with YouTube's **Programar** (times in Brasília, fuso "(GMT-0300) Horário local"):
+## Cadence (owner's decision, 2026-11-28 night: "post more, more often")
+- **One long video EVERY DAY** (8 to 10 min, 16:9) + **4 vertical cuts (Shorts)** of it, so the channel gets **1 long + 4 Shorts per day**.
+- Every run starts by reading `getaway/state.json`. If `last_long` is already **today** (America/Sao_Paulo), **stop quietly** (no notification).
+- Everything is uploaded in this run, scheduled with YouTube's **Programar** (times in Brasília, fuso "(GMT-0300) Horário local"):
   - long video: **day D 15:00** (≈ 1 pm US Eastern, best time for the US audience);
-  - cuts: **D 21:00, D+1 14:00, D+1 21:00, D+2 12:00**.
-  If a time is already past when uploading, use the next free slot of the same list shifted by +1 h.
+  - cuts: **D 18:00, D 21:00, D+1 09:00, D+1 12:00**.
+  So every day has Shorts at 9h, 12h, 18h, 21h and the long at 15h.
+  If a time is already past when uploading, use the next free hour (never two videos in the same hour).
+- 5 uploads per run stays under YouTube's daily limit (~10 before phone verification).
+- Topics: one famous topic per day, so the queue in `getaway/topics.json` runs out fast. When fewer than 5 items are left, add 10 new famous
+  topics at the end (true crime, real mysteries, 1 classic public-domain tale every ~7 videos), checking they are not in `state.json` `videos`.
 
 ## Hard rules (owner)
 1. Every real video is a **researched true story** with beginning, middle and end; **sources in the description** (at least 3, with links when possible).
@@ -42,7 +45,7 @@ add_repo rafael06428/canais (push) → git clone --depth 1 https://github.com/ra
 pip install -q --break-system-packages edge-tts numpy pillow
 ```
 Playwright + Chromium, ffmpeg, Anton/Inter fonts are in the image (`NODE_PATH=$(npm root -g)` for node scripts).
-Read `getaway/state.json` → stop quietly if it isn't a production day (see Cadence). Check that the PC is reachable
+Read `getaway/state.json` → stop quietly if today's long video was already made (see Cadence). Check that the PC is reachable
 (`mcp__remote-devices__Claude_Browser__tabs_context`); if not, notify the owner (PushNotification, Portuguese) and stop.
 
 ### 1. Topic and research
@@ -92,7 +95,7 @@ Description: hook line, "Full story: {LONG_URL}", short sources line, AI line, 3
 
 ### 7. Publish (built-in browser on the owner's PC)
 1. `upload_src.json` (see the Abagnale example): stamp `YYYYMMDD-<slug>`, items: long (file `long.mp4`, thumb `thumb.jpg`, `publish_at` D 15:00) and the 4 cuts
-   with their `publish_at`. `python3 /home/claude/canais/getaway/publish.py /home/claude/gc /home/claude/canais` → puts files on branch **`media-getaway`**
+   with their `publish_at` (D 18:00, D 21:00, D+1 09:00, D+1 12:00). `python3 /home/claude/canais/getaway/publish.py /home/claude/gc /home/claude/canais` → puts files on branch **`media-getaway`**
    (never use `media`, which belongs to the other agent) and prints the upload.json URL.
 2. **Don't disturb the other agent.** The You Were There POV agent uses the same built-in browser from 9:13. Before switching channel, check the Studio tab
    has no upload in progress (`ytcp-uploads-dialog` visible with "Envio em"/"Enviando"); if it has, wait (up to 20 min), then go on.
@@ -110,7 +113,8 @@ Description: hook line, "Full story: {LONG_URL}", short sources line, AI line, 3
      `gcSchedule(document.querySelector('ytcp-uploads-dialog'), 'YYYY-MM-DD HH:MM')` → click `#done-button` (Programar). If scheduling fails twice,
      publish it as Público right away (never leave a draft) and say so in the notification.
    - "Ainda estamos verificando seu conteúdo": click Ok, keep the dialog open until "Verificações concluídas", then click Programar.
-5. Verify: Conteúdo > Vídeos shows the long as **Programado** for D 15:00 and Conteúdo > Shorts shows the 4 cuts **Programado** at their times.
+5. Verify: Conteúdo > Vídeos shows the long as **Programado** for D 15:00 and Conteúdo > Shorts shows the 4 cuts **Programado** at their times
+   (18h, 21h, 09h and 12h of the next day).
 6. **Switch Studio back to You Were There POV** (same menu) and check `location.href` contains `UCqNclACz0xvuvrYg3RP6BkQ`. Always, even after an error.
 
 ### 8. Wrap up
@@ -121,6 +125,6 @@ Description: hook line, "Full story: {LONG_URL}", short sources line, AI line, 3
 - On a failure you can't fix in 2 tries: notify the owner in Portuguese with what failed and what is ready, switch Studio back to You Were There POV, stop.
 
 ## Notes
-- Upload limit before phone verification: ~10/day; 5 uploads per production day is safe.
+- Upload limit before phone verification: ~10/day; 5 uploads per day is safe.
 - Shorts must be ≤ 60 s and vertical; cuts.py makes 1080x1920 with word-by-word captions (Anton, spoken word in orange).
 - Owner's channel profile (Portuguese): project doc `claude/canal-crime-real/perfil.md`.
