@@ -44,7 +44,7 @@ Subtitles on the long video and the audio loop on every Short stay mandatory.
    Winners: "The Whale That Sank a Ship on Purpose" (864), "Found in Tsunami Debris: A Young Man and His Dog" (709),
    "You Have 2 Hours and 40 Minutes on the Titanic" (618), "Your Ticket Decided If You Survived the Titanic" (582).
    Losers: "Who Actually Survived Pompeii?" (10), "They Waited 36 Hours to Tell This City" (19), "The Admiral Who Sailed Toward Vesuvius" (24).
-2. **25-35 s** (70-100 words), the hook question or shocking fact in the **first second**, loop at the end (as always).
+2. **25-35 s, hard limit 35 s** (70-95 words), the hook question or shocking fact in the **first second**, loop at the end (as always).
 3. Each Short stands alone (no "as we saw"); its description starts with the hook line, then the long video link.
 4. After publishing, set the long video as the Short's **Vídeo relacionado / Related video** in its details if the option exists (best effort).
 5. The 4 cuts: 2 "you must choose" POV, 1 strange object/animal/number, 1 parallel person.
@@ -52,6 +52,35 @@ Subtitles on the long video and the audio loop on every Short stay mandatory.
    **500+ views** is a winning formula: one of today's 2 standalone Shorts must copy its formula (same title pattern and hook type, different
    true story), e.g. the whale → "The [animal] that changed [event]"; the ticket → "Your [object] decided if you survived [event]".
    Note the formula you copied in the day's topics_done entry (`"copied_formula"`).
+
+## What the data says (analysis of 2026-11-28, owner approved): follow these rules
+Numbers from Studio, 28 days: 6.6k views, ~97% from Shorts; the 11 long videos total ~170 views; 4 subscribers; traffic 65% suggested,
+19% browse, 6% search; 99% new viewers. Shorts views by episode: Essex 1,805, Titanic 1,586, Thera/Atlantis 1,318 (73% of everything),
+Great Storm 546, Lisbon 260, White Ship 244, Pompeii 248, Chernobyl ~230, Hiroshima 194.
+
+1. **Topics (when the owner's queue has nothing for today):** prefer the sea and ships (shipwrecks, castaways, whaling, polar ice),
+   animals that changed events, and mysteries or discoveries ("found after N years"). Avoid very famous, very heavy tragedies
+   (atomic bombs, nuclear accidents, mass atrocities); they did worst. Owner-queued topics (e.g. Pearl Harbor on 12/07) still come first.
+   The same rule applies to the 2 standalone Shorts.
+2. **Titles:** every Short title uses one of the 4 winning patterns, never a generic question, a vague "They…" or a job title:
+   - an animal or object doing something: "The Whale That Sank a Ship on Purpose" (864)
+   - a discovery: "Found in Tsunami Debris: A Young Man and His Dog" (712)
+   - "you" + an exact number or deadline: "You Have 2 Hours and 40 Minutes on the Titanic" (618)
+   - an object that decided fate: "Your Ticket Decided If You Survived the Titanic" (582)
+   Within one episode the best Short gets ~3x the worst, so spend the effort on titles and the first second.
+3. **Length:** every Short is 25-35 s, hard limit 35 s (all winners are 19-34 s; everything over 40 s flopped). If the voice comes out
+   longer, cut words or set the Short's `"rate"` (up to "+12%") before rendering.
+4. **Subscribers (Shorts don't convert yet):** every Short's footer is "Subscribe: a new true story every day" (cuts and standalones),
+   every Short description ends with "Subscribe for a new true story every day.", and the long video's last scene asks people to
+   subscribe in one short sentence. After the long video is published, post one comment on it as the channel
+   ("Which choice would you have made? New true story every day, subscribe so you don't miss one.") and pin it (best effort).
+5. **Style test, 2026-11-29 to 2026-12-05:** each day, 1 of the 2 standalone Shorts is made with AI images instead of the cartoon:
+   a mini episode dir with `{"title", "voice", "chapters": [], "shorts": [that one Short with a 9:16 "prompt" per block]}` and
+   `python3 make.py <dir> voice; python3 make.py <dir> shorts` (Cloudflare free quota, ~6 images; follow the image rules above).
+   Alternate which one (first or second standalone) gets the AI images. Log `"style": "cartoon"|"ai"` on every Short in topics_done.
+   On the first run after 2026-12-08, compare the average views of the test Shorts that are 3+ days old by style, write the result
+   here, keep the winner for the standalones, and tell the owner in the push notification.
+6. **Never skip a day:** if a run fails, the next run still publishes its own day; it doesn't need to catch up the missed one.
 
 ## Visual style (owner's decision, 2026-11-25): CARTOON
 Since 2026-11-25 every episode is made in the **cartoon style** (round-head characters, flat blurred backgrounds, date badge,
