@@ -1,0 +1,28 @@
+[
+ {
+  "name": "You Were There POV",
+  "handle": "@youwereintime",
+  "channel_id": "UCqNclACz0xvuvrYg3RP6BkQ",
+  "language": "English (US audience)",
+  "niche": "history POV: '24 hours in X, would you have survived?' + strange true-history Shorts",
+  "agent_dir": "agent",
+  "agent_file": "agent/AGENT.md",
+  "topics_done": "agent/topics_done.json",
+  "topic_queue": "agent/topic_queue.json",
+  "daily_agent_time": "09:13 Brasília",
+  "since": "2026-11-16"
+ },
+ {
+  "name": "The Getaway Case",
+  "handle": "@thegetawaycase",
+  "channel_id": "UCr_vWFky1S1NzTMWirhhEIQ",
+  "language": "English (US audience)",
+  "niche": "famous true crime, real mysteries, classic public-domain suspense tales (motion-graphics style)",
+  "agent_dir": "getaway",
+  "agent_file": "getaway/AGENT.md",
+  "topics_done": "getaway/state.json (videos)",
+  "topic_queue": "getaway/topics.json (queue)",
+  "daily_agent_time": "08:07 Brasília",
+  "since": "2026-11-27"
+ }
+]

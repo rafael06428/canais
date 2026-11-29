@@ -213,6 +213,9 @@ In the **built-in browser** (`mcp__remote-devices__Claude_Browser__*`), tab on `
   "Escolha um vídeo específico" lists the newest long first → click it → check the field shows the long's title → **Salvar** ("Alterações salvas").
 - Custom thumbnails now upload (the long's own thumb appeared in Studio).
 - Never queue a step with `while pgrep -f "<cmd>"` inside `bash -c`: the loop's own command line matches and it waits forever.
+- Pinned comment on the long video: on the watch page (youtube.com/watch?v=ID) type in "Adicione um comentário" and click **Comentar**,
+  then the comment's ⋮ menu > **Fixar no topo** > confirm **Fixar no topo** with REAL clicks (a JS click on the confirm button doesn't stick).
+  Check the comment shows "Fixado por @youwereintime". Pause the video first.
 - Cut Shorts: set `"footer"` short (e.g. "Full story: Cocoanut Grove, 1942"); the default "Full story: <title>" is cut off at 1080 px.
 
 The thumbnail upload is skipped automatically until the channel is phone-verified. Once it is verified, the custom thumbnail goes up with the long video.
