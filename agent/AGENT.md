@@ -218,6 +218,24 @@ In the **built-in browser** (`mcp__remote-devices__Claude_Browser__*`), tab on `
   Check the comment shows "Fixado por @youwereintime". Pause the video first.
 - Cut Shorts: set `"footer"` short (e.g. "Full story: Cocoanut Grove, 1942"); the default "Full story: <title>" is cut off at 1080 px.
 
+**Notes from 2026-11-29 (Vasa, everything worked end to end in ~4.5 h):**
+- AI-style standalone Short (style test): `/home/claude/ep_x/episode.json` with `chapters: []` and one Short (blocks with 9:16 `prompt`,
+  last `null`), then only `python3 make.py <dir> shorts` (it does voice, images, music and render itself, ~3 min, 6 Cloudflare images).
+  Example: `episodes/2026-11-29-wojtek-ai-short.json`. To publish it with the cartoon Shorts, build a publish dir (symlinks to long.mp4,
+  subs.srt, thumb.jpg, voice.json and `shorts/K/short.mp4` in the posting order, plus an episode.json whose `shorts` list matches) and run publish.py on it.
+- You can publish the long first (publish dir with `shorts: []`) while the Shorts still render, then run publish.py again with all Shorts.
+- Captions: after setting `#captions-file-loader`, open Editar legendas and click Publicar; the first click may only close the editor:
+  reopen it, click Publicar again and wait for the toast "Legendas em Inglês publicadas".
+- Scheduled Shorts: "Ainda estamos verificando" appears every time; click its Ok, wait ~2 min for "Verificações concluídas", click `#done-button`.
+  One Short's final dialog said "Vídeo publicado" but the Shorts list showed it "Programado" correctly: always check the list.
+- Related video for all 6 Shorts with one browser_batch each: edit page → scroll "Vídeo relacionado" into view (JS) → click (680, 330) →
+  first tile (115, 175) is the newest long → click `ytcp-button#save` ("Alterações salvas").
+- New 1628 cartoon pieces (engine.js): roles wife28, captain28, king28, noble28, wright28, admiral28, child28, priest28, engineer56, tv61;
+  hat `brim` (+`feather`), `ruff`, `collar`; backgrounds `harbor` (Stockholm skyline, `quay`, `yard`, `castle:false`), `museum`;
+  ship `vasa:true` (two gun decks with red lids, `ports:false`, `flood`/`floodAt`, `flags:false`, `nsails`), any ship: `heel`/`heelAt`/`heelDur`
+  (lean and come back), `tiltAt`, `waterY` (clips the hull at the waterline); items `bell` (diving bell, y0→y), `gears`, `pontoon` (name).
+  People in the water: put them at y≈770 and add a `raw` sea band `<rect y="615" height="110">` in front.
+
 The thumbnail upload is skipped automatically until the channel is phone-verified. Once it is verified, the custom thumbnail goes up with the long video.
 
 ### 5. Wrap up

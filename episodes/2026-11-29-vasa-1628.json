@@ -1,0 +1,3384 @@
+{
+ "slug": "vasa-1628",
+ "title": "24 Hours on the Vasa, 1628",
+ "title_yt": "24 Hours on the Vasa, 1628: Would You Have Survived?",
+ "description": "August 10, 1628. You're a 19-year-old sailor on the Vasa, the most powerful warship in the world, about to leave Stockholm on her maiden voyage with every gunport open. Weeks ago, 30 men ran across her deck and she almost tipped over. Nobody told the king. She will sail less than a mile. Hour by hour, what would you have done, and would you have survived?\n\n{CHAPTERS}\n\nSources: Vasa Museum (vasamuseet.se: The Disaster, The Search for Vasa, The Salvage, First Salvage Efforts, research on the skeletons); Encyclopaedia Britannica, \"Vasa\"; The Irish Times (2023), \"The Vasa was one of the most powerful ships in the world for about 20 minutes\"; Mental Floss, \"The Vasa: the quest to save the world's most famous shipwreck\"; US Naval Institute Proceedings (1969), \"The Two Voyages of the Wasa\"; All That's Interesting.\n\nSources disagree on some details: the number of people on board (about 150 to 200) and the dead (about 30, some say up to 50), the exact number of guns, whether anyone was punished after the inquiry, and how many skeletons were found. The main character and his wife are fictional; the ship, the places, the events and the named people are real. Animated story, with AI-assisted narration, based on historical accounts.\n\n#History #POV #Vasa",
+ "tags": [
+  "vasa",
+  "vasa ship",
+  "vasa museum",
+  "shipwreck",
+  "1628",
+  "stockholm",
+  "sweden history",
+  "warship",
+  "maiden voyage",
+  "would you survive",
+  "history",
+  "pov history",
+  "animated history",
+  "gustav adolf",
+  "true story"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "thumb_text": "SANK IN\n20 MINUTES",
+ "thumb_scene": 49,
+ "thumb_t": 3.0,
+ "thumb_dx": 360,
+ "title_card": {
+  "after_scene": 5,
+  "lines": [
+   "24 HOURS ON THE VASA, 1628",
+   "WOULD YOU HAVE SURVIVED?"
+  ]
+ },
+ "style": "cartoon",
+ "chapters": [
+  {
+   "title": "",
+   "yt_chapter": "Intro",
+   "scenes": [
+    {
+     "text": "In about twenty minutes from now, the most powerful warship in the world will sail out of Stockholm harbor. And you are on board.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "ship",
+        "vasa": true,
+        "x": 640,
+        "y": 470,
+        "s": 1.15,
+        "waterY": 525.2,
+        "sails": "set",
+        "nsails": 4
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "AUG 10, 1628",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Before you go below, look at the side of the ship. Two rows of little square doors, for the cannons. Remember them.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "ship",
+        "vasa": true,
+        "x": 640,
+        "y": 470,
+        "s": 1.3,
+        "waterY": 532.4
+       },
+       {
+        "k": "text",
+        "text": "REMEMBER THESE DOORS",
+        "fs": 58,
+        "y": 140,
+        "at": "@remember"
+       }
+      ],
+      "cam": "zoom",
+      "zoomAt": 0.6,
+      "cx": 600,
+      "cy": 480,
+      "focus": 600
+     }
+    },
+    {
+     "text": "Today, they'll be open. And she will sail less than a mile.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "ship",
+        "vasa": true,
+        "x": 640,
+        "y": 470,
+        "s": 1.2,
+        "waterY": 527.6,
+        "sails": "set",
+        "nsails": 4
+       },
+       {
+        "k": "text",
+        "text": "LESS THAN A MILE",
+        "fs": 80,
+        "y": 170,
+        "at": "@less"
+       }
+      ],
+      "fx": [
+       "wind"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "By sunset, about thirty of the people on board will be dead.",
+     "v": {
+      "bg": "black",
+      "items": [
+       {
+        "k": "count",
+        "to": 30,
+        "at": 0.6,
+        "dur": 1.8,
+        "fs": 160,
+        "y": 380
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Hour by hour, you'll face the choices her crew faced. And by the end, you'll know whether you would have survived.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 560,
+        "y": 660,
+        "s": 1.1,
+        "face": "look"
+       },
+       {
+        "k": "p",
+        "role": "wife28",
+        "x": 760,
+        "y": 660,
+        "s": 1.05,
+        "face": "happy"
+       }
+      ],
+      "quay": true,
+      "time": "day",
+      "cam": "in",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "1625  ·  THE KING'S SHIP",
+   "yt_chapter": "1625: The king's ship",
+   "scenes": [
+    {
+     "text": "Three years earlier. Sweden is at war, and its young king, Gustav the Second Adolf, wants a navy to rule the Baltic Sea.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "p",
+        "role": "king28",
+        "x": 640,
+        "y": 660,
+        "s": 1.15,
+        "face": "stern",
+        "pose": "point"
+       }
+      ],
+      "quay": true,
+      "time": "day",
+      "badge": [
+       "1625",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "He orders new warships. The biggest of them will be named Vasa, after his own royal family.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "paper",
+        "x": 640,
+        "y": 360,
+        "title": "VASA",
+        "sub": "By order of the King, 1625",
+        "at": 0.4,
+        "fs": 60
+       }
+      ],
+      "color": "#2f4a6a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Her builder is a Dutch master shipwright in Stockholm, Henrik Hybertsson. His workers cut the oak from about a thousand trees.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "p",
+        "role": "wright28",
+        "x": 460,
+        "y": 660,
+        "s": 1.05,
+        "face": "calm",
+        "pose": "point"
+       },
+       {
+        "k": "count",
+        "to": 1000,
+        "post": " OAKS",
+        "at": 1.5,
+        "dur": 2,
+        "fs": 80,
+        "y": 230
+       }
+      ],
+      "yard": true,
+      "time": "day",
+      "focus": 520
+     }
+    },
+    {
+     "text": "But the king keeps changing his mind. He wants more guns. Bigger guns. And a second full gun deck, something very few ships have.",
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "p",
+        "role": "king28",
+        "x": 520,
+        "y": 640,
+        "s": 1.1,
+        "face": "stern",
+        "pose": "point"
+       },
+       {
+        "k": "p",
+        "role": "wright28",
+        "x": 820,
+        "y": 640,
+        "s": 1,
+        "face": "worry"
+       }
+      ],
+      "wall": "#a89070",
+      "bubble": {
+       "text": "MORE GUNS!",
+       "x": 520,
+       "y": 200
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "In 1627, in the middle of the work, Hybertsson dies. Others have to finish a ship that nobody really planned to carry so much.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "p",
+        "role": "wright28",
+        "x": 640,
+        "y": 660,
+        "s": 1.05,
+        "face": "sad"
+       }
+      ],
+      "yard": true,
+      "time": "dusk",
+      "fx": [
+       "sepia"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "And nobody in Europe yet knows how to calculate whether a ship like this will stay upright. That mathematics is still more than a century away.",
+     "v": {
+      "bg": "desk",
+      "items": [
+       {
+        "k": "text",
+        "text": "WILL SHE FLOAT?",
+        "fs": 70,
+        "y": 230,
+        "at": 0.6
+       },
+       {
+        "k": "text",
+        "text": "NOBODY CAN SAY",
+        "fs": 56,
+        "y": 360,
+        "c": "#fff",
+        "at": "@mathematics"
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Still, she's beautiful. Seven hundred carved figures, painted bright red, blue and gold.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "ship",
+        "vasa": true,
+        "x": 640,
+        "y": 480,
+        "s": 1.25,
+        "waterY": 540.0
+       },
+       {
+        "k": "text",
+        "text": "700 CARVINGS",
+        "fs": 80,
+        "y": 150,
+        "at": "@seven"
+       }
+      ],
+      "time": "day",
+      "cam": "out",
+      "focus": 640
+     }
+    },
+    {
+     "text": "At the front, a huge golden lion leaps toward the enemy. People call the king himself the Lion of the North.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "ship",
+        "vasa": true,
+        "x": 900,
+        "y": 480,
+        "s": 1.6,
+        "waterY": 556.8
+       }
+      ],
+      "time": "day",
+      "cam": "zoom",
+      "zoomAt": 0.4,
+      "cx": 520,
+      "cy": 420,
+      "bubble": {
+       "text": "THE LION!",
+       "x": 360,
+       "y": 200,
+       "at": "@lion"
+      },
+      "focus": 520
+     }
+    },
+    {
+     "text": "Sixty-four cannons, most of them bronze. From one side alone, they can fire about a quarter of a ton of iron at once.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "cannon",
+        "x": 380,
+        "y": 560,
+        "s": 1.1
+       },
+       {
+        "k": "cannon",
+        "x": 900,
+        "y": 560,
+        "s": 1.1
+       },
+       {
+        "k": "count",
+        "to": 64,
+        "post": " GUNS",
+        "at": 0.3,
+        "dur": 1.6,
+        "fs": 100,
+        "y": 230
+       }
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "JULY 1628  ·  THE TEST",
+   "yt_chapter": "July 1628: The test",
+   "scenes": [
+    {
+     "text": "Summer, 1628. The ship is almost ready, tied up at the quay below the royal castle.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "ship",
+        "vasa": true,
+        "x": 560,
+        "y": 470,
+        "s": 1.05,
+        "waterY": 520.4
+       }
+      ],
+      "quay": true,
+      "time": "day",
+      "badge": [
+       "JULY 1628",
+       null
+      ],
+      "focus": 600
+     }
+    },
+    {
+     "text": "You're nineteen, a sailor from the islands, hired for the new ship. Good pay, and a hammock on the lower gun deck.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 640,
+        "y": 660,
+        "s": 1.15,
+        "face": "happy"
+       }
+      ],
+      "quay": true,
+      "time": "day",
+      "bubble": {
+       "text": "GOOD PAY!",
+       "x": 640,
+       "y": 230
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "One day, Captain Söfring Hansson tries a simple test. Thirty men run together from one side of the deck to the other.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "sailor",
+        "x": 200,
+        "y": 640,
+        "s": 0.85,
+        "pose": "run",
+        "dx": 700,
+        "dxDur": 4
+       },
+       {
+        "k": "p",
+        "role": "sailor2",
+        "x": 330,
+        "y": 640,
+        "s": 0.85,
+        "pose": "run",
+        "dx": 700,
+        "dxDur": 4
+       },
+       {
+        "k": "p",
+        "role": "you",
+        "x": 460,
+        "y": 640,
+        "s": 0.85,
+        "pose": "run",
+        "dx": 700,
+        "dxDur": 4
+       },
+       {
+        "k": "text",
+        "text": "30 MEN",
+        "fs": 100,
+        "y": 200,
+        "at": "@thirty"
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "And back again. And again. The ship begins to roll.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "ship",
+        "vasa": true,
+        "x": 640,
+        "y": 470,
+        "s": 1.1,
+        "waterY": 522.8,
+        "heel": 9,
+        "heelAt": 0.2,
+        "heelDur": 2.2
+       }
+      ],
+      "quay": true,
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "After the third run, she's rolling so hard that the test is stopped, for fear she'll tip over. Admiral Klas Fleming saw it with his own eyes.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "admiral28",
+        "x": 520,
+        "y": 640,
+        "s": 1.05,
+        "face": "shock"
+       },
+       {
+        "k": "p",
+        "role": "captain28",
+        "x": 780,
+        "y": 640,
+        "s": 1.0,
+        "face": "worry"
+       }
+      ],
+      "storm": 1,
+      "time": "day",
+      "bubble": {
+       "text": "STOP!",
+       "x": 520,
+       "y": 230
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "So what happens next? Almost nothing. The king is far away in Prussia, fighting a war against Poland, and he wants his ship at sea.",
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "p",
+        "role": "king28",
+        "x": 640,
+        "y": 640,
+        "s": 1.1,
+        "face": "stern",
+        "pose": "point"
+       }
+      ],
+      "time": "dusk",
+      "bubble": {
+       "text": "SAIL!",
+       "x": 660,
+       "y": 200
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Nobody wants to be the man who tells the king that his great ship is a mistake.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "admiral28",
+        "x": 520,
+        "y": 640,
+        "s": 1.05,
+        "face": "worry"
+       },
+       {
+        "k": "p",
+        "role": "captain28",
+        "x": 780,
+        "y": 640,
+        "s": 1.0,
+        "face": "worry",
+        "flip": true
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "WHO TELLS HIM?",
+       "x": 640,
+       "y": 200,
+       "tail": "center"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Down in the hold, about a hundred and twenty tons of stone ballast is far too little to balance all that weight up top.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "count",
+        "to": 120,
+        "post": " TONS",
+        "at": 0.6,
+        "dur": 2,
+        "fs": 100,
+        "y": 240
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Would you say something? You're a nineteen-year-old deckhand. Or do you keep quiet, and keep your pay?",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 640,
+        "y": 640,
+        "s": 1.1,
+        "face": "worry"
+       }
+      ],
+      "bubble": {
+       "text": "SAY SOMETHING?",
+       "x": 640,
+       "y": 210
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "You keep quiet. Like everyone else.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 640,
+        "y": 640,
+        "s": 1.1,
+        "face": "sad"
+       }
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "SUNDAY MORNING  ·  AUGUST 10",
+   "yt_chapter": "Sunday morning: August 10",
+   "scenes": [
+    {
+     "text": "Sunday, August tenth, 1628. A warm summer day, with a light breeze from the south.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "ship",
+        "vasa": true,
+        "x": 560,
+        "y": 470,
+        "s": 1.05,
+        "waterY": 520.4
+       }
+      ],
+      "quay": true,
+      "time": "day",
+      "badge": [
+       "AUG 10, 1628",
+       "MORNING"
+      ],
+      "focus": 600
+     }
+    },
+    {
+     "text": "This morning, many of the crew go to church, and take communion before the voyage.",
+     "v": {
+      "bg": "church",
+      "items": [
+       {
+        "k": "p",
+        "role": "priest28",
+        "x": 640,
+        "y": 600,
+        "s": 1.05,
+        "face": "calm"
+       },
+       {
+        "k": "p",
+        "role": "you",
+        "x": 400,
+        "y": 640,
+        "s": 0.95,
+        "pose": "pray"
+       },
+       {
+        "k": "p",
+        "role": "sailor",
+        "x": 880,
+        "y": 640,
+        "s": 0.95,
+        "pose": "pray"
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Karin, your wife, has come with you. Today, the sailors' families are allowed to sail on the first short stretch.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 540,
+        "y": 660,
+        "s": 1.1,
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "wife28",
+        "x": 760,
+        "y": 660,
+        "s": 1.05,
+        "face": "happy"
+       }
+      ],
+      "quay": true,
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "The ship is heading out to an anchorage in the archipelago. The guests will go ashore at Vaxholm, along the way.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "paper",
+        "x": 640,
+        "y": 360,
+        "title": "NEXT STOP: VAXHOLM",
+        "sub": "Guests go ashore here",
+        "at": 0.4,
+        "fs": 40
+       }
+      ],
+      "color": "#2f4a6a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "So about a hundred and fifty people are on board. Sailors, officers, women, and children.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "ship",
+        "vasa": true,
+        "x": 640,
+        "y": 470,
+        "s": 1.05,
+        "waterY": 520.4
+       },
+       {
+        "k": "count",
+        "to": 150,
+        "at": 0.4,
+        "dur": 2,
+        "fs": 110,
+        "y": 200
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Three hundred soldiers are supposed to join her later. They're not on board yet. For them, that delay is a stroke of luck.",
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "p",
+        "role": "soldier42",
+        "x": 420,
+        "y": 640,
+        "s": 0.9,
+        "look": {
+         "coat": "#5a5a3a",
+         "hat": "brim",
+         "hatc": "#3a3a2a"
+        }
+       },
+       {
+        "k": "p",
+        "role": "soldier42",
+        "x": 640,
+        "y": 640,
+        "s": 0.9,
+        "look": {
+         "coat": "#5a5a3a",
+         "hat": "brim",
+         "hatc": "#3a3a2a"
+        },
+        "seed": 3
+       },
+       {
+        "k": "p",
+        "role": "soldier42",
+        "x": 860,
+        "y": 640,
+        "s": 0.9,
+        "look": {
+         "coat": "#5a5a3a",
+         "hat": "brim",
+         "hatc": "#3a3a2a"
+        },
+        "seed": 5
+       },
+       {
+        "k": "text",
+        "text": "300 SOLDIERS",
+        "fs": 80,
+        "y": 170,
+        "at": 0.4
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Karin asks you: is this ship safe? You've heard the gossip about the test. Do you tell her to stay ashore?",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "p",
+        "role": "wife28",
+        "x": 540,
+        "y": 660,
+        "s": 1.1,
+        "face": "worry"
+       },
+       {
+        "k": "p",
+        "role": "you",
+        "x": 760,
+        "y": 660,
+        "s": 1.1,
+        "face": "look"
+       }
+      ],
+      "quay": true,
+      "time": "day",
+      "bubble": {
+       "text": "IS IT SAFE?",
+       "x": 520,
+       "y": 230
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "She's so excited. And it's only a short trip, a few hours. You let her come.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 420,
+        "y": 660,
+        "s": 1.0,
+        "pose": "walk",
+        "dx": 220,
+        "dxDur": 5
+       },
+       {
+        "k": "p",
+        "role": "wife28",
+        "x": 260,
+        "y": 660,
+        "s": 0.95,
+        "pose": "walk",
+        "dx": 220,
+        "dxDur": 5,
+        "face": "happy"
+       }
+      ],
+      "quay": true,
+      "time": "day",
+      "focus": 520
+     }
+    }
+   ]
+  },
+  {
+   "title": "AFTERNOON  ·  CASTING OFF",
+   "yt_chapter": "Afternoon: Casting off",
+   "scenes": [
+    {
+     "text": "In the afternoon, crowds gather along the shore. Stockholm wants to see the king's great ship.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "ship",
+        "vasa": true,
+        "x": 700,
+        "y": 460,
+        "s": 0.9,
+        "waterY": 503.2
+       },
+       {
+        "k": "p",
+        "role": "noble28",
+        "x": 240,
+        "y": 680,
+        "s": 0.85,
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "wife28",
+        "x": 380,
+        "y": 680,
+        "s": 0.8,
+        "pose": "cheer",
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "child28",
+        "x": 500,
+        "y": 690,
+        "s": 0.6,
+        "pose": "cheer",
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "wright28",
+        "x": 1100,
+        "y": 680,
+        "s": 0.85,
+        "face": "happy"
+       }
+      ],
+      "quay": true,
+      "time": "day",
+      "badge": [
+       "AUG 10, 1628",
+       "AFTERNOON"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "The wind is blowing from the wrong way. So the crew has to pull the ship along the quay, using anchors and ropes.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "sailor",
+        "x": 400,
+        "y": 640,
+        "s": 0.95,
+        "pose": "row"
+       },
+       {
+        "k": "p",
+        "role": "you",
+        "x": 640,
+        "y": 640,
+        "s": 1,
+        "pose": "row",
+        "face": "stern"
+       },
+       {
+        "k": "p",
+        "role": "sailor2",
+        "x": 880,
+        "y": 640,
+        "s": 0.95,
+        "pose": "row"
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "You haul until your hands burn. Slowly, she moves out into open water.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "ship",
+        "vasa": true,
+        "x": 560,
+        "y": 470,
+        "s": 1,
+        "waterY": 518,
+        "dx": 180,
+        "dxDur": 7
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Then the last rope is cast off. The sailors climb the rigging and set four of her ten sails.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "ship",
+        "vasa": true,
+        "x": 640,
+        "y": 470,
+        "s": 1.05,
+        "waterY": 520.4,
+        "sails": "set",
+        "nsails": 4
+       },
+       {
+        "k": "text",
+        "text": "4 OF 10 SAILS",
+        "fs": 70,
+        "y": 140,
+        "at": "@four"
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "A salute is fired from her cannons. The crowd on the shore cheers.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "ship",
+        "vasa": true,
+        "x": 640,
+        "y": 470,
+        "s": 1.05,
+        "waterY": 520.4,
+        "sails": "set",
+        "nsails": 4
+       },
+       {
+        "k": "text",
+        "text": "BOOM!",
+        "fs": 130,
+        "y": 200,
+        "at": "@salute"
+       }
+      ],
+      "time": "day",
+      "shakeAt": "@salute",
+      "smoke": 0.1,
+      "smokeAt": "@salute",
+      "smokeDur": 1.5,
+      "focus": 640
+     }
+    },
+    {
+     "text": "For the salute, the gunports on both decks are open. And nobody closes them.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "ship",
+        "vasa": true,
+        "x": 700,
+        "y": 470,
+        "s": 1.4,
+        "waterY": 537.2,
+        "sails": "set",
+        "nsails": 4
+       }
+      ],
+      "time": "day",
+      "cam": "zoom",
+      "zoomAt": 0.5,
+      "cx": 640,
+      "cy": 480,
+      "bubble": {
+       "text": "STILL OPEN",
+       "x": 640,
+       "y": 190,
+       "at": "@nobody"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "You're down on the lower gun deck, next to your cannon. Through the open port, the water is close. Very close.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "cannon",
+        "x": 900,
+        "y": 560,
+        "s": 1.1
+       },
+       {
+        "k": "p",
+        "role": "you",
+        "x": 520,
+        "y": 640,
+        "s": 1.05,
+        "face": "worry"
+       }
+      ],
+      "bubble": {
+       "text": "SO CLOSE...",
+       "x": 960,
+       "y": 300,
+       "tail": "right"
+      },
+      "focus": 700
+     }
+    }
+   ]
+  },
+  {
+   "title": "THE FIRST GUST",
+   "yt_chapter": "The first gust",
+   "scenes": [
+    {
+     "text": "The ship glides along under the high cliffs of Södermalm. Here, the cliffs block most of the wind.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "ship",
+        "vasa": true,
+        "x": 640,
+        "y": 470,
+        "s": 1,
+        "waterY": 518,
+        "sails": "set",
+        "nsails": 4,
+        "dx": 120,
+        "dxDur": 8
+       }
+      ],
+      "castle": false,
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Then a small gust catches the sails. The whole ship leans over.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "ship",
+        "vasa": true,
+        "x": 640,
+        "y": 470,
+        "s": 1.05,
+        "waterY": 520.4,
+        "sails": "set",
+        "nsails": 4,
+        "heel": 14,
+        "heelAt": "@gust",
+        "heelDur": 3
+       }
+      ],
+      "castle": false,
+      "time": "day",
+      "fx": [
+       "wind"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Below decks, cannons strain at their ropes. People grab whatever they can.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "cannon",
+        "x": 900,
+        "y": 560,
+        "s": 1.1
+       },
+       {
+        "k": "p",
+        "role": "you",
+        "x": 520,
+        "y": 640,
+        "s": 1.05,
+        "face": "shock",
+        "pose": "cling"
+       }
+      ],
+      "storm": 2,
+      "shakeAt": 0.3,
+      "focus": 700
+     }
+    },
+    {
+     "text": "Slowly, she rights herself. On the shore, people laugh with relief.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "ship",
+        "vasa": true,
+        "x": 700,
+        "y": 460,
+        "s": 0.9,
+        "waterY": 503.2,
+        "sails": "set",
+        "nsails": 4
+       },
+       {
+        "k": "p",
+        "role": "noble28",
+        "x": 300,
+        "y": 680,
+        "s": 0.85,
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "wife28",
+        "x": 440,
+        "y": 680,
+        "s": 0.8,
+        "face": "happy",
+        "pose": "cheer"
+       }
+      ],
+      "quay": true,
+      "time": "day",
+      "focus": 600
+     }
+    },
+    {
+     "text": "But you felt it. She didn't want to come back.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 640,
+        "y": 640,
+        "s": 1.15,
+        "face": "worry"
+       }
+      ],
+      "cam": "in",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Now you face a choice. Stay at your post by the open gunport, as ordered? Or quietly head for the ladder up to the open deck?",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "cannon",
+        "x": 320,
+        "y": 560,
+        "s": 1
+       },
+       {
+        "k": "p",
+        "role": "you",
+        "x": 640,
+        "y": 640,
+        "s": 1.05,
+        "face": "look"
+       },
+       {
+        "k": "raw",
+        "svg": "<g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M1000 600 L1080 120 M1100 600 L1180 120\" /><path d=\"M1012 530 L1112 530 M1024 460 L1124 460 M1036 390 L1136 390 M1048 320 L1148 320 M1060 250 L1160 250 M1072 180 L1172 180\"/></g>"
+       }
+      ],
+      "bubble": {
+       "text": "STAY?",
+       "x": 360,
+       "y": 260
+      },
+      "bubble2": {
+       "text": "OR GO UP?",
+       "x": 1000,
+       "y": 200,
+       "at": "@ladder",
+       "tail": "right"
+      },
+      "focus": 700
+     }
+    },
+    {
+     "text": "Leaving your post without orders could get you punished.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "captain28",
+        "x": 640,
+        "y": 640,
+        "s": 1.1,
+        "face": "stern",
+        "pose": "point"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "STAY AT YOUR GUNS!",
+       "x": 660,
+       "y": 190
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "You tell yourself it's nothing. But you move a few steps closer to the ladder.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 520,
+        "y": 640,
+        "s": 1.0,
+        "pose": "walk",
+        "dx": 300,
+        "dxDur": 5,
+        "face": "worry"
+       },
+       {
+        "k": "raw",
+        "svg": "<g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M1000 600 L1080 120 M1100 600 L1180 120\" /><path d=\"M1012 530 L1112 530 M1024 460 L1124 460 M1036 390 L1136 390 M1048 320 L1148 320 M1060 250 L1160 250 M1072 180 L1172 180\"/></g>"
+       }
+      ],
+      "focus": 800
+     }
+    }
+   ]
+  },
+  {
+   "title": "TEGELVIKEN  ·  THE SECOND GUST",
+   "yt_chapter": "Tegelviken: The second gust",
+   "scenes": [
+    {
+     "text": "The ship passes the cliffs and comes out into open water, near a place called Tegelviken.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "ship",
+        "vasa": true,
+        "x": 640,
+        "y": 470,
+        "s": 1,
+        "waterY": 518,
+        "sails": "set",
+        "nsails": 4,
+        "dx": 100,
+        "dxDur": 7
+       }
+      ],
+      "castle": false,
+      "time": "day",
+      "badge": [
+       "AUG 10, 1628",
+       "TEGELVIKEN"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Here the wind is stronger. A much bigger gust slams into the sails.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "ship",
+        "vasa": true,
+        "x": 640,
+        "y": 470,
+        "s": 1.05,
+        "waterY": 520.4,
+        "sails": "set",
+        "nsails": 4,
+        "heel": 10,
+        "heelAt": 0.2,
+        "heelDur": 1.2
+       }
+      ],
+      "castle": false,
+      "time": "day",
+      "fx": [
+       "wind"
+      ],
+      "shakeAt": "@slams",
+      "focus": 640
+     }
+    },
+    {
+     "text": "This time, Vasa leans over, and keeps on leaning.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "ship",
+        "vasa": true,
+        "x": 640,
+        "y": 470,
+        "s": 1.05,
+        "waterY": 520.4,
+        "sails": "set",
+        "nsails": 4,
+        "tilt": 24,
+        "tiltAt": 0.3,
+        "tiltDur": 3
+       }
+      ],
+      "castle": false,
+      "time": "day",
+      "fx": [
+       "wind"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "The lower gunports dip under the surface. And through every open port, the sea pours in.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "ship",
+        "vasa": true,
+        "x": 700,
+        "y": 470,
+        "s": 1.4,
+        "waterY": 537.2,
+        "sails": "set",
+        "nsails": 4,
+        "tilt": 24,
+        "tiltDur": 0.01,
+        "flood": true,
+        "floodAt": "@pours"
+       }
+      ],
+      "castle": false,
+      "time": "day",
+      "cam": "zoom",
+      "zoomAt": 0.3,
+      "cx": 600,
+      "cy": 470,
+      "focus": 600
+     }
+    },
+    {
+     "text": "On your deck, the water bursts through the ports in thick jets. Cannons break loose. Barrels and chests slide across the floor.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "cannon",
+        "x": 900,
+        "y": 560,
+        "s": 1.1,
+        "rot": -12
+       },
+       {
+        "k": "p",
+        "role": "you",
+        "x": 480,
+        "y": 640,
+        "s": 1.05,
+        "face": "shock",
+        "pose": "cling"
+       },
+       {
+        "k": "debris",
+        "n": 8,
+        "y": 420,
+        "h": 200
+       }
+      ],
+      "storm": 3,
+      "shakeAt": 0.2,
+      "smoke": 0.1,
+      "focus": 640
+     }
+    },
+    {
+     "text": "In the half dark, everyone scrambles for the narrow ladders.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "p",
+        "role": "sailor",
+        "x": 360,
+        "y": 640,
+        "s": 0.95,
+        "pose": "run"
+       },
+       {
+        "k": "p",
+        "role": "sailor2",
+        "x": 560,
+        "y": 640,
+        "s": 0.95,
+        "pose": "run"
+       },
+       {
+        "k": "p",
+        "role": "you",
+        "x": 760,
+        "y": 640,
+        "s": 1,
+        "pose": "run",
+        "face": "worry"
+       },
+       {
+        "k": "raw",
+        "svg": "<g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M1000 600 L1080 120 M1100 600 L1180 120\" /><path d=\"M1012 530 L1112 530 M1024 460 L1124 460 M1036 390 L1136 390 M1048 320 L1148 320 M1060 250 L1160 250 M1072 180 L1172 180\"/></g>"
+       }
+      ],
+      "storm": 3,
+      "focus": 760
+     }
+    },
+    {
+     "text": "Ahead of you, a woman is struggling up the ladder with a small child. Do you push past them, or lift the child up first?",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "p",
+        "role": "wife28",
+        "x": 1060,
+        "y": 560,
+        "s": 0.85,
+        "pose": "armsup",
+        "face": "shock",
+        "look": {
+         "dress": "#5a6a3a"
+        }
+       },
+       {
+        "k": "p",
+        "role": "child28",
+        "x": 960,
+        "y": 640,
+        "s": 0.6,
+        "face": "shock"
+       },
+       {
+        "k": "p",
+        "role": "you",
+        "x": 700,
+        "y": 640,
+        "s": 1,
+        "face": "worry"
+       }
+      ],
+      "storm": 3,
+      "bubble": {
+       "text": "HELP!",
+       "x": 1000,
+       "y": 200,
+       "tail": "right"
+      },
+      "focus": 860
+     }
+    },
+    {
+     "text": "You lift the child. Hands from above pull you all up through the hatch.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 560,
+        "y": 640,
+        "s": 1.05,
+        "pose": "armsup",
+        "face": "stern"
+       },
+       {
+        "k": "p",
+        "role": "child28",
+        "x": 560,
+        "y": 380,
+        "s": 0.6,
+        "face": "worry"
+       },
+       {
+        "k": "p",
+        "role": "sailor",
+        "x": 840,
+        "y": 640,
+        "s": 1,
+        "pose": "armsup"
+       }
+      ],
+      "storm": 2,
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Up on deck, the world is sideways. The sails are almost touching the water.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "ship",
+        "vasa": true,
+        "x": 640,
+        "y": 470,
+        "s": 1.05,
+        "waterY": 520.4,
+        "sails": "set",
+        "nsails": 4,
+        "tilt": 34,
+        "tiltDur": 0.01
+       }
+      ],
+      "castle": false,
+      "time": "day",
+      "fx": [
+       "wind"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "You find Karin, clinging to the rail. There's no time to think. Together, you jump.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "wife28",
+        "x": 520,
+        "y": 640,
+        "s": 1,
+        "pose": "cling",
+        "face": "shock"
+       },
+       {
+        "k": "p",
+        "role": "you",
+        "x": 760,
+        "y": 640,
+        "s": 1.05,
+        "face": "stern",
+        "pose": "point"
+       }
+      ],
+      "storm": 3,
+      "time": "day",
+      "bubble": {
+       "text": "JUMP!",
+       "x": 780,
+       "y": 200
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "And within minutes, the most powerful warship in the world goes down, flags still flying, in thirty-two meters of water.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "ship",
+        "vasa": true,
+        "x": 640,
+        "y": 470,
+        "s": 1.05,
+        "waterY": 520.4,
+        "sails": "set",
+        "nsails": 4,
+        "tilt": 40,
+        "tiltDur": 0.01,
+        "sink": 1.3,
+        "sinkAt": 0.4,
+        "sinkDur": 5
+       },
+       {
+        "k": "count",
+        "to": 32,
+        "post": " M",
+        "at": "@thirty-two",
+        "dur": 1.5,
+        "fs": 90,
+        "y": 170
+       }
+      ],
+      "castle": false,
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "She has sailed about thirteen hundred meters. Less than a mile. From casting off to sinking, perhaps twenty minutes.",
+     "v": {
+      "bg": "black",
+      "items": [
+       {
+        "k": "text",
+        "text": "1,300 METERS",
+        "fs": 100,
+        "y": 300,
+        "at": 0.4
+       },
+       {
+        "k": "text",
+        "text": "ABOUT 20 MINUTES",
+        "fs": 64,
+        "y": 450,
+        "c": "#fff",
+        "at": "@perhaps"
+       }
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "IN THE WATER",
+   "yt_chapter": "In the water",
+   "scenes": [
+    {
+     "text": "The water is cold, even in August. Around you, people are shouting, swimming, holding on to barrels and planks.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "debris",
+        "n": 8,
+        "y": 440,
+        "h": 120
+       },
+       {
+        "k": "p",
+        "role": "you",
+        "x": 560,
+        "y": 770,
+        "s": 1,
+        "pose": "cling",
+        "face": "shock"
+       },
+       {
+        "k": "p",
+        "role": "wife28",
+        "x": 760,
+        "y": 770,
+        "s": 0.95,
+        "pose": "cling",
+        "face": "shock"
+       },
+       {
+        "k": "raw",
+        "svg": "<rect y=\"615\" width=\"1280\" height=\"110\" fill=\"#3a8fbf\" opacity=\".95\"/><path d=\"M0 617 Q160 607 320 617 T640 617 T960 617 T1280 617\" stroke=\"#d6eef8\" stroke-width=\"5\" fill=\"none\"/>"
+       }
+      ],
+      "castle": false,
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Small boats from the shore are already rowing out toward you.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "boat",
+        "x": 900,
+        "y": 520,
+        "s": 1,
+        "dx": -300,
+        "dxDur": 6
+       }
+      ],
+      "castle": false,
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "The nearest land is the island of Beckholmen, about a hundred and twenty meters away. Do you swim for it, or hold on and wait for a boat?",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 560,
+        "y": 770,
+        "s": 1.05,
+        "pose": "cling",
+        "face": "look"
+       },
+       {
+        "k": "raw",
+        "svg": "<rect y=\"615\" width=\"1280\" height=\"110\" fill=\"#3a8fbf\" opacity=\".95\"/><path d=\"M0 617 Q160 607 320 617 T640 617 T960 617 T1280 617\" stroke=\"#d6eef8\" stroke-width=\"5\" fill=\"none\"/>"
+       },
+       {
+        "k": "text",
+        "text": "120 M TO SHORE",
+        "fs": 72,
+        "y": 170,
+        "at": "@hundred"
+       }
+      ],
+      "castle": false,
+      "time": "day",
+      "bubble": {
+       "text": "SWIM? OR WAIT?",
+       "x": 760,
+       "y": 300
+      },
+      "focus": 600
+     }
+    },
+    {
+     "text": "Karin can't swim. In 1628, many people can't. You hold her up, and you wait.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 560,
+        "y": 770,
+        "s": 1.05,
+        "pose": "cling",
+        "face": "stern"
+       },
+       {
+        "k": "p",
+        "role": "wife28",
+        "x": 720,
+        "y": 770,
+        "s": 1,
+        "pose": "cling",
+        "face": "worry"
+       },
+       {
+        "k": "raw",
+        "svg": "<rect y=\"615\" width=\"1280\" height=\"110\" fill=\"#3a8fbf\" opacity=\".95\"/><path d=\"M0 617 Q160 607 320 617 T640 617 T960 617 T1280 617\" stroke=\"#d6eef8\" stroke-width=\"5\" fill=\"none\"/>"
+       }
+      ],
+      "castle": false,
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "A boat pulls you both out of the water. You're shaking, but you're alive.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "boat",
+        "x": 640,
+        "y": 540,
+        "s": 1.2
+       },
+       {
+        "k": "p",
+        "role": "you",
+        "x": 560,
+        "y": 600,
+        "s": 0.8,
+        "face": "sad",
+        "shiver": 1
+       },
+       {
+        "k": "p",
+        "role": "wife28",
+        "x": 720,
+        "y": 600,
+        "s": 0.75,
+        "face": "sad",
+        "shiver": 1
+       }
+      ],
+      "castle": false,
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Many others are not so lucky. Some are trapped below decks. Others are pulled down with the ship.",
+     "v": {
+      "bg": "black",
+      "items": [
+       {
+        "k": "text",
+        "text": "TRAPPED BELOW",
+        "fs": 90,
+        "y": 380,
+        "c": "#fff",
+        "at": 0.5
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Most historians think about thirty people died that afternoon. Some accounts say it was closer to fifty.",
+     "v": {
+      "bg": "black",
+      "items": [
+       {
+        "k": "count",
+        "to": 30,
+        "at": 0.3,
+        "dur": 1.5,
+        "fs": 150,
+        "y": 330
+       },
+       {
+        "k": "text",
+        "text": "OR UP TO 50?",
+        "fs": 60,
+        "y": 480,
+        "c": "#fff",
+        "at": "@fifty"
+       }
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "THE CAPTAIN",
+   "yt_chapter": "The captain",
+   "scenes": [
+    {
+     "text": "Captain Söfring Hansson was dragged under by the sinking ship. He barely made it back to the surface.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "p",
+        "role": "captain28",
+        "x": 640,
+        "y": 780,
+        "s": 1.1,
+        "pose": "cling",
+        "face": "shock"
+       },
+       {
+        "k": "raw",
+        "svg": "<rect y=\"615\" width=\"1280\" height=\"110\" fill=\"#3a8fbf\" opacity=\".95\"/><path d=\"M0 617 Q160 607 320 617 T640 617 T960 617 T1280 617\" stroke=\"#d6eef8\" stroke-width=\"5\" fill=\"none\"/>"
+       }
+      ],
+      "castle": false,
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "That same day, he's arrested.",
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "p",
+        "role": "captain28",
+        "x": 520,
+        "y": 640,
+        "s": 1.05,
+        "face": "sad"
+       },
+       {
+        "k": "p",
+        "role": "noble28",
+        "x": 800,
+        "y": 640,
+        "s": 1.05,
+        "face": "stern",
+        "pose": "point"
+       }
+      ],
+      "wall": "#8a7a6a",
+      "badge": [
+       "1628",
+       "THE INQUIRY"
+      ],
+      "bubble": {
+       "text": "ARRESTED",
+       "x": 800,
+       "y": 200,
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "When the news reaches the king in Prussia, he is furious. He wants the guilty found and punished.",
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "p",
+        "role": "king28",
+        "x": 640,
+        "y": 640,
+        "s": 1.15,
+        "face": "stern"
+       },
+       {
+        "k": "paper",
+        "x": 980,
+        "y": 340,
+        "s": 0.8,
+        "title": "FIND THE GUILTY",
+        "sub": "",
+        "at": 1.2,
+        "fs": 30
+       }
+      ],
+      "time": "grey",
+      "focus": 760
+     }
+    },
+    {
+     "text": "In front of a court of inquiry, Hansson swears that the guns were tied down, and that nobody on board was drunk.",
+     "v": {
+      "bg": "church",
+      "items": [
+       {
+        "k": "p",
+        "role": "captain28",
+        "x": 640,
+        "y": 640,
+        "s": 1.1,
+        "face": "worry",
+        "pose": "armsup"
+       }
+      ],
+      "bubble": {
+       "text": "NOBODY WAS DRUNK!",
+       "x": 640,
+       "y": 190
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "It was just a small gust of wind, he says. A mere breeze.",
+     "v": {
+      "bg": "church",
+      "items": [
+       {
+        "k": "p",
+        "role": "captain28",
+        "x": 640,
+        "y": 640,
+        "s": 1.1,
+        "face": "sad"
+       }
+      ],
+      "bubble": {
+       "text": "A MERE BREEZE.",
+       "x": 640,
+       "y": 190
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Then the questions turn to the ship herself. Why was she so unstable? Who approved her shape?",
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "p",
+        "role": "noble28",
+        "x": 460,
+        "y": 640,
+        "s": 1,
+        "face": "stern"
+       },
+       {
+        "k": "p",
+        "role": "noble28",
+        "x": 820,
+        "y": 640,
+        "s": 1,
+        "face": "stern",
+        "flip": true,
+        "look": {
+         "hair": "#5a4030"
+        }
+       }
+      ],
+      "wall": "#8a7a6a",
+      "bubble": {
+       "text": "WHO IS TO BLAME?",
+       "x": 640,
+       "y": 190,
+       "tail": "center"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "The builder was dead. And the king himself had approved her measurements.",
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "p",
+        "role": "king28",
+        "x": 640,
+        "y": 640,
+        "s": 1.15,
+        "face": "worry"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "sepia"
+      ],
+      "bubble": {
+       "text": "THE KING?",
+       "x": 640,
+       "y": 190,
+       "at": "@king"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "In the end, by most accounts, nobody was ever punished.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "paper",
+        "x": 640,
+        "y": 360,
+        "title": "NO ONE PUNISHED",
+        "sub": "Inquiry, 1628",
+        "at": 0.4,
+        "fs": 44
+       }
+      ],
+      "color": "#3a3a4a",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "1664  ·  THE DIVING BELL",
+   "yt_chapter": "1664: The diving bell",
+   "scenes": [
+    {
+     "text": "Just days after the sinking, an English engineer tries to raise her. He pulls her upright on the seabed, but he can't lift her.",
+     "v": {
+      "bg": "underwater",
+      "items": [
+       {
+        "k": "wreck",
+        "x": 640,
+        "y": 600,
+        "s": 1,
+        "lightAt": 0
+       }
+      ],
+      "badge": [
+       "1628",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Decades later, in the 1660s, two men try something new. Hans Albrecht von Treileben and Andreas Peckell use a diving bell.",
+     "v": {
+      "bg": "underwater",
+      "items": [
+       {
+        "k": "bell",
+        "x": 640,
+        "y": 260,
+        "y0": -200,
+        "dur": 3,
+        "s": 1
+       }
+      ],
+      "badge": [
+       "1664",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "A diver stands on a platform under a heavy metal bell. The air trapped inside lets him breathe, thirty meters down, in the dark and the cold.",
+     "v": {
+      "bg": "underwater",
+      "items": [
+       {
+        "k": "bell",
+        "x": 640,
+        "y": 230,
+        "s": 1.05
+       },
+       {
+        "k": "p",
+        "role": "diver",
+        "x": 640,
+        "y": 400,
+        "s": 0.5,
+        "face": "worry"
+       },
+       {
+        "k": "text",
+        "text": "30 METERS DOWN",
+        "fs": 64,
+        "y": 600,
+        "c": "#fff",
+        "at": "@thirty"
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "An Italian priest watched one dive. After about fifteen minutes, the diver came up shivering with cold.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "p",
+        "role": "priest28",
+        "x": 460,
+        "y": 660,
+        "s": 1,
+        "face": "look",
+        "look": {
+         "coat": "#5a2a2a"
+        }
+       },
+       {
+        "k": "p",
+        "role": "diver",
+        "x": 780,
+        "y": 660,
+        "s": 1,
+        "face": "sad",
+        "shiver": 1
+       }
+      ],
+      "castle": false,
+      "time": "grey",
+      "bubble": {
+       "text": "SO COLD!",
+       "x": 820,
+       "y": 220,
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Working like this, with hooks and tongs, they bring up more than fifty of Vasa's bronze cannons.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "cannon",
+        "x": 640,
+        "y": 560,
+        "s": 1.2,
+        "rot": -8
+       },
+       {
+        "k": "count",
+        "to": 50,
+        "pre": "",
+        "post": "+",
+        "at": 0.6,
+        "dur": 1.8,
+        "fs": 120,
+        "y": 220
+       }
+      ],
+      "castle": false,
+      "time": "grey",
+      "focus": 640
+     }
+    },
+    {
+     "text": "After that, the wreck sinks deeper into the mud, and into legend.",
+     "v": {
+      "bg": "underwater",
+      "items": [
+       {
+        "k": "wreck",
+        "x": 640,
+        "y": 640,
+        "s": 0.9
+       },
+       {
+        "k": "text",
+        "text": "LOST",
+        "fs": 120,
+        "y": 300,
+        "at": 0.8
+       }
+      ],
+      "fx": [
+       "night"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "1956  ·  BLACK OAK",
+   "yt_chapter": "1956: Black oak",
+   "scenes": [
+    {
+     "text": "Almost three hundred years later, an engineer named Anders Franzén becomes obsessed with old Swedish shipwrecks.",
+     "v": {
+      "bg": "desk",
+      "items": [
+       {
+        "k": "p",
+        "role": "engineer56",
+        "x": 560,
+        "y": 640,
+        "s": 1.05,
+        "face": "look"
+       },
+       {
+        "k": "paper",
+        "x": 880,
+        "y": 340,
+        "s": 0.8,
+        "title": "VASA, 1628",
+        "sub": "Lost in Stockholm harbor",
+        "at": 1.0,
+        "fs": 30
+       }
+      ],
+      "badge": [
+       "1956",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "He knows a secret about the Baltic Sea. Its water isn't salty enough for shipworms, the little creatures that eat wooden wrecks almost everywhere else.",
+     "v": {
+      "bg": "underwater",
+      "items": [
+       {
+        "k": "text",
+        "text": "NO SHIPWORMS",
+        "fs": 90,
+        "y": 280,
+        "at": "@shipworms"
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "So the oak of Vasa could still be down there, almost whole.",
+     "v": {
+      "bg": "underwater",
+      "items": [
+       {
+        "k": "wreck",
+        "x": 640,
+        "y": 600,
+        "s": 1.05,
+        "lightAt": 0.5
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "For years, he drags the harbor with a homemade metal tube that punches into the seabed. He pulls up old stoves, bicycles, dead cats.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "boat",
+        "x": 640,
+        "y": 540,
+        "s": 1.1
+       },
+       {
+        "k": "p",
+        "role": "engineer56",
+        "x": 640,
+        "y": 600,
+        "s": 0.8,
+        "face": "sad"
+       },
+       {
+        "k": "text",
+        "text": "STOVES. BIKES. CATS.",
+        "fs": 56,
+        "y": 160,
+        "at": "@stoves"
+       }
+      ],
+      "castle": false,
+      "time": "grey",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Then, in August 1956, near Beckholmen, the tube comes up with a plug of black oak.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "p",
+        "role": "engineer56",
+        "x": 560,
+        "y": 660,
+        "s": 1.1,
+        "face": "shock",
+        "pose": "point"
+       },
+       {
+        "k": "text",
+        "text": "BLACK OAK!",
+        "fs": 100,
+        "y": 200,
+        "at": "@black"
+       }
+      ],
+      "quay": true,
+      "castle": false,
+      "time": "day",
+      "badge": [
+       "AUG 1956",
+       null
+      ],
+      "focus": 600
+     }
+    },
+    {
+     "text": "A navy diver, Per Edvin Fälting, goes down to look. In the dark, he feels his way along a huge wooden wall.",
+     "v": {
+      "bg": "underwater",
+      "items": [
+       {
+        "k": "wreck",
+        "x": 780,
+        "y": 600,
+        "s": 1.1
+       },
+       {
+        "k": "p",
+        "role": "diver",
+        "x": 380,
+        "y": 640,
+        "s": 0.9,
+        "pose": "walk",
+        "dx": 120,
+        "dxDur": 5
+       }
+      ],
+      "fx": [
+       "night"
+      ],
+      "focus": 560
+     }
+    },
+    {
+     "text": "Over the telephone line, he reports a gunport. Then another. Then a second row. It must be the Vasa.",
+     "v": {
+      "bg": "underwater",
+      "items": [
+       {
+        "k": "wreck",
+        "x": 780,
+        "y": 600,
+        "s": 1.1,
+        "name": "VASA",
+        "lightAt": "@second"
+       },
+       {
+        "k": "p",
+        "role": "diver",
+        "x": 480,
+        "y": 640,
+        "s": 0.9,
+        "face": "shock",
+        "pose": "point"
+       }
+      ],
+      "bubble": {
+       "text": "TWO ROWS!",
+       "x": 420,
+       "y": 230
+      },
+      "focus": 600
+     }
+    }
+   ]
+  },
+  {
+   "title": "1961  ·  THE RAISING",
+   "yt_chapter": "1961: The raising",
+   "scenes": [
+    {
+     "text": "Raising her takes years. Navy divers dig six tunnels under the hull with water jets, in total darkness.",
+     "v": {
+      "bg": "underwater",
+      "items": [
+       {
+        "k": "wreck",
+        "x": 640,
+        "y": 600,
+        "s": 1
+       },
+       {
+        "k": "p",
+        "role": "diver",
+        "x": 300,
+        "y": 640,
+        "s": 0.8,
+        "pose": "cling"
+       },
+       {
+        "k": "text",
+        "text": "6 TUNNELS",
+        "fs": 90,
+        "y": 230,
+        "at": "@six"
+       }
+      ],
+      "fx": [
+       "night"
+      ],
+      "badge": [
+       "1957-1961",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Steel cables go through the tunnels, up to two lifting pontoons on the surface.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "pontoon",
+        "x": 360,
+        "y": 500,
+        "name": "ODEN"
+       },
+       {
+        "k": "pontoon",
+        "x": 920,
+        "y": 500,
+        "name": "FRIGG"
+       }
+      ],
+      "castle": false,
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Step by step, eighteen times, they lift her and move her into shallower water.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "pontoon",
+        "x": 360,
+        "y": 500,
+        "name": "ODEN"
+       },
+       {
+        "k": "pontoon",
+        "x": 920,
+        "y": 500,
+        "name": "FRIGG"
+       },
+       {
+        "k": "count",
+        "to": 18,
+        "post": " LIFTS",
+        "at": 0.5,
+        "dur": 2,
+        "fs": 100,
+        "y": 200
+       }
+      ],
+      "castle": false,
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "On the morning of April twenty-fourth, 1961, after three hundred and thirty-three years, Vasa breaks the surface. It's shown live on television.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "ship",
+        "vasa": true,
+        "x": 640,
+        "y": 600,
+        "s": 1.05,
+        "waterY": 500,
+        "broken": 3,
+        "flags": false,
+        "sink": -0.6,
+        "sinkAt": 0.3,
+        "sinkDur": 5
+       },
+       {
+        "k": "p",
+        "role": "tv61",
+        "x": 1100,
+        "y": 680,
+        "s": 0.8,
+        "face": "shock",
+        "pose": "point"
+       }
+      ],
+      "castle": false,
+      "time": "day",
+      "badge": [
+       "APR 24, 1961",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Inside, they find tens of thousands of objects. Coins, clothes, tools, barrels of food. And six sails, still folded in their locker.",
+     "v": {
+      "bg": "museum",
+      "items": [
+       {
+        "k": "text",
+        "text": "COINS",
+        "fs": 60,
+        "y": 180,
+        "at": "@coins"
+       },
+       {
+        "k": "text",
+        "text": "CLOTHES",
+        "fs": 60,
+        "y": 270,
+        "at": "@clothes"
+       },
+       {
+        "k": "text",
+        "text": "6 SAILS",
+        "fs": 80,
+        "y": 400,
+        "c": "#ffd21f",
+        "at": "@six"
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "They also find the remains of at least fifteen people who never got out.",
+     "v": {
+      "bg": "black",
+      "items": [
+       {
+        "k": "count",
+        "to": 15,
+        "pre": "",
+        "post": "+",
+        "at": 0.4,
+        "dur": 1.5,
+        "fs": 140,
+        "y": 380
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Scientists still study them. In 2023, DNA showed that one skeleton, long thought to be a man, was actually a woman.",
+     "v": {
+      "bg": "museum",
+      "items": [
+       {
+        "k": "p",
+        "role": "scientist",
+        "x": 640,
+        "y": 660,
+        "s": 1.05,
+        "face": "shock"
+       },
+       {
+        "k": "text",
+        "text": "DNA",
+        "fs": 110,
+        "y": 220,
+        "at": "@dna"
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "For seventeen years, the hull is sprayed with a waxy chemical, to stop the old wood from cracking as it dries.",
+     "v": {
+      "bg": "museum",
+      "items": [
+       {
+        "k": "ship",
+        "vasa": true,
+        "x": 640,
+        "y": 460,
+        "s": 1,
+        "waterY": 1000,
+        "broken": 3,
+        "flags": false
+       },
+       {
+        "k": "count",
+        "to": 17,
+        "post": " YEARS",
+        "at": "@seventeen",
+        "dur": 1.5,
+        "fs": 80,
+        "y": 150
+       }
+      ],
+      "fx": [
+       "rain"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Today, Vasa stands in her own museum in Stockholm. More than a million people a year come to see her. Almost all of her is original.",
+     "v": {
+      "bg": "museum",
+      "items": [
+       {
+        "k": "ship",
+        "vasa": true,
+        "x": 640,
+        "y": 450,
+        "s": 1.2,
+        "waterY": 1000,
+        "flags": false
+       },
+       {
+        "k": "p",
+        "role": "modern",
+        "x": 300,
+        "y": 690,
+        "s": 0.75,
+        "face": "happy",
+        "pose": "point"
+       },
+       {
+        "k": "p",
+        "role": "woman42",
+        "x": 1000,
+        "y": 690,
+        "s": 0.7,
+        "face": "happy"
+       }
+      ],
+      "badge": [
+       "TODAY",
+       null
+      ],
+      "cam": "out",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "THE ANSWER  ·  WOULD YOU HAVE SURVIVED?",
+   "yt_chapter": "Would you have survived?",
+   "scenes": [
+    {
+     "text": "So, would you have survived? Of the roughly hundred and fifty people on board, most did.",
+     "v": {
+      "bg": "black",
+      "items": [
+       {
+        "k": "count",
+        "to": 150,
+        "at": 0.3,
+        "dur": 1.8,
+        "fs": 130,
+        "y": 330
+       },
+       {
+        "k": "text",
+        "text": "MOST SURVIVED",
+        "fs": 60,
+        "y": 480,
+        "c": "#fff",
+        "at": "@most"
+       }
+      ],
+      "badge": [
+       "AUG 10, 1628",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Most of the remains were found inside the hull, below decks. The people up top, or close to a ladder, had the best chance.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 560,
+        "y": 640,
+        "s": 1.05,
+        "face": "calm"
+       },
+       {
+        "k": "p",
+        "role": "wife28",
+        "x": 780,
+        "y": 640,
+        "s": 1,
+        "face": "calm"
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "If you stayed at your cannon on the lower gun deck, your chances were far worse.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "cannon",
+        "x": 900,
+        "y": 560,
+        "s": 1.1
+       },
+       {
+        "k": "p",
+        "role": "you",
+        "x": 520,
+        "y": 640,
+        "s": 1.05,
+        "face": "sad"
+       }
+      ],
+      "fx": [
+       "dark"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "If you moved toward the ladder after that first gust, and helped that child up, you probably made it out.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "boat",
+        "x": 640,
+        "y": 540,
+        "s": 1.2
+       },
+       {
+        "k": "p",
+        "role": "you",
+        "x": 560,
+        "y": 600,
+        "s": 0.8,
+        "face": "calm"
+       },
+       {
+        "k": "p",
+        "role": "child28",
+        "x": 720,
+        "y": 600,
+        "s": 0.55,
+        "face": "happy"
+       }
+      ],
+      "castle": false,
+      "time": "dusk",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Remember those little square doors? Many historians think that if they'd been closed, she might not have sunk that day. But top-heavy as she was, she would never have been safe.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "ship",
+        "vasa": true,
+        "x": 640,
+        "y": 470,
+        "s": 1.25,
+        "waterY": 530.0
+       },
+       {
+        "k": "text",
+        "text": "OPEN PORTS",
+        "fs": 80,
+        "y": 170,
+        "at": "@closed"
+       }
+      ],
+      "time": "dusk",
+      "cam": "in",
+      "focus": 600
+     }
+    },
+    {
+     "text": "Which choice would you have made? Stay at your post, or head for the ladder? Tell me in the comments. And subscribe, for a new true story every day.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 640,
+        "y": 640,
+        "s": 1.05,
+        "face": "look"
+       }
+      ],
+      "bubble": {
+       "text": "STAY?",
+       "x": 330,
+       "y": 230
+      },
+      "bubble2": {
+       "text": "THE LADDER?",
+       "x": 960,
+       "y": 280,
+       "at": 2.0,
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    }
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "label": "20 MINUTES",
+   "footer": "Subscribe: a new true story every day",
+   "title": "You Have 20 Minutes on the Most Powerful Warship in the World #Shorts",
+   "description": "Stockholm, August 10, 1628: the king's giant new warship Vasa sets sail, with every gunport open. Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #POV #Vasa #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "and she has only twenty minutes left.",
+     "prompt": null,
+     "src": 35
+    },
+    {
+     "text": "Stockholm, 1628. The Vasa is the king's giant new warship, with sixty-four cannons and two gun decks.",
+     "prompt": null,
+     "src": 11
+    },
+    {
+     "text": "Weeks ago, thirty men ran across her deck, and she almost tipped over. Nobody told the king.",
+     "prompt": null,
+     "src": 16
+    },
+    {
+     "text": "Today, every gunport is open. A gust hits. She leans, and the sea pours in.",
+     "prompt": null,
+     "src": 50
+    },
+    {
+     "text": "You're on the lower deck. Stay at your cannon, or run for the ladder?",
+     "prompt": null,
+     "src": 51
+    },
+    {
+     "text": "About thirty people won't make it. But right now, the crowd on shore is cheering their beautiful ship,",
+     "prompt": null,
+     "src": 32
+    }
+   ]
+  },
+  {
+   "label": "STAY OR GO?",
+   "footer": "Subscribe: a new true story every day",
+   "title": "One Gust of Wind. Do You Leave Your Cannon? #Shorts",
+   "description": "1628, the lower gun deck of the Swedish warship Vasa: the ship leans once and comes back. What do you do? Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #POV #Vasa #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "or run for the ladder?",
+     "prompt": null,
+     "src": 46
+    },
+    {
+     "text": "Stockholm, 1628. You're a sailor on the lower gun deck of the brand-new warship Vasa.",
+     "prompt": null,
+     "src": 38
+    },
+    {
+     "text": "A small gust hits. The whole ship leans over, then slowly comes back.",
+     "prompt": null,
+     "src": 40
+    },
+    {
+     "text": "Leaving your post could get you punished. Through the open gunport, the water is very close.",
+     "prompt": null,
+     "src": 44,
+     "fx": 700
+    },
+    {
+     "text": "Minutes later, a bigger gust. She leans, and keeps on leaning. The sea pours in.",
+     "prompt": null,
+     "src": 49
+    },
+    {
+     "text": "Most of the dead were found below decks. So, after that first gust, do you stay at your cannon,",
+     "prompt": null,
+     "src": 43
+    }
+   ]
+  },
+  {
+   "label": "FOUND BY DIVERS",
+   "title": "Found by Sponge Divers: A 2,000-Year-Old Machine With Gears #Shorts",
+   "footer": "Subscribe: a new true story every day",
+   "standalone": true,
+   "style": "cartoon",
+   "description": "In 1900, Greek sponge divers found a 2,000-year-old shipwreck off Antikythera. Inside a lump of bronze: gears. Newest full story: {LONG_URL}\n\nAnimated story based on historical accounts. Sources: Wikipedia (Antikythera wreck), History.com, Woods Hole Oceanographic Institution.\n\n#History #Antikythera #Archaeology #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "full of tiny bronze gears.",
+     "prompt": null,
+     "v": {
+      "bg": "museum",
+      "items": [
+       {
+        "k": "gears",
+        "x": 640,
+        "y": 380,
+        "s": 1.3,
+        "spin": 0.6
+       }
+      ],
+      "badge": [
+       "1902",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Easter, 1900. Greek sponge divers shelter from a storm near the island of Antikythera.",
+     "prompt": null,
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "boat",
+        "x": 640,
+        "y": 500,
+        "s": 1.2
+       }
+      ],
+      "storm": 2,
+      "time": "grey",
+      "fx": [
+       "rain",
+       "wind"
+      ],
+      "badge": [
+       "EASTER 1900",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "A diver goes down forty-five meters and comes back terrified, talking about bodies.",
+     "prompt": null,
+     "v": {
+      "bg": "underwater",
+      "items": [
+       {
+        "k": "p",
+        "role": "diver",
+        "x": 640,
+        "y": 640,
+        "s": 1,
+        "face": "shock",
+        "pose": "cover"
+       },
+       {
+        "k": "text",
+        "text": "BODIES?!",
+        "fs": 90,
+        "y": 200,
+        "at": "@bodies"
+       }
+      ],
+      "fx": [
+       "night"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "They're statues, from a shipwreck two thousand years old.",
+     "prompt": null,
+     "v": {
+      "bg": "underwater",
+      "items": [
+       {
+        "k": "wreck",
+        "x": 640,
+        "y": 620,
+        "s": 0.9,
+        "lightAt": 0.3
+       },
+       {
+        "k": "text",
+        "text": "STATUES",
+        "fs": 90,
+        "y": 200,
+        "at": "@statues"
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "In 1902, someone spots a gear wheel inside a lump of corroded bronze.",
+     "prompt": null,
+     "v": {
+      "bg": "museum",
+      "items": [
+       {
+        "k": "p",
+        "role": "scientist",
+        "x": 460,
+        "y": 660,
+        "s": 1,
+        "face": "shock",
+        "look": {
+         "coat": "#3a3a42",
+         "hat": "none"
+        }
+       },
+       {
+        "k": "gears",
+        "x": 860,
+        "y": 380,
+        "s": 0.7,
+        "spin": 0,
+        "c": "#5a6a4a"
+       }
+      ],
+      "badge": [
+       "MAY 1902",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Scans show it predicted eclipses, Moon phases, even the Olympic Games.",
+     "prompt": null,
+     "v": {
+      "bg": "black",
+      "items": [
+       {
+        "k": "gears",
+        "x": 640,
+        "y": 420,
+        "s": 1,
+        "spin": 1
+       },
+       {
+        "k": "text",
+        "text": "ECLIPSES",
+        "fs": 64,
+        "y": 130,
+        "c": "#fff",
+        "at": "@eclipses"
+       },
+       {
+        "k": "text",
+        "text": "OLYMPICS",
+        "fs": 64,
+        "y": 640,
+        "c": "#ffd21f",
+        "at": "@olympic"
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "It's often called the world's first computer. And it was just a corroded lump,",
+     "prompt": null,
+     "v": {
+      "bg": "museum",
+      "items": [
+       {
+        "k": "gears",
+        "x": 640,
+        "y": 380,
+        "s": 1.1,
+        "spin": 0.3,
+        "c": "#5a6a4a"
+       },
+       {
+        "k": "text",
+        "text": "THE FIRST COMPUTER?",
+        "fs": 60,
+        "y": 120,
+        "at": "@computer"
+       }
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "label": "THESE LITTLE DOORS",
+   "footer": "Subscribe: a new true story every day",
+   "title": "These Little Doors Sank the Most Powerful Ship in the World #Shorts",
+   "description": "Stockholm, 1628: the warship Vasa sank on her maiden voyage, after less than a mile. Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #Vasa #Shipwreck #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "these little square doors.",
+     "prompt": null,
+     "src": 1
+    },
+    {
+     "text": "In 1628, Sweden launched the Vasa. Seven hundred carvings, sixty-four cannons, and two full gun decks.",
+     "prompt": null,
+     "src": 11
+    },
+    {
+     "text": "She was far too top-heavy, but the king wanted her at sea.",
+     "prompt": null,
+     "src": 19
+    },
+    {
+     "text": "On her first voyage, every gunport was open for the salute.",
+     "prompt": null,
+     "src": 37
+    },
+    {
+     "text": "A gust tipped her, the ports dipped under, and the sea rushed in. She sank in minutes, in front of the crowd.",
+     "prompt": null,
+     "src": 50
+    },
+    {
+     "text": "She sailed less than a mile. And what let the water in were",
+     "prompt": null,
+     "src": 57
+    }
+   ]
+  },
+  {
+   "label": "BLACK OAK",
+   "footer": "Subscribe: a new true story every day",
+   "title": "Found With a Homemade Tube: A Warship Lost for 333 Years #Shorts",
+   "description": "In 1956, Anders Franzén found the Swedish warship Vasa, sunk in 1628, with a homemade coring tube. Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #Vasa #Shipwreck #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "a plug of black oak.",
+     "prompt": null,
+     "src": 84
+    },
+    {
+     "text": "In 1628, the warship Vasa sank in Stockholm harbor after sailing less than a mile.",
+     "prompt": null,
+     "src": 57
+    },
+    {
+     "text": "Three hundred years later, an engineer named Anders Franzén had a hunch. The Baltic has no shipworms. The wood could still be there.",
+     "prompt": null,
+     "src": 81
+    },
+    {
+     "text": "For years he dragged a homemade metal tube along the seabed. Old stoves. Bicycles. Dead cats.",
+     "prompt": null,
+     "src": 83
+    },
+    {
+     "text": "A diver went down and felt two rows of gunports. In 1961, they lifted her out, almost whole.",
+     "prompt": null,
+     "src": 86
+    },
+    {
+     "text": "And it all started in August 1956, when his tube came up with",
+     "prompt": null,
+     "src": 80
+    }
+   ]
+  }
+ ]
+}

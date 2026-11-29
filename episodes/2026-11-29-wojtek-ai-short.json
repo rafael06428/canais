@@ -1,0 +1,47 @@
+{
+ "slug": "wojtek-bear",
+ "title": "The Bear That Became a Corporal",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "chapters": [],
+ "shorts": [
+  {
+   "label": "CORPORAL WOJTEK",
+   "title": "The Bear That Became a Corporal in World War II #Shorts",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+6%",
+   "standalone": true,
+   "style": "ai",
+   "description": "In 1942, Polish soldiers adopted an orphaned bear cub in Iran. He ended the war as a corporal. Newest full story: {LONG_URL}\n\nAI-generated visuals and AI narration, based on historical accounts (Wikipedia, Smithsonian, Snopes). Some details, like the shell-carrying at Monte Cassino, are debated.\n\n#History #WW2 #Wojtek #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "a brown bear named Wojtek.",
+     "prompt": "vertical 9:16 cinematic photo-realistic history scene, 1940s, natural light, film grain, no text, no letters. a big friendly brown bear sitting among smiling Polish soldiers in khaki 1940s uniforms at a desert army camp, warm evening light"
+    },
+    {
+     "text": "Iran, 1942. Polish soldiers buy an orphaned bear cub and raise him on condensed milk.",
+     "prompt": "vertical 9:16 cinematic photo-realistic history scene, 1940s, natural light, film grain, no text, no letters. a tiny brown bear cub drinking milk from a glass bottle held by a young soldier in a khaki shirt, army tents and dry hills behind, soft morning light"
+    },
+    {
+     "text": "He grows up wrestling the men, and drinking their beer.",
+     "prompt": "vertical 9:16 cinematic photo-realistic history scene, 1940s, natural light, film grain, no text, no letters. a young brown bear playfully wrestling with a laughing soldier in khaki shorts on dusty ground, other soldiers watching and laughing, golden light"
+    },
+    {
+     "text": "Pets are banned on the ship to Italy, so the army enlists him as a private.",
+     "prompt": "vertical 9:16 cinematic photo-realistic history scene, 1940s, natural light, film grain, no text, no letters. a 1940s army officer in khaki writing in a big ledger at a wooden table outdoors, a brown bear sitting upright beside the table watching him, rugged bearded soldiers behind"
+    },
+    {
+     "text": "At Monte Cassino, the story goes, he carried crates of shells. Historians still debate it.",
+     "prompt": "vertical 9:16 cinematic photo-realistic history scene, 1940s, natural light, film grain, no text, no letters. a large brown bear standing upright carrying a wooden ammunition crate in its front paws, rocky Italian mountainside, distant smoke, soldiers in steel helmets nearby, dramatic overcast light"
+    },
+    {
+     "text": "His unit made it their badge: a bear carrying a shell.",
+     "prompt": "vertical 9:16 cinematic photo-realistic history scene, 1940s, natural light, film grain, no text, no letters. close-up of a round embroidered cloth military patch showing a simple brown bear holding a large artillery shell, sewn on a khaki uniform sleeve"
+    },
+    {
+     "text": "He was promoted to corporal. One of the most famous soldiers in the Polish army was",
+     "prompt": null
+    }
+   ]
+  }
+ ]
+}
