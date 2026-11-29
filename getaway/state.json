@@ -1,14 +1,78 @@
 {
- "last_long": "2026-11-27",
+ "last_long": "2026-11-29",
  "keep_media": [],
  "videos": [
-  {"date": "2026-11-27", "slug": "abagnale", "kind": "long",
-   "title": "Catch Me If You Can: What the Prison Records Actually Show", "url": "https://youtu.be/uMQw3If6BYY", "publish_at": "2026-11-27 23:50"},
-  {"date": "2026-11-28", "slug": "abagnale", "kind": "cut", "title": "Inmate #25367: The Catch Me If You Can Con Man's Prison Card #Shorts",
-   "url": "https://youtube.com/shorts/3P96YY3g-EQ", "publish_at": "2026-11-28 00:25"},
-  {"date": "2026-11-28", "slug": "abagnale", "kind": "cut", "title": "$2.5 Million in Fake Checks? The Federal Case Said Under $1,500 #Shorts",
-   "url": "https://youtube.com/shorts/xJ76D43FKic", "publish_at": "2026-11-28 12:00"},
-  {"date": "2026-11-28", "slug": "abagnale", "kind": "cut", "title": "\"I Impersonated a Doctor for a Few Days\": Frank Abagnale in 2002 #Shorts",
-   "url": "https://youtube.com/shorts/KooIlL5gD-0", "publish_at": "2026-11-28 19:00"}
+  {
+   "date": "2026-11-27",
+   "slug": "abagnale",
+   "kind": "long",
+   "title": "Catch Me If You Can: What the Prison Records Actually Show",
+   "url": "https://youtu.be/uMQw3If6BYY",
+   "publish_at": "2026-11-27 23:50"
+  },
+  {
+   "date": "2026-11-28",
+   "slug": "abagnale",
+   "kind": "cut",
+   "title": "Inmate #25367: The Catch Me If You Can Con Man's Prison Card #Shorts",
+   "url": "https://youtube.com/shorts/3P96YY3g-EQ",
+   "publish_at": "2026-11-28 00:25"
+  },
+  {
+   "date": "2026-11-28",
+   "slug": "abagnale",
+   "kind": "cut",
+   "title": "$2.5 Million in Fake Checks? The Federal Case Said Under $1,500 #Shorts",
+   "url": "https://youtube.com/shorts/xJ76D43FKic",
+   "publish_at": "2026-11-28 12:00"
+  },
+  {
+   "date": "2026-11-28",
+   "slug": "abagnale",
+   "kind": "cut",
+   "title": "\"I Impersonated a Doctor for a Few Days\": Frank Abagnale in 2002 #Shorts",
+   "url": "https://youtube.com/shorts/KooIlL5gD-0",
+   "publish_at": "2026-11-28 19:00"
+  },
+  {
+   "date": "2026-11-29",
+   "slug": "db-cooper",
+   "kind": "long",
+   "title": "D.B. Cooper Wasn't His Name: What the FBI Files Actually Show",
+   "url": "https://youtu.be/jUMP2Daph-E",
+   "publish_at": "2026-11-29 15:00"
+  },
+  {
+   "date": "2026-11-29",
+   "slug": "db-cooper",
+   "kind": "cut",
+   "title": "The Hijacker Never Used the Name \"D.B. Cooper\" #Shorts",
+   "url": "https://youtube.com/shorts/W7NxtwxCvps",
+   "publish_at": "2026-11-29 18:00"
+  },
+  {
+   "date": "2026-11-29",
+   "slug": "db-cooper",
+   "kind": "cut",
+   "title": "An 8-Year-Old Found $5,800 of D.B. Cooper's Ransom in the Sand #Shorts",
+   "url": "https://youtube.com/shorts/DlbuqaUO2Jw",
+   "publish_at": "2026-11-29 21:00"
+  },
+  {
+   "date": "2026-11-30",
+   "slug": "db-cooper",
+   "kind": "cut",
+   "title": "D.B. Cooper's Flight Plan Was Really an Escape Plan #Shorts",
+   "url": "https://youtube.com/shorts/tnG8h-7ePuQ",
+   "publish_at": "2026-11-30 09:00"
+  },
+  {
+   "date": "2026-11-30",
+   "slug": "db-cooper",
+   "kind": "cut",
+   "title": "What D.B. Cooper Left on the Plane: a Tie and 8 Cigarette Butts #Shorts",
+   "url": "https://youtube.com/shorts/7PN0GseAEYY",
+   "publish_at": "2026-11-30 12:00"
+  }
  ]
 }

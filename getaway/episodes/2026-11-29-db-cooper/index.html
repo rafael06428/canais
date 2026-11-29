@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+:root{--bg:#06131f;--ice:#e6f1f6;--or:#ff6b3d;--cy:#7fd6ff;--sub:#9dbccd;--red:#ff3b47;--panel:#0b1d2c;--line:#1b3447}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#000}
+#stage{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,#0b2233 0%,#06131f 55%,#030a11 100%);overflow:hidden;font-family:Inter,sans-serif;color:var(--ice)}
+.scene{position:absolute;inset:0;opacity:0;transform-origin:50% 50%;display:none}
+.abs{position:absolute}
+.anton{font-family:Anton,sans-serif;letter-spacing:1px;text-transform:uppercase}
+.mono{font-family:"DejaVu Sans Mono",monospace}
+.chip{font-family:"DejaVu Sans Mono",monospace;font-size:28px;letter-spacing:6px;color:var(--or);text-transform:uppercase;white-space:nowrap}
+.panel{background:linear-gradient(180deg,#0d2233,#091826);border:2px solid var(--line);border-radius:22px;box-shadow:0 30px 80px rgba(0,0,0,.55)}
+.sub{color:var(--sub)}
+.glow{text-shadow:0 0 30px rgba(255,107,61,.35)}
+#grid{position:absolute;inset:0;background-image:linear-gradient(rgba(127,214,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(127,214,255,.05) 1px,transparent 1px);background-size:80px 80px}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 50%,rgba(0,0,0,.7) 100%);pointer-events:none}
+#grain{position:absolute;left:-40px;top:-40px;width:2000px;height:1160px;opacity:.10;mix-blend-mode:overlay;pointer-events:none}
+#scan{position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 4px);pointer-events:none}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none;mix-blend-mode:overlay}
+#hud{position:absolute;inset:0;pointer-events:none}
+.hudL{left:70px;top:48px;font-family:Anton;font-size:30px;letter-spacing:2px}
+.hudR{right:70px;top:54px;font-family:"DejaVu Sans Mono";font-size:22px;letter-spacing:4px;color:var(--sub)}
+.row{position:absolute;height:110px;display:flex;align-items:center;gap:34px;white-space:nowrap}
+.box{width:62px;height:62px;border:4px solid var(--sub);border-radius:12px;position:relative;flex:none}
+.box .fill{position:absolute;inset:-4px;border-radius:12px;background:var(--or)}
+.box svg{position:absolute;inset:-4px}
+.rowtxt{font-family:Anton;font-size:64px;text-transform:uppercase;letter-spacing:1px}
+.big{font-family:Anton;font-size:170px;line-height:1;color:var(--or)}
+.stamp{position:absolute;border:8px solid var(--red);color:var(--red);font-family:Anton;font-size:84px;padding:6px 36px;letter-spacing:4px;border-radius:10px;text-transform:uppercase;white-space:nowrap;background:rgba(6,19,31,.55)}
+.paper{position:absolute;background:#e8e1cf;border-radius:10px;color:#1d1a16;font-family:"DejaVu Sans Mono",monospace;padding:44px 56px;box-shadow:0 40px 120px rgba(0,0,0,.7)}
+.paper .hdr{font-size:27px;letter-spacing:4px;border-bottom:3px solid #1d1a16;padding-bottom:16px;display:flex;justify-content:space-between}
+.paper .f{font-size:46px;margin-top:28px;white-space:pre}
+.paper .lbl{color:#6f675a;font-size:28px;letter-spacing:4px}
+.paper .stamp{background:transparent}
+.clock{padding:18px 40px;font-family:"DejaVu Sans Mono",monospace;font-size:96px;color:var(--or);font-weight:bold;letter-spacing:4px;min-width:420px;height:150px;white-space:nowrap}
+.tlab{font-family:Anton;font-size:52px;text-transform:uppercase;text-align:center;line-height:1.05}
+.tsm2{font-size:26px;letter-spacing:4px;color:var(--or);text-align:center}
+.ring{position:absolute;width:250px;height:250px}
+.ringnum{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:Anton;font-size:100px}
+.ringlab{position:absolute;left:-40px;right:-40px;top:270px;text-align:center;font-family:"DejaVu Sans Mono";font-size:28px;letter-spacing:5px;color:var(--sub)}
+.strike{position:absolute;left:-10px;right:-10px;top:50%;height:12px;background:var(--red);transform-origin:0 50%;transform:scaleX(0)}
+.quote{font-size:60px;line-height:1.3;font-style:italic;font-weight:500}
+.lbl26{font-family:"DejaVu Sans Mono";font-size:26px;letter-spacing:4px;color:var(--sub);white-space:nowrap}
+.city{font-family:"DejaVu Sans Mono";font-size:30px;letter-spacing:3px;fill:#e6f1f6}
+</style></head>
+<body>
+<div id="stage">
+  <div id="grid"></div>
+  <div id="scenes"></div>
+  <div id="hud"><div class="abs hudL" id="brand">THE GETAWAY <span style="color:var(--or)">CASE</span></div><div class="abs hudR" id="hudr">CASE FILE · NORJAK · 1971</div></div>
+  <canvas id="grain" width="640" height="360" style="display:none"></canvas>
+  <div id="scan"></div>
+  <div id="vig"></div>
+  <div id="flash"></div>
+</div>
+<script src="timing.js"></script>
+<script>
+const T = window.TIMING;
+const B = T.blocks;
+const MISS = [];
+const W = (b, pre, n = 0) => { const ws = B[b].words; let k = 0; const P = pre.toLowerCase(); for (const w of ws) { if (w.w.toLowerCase().replace(/^[^a-z0-9$]+/, '').startsWith(P)) { if (k === n) return w.t; k++; } } if (!MISS.includes(b + ':' + pre)) { MISS.push(b + ':' + pre); console.error('MISS ' + b + ' ' + pre); } return B[b].start + B[b].dur * .5; };
+const S = B.map(b => b.start);
+const DUR = T.total + 1.2;
+window.DUR = DUR;
+const $ = id => document.getElementById(id);
+const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const p = (t, a, d) => cl((t - a) / d);
+const eo = x => 1 - Math.pow(1 - x, 3);
+const eb = x => { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+const rnd = s => { const x = Math.sin(s * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+function pop(el, t, a, d = .35, dy = 40) { if (typeof el === 'string') el = $(el); const k = p(t, a, d); el.style.opacity = k; el.style.transform = `translateY(${(1 - eo(k)) * dy}px) scale(${.92 + .08 * eb(k)})`; }
+function slideX(el, t, a, d = .4, dx = -80) { if (typeof el === 'string') el = $(el); const k = p(t, a, d); el.style.opacity = k; el.style.transform = `translateX(${(1 - eo(k)) * dx}px)`; }
+function stamp(el, t, a, rot = -8) { const k = p(t, a, .22); el.style.opacity = k; el.style.transform = `rotate(${rot}deg) scale(${2.2 - 1.2 * eo(k)})`; }
+function type(el, t, a, b, txt) { const n = Math.round(cl((t - a) / (b - a)) * txt.length); el.textContent = txt.slice(0, n); return n < txt.length && t >= a; }
+function rgb(el, amt) { if (typeof el === 'string') el = $(el); el.style.textShadow = amt > 0 ? `${-amt}px 0 rgba(255,42,109,.85), ${amt}px 0 rgba(42,244,255,.85)` : ''; }
+const fmt = n => '$' + Math.round(n).toLocaleString('en-US');
+const num = n => Math.round(n).toLocaleString('en-US');
+
+// ---- sound events collected from the helpers
+const SFX = {}; const sfx = (k, o) => { SFX[k] = o; }; window.SFX = SFX;
+function tk(id, t, a, red = false) { const r = $(id); slideX(r, t, a - .45, .35, -60); const k = p(t, a, .22); const f = r.querySelector('.fill'); f.style.opacity = k; f.style.transform = `scale(${.6 + .4 * eb(k)})`; r.querySelector('path').style.strokeDashoffset = (red ? 90 : 60) * (1 - p(t, a + .08, .25)); sfx(id, { t: a, fx: red ? 'thump' : 'tick', g: red ? .45 : 1 }); }
+function stp(id, t, a, rot = -8) { stamp($(id), t, a, rot); sfx(id, { t: a, fx: 'thump' }); }
+function ty(id, t, a, b, txt) { sfx(id, { t: a, fx: 'typing', d: Math.max(.2, b - a) }); return type($(id), t, a, b, txt); }
+function cnt(id, t, a, d, v0, v1, f = num) { $(id).textContent = f(v0 + (v1 - v0) * eo(p(t, a, d))); sfx(id, { t: a, fx: 'rattle', d }); }
+function glt(id, t, a, d = .3) { const el = $(id); const k = p(t, a, d); el.style.opacity = k; el.style.transform = `translateX(${(1 - eo(k)) * -70}px)`; rgb(el, k > 0 && k < 1 ? 10 * (1 - k) : (t - a < .6 && t > a ? 4 : 0)); }
+function dim(ids, t, a, to = .25) { const k = p(t, a, .4); ids.forEach(i => { const el = $(i); el.style.opacity = Math.min(+el.style.opacity || 1, 1 - (1 - to) * k); }); }
+
+// ---- HTML builders
+const P = (id, x, y, w, h, inner = '', ex = '') => `<div class="abs panel" id="${id}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;${ex}">${inner}</div>`;
+const TX = (id, x, y, fs, txt, ex = '') => `<div class="abs anton" id="${id}" style="left:${x}px;top:${y}px;font-size:${fs}px;line-height:1.05;white-space:nowrap;${ex}">${txt}</div>`;
+const MO = (id, x, y, fs, txt, ex = '') => `<div class="abs mono" id="${id}" style="left:${x}px;top:${y}px;font-size:${fs}px;letter-spacing:4px;white-space:nowrap;${ex}">${txt}</div>`;
+const CH = (id, x, y, txt, ex = '') => `<div class="abs chip" id="${id}" style="left:${x}px;top:${y}px;${ex}">${txt}</div>`;
+const ST = (id, x, y, txt, fs = 84, ex = '') => `<div class="stamp" id="${id}" style="left:${x}px;top:${y}px;font-size:${fs}px;${ex}">${txt}</div>`;
+const CLK = (id, x, y) => `<div class="abs panel clock" id="${id}" style="left:${x}px;top:${y}px"><span id="${id}t"></span></div>`;
+const ROW = (id, txt, x, y, red = false, fs = 64) => `<div class="row" id="${id}" style="left:${x}px;top:${y}px"><div class="box"><div class="fill" style="${red ? 'background:#ff3b47' : ''}"></div><svg width="70" height="70" viewBox="0 0 70 70"><path d="${red ? 'M22 22 L48 48 M48 22 L22 48' : 'M17 36 L30 49 L54 22'}" fill="none" stroke="#06131f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="${red ? 90 : 60}" stroke-dashoffset="${red ? 90 : 60}"/></svg></div><div class="rowtxt" style="font-size:${fs}px">${txt}</div></div>`;
+const TILE = (id, x, y, w, h, icon, label, sub = '') => P(id, x, y, w, h, `${icon}<div class="tlab">${label}</div>${sub ? `<div class="tsm2 mono">${sub}</div>` : ''}`, 'display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:20px');
+const DOC = (id, x, y, w, h, hl, hr, fields, ex = '') => `<div class="paper" id="${id}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;${ex}"><div class="hdr"><span>${hl}</span><span style="color:#8a7f6e">${hr}</span></div>${fields.map(([l, fid, pad]) => `<div class="f"><span class="lbl">${l}</span>${' '.repeat(pad || 3)}<span id="${fid}"></span></div>`).join('')}</div>`;
+const RING = (id, x, y, col, lab) => `<div class="ring" style="left:${x}px;top:${y}px" id="${id}"><svg width="250" height="250"><circle cx="125" cy="125" r="105" fill="none" stroke="#1b3447" stroke-width="16"/><circle id="${id}c" cx="125" cy="125" r="105" fill="none" stroke="${col}" stroke-width="16" stroke-linecap="round" stroke-dasharray="660" stroke-dashoffset="660" transform="rotate(-90 125 125)"/></svg><div class="ringnum" id="${id}n">0</div><div class="ringlab">${lab}</div></div>`;
+function ringSet(id, t, a, d, v, max) { const k = eo(p(t, a, d)); $(id + 'c').style.strokeDashoffset = 660 * (1 - k * Math.min(1, v / max) * .999); $(id + 'n').textContent = Math.round(v * k); sfx(id, { t: a, fx: 'rattle', d }); }
+
+// ---- icons (all drawn by code)
+const I = {
+  case: (w = 200) => `<svg width="${w}" height="${w * .8}" viewBox="0 0 200 160"><rect x="20" y="45" width="160" height="105" rx="12" fill="#132a3b" stroke="#e6f1f6" stroke-width="6"/><path d="M75 45 V28 H125 V45" fill="none" stroke="#e6f1f6" stroke-width="6"/><rect x="20" y="86" width="160" height="8" fill="#ff6b3d"/><rect x="92" y="80" width="16" height="20" rx="3" fill="#e6f1f6"/></svg>`,
+  note: (w = 200) => `<svg width="${w}" height="${w * .8}" viewBox="0 0 200 160"><g transform="rotate(-6 100 80)"><rect x="35" y="20" width="130" height="120" rx="4" fill="#e8e1cf"/><line x1="55" y1="55" x2="145" y2="55" stroke="#6f675a" stroke-width="6"/><line x1="55" y1="80" x2="145" y2="80" stroke="#6f675a" stroke-width="6"/><line x1="55" y1="105" x2="115" y2="105" stroke="#6f675a" stroke-width="6"/></g></svg>`,
+  drink: (w = 170) => `<svg width="${w}" height="${w}" viewBox="0 0 170 170"><path d="M40 30 L130 30 L118 150 L52 150 Z" fill="#132a3b" stroke="#e6f1f6" stroke-width="6"/><path d="M47 80 L123 80 L118 145 L52 145 Z" fill="#ff6b3d" opacity=".85"/><rect x="62" y="60" width="26" height="26" rx="4" fill="#7fd6ff" opacity=".7" transform="rotate(14 75 73)"/></svg>`,
+  cig: (w = 220) => `<svg width="${w}" height="${w * .7}" viewBox="0 0 220 154"><rect x="20" y="95" width="160" height="26" rx="4" fill="#e6f1f6"/><rect x="20" y="95" width="46" height="26" rx="4" fill="#c98a4b"/><rect x="176" y="95" width="16" height="26" rx="3" fill="#ff6b3d"/><path d="M190 88 C175 70 205 55 188 36 C176 22 196 12 190 4" fill="none" stroke="#9dbccd" stroke-width="5" stroke-linecap="round" opacity=".8"/></svg>`,
+  chute: (w = 200, col = '#7fd6ff') => `<svg width="${w}" height="${w}" viewBox="0 0 200 200"><path d="M20 80 Q100 -10 180 80 Q160 70 140 80 Q120 68 100 80 Q80 68 60 80 Q40 70 20 80 Z" fill="${col}" opacity=".9"/><path d="M22 80 L94 160 M60 80 L96 160 M100 80 L100 160 M140 80 L104 160 M178 80 L106 160" stroke="#e6f1f6" stroke-width="3"/><rect x="88" y="158" width="24" height="30" rx="5" fill="#e6f1f6"/></svg>`,
+  bag: (w = 180) => `<svg width="${w}" height="${w}" viewBox="0 0 180 180"><path d="M60 40 Q90 20 120 40 L112 58 Q160 90 150 140 Q145 168 90 168 Q35 168 30 140 Q20 90 68 58 Z" fill="#132a3b" stroke="#e6f1f6" stroke-width="6"/><text x="90" y="140" text-anchor="middle" font-family="Anton" font-size="70" fill="#ff6b3d">$</text></svg>`,
+  person: (w = 300) => `<svg width="${w}" height="${w * 1.1}" viewBox="0 0 300 330"><circle cx="150" cy="105" r="70" fill="#132a3b" stroke="#9dbccd" stroke-width="6"/><path d="M30 330 Q30 200 150 200 Q270 200 270 330" fill="#132a3b" stroke="#9dbccd" stroke-width="6"/><path d="M135 200 L150 300 L165 200 Z" fill="#06131f"/><path d="M128 120 L172 120" stroke="#06131f" stroke-width="0"/><text x="150" y="128" text-anchor="middle" font-family="Anton" font-size="80" fill="#ff6b3d">?</text></svg>`,
+  moon: () => `<svg width="150" height="150" viewBox="0 0 150 150"><path d="M95 20 A58 58 0 1 0 130 100 A46 46 0 1 1 95 20 Z" fill="#e6f1f6"/></svg>`,
+  rain: () => `<svg width="150" height="150" viewBox="0 0 150 150"><path d="M30 70 Q30 40 60 42 Q72 18 98 30 Q125 28 124 60 Q140 66 130 84 L36 84 Q18 80 30 70 Z" fill="#9dbccd"/>${[0, 1, 2, 3].map(i => `<line x1="${44 + i * 24}" y1="96" x2="${34 + i * 24}" y2="130" stroke="#7fd6ff" stroke-width="6" stroke-linecap="round"/>`).join('')}</svg>`,
+  wind: () => `<svg width="150" height="150" viewBox="0 0 150 150"><path d="M15 55 H95 Q120 55 115 35 Q110 20 95 28" fill="none" stroke="#e6f1f6" stroke-width="8" stroke-linecap="round"/><path d="M15 80 H120 Q140 80 136 100 Q130 116 114 108" fill="none" stroke="#7fd6ff" stroke-width="8" stroke-linecap="round"/><path d="M15 105 H70" fill="none" stroke="#9dbccd" stroke-width="8" stroke-linecap="round"/></svg>`,
+  thermo: () => `<svg width="150" height="150" viewBox="0 0 150 150"><rect x="62" y="15" width="26" height="90" rx="13" fill="#132a3b" stroke="#e6f1f6" stroke-width="5"/><circle cx="75" cy="115" r="22" fill="#7fd6ff"/><rect x="70" y="70" width="10" height="45" fill="#7fd6ff"/><path d="M105 30 H125 M105 50 H120 M105 70 H125" stroke="#9dbccd" stroke-width="5"/></svg>`,
+  alt: () => `<svg width="150" height="150" viewBox="0 0 150 150"><circle cx="75" cy="75" r="60" fill="#132a3b" stroke="#e6f1f6" stroke-width="5"/>${[...Array(10)].map((_, i) => `<line x1="75" y1="20" x2="75" y2="32" stroke="#9dbccd" stroke-width="4" transform="rotate(${i * 36} 75 75)"/>`).join('')}<line x1="75" y1="75" x2="75" y2="30" stroke="#ff6b3d" stroke-width="7" stroke-linecap="round" transform="rotate(36 75 75)"/></svg>`,
+  tie: () => `<svg width="170" height="260" viewBox="0 0 170 260"><rect x="45" y="18" width="80" height="20" rx="4" fill="#9dbccd"/><path d="M62 38 L108 38 L98 62 L72 62 Z" fill="#0a0f14" stroke="#e6f1f6" stroke-width="4"/><path d="M72 62 L98 62 L118 210 L85 245 L52 210 Z" fill="#0a0f14" stroke="#e6f1f6" stroke-width="4"/><rect x="40" y="128" width="90" height="12" rx="4" fill="#ff6b3d"/></svg>`,
+  folder: (w = 110) => `<svg width="${w}" height="${w * .8}" viewBox="0 0 110 88"><path d="M5 18 H40 L48 8 H105 V82 H5 Z" fill="#132a3b" stroke="#9dbccd" stroke-width="4"/><rect x="18" y="34" width="60" height="6" fill="#ff6b3d"/><rect x="18" y="50" width="45" height="6" fill="#9dbccd"/></svg>`,
+  dna: () => `<svg width="200" height="150" viewBox="0 0 200 150"><path d="M10 75 Q35 10 60 75 T110 75 T160 75 T210 75" fill="none" stroke="#7fd6ff" stroke-width="7"/><path d="M10 75 Q35 140 60 75 T110 75 T160 75 T210 75" fill="none" stroke="#ff6b3d" stroke-width="7"/>${[22, 48, 72, 98, 122, 148, 172].map(x => `<line x1="${x}" y1="52" x2="${x}" y2="98" stroke="#9dbccd" stroke-width="4"/>`).join('')}</svg>`,
+  dots: () => `<svg width="200" height="150" viewBox="0 0 200 150">${[...Array(26)].map((_, i) => `<circle cx="${20 + rnd(i) * 160}" cy="${15 + rnd(i + 50) * 120}" r="${3 + rnd(i + 9) * 9}" fill="${['#e6f1f6', '#7fd6ff', '#ff6b3d', '#9dbccd'][i % 4]}"/>`).join('')}</svg>`,
+  wave: () => `<svg width="170" height="150" viewBox="0 0 170 150"><path d="M10 60 Q30 40 50 60 T90 60 T130 60 T170 60" fill="none" stroke="#7fd6ff" stroke-width="8"/><path d="M10 95 Q30 75 50 95 T90 95 T130 95 T170 95" fill="none" stroke="#9dbccd" stroke-width="8"/><rect x="62" y="20" width="46" height="26" rx="3" fill="#e6f1f6" transform="rotate(-12 85 33)"/></svg>`,
+  shovel: () => `<svg width="170" height="150" viewBox="0 0 170 150"><line x1="40" y1="20" x2="105" y2="95" stroke="#e6f1f6" stroke-width="10" stroke-linecap="round"/><path d="M95 85 L135 75 L148 120 L120 140 L90 120 Z" fill="#9dbccd"/><path d="M10 140 Q85 110 160 140" fill="none" stroke="#c9a46a" stroke-width="8"/></svg>`,
+  sky: () => `<svg width="170" height="150" viewBox="0 0 170 150"><path d="M20 40 L120 30 L135 22 L150 28 L135 38 L120 40 Z" fill="#e6f1f6"/><path d="M70 36 L60 55 L80 36 Z" fill="#9dbccd"/>${[0, 1, 2].map(i => `<rect x="${92 + i * 10}" y="${70 + i * 22}" width="22" height="13" rx="2" fill="#ff6b3d" transform="rotate(${20 + i * 25} ${100 + i * 10} ${76 + i * 22})"/>`).join('')}</svg>`,
+  scan: () => `<svg width="170" height="150" viewBox="0 0 170 150"><rect x="30" y="20" width="22" height="120" fill="#9dbccd"/><rect x="118" y="20" width="22" height="120" fill="#9dbccd"/><rect x="30" y="14" width="110" height="20" fill="#e6f1f6"/><line x1="52" y1="80" x2="118" y2="80" stroke="#ff6b3d" stroke-width="6" stroke-dasharray="10 8"/></svg>`,
+  plane: (w = 120, col = '#e6f1f6') => `<svg width="${w}" height="${w * .5}" viewBox="0 0 240 120"><path d="M10 62 Q10 48 40 48 L190 48 L222 14 L236 14 L222 50 Q236 54 236 62 Q236 72 210 72 L40 72 Q10 72 10 62 Z" fill="${col}"/><path d="M95 64 L150 64 L120 110 L100 110 Z" fill="${col}" opacity=".7"/></svg>`,
+};
+function forest(id, y, h, n, seed = 1, op = 1) { let s = ''; for (let i = 0; i < n; i++) { const x = -40 + i * (2000 / n) + rnd(i + seed) * 30; const hh = h * (.55 + rnd(i * 3 + seed) * .45); const ww = hh * .42; s += `<path d="M${x} ${y + h} L${x + ww / 2} ${y + h - hh} L${x + ww} ${y + h} Z" fill="${i % 3 ? '#0a2230' : '#0d2a3a'}" stroke="#1b3447" stroke-width="2"/>`; } return `<svg class="abs" id="${id}" style="left:0;top:0;opacity:${op}" width="1920" height="1080">${s}</svg>`; }
+// Boeing 727 side view (nose left). stairs group pivots under the tail.
+const P727 = (id, w = 1200) => `<svg id="${id}" width="${w}" height="${w / 3}" viewBox="0 0 1200 400" style="overflow:visible">
+  <path d="M60 210 Q60 160 160 155 L930 150 Q1000 150 1040 175 L1120 230 Q1060 250 960 250 L160 255 Q60 255 60 210 Z" fill="#132a3b" stroke="#e6f1f6" stroke-width="6"/>
+  <path d="M900 152 L1010 20 L1080 20 L1040 160 Z" fill="#132a3b" stroke="#e6f1f6" stroke-width="6"/>
+  <rect x="960" y="112" width="120" height="44" rx="20" fill="#0d2233" stroke="#9dbccd" stroke-width="5"/>
+  <rect x="880" y="160" width="110" height="34" rx="16" fill="#0d2233" stroke="#9dbccd" stroke-width="5"/>
+  <path d="M120 175 Q90 178 82 200 L150 200 L150 175 Z" fill="#7fd6ff" opacity=".8"/>
+  ${[...Array(22)].map((_, i) => `<rect x="${220 + i * 30}" y="178" width="14" height="18" rx="4" fill="#7fd6ff" opacity=".6"/>`).join('')}
+  <rect x="160" y="212" width="760" height="10" fill="#ff6b3d"/>
+  <path d="M420 230 L640 232 L560 330 L500 330 Z" fill="#0d2233" stroke="#9dbccd" stroke-width="5"/>
+  <g id="${id}st"><path d="M930 250 L1030 247 L1030 262 L930 265 Z" fill="#ff6b3d" stroke="#e6f1f6" stroke-width="4"/>${[0, 1, 2, 3].map(i => `<line x1="${945 + i * 22}" y1="252" x2="${945 + i * 22}" y2="262" stroke="#06131f" stroke-width="4"/>`).join('')}</g>
+</svg>`;
+// stylized map: equirectangular with cos factor
+const MP = {};
+function MAP(id, x, y, w, h, box, opt = {}) {
+  const [l0, l1, a0, a1] = box; const k = Math.min(w / ((l1 - l0) * .7), h / (a1 - a0));
+  const pr = (lon, lat) => [(lon - l0) * .7 * k, (a1 - lat) * k]; MP[id] = pr;
+  const path = pts => 'M' + pts.map(q => pr(q[0], q[1]).map(v => v.toFixed(1)).join(' ')).join(' L');
+  const coast = [[-124.7, 48.4], [-124.1, 47.1], [-124.0, 46.3], [-123.95, 45.5], [-124.05, 44.5], [-124.1, 43.5], [-124.45, 42.6], [-124.2, 41.6], [-124.1, 40.5], [-123.8, 39.5], [-123.7, 38.8]];
+  const river = [[-124.0, 46.25], [-123.4, 46.2], [-123.0, 46.12], [-122.86, 45.9], [-122.77, 45.72], [-122.68, 45.62], [-122.4, 45.57], [-121.9, 45.66], [-121.2, 45.6], [-120.5, 45.7], [-119.5, 45.9], [-119.0, 46.2]];
+  const sound = [[-122.95, 47.05], [-122.6, 47.2], [-122.45, 47.45], [-122.42, 47.7], [-122.45, 48.0], [-122.6, 48.3]];
+  const L = (q, cls = 'city', anchor = 'start', dx = 16, dy = 10) => { const [px, py] = pr(q[1], q[2]); return `<circle cx="${px}" cy="${py}" r="10" fill="#ff6b3d" stroke="#06131f" stroke-width="3"/><text class="${cls}" x="${px + (anchor === 'end' ? -dx : dx)}" y="${py + dy}" text-anchor="${anchor}">${q[0]}</text>`; };
+  const cities = (opt.cities || []).map(c => `<g id="${id}_${c[3]}">${L(c, 'city', c[4] || 'start')}</g>`).join('');
+  return `<svg class="abs" id="${id}" style="left:${x}px;top:${y}px;overflow:hidden" width="${w}" height="${h}">
+   <rect width="${w}" height="${h}" fill="rgba(13,34,51,.55)" stroke="#1b3447" stroke-width="3" rx="20"/>
+   <path d="${path(coast)}" fill="none" stroke="#7fd6ff" stroke-width="5" opacity=".75"/>
+   <path d="${path(river)}" fill="none" stroke="#7fd6ff" stroke-width="${opt.riverW || 6}" opacity=".9" id="${id}_river"/>
+   <path d="${path(sound)}" fill="none" stroke="#7fd6ff" stroke-width="10" opacity=".5"/>
+   <path d="${path([[-120, 42], [-120, 39], [-118, 37]])}" fill="none" stroke="#9dbccd" stroke-width="3" stroke-dasharray="12 10" opacity=".5"/>
+   <path d="${path([[-124.3, 42], [-117, 42]])}" fill="none" stroke="#9dbccd" stroke-width="3" stroke-dasharray="12 10" opacity=".5"/>
+   ${opt.extra ? opt.extra(pr, path) : ''}
+   ${cities}
+  </svg>`;
+}
+const ROUTE = [[-122.31, 47.45], [-122.6, 46.9], [-122.62, 46.25], [-122.56, 45.95], [-122.6, 45.6], [-121.8, 44], [-120.8, 42], [-119.81, 39.53]];
+
+// ---- scenes: one per narration block
+const SC = [];
+function scene(html, run) { SC.push({ html, run }); }
+
+// 0 cold open
+scene(CH('a0', 160, 170, '// Case file · Flight 305') + TX('a1', 150, 210, 150, '') +
+  TILE('a2', 160, 470, 420, 360, I.case(200), 'Briefcase') + TILE('a3', 620, 470, 420, 360, I.note(200), 'A polite note') +
+  `<div class="abs" id="a4" style="left:1110px;top:480px"><div class="big" id="a4n">$0</div><div class="lbl26" style="margin-top:14px;font-size:30px">RANSOM · IN CASH</div></div>` +
+  `<div class="abs" id="a5" style="left:0;top:0;width:1920px;height:1080px">${forest('a5f', 830, 250, 34, 3)}</div>` +
+  `<div class="abs" id="a6" style="left:0;top:300px">${I.plane(300)}</div><div class="abs" id="a7" style="left:0;top:0">${I.chute(90, '#ff6b3d')}</div>`,
+  (t, w, s) => {
+    pop('a0', t, s + .05); ty('a1', t, s + .2, s + 2.2, 'Nov 24, 1971'); rgb('a1', t > s + 2.2 && t < s + 2.4 ? 6 : 0);
+    pop('a2', t, w('briefcase') - .15, .35, 60); pop('a3', t, w('note') - .15, .35, 60);
+    const m = w('two'); pop('a4', t, m - .2); cnt('a4n', t, m, 1.2, 0, 200000, fmt);
+    const st = w('steps'); dim(['a2', 'a3', 'a4', 'a1', 'a0'], t, st, .2);
+    const kp = p(t, st - .2, 2.6); $('a6').style.opacity = kp > 0 && kp < 1 ? 1 : 0; $('a6').style.transform = `translateX(${-320 + kp * 2400}px)`;
+    const jx = -320 + 0.45 * 2400 + 120, kj = p(t, st - .2 + 2.6 * .45, 2.2); $('a7').style.opacity = kj > 0 && kj < 1 ? 1 : 0; $('a7').style.transform = `translate(${jx + kj * 140}px,${330 + eo(kj) * 480}px) scale(${1 - kj * .5})`;
+    const fo = w('forests') - .3; const kf = p(t, fo, .6); $('a5').style.opacity = kf; $('a5').style.transform = `translateY(${(1 - eo(kf)) * 120}px)`;
+  });
+// 1 55 years / unsolved / the name
+scene(RING('b0', 200, 230, '#ff6b3d', 'YEARS LATER') + TX('b1', 560, 250, 120, 'Still unknown') +
+  MO('b2', 565, 410, 36, 'THE ONLY UNSOLVED HIJACKING', 'color:#9dbccd') + MO('b2b', 565, 460, 36, 'IN U.S. COMMERCIAL AVIATION', 'color:#9dbccd') + ST('b3', 1330, 400, 'Unsolved', 72) +
+  `<div class="abs anton" id="b4" style="left:0;right:0;top:600px;text-align:center;font-size:220px;line-height:1">D.B. Cooper<div class="strike" id="b4s" style="left:520px;right:520px"></div></div>` + ST('b5', 1250, 860, 'Never used?', 60),
+  (t, w, s) => {
+    pop('b0', t, s + .05); ringSet('b0', t, s + .2, 1.2, 55, 55); pop('b1', t, w('doesn') - .15); pop('b2', t, w('only') - .1, .3, 20); pop('b2b', t, w('only') + .2, .3, 20); stp('b3', t, w('unsolved'), -8);
+    const tn = w('name') - .1; glt('b4', t, tn, .35); $('b4').style.left = '0px'; $('b4').style.transform += ' ';
+    const tv = w('never'); $('b4s').style.transform = `scaleX(${eo(p(t, tv, .3))})`; $('b4').style.color = t > tv ? '#5d7180' : '#e6f1f6'; stp('b5', t, tv + .2, -6);
+    dim(['b0', 'b1', 'b2', 'b2b', 'b3'], t, tn, .35);
+  });
+// 2 title
+scene(CH('c0', 160, 190, '// This is the case of') + TX('c1', 150, 230, 230, 'D.B. Cooper', 'color:#e6f1f6') +
+  ROW('c2', 'What the FBI files say', 160, 560) + ROW('c3', 'The money in the sand', 160, 690) + ROW('c4', 'Why they stopped looking', 160, 820) +
+  `<div class="abs" id="c5" style="left:1380px;top:520px">${I.folder(340)}</div>`,
+  (t, w, s) => {
+    pop('c0', t, s + .05); glt('c1', t, w('d') - .15, .35); tk('c2', t, w('files')); tk('c3', t, w('sand')); tk('c4', t, w('stopped'));
+    pop('c5', t, w('files') - .2, .4, 60); $('c5').style.transform += ` rotate(${-6 + 3 * Math.sin(t)}deg)`;
+  });
+// 3 ticket
+scene(CH('d0', 300, 150, '') + DOC('d1', 300, 200, 1320, 640, 'PASSENGER TICKET · FLIGHT 305', 'RECONSTRUCTION', [['FROM     ', 'd1a', 1], ['TO       ', 'd1b', 1], ['TYPE     ', 'd1c', 1], ['FARE     ', 'd1d', 1], ['PASSENGER', 'd1e', 1]]) +
+  ST('d2', 1180, 560, 'Paid cash', 70) + MO('d3', 300, 860, 26, 'BASED ON: FBI.GOV · "D.B. COOPER PLANE TICKET" (FBI ARTIFACTS)', 'color:#9dbccd') + MO('d4', 1250, 140, 34, '≈ 30 MIN FLIGHT', 'color:#ff6b3d;font-weight:bold'),
+  (t, w, s) => {
+    ty('d0', t, s + .1, w('afternoon'), 'Wed · Nov 24 · day before Thanksgiving');
+    const k = p(t, s, .5); const c = $('d1'); c.style.opacity = k; c.style.transform = `rotate(-1.5deg) translateY(${(1 - eo(k)) * 120}px)`;
+    ty('d1a', t, w('portland'), w('portland') + .6, 'PORTLAND, OR (PDX)'); ty('d1d', t, w('twenty'), w('twenty') + .6, '$20.00');
+    ty('d1c', t, w('one-way') - .1, w('one-way') + .4, 'ONE WAY'); ty('d1b', t, w('seattle'), w('seattle') + .6, 'SEATTLE, WA (SEA)');
+    stp('d2', t, w('cash'), -10); pop('d4', t, w('thirty') - .1, .3, 15);
+    ty('d1e', t, w('dan') - .1, w('cooper') + .5, 'DAN COOPER'); const tc = w('cooper') + .5; rgb('d1e', t > tc && t < tc + .25 ? 5 : 0);
+    pop('d3', t, s + .8, .3, 10);
+  });
+// 4 witness description + seat 18E
+scene(P('e0', 160, 190, 520, 700, `<div style="position:absolute;left:110px;top:90px">${I.person(300)}</div><div class="lbl26" style="position:absolute;left:0;right:0;top:500px;text-align:center">WITNESS DESCRIPTION</div><div class="lbl26" style="position:absolute;left:0;right:0;top:545px;text-align:center;color:#ff6b3d">NO NAME · NO PHOTO</div>`) +
+  ROW('e1', 'Mid-40s', 760, 180, false, 60) + ROW('e2', 'About 5 ft 10', 760, 290, false, 60) + ROW('e3', 'Dark suit · black tie', 760, 400, false, 60) + ROW('e4', 'Black attaché case', 760, 510, false, 60) +
+  P('e5', 760, 650, 1000, 250, `<div class="lbl26" style="position:absolute;left:36px;top:24px">BOEING 727 · REAR CABIN</div><div id="e5s" style="position:absolute;left:36px;top:70px"></div>`) + CH('e6', 1340, 610, 'Flight 305'),
+  (t, w, s) => {
+    pop('e0', t, s + .05, .4, 60); tk('e1', t, w('mid')); tk('e2', t, w('five')); tk('e3', t, w('suit')); tk('e4', t, w('attach'));
+    pop('e5', t, w('seat') - .2, .35); const te = w('eighteen');
+    const g = $('e5s'); if (!g.children.length) { let h = ''; for (let r = 0; r < 3; r++) { h += `<div style="position:absolute;left:0;top:${r * 54}px;width:70px" class="lbl26">${16 + r}</div>`; ['A', 'B', 'C', 'D', 'E', 'F'].forEach((l, j) => { h += `<div id="seat${r}${l}" style="position:absolute;left:${80 + j * 135 + (j > 2 ? 40 : 0)}px;top:${r * 54}px;width:110px;height:44px;border-radius:8px;border:3px solid #2b4558;font-family:DejaVu Sans Mono;font-size:26px;text-align:center;line-height:38px;color:#9dbccd">${16 + r}${l}</div>`; }); } g.innerHTML = h; }
+    const se = $('seat2E'); const ks = p(t, te, .25); se.style.background = ks > 0 ? '#ff6b3d' : 'transparent'; se.style.color = ks > 0 ? '#06131f' : '#9dbccd'; se.style.transform = `scale(${1 + .25 * Math.sin(ks * Math.PI)})`; sfx('seat', { t: te, fx: 'tick' });
+    pop('e6', t, w('flight') - .1, .3, 15);
+  });
+// 5 drink, cigarette, no security
+scene(TILE('f0', 160, 190, 420, 340, I.drink(160), 'Bourbon & soda') + TILE('f1', 620, 190, 420, 340, I.cig(200), 'A cigarette') +
+  `<div class="abs" id="f2" style="left:1150px;top:200px"><div class="big" style="font-size:200px;color:#e6f1f6" id="f2n">1971</div><div class="lbl26" style="font-size:30px">ALL NORMAL ON A PLANE</div></div>` +
+  ROW('f3', 'No metal detectors', 160, 600, true, 64) + ROW('f4', 'No bag checks', 160, 720, true, 64) + ROW('f5', 'Nobody asks for ID', 160, 840, true, 64),
+  (t, w, s) => {
+    pop('f0', t, w('bourbon') - .2, .35, 60); pop('f1', t, w('cigarette') - .2, .35, 60); pop('f2', t, w('in 19') - .2);
+    tk('f3', t, w('metal'), true); tk('f4', t, w('bag'), true); tk('f5', t, w('id'), true);
+  });
+// 6 the note
+scene(CLK('g0', 160, 180) + P('g1', 160, 380, 820, 180, `<div class="chip" style="position:absolute;left:40px;top:30px;font-size:26px">Flight attendant</div><div class="anton" style="position:absolute;left:40px;top:72px;font-size:76px">Florence Schaffner</div>`) +
+  `<div class="abs" id="g2" style="left:1150px;top:170px">${I.note(560)}</div>` + MO('g3', 1180, 640, 44, 'A PHONE NUMBER?', 'color:#7fd6ff;font-weight:bold') +
+  `<div class="abs quote" id="g4" style="left:160px;top:720px;width:1500px"></div>` + MO('g5', 160, 820, 26, 'AS SHE LATER RECALLED IT', 'color:#9dbccd') + ST('g6', 1150, 760, 'I have a bomb', 84),
+  (t, w, s) => {
+    pop('g0', t, s + .05); ty('g0t', t, w('three') - .1, w('three') + .5, '3:0X PM'); if (t > w('three') + .5) $('g0t').textContent = 'JUST AFTER 3 PM'; $('g0').style.fontSize = '70px';
+    slideX('g1', t, w('florence') - .2, .35); const tn = w('note') - .2; const k = p(t, tn, .4); const n = $('g2');
+    const kd = p(t, w('purse') - .1, .5); n.style.opacity = k * (1 - .7 * kd); n.style.transform = `translateY(${(1 - eo(k)) * -80 + eo(kd) * 160}px) scale(${1 - .45 * eo(kd)}) rotate(${8 * kd}deg)`;
+    pop('g3', t, w('phone') - .1, .3, 15); $('g3').style.opacity = +$('g3').style.opacity * (1 - p(t, w('leans'), .3));
+    ty('g4', t, w('leans'), w('note', 1) + .1, '“Miss, you’d better look at that note.”'); pop('g5', t, w('leans') + .4, .3, 10);
+    stp('g6', t, w('bomb') - .05, -7);
+  });
+// 7 briefcase open
+scene(`<svg class="abs" id="h0" style="left:560px;top:150px" width="1100" height="720" viewBox="0 0 1100 720">
+   <g id="h0lid"><rect x="100" y="120" width="900" height="70" rx="16" fill="#132a3b" stroke="#e6f1f6" stroke-width="7"/></g>
+   <rect x="100" y="200" width="900" height="440" rx="22" fill="#0b1a26" stroke="#e6f1f6" stroke-width="7"/>
+   <rect x="440" y="150" width="220" height="30" rx="8" fill="none" stroke="#e6f1f6" stroke-width="7" id="h0h"/>
+   ${[...Array(8)].map((_, i) => `<g id="cy${i}"><rect x="${170 + (i % 4) * 120}" y="${250 + Math.floor(i / 4) * 170}" width="80" height="150" rx="16" fill="#ff3b47" stroke="#ffb3b8" stroke-width="4"/></g>`).join('')}
+   <path id="h0w" d="M250 400 C 400 350, 500 600, 700 420 S 820 330, 860 470" fill="none" stroke="#7fd6ff" stroke-width="7" stroke-dasharray="1100" stroke-dashoffset="1100"/>
+   <g id="h0b"><rect x="760" y="470" width="190" height="120" rx="10" fill="#e6f1f6"/><rect x="760" y="470" width="190" height="34" rx="8" fill="#ff6b3d"/><text x="855" y="565" text-anchor="middle" font-family="Anton" font-size="50" fill="#06131f">+ −</text></g>
+  </svg>` + MO('h1', 410, 965, 26, 'AS DESCRIBED BY THE CREW · RECONSTRUCTION · NOT A REAL IMAGE', 'color:#9dbccd') + CH('h2', 1450, 905, 'Then: the demands →') + MO('h3', 160, 200, 44, '', 'color:#ff6b3d;font-weight:bold'),
+  (t, w, s) => {
+    pop('h0', t, s + .05, .4, 80); const ko = eo(p(t, w('opens') - .1, .5)); $('h0lid').style.transform = `translate(0px,${-ko * 90}px)`; $('h0lid').style.opacity = 1 - .5 * ko;
+    const te = w('eight') - .05; for (let i = 0; i < 8; i++) { const k = p(t, te + i * .09, .2); const g = $('cy' + i); g.style.opacity = k; sfx('cy' + i, { t: te + i * .09, fx: 'tick', g: .6 }); }
+    cnt('h3', t, te, .8, 0, 8, v => Math.round(v) + ' RED CYLINDERS');
+    $('h0w').style.strokeDashoffset = 1100 * (1 - eo(p(t, w('wires') - .1, .6))); pop($('h0b'), t, w('battery') - .1, .3, 20);
+    pop('h1', t, s + .9, .3, 10); pop('h2', t, w('demands') - .1, .3, 15);
+  });
+// 8 demands
+scene(CH('i0', 160, 170, '// The demands') + P('i1', 140, 220, 1080, 520) + ROW('i2', '$200,000 in cash', 200, 270, false, 76) + ROW('i3', 'Four parachutes', 200, 420, false, 76) + ROW('i4', 'Refueling truck · Seattle', 200, 570, false, 76) +
+  `<div class="abs" id="i5" style="left:1300px;top:260px">${I.bag(200)}</div><div class="abs" id="i6" style="left:1520px;top:250px">${I.chute(210, '#7fd6ff')}</div>` +
+  TX('i7', 160, 800, 96, '"No funny stuff"', 'color:#9dbccd') + ST('i8', 1180, 790, 'Or the bomb', 80),
+  (t, w, s) => {
+    pop('i0', t, s + .05); pop('i1', t, s + .1, .4); tk('i2', t, w('two')); tk('i3', t, w('four')); tk('i4', t, w('refueling'));
+    pop('i5', t, w('two') + .2, .35, 60); pop('i6', t, w('parachutes') - .1, .35, 60); pop('i7', t, w('funny') - .2, .3, 20); stp('i8', t, w('bomb') - .05, -6);
+  });
+// 9 circling over Puget Sound
+scene(CH('j0', 160, 170, '// The plan on the ground') + ROW('j1', 'Pay him', 160, 230, false, 64) + ROW('j2', 'Passengers off safely', 160, 350, false, 64) + ROW('j3', 'Catch him later', 160, 470, false, 64) +
+  P('j4', 160, 630, 760, 240, `<div class="lbl26" style="position:absolute;left:36px;top:26px">TIME CIRCLING</div><div class="anton" id="j4n" style="position:absolute;left:36px;top:66px;font-size:130px;color:#ff6b3d">0:00</div>`) +
+  MAP('j5', 1000, 160, 800, 820, [-123.6, -121.3, 46.8, 48.1], { cities: [['SEATTLE', -122.33, 47.61, 'sea'], ['SEA-TAC', -122.31, 47.45, 'tac']], extra: (pr) => { const [cx, cy] = pr(-122.55, 47.35); return `<ellipse id="j5o" cx="${cx}" cy="${cy}" rx="230" ry="150" fill="none" stroke="#ff6b3d" stroke-width="7" stroke-dasharray="1240" stroke-dashoffset="1240"/><text class="city" x="${cx - 200}" y="${cy + 230}" style="fill:#9dbccd">PUGET SOUND</text>`; } }) +
+  `<div class="abs" id="j6" style="left:0;top:0">${I.plane(110, '#ff6b3d')}</div>` + ST('j7', 300, 880, '"Mechanical delay"', 64),
+  (t, w, s) => {
+    pop('j0', t, s + .05); tk('j1', t, w('pay')); tk('j2', t, w('passengers')); tk('j3', t, w('catch'));
+    pop('j5', t, s + .1, .4); const ta = w('circling') - .2, te = s + B[9].dur; const kc = p(t, ta, te - ta);
+    $('j5o').style.strokeDashoffset = 1240 * (1 - kc); const [cx, cy] = MP.j5(-122.55, 47.35); const an = kc * Math.PI * 2 - Math.PI / 2;
+    $('j6').style.opacity = kc > 0 ? 1 : 0; $('j6').style.transform = `translate(${1000 + cx + 230 * Math.cos(an) - 55}px,${160 + cy + 150 * Math.sin(an) - 28}px) rotate(${an * 180 / Math.PI + 180}deg)`;
+    pop('j4', t, w('almost') - .3, .3); const ka = eo(p(t, w('almost'), 1.4)); const mins = Math.round(ka * 120); $('j4n').textContent = `${Math.floor(mins / 60)}:${String(mins % 60).padStart(2, '0')}`; sfx('j4', { t: w('almost'), fx: 'rattle', d: 1.4 }); if (ka >= 1) $('j4n').textContent = '≈ 2 HRS';
+    stp('j7', t, w('mechanical') - .05, -5);
+  });
+// 10 ten thousand bills + microfilm
+scene(`<div class="abs" id="k0" style="left:160px;top:200px"><div class="big" style="font-size:210px" id="k0n">0</div><div class="anton" style="font-size:72px;margin-top:6px">$20 bills</div></div>` +
+  `<div class="abs" id="k1" style="left:1000px;top:200px;width:760px;height:380px"></div>` +
+  P('k2', 160, 650, 1600, 240, `<div class="lbl26" style="position:absolute;left:40px;top:28px">FBI · SERIAL NUMBERS → MICROFILM</div><div class="mono" id="k2t" style="position:absolute;left:40px;top:84px;font-size:96px;letter-spacing:14px;color:#e6f1f6"></div><div class="lbl26" style="position:absolute;right:40px;top:28px;color:#ff6b3d">ILLUSTRATIVE NUMBER</div>`) + ST('k3', 1300, 560, 'Tracked', 80),
+  (t, w, s) => {
+    const tt = w('ten') - .1; pop('k0', t, tt - .1); cnt('k0n', t, tt, 1.4, 0, 10000);
+    const g = $('k1'); if (!g.children.length) { let h = ''; for (let i = 0; i < 100; i++) h += `<div style="position:absolute;left:${(i % 10) * 76}px;top:${Math.floor(i / 10) * 38}px;width:66px;height:30px;border-radius:4px;background:#1d4a3a;border:2px solid #7fd6ff;opacity:0" id="bl${i}"></div>`; g.innerHTML = h; }
+    for (let i = 0; i < 100; i++) $('bl' + i).style.opacity = p(t, tt + i * .014, .1);
+    const tp = w('photograph') - .1; pop('k2', t, tp - .2, .3); ty('k2t', t, tp, w('microfilm') + .3, 'L 4 9 3 1 0 2 8 7 A');
+    $('flash').dataset.k = tp; if (t > tp && t < tp + .15) $('flash').dataset.on = 1;
+    stp('k3', t, w('spent'), -8);
+  });
+// 11 parachutes: military vs civilian
+scene(CH('l0', 160, 170, '// The parachutes') + TILE('l1', 160, 230, 700, 480, I.chute(240, '#5d7180'), 'Military', 'OFFERED') + TILE('l2', 1060, 230, 700, 480, I.chute(240, '#ff6b3d'), 'Civilian · ripcord', 'DEMANDED') +
+  `<svg class="abs" id="l3" style="left:160px;top:230px" width="700" height="480"><line x1="120" y1="80" x2="580" y2="400" stroke="#ff3b47" stroke-width="18" stroke-linecap="round" stroke-dasharray="570" stroke-dashoffset="570" id="l3a"/><line x1="580" y1="80" x2="120" y2="400" stroke="#ff3b47" stroke-width="18" stroke-linecap="round" stroke-dasharray="570" stroke-dashoffset="570" id="l3b"/></svg>` +
+  TX('l4', 160, 790, 90, 'He may know <span style="color:#ff6b3d">exactly</span> what he wants'),
+  (t, w, s) => {
+    pop('l0', t, s + .05); pop('l1', t, w('military') - .2, .35, 60); const tr = w('refuses');
+    $('l3a').style.strokeDashoffset = 570 * (1 - p(t, tr, .2)); $('l3b').style.strokeDashoffset = 570 * (1 - p(t, tr + .15, .2)); sfx('l3', { t: tr, fx: 'thump', g: .6 });
+    $('l1').style.opacity = Math.min(+$('l1').style.opacity, 1 - .5 * p(t, tr + .3, .3));
+    pop('l2', t, w('civilian') - .2, .35, 60); const kr = p(t, w('ripcords'), .4); $('l2').style.borderColor = kr > 0 ? '#ff6b3d' : '#1b3447'; $('l2').style.boxShadow = `0 0 ${60 * Math.sin(kr * Math.PI)}px rgba(255,107,61,.6)`;
+    pop('l4', t, w('exactly') - .4, .35, 30);
+  });
+// 12 Seattle landing, passengers released
+scene(CLK('m0', 160, 180) + TX('m1', 720, 190, 130, 'Seattle-Tacoma') + TILE('m2', 160, 400, 420, 380, I.bag(170), 'Cash bag', 'CANVAS · BANK BAG') + TILE('m3', 620, 400, 420, 380, I.chute(180, '#7fd6ff'), 'Parachutes', 'DELIVERED') +
+  P('m4', 1100, 400, 660, 380, `<div class="lbl26" style="position:absolute;left:36px;top:26px">PASSENGERS</div><div id="m4d" style="position:absolute;left:36px;top:80px;width:600px;height:270px;overflow:hidden"></div>`) + ST('m5', 1150, 830, 'Unharmed', 80) + MO('m6', 160, 830, 44, 'COOPER KEEPS HIS WORD', 'color:#9dbccd;font-weight:bold'),
+  (t, w, s) => {
+    pop('m0', t, s + .05); ty('m0t', t, w('five') - .1, w('p.m') + .3, '5:46 PM'); pop('m1', t, w('seattle') - .2, .35);
+    pop('m2', t, w('courier') - .2, .35, 60); pop('m3', t, w('parachutes') - .2, .35, 60); pop('m4', t, w('every') - .5, .3);
+    const g = $('m4d'); if (!g.children.length) { let h = ''; for (let i = 0; i < 36; i++) h += `<div id="px${i}" style="position:absolute;left:${(i % 9) * 66}px;top:${Math.floor(i / 9) * 64}px;width:40px;height:40px;border-radius:50%;background:#7fd6ff"></div>`; g.innerHTML = h; }
+    const tw = w('walks'); for (let i = 0; i < 36; i++) { const k = eo(p(t, tw + i * .03, .5)); const d = $('px' + i); d.style.transform = `translateX(${k * 700}px)`; d.style.opacity = 1 - k; }
+    pop('m6', t, w('word') - .3, .3, 15); stp('m5', t, w('unharmed') - .05, -6);
+  });
+// 13 four crew stay
+scene(TX('n0', 150, 180, 120, 'Four stay on board') +
+  [['Pilot', 'COCKPIT', 'pilot'], ['First officer', 'COCKPIT', 'first'], ['Flight engineer', 'COCKPIT', 'engineer'], ['Tina Mucklow', 'FLIGHT ATTENDANT · 22', 'tina']].map(([a, b], i) => TILE('n' + (i + 1), 160 + i * 410, 380, 380, 400, `<svg width="120" height="120" viewBox="0 0 120 120"><circle cx="60" cy="42" r="26" fill="${i === 3 ? '#ff6b3d' : '#9dbccd'}"/><path d="M14 118 Q14 76 60 76 Q106 76 106 118" fill="${i === 3 ? '#ff6b3d' : '#9dbccd'}"/></svg>`, a, b)).join('') +
+  CH('n5', 160, 860, 'Next: the flight plan →'),
+  (t, w, s) => {
+    pop('n0', t, w('four') - .2); ['pilot', 'first', 'engineer', 'tina'].forEach((k, i) => pop('n' + (i + 1), t, w(k) - .2, .35, 60));
+    const tt = w('tina'); $('n4').style.borderColor = t > tt ? '#ff6b3d' : '#1b3447'; pop('n5', t, w('plan') - .2, .3, 15);
+  });
+// 14 flight plan
+scene(CH('o0', 160, 170, '// His flight plan') + ROW('o1', 'Mexico City', 160, 230, false, 68) + ROW('o2', 'Below 10,000 ft', 160, 380, false, 68) + ROW('o3', 'Gear down', 160, 530, false, 68) +
+  ROW('o4', 'Flaps at 15°', 1000, 230, false, 68) + ROW('o5', 'Slowest safe speed', 1000, 380, false, 68) + ROW('o6', 'Unpressurized', 1000, 530, false, 68) + ST('o7', 640, 760, 'Fuel stop: Reno', 90),
+  (t, w, s) => {
+    pop('o0', t, s + .05); tk('o1', t, w('mexico')); tk('o2', t, w('below')); tk('o3', t, w('gear')); tk('o4', t, w('flaps')); tk('o5', t, w('slowly')); tk('o6', t, w('unpressurized')); stp('o7', t, w('reno'), -5);
+  });
+// 15 the 727 rear stairs
+scene(`<div class="abs anton" id="q0" style="left:0;right:0;top:170px;text-align:center;font-size:110px"><span id="q0a">Low</span> · <span id="q0b">Slow</span> · <span id="q0c" style="color:#ff6b3d">Unpressurized</span></div>` +
+  `<div class="abs" id="q1" style="left:360px;top:390px">${P727('q1p', 1200)}</div>` + CH('q2', 1380, 760, '↑ Aft airstair') + MO('q3', 360, 880, 30, 'BOEING 727 · STAIRS THAT FOLD DOWN FROM UNDER THE TAIL', 'color:#9dbccd') + ST('q4', 160, 760, 'Jump door', 60),
+  (t, w, s) => {
+    pop('q0', t, w('low') - .3, .3); ['a', 'b', 'c'].forEach((k, i) => { const tt = w(['low', 'slow', 'unpressurized'][i]); $('q0' + k).style.opacity = .2 + .8 * p(t, tt - .1, .2); sfx('q0' + k, { t: tt, fx: 'tick' }); });
+    pop('q1', t, s + .1, .5, 60); const ts = w('stairs') - .1; const k = eo(p(t, ts, .8)); $('q1pst').style.transform = `rotate(${k * 28}deg)`; $('q1pst').style.transformOrigin = '930px 255px'; sfx('q1', { t: ts, fx: 'whoosh', g: .6 });
+    pop('q2', t, ts + .5, .3, -20); pop('q3', t, w('door') - .1, .3, 10); stp('q4', t, w('jump') - .05, -8);
+    $('q1').style.transform += ` translateY(${Math.sin(t * 1.3) * 6}px)`;
+  });
+// 16 takeoff again, Mucklow last to see him
+scene(CLK('r0', 160, 180) + MO('r1', 160, 370, 44, 'TAKEOFF · INTO THE RAIN', 'color:#9dbccd;font-weight:bold') +
+  ROW('r2', 'How the rear stairs work', 160, 460, false, 56) + ROW('r3', 'Mucklow → cockpit', 160, 580, false, 56) + ST('r4', 200, 760, 'Last person to see him', 64) +
+  MAP('r5', 1060, 150, 760, 860, [-125.2, -118.3, 39.0, 48.0], { cities: [['SEATTLE', -122.33, 47.61, 'a'], ['PORTLAND', -122.68, 45.52, 'b'], ['RENO', -119.81, 39.53, 'c', 'end']], extra: (pr, path) => `<path id="r5r" d="${path(ROUTE)}" fill="none" stroke="#ff6b3d" stroke-width="7" stroke-dasharray="2000" stroke-dashoffset="2000"/>` }),
+  (t, w, s) => {
+    pop('r0', t, s + .05); ty('r0t', t, w('seven') - .1, w('p.m') + .3, '7:40 PM'); pop('r1', t, w('rain') - .2, .3, 15);
+    pop('r5', t, s + .1, .4); const L = $('r5r').getTotalLength(); $('r5r').style.strokeDasharray = L; $('r5r').style.strokeDashoffset = L * (1 - .3 * eo(p(t, w('takes') - .2, B[16].dur * .9)));
+    tk('r2', t, w('explain')); tk('r3', t, w('cockpit')); stp('r4', t, w('last') - .05, -5);
+  });
+// 17 warning light, 8:13 pitch
+scene(P('u0', 160, 190, 700, 300, `<div class="lbl26" style="position:absolute;left:36px;top:26px">COCKPIT WARNING</div><div id="u0l" style="position:absolute;left:36px;top:84px;width:628px;height:170px;border-radius:16px;border:4px solid #5d2a30;background:#2a1216;display:flex;align-items:center;justify-content:center;font-family:Anton;font-size:84px;letter-spacing:4px;color:#5d2a30">AFT STAIR OPEN</div>`) +
+  CLK('u1', 160, 540) + `<div class="abs" id="u2" style="left:960px;top:260px">${P727('u2p', 840)}</div>` + MO('u3', 980, 620, 34, '', 'color:#ff6b3d;font-weight:bold') +
+  TX('u4', 160, 780, 120, 'The moment he jumped?', 'color:#e6f1f6'),
+  (t, w, s) => {
+    pop('u0', t, s + .05); const tw = w('warning') - .1; const on = t > tw && (Math.floor((t - tw) * 3) % 2 === 0 || t > tw + 2.5); const l = $('u0l'); l.style.background = on ? '#ff3b47' : '#2a1216'; l.style.color = on ? '#fff' : '#5d2a30'; l.style.boxShadow = on ? '0 0 60px rgba(255,59,71,.7)' : 'none'; sfx('u0', { t: tw, fx: 'thump', g: .5 });
+    pop('u1', t, s + .05); ty('u1t', t, w('eight') - .1, w('eight') + .4, '8:00 PM'); if (t > w('eight', 1) - .1) { $('u1t').textContent = '8:13 PM'; rgb('u1t', t < w('eight', 1) + .2 ? 6 : 0); }
+    pop('u2', t, s + .3, .4, 40); $('u2pst').style.transformOrigin = '930px 255px'; $('u2pst').style.transform = `rotate(${28 * eo(p(t, tw, .6))}deg)`;
+    const tp = w('pitches') - .1; const kb = p(t, tp, .8); $('u2').style.transform += ` rotate(${-6 * Math.sin(kb * Math.PI)}deg)`; $('u2').style.transformOrigin = '30% 50%'; sfx('u2', { t: tp, fx: 'thump' });
+    ty('u3', t, tp, tp + .6, 'TAIL PITCHES UP ↑'); pop('u4', t, w('moment') - .2, .35, 30);
+    if (t > tp && t < tp + .35) $('scenes').style.transform = `translate(${(rnd(t * 60) - .5) * 26}px,${(rnd(t * 60 + 2) - .5) * 26}px)`; else $('scenes').style.transform = '';
+  });
+// 18 conditions
+scene([['Night', I.moon(), 'night'], ['Rain', I.rain(), 'rain'], ['Wind', I.wind(), 'strong'], ['Freezing', I.thermo(), 'freezing'], ['10,000 ft', I.alt(), 'ten']].map(([a, ic], i) => TILE('v' + i, 130 + i * 340, 180, 310, 330, ic, a)).join('') +
+  `<div class="abs" id="v5" style="left:0;top:0;width:1920px;height:1080px">${forest('v5f', 700, 380, 40, 11)}</div>` +
+  `<div class="abs" id="v6" style="left:1270px;top:560px;text-align:right;width:520px"><div class="big" id="v6n" style="font-size:160px">0 LB</div><div class="lbl26" style="font-size:30px">OF CASH STRAPPED ON</div></div>` + MO('v7', 160, 600, 44, 'SUIT + LOAFERS', 'color:#e6f1f6;font-weight:bold'),
+  (t, w, s) => {
+    ['night', 'rain', 'strong', 'freezing', 'ten'].forEach((k, i) => { pop('v' + i, t, w(k) - .2, .3, 50); sfx('v' + i, { t: w(k), fx: 'tick' }); });
+    const kf = p(t, w('forest') - .4, .7); $('v5').style.opacity = kf; $('v5').style.transform = `translateY(${(1 - eo(kf)) * 160}px)`;
+    pop('v7', t, w('loafers') - .2, .3, 15); const tc = w('twenty-one') - .1; pop('v6', t, tc - .1); cnt('v6n', t, tc, .9, 0, 21, v => Math.round(v) + ' LB');
+  });
+// 19 Reno, empty cabin
+scene(CLK('x0', 160, 180) + TX('x1', 800, 160, 200, 'Reno') + `<div class="abs" id="x2" style="left:1240px;top:240px">${P727('x2p', 620)}</div>` +
+  ROW('x3', 'Cabin: empty', 160, 450, true, 72) + ROW('x4', 'Money: gone', 160, 590, true, 72) + ROW('x5', 'Cooper: gone', 160, 730, true, 72) + ST('x6', 1100, 640, 'Almost nothing left', 70),
+  (t, w, s) => {
+    pop('x0', t, s + .05); ty('x0t', t, w('eleven') - .1, w('p.m') + .3, '11:02 PM'); glt('x1', t, w('reno') - .15);
+    pop('x2', t, w('stairs') - .5, .4, 40); $('x2pst').style.transformOrigin = '930px 255px'; $('x2pst').style.transform = 'rotate(28deg)';
+    tk('x3', t, w('empty'), true); tk('x4', t, w('money'), true); tk('x5', t, w('cooper'), true); stp('x6', t, w('nothing') - .05, -6);
+  });
+// 20 evidence left behind
+scene(CH('y0', 160, 170, '// Left on board · reconstruction') + TILE('y1', 160, 230, 500, 520, I.tie(), 'Clip-on tie', 'WITH TIE CLIP') +
+  P('y2', 710, 230, 500, 520, `<div style="position:absolute;left:0;right:0;top:80px;text-align:center">${I.cig(220)}</div><div class="big" id="y2n" style="position:absolute;left:0;right:0;top:250px;text-align:center;font-size:150px">0</div><div class="tlab" style="position:absolute;left:0;right:0;top:420px">Cigarette butts</div>`) +
+  TILE('y3', 1260, 230, 500, 520, I.chute(200, '#7fd6ff'), '2 of 4 chutes', 'LEFT BEHIND') + ST('y4', 300, 810, 'The reserve he took: a dummy', 64),
+  (t, w, s) => {
+    pop('y0', t, s + .05); pop('y1', t, w('tie') - .3, .35, 60); pop('y2', t, w('eight') - .3, .35, 60); cnt('y2n', t, w('eight'), .7, 0, 8);
+    pop('y3', t, w('two') - .2, .35, 60); stp('y4', t, w('dummy') - .05, -4);
+  });
+// 21 the search
+scene(`<svg class="abs" id="z0" style="left:0;top:0" width="1920" height="1080"><polygon id="z0a" points="400,-50 250,900 650,900" fill="rgba(230,241,246,.10)"/><polygon id="z0b" points="1400,-50 1200,900 1650,900" fill="rgba(127,214,255,.10)"/></svg>` +
+  `<div class="abs" id="z1" style="left:0;top:0;width:1920px;height:1080px">${forest('z1f', 640, 440, 44, 21)}</div>` + TX('z2', 160, 170, 100, 'A huge search · for weeks') +
+  P('z3', 1060, 300, 700, 430) + ROW('z4', 'No body', 1110, 330, true, 70) + ROW('z5', 'No parachute', 1110, 460, true, 70) + ROW('z6', 'No money', 1110, 590, true, 70) + MO('z7', 160, 300, 44, 'SOLDIERS · AGENTS · VOLUNTEERS', 'color:#9dbccd;font-weight:bold'),
+  (t, w, s) => {
+    $('z0a').setAttribute('transform', `rotate(${Math.sin(t * .9) * 18} 400 -50)`); $('z0b').setAttribute('transform', `rotate(${Math.sin(t * .7 + 1) * 18} 1400 -50)`);
+    pop('z2', t, s + .05); pop('z7', t, w('soldiers') - .2, .3, 15); pop('z3', t, w('nothing') - .3, .3); tk('z4', t, w('body'), true); tk('z5', t, w('parachute'), true); tk('z6', t, w('money'), true);
+  });
+// 22 the name mix-up
+scene(`<div class="paper" id="za" style="left:260px;top:160px;width:1400px;height:420px;padding:36px 56px"><div class="hdr"><span>NEWSPAPER · NOVEMBER 1971</span><span style="color:#8a7f6e">RECONSTRUCTION</span></div><div id="zat" style="font-family:Anton;font-size:96px;line-height:1.05;margin-top:30px;text-transform:uppercase"></div></div>` +
+  MO('zb', 260, 610, 34, '', 'color:#7fd6ff;font-weight:bold') +
+  `<div class="abs anton" id="zc" style="left:0;right:0;top:700px;text-align:center;font-size:190px;line-height:1"><span id="zcd">Dan</span> Cooper</div>`,
+  (t, w, s) => {
+    const k = p(t, s, .5); $('za').style.opacity = k; $('za').style.transform = `rotate(1.2deg) translateY(${(1 - eo(k)) * 100}px)`;
+    ty('zat', t, w('newspapers'), w('name') + .4, 'Hijacker still missing');
+    ty('zb', t, w('questions') - .1, w('cleared') + .3, 'PORTLAND MAN, INITIALS "D.B." · QUESTIONED · CLEARED ✓');
+    const tc = w('cooper', 0) - .4; pop('zc', t, Math.min(tc, w('becomes') - .6), .35, 30); const tb = w('becomes') + .1; const sw = t > tb;
+    $('zcd').textContent = sw ? 'D.B.' : 'Dan'; $('zcd').style.color = sw ? '#ff6b3d' : '#e6f1f6'; rgb('zc', t > tb && t < tb + .35 ? 12 : 0); sfx('zc', { t: tb, fx: 'glitch' });
+    if (t > tb && t < tb + .15) $('flash').style.opacity = .3;
+  });
+// 23 copycats, Cooper vane, screening
+scene(`<div class="abs" id="aa0" style="left:160px;top:190px"><div class="big" style="font-size:220px" id="aa0n">0</div></div>` + MO('aa1', 420, 220, 34, 'COPYCAT HIJACKINGS', 'color:#e6f1f6;font-weight:bold') + MO('aa1b', 420, 270, 34, 'WITH PARACHUTE DEMANDS · 1972', 'color:#9dbccd') +
+  `<div class="abs" id="aa2" style="left:420px;top:330px;width:1400px;height:100px"></div>` + ST('aa3', 160, 470, 'Got away: 0', 72) +
+  P('aa4', 1000, 480, 760, 400, `<svg width="760" height="320" viewBox="0 0 760 320" style="position:absolute;left:0;top:20px"><path d="M40 200 L560 190 Q640 190 700 230 L560 250 L40 250 Z" fill="#132a3b" stroke="#e6f1f6" stroke-width="5"/><path d="M500 192 L600 40 L660 40 L640 200 Z" fill="#132a3b" stroke="#e6f1f6" stroke-width="5"/><path d="M430 250 L560 247 L560 262 L430 265 Z" fill="#9dbccd"/><g id="aa4v"><rect x="575" y="246" width="20" height="44" fill="#ff6b3d"/><path d="M575 290 L615 290 L595 246 Z" fill="#ff6b3d"/></g></svg><div class="tlab" style="position:absolute;left:36px;bottom:30px;text-align:left">The "Cooper vane"</div>`) +
+  TILE('aa5', 160, 640, 760, 240, I.scan(), 'Every passenger screened'),
+  (t, w, s) => {
+    const tf = w('fifteen') - .1; pop('aa0', t, tf - .1); cnt('aa0n', t, tf, .9, 0, 15); pop('aa1', t, tf + .1, .3, 10); pop('aa1b', t, tf + .3, .3, 10);
+    const g = $('aa2'); if (!g.children.length) { let h = ''; for (let i = 0; i < 15; i++) h += `<div id="cp${i}" style="position:absolute;left:${i * 92}px;top:10px">${I.plane(80, '#7fd6ff')}</div>`; g.innerHTML = h; }
+    for (let i = 0; i < 15; i++) pop($('cp' + i), t, tf + i * .06, .2, 20);
+    stp('aa3', t, w('not') - .05, -6); pop('aa4', t, w('flap') - .3, .35, 60); const kv = eo(p(t, w('vane'), .4)); $('aa4v').style.transform = `scale(${.6 + .4 * kv})`; $('aa4v').style.transformOrigin = '585px 246px';
+    $('aa4').style.borderColor = t > w('vane') ? '#ff6b3d' : '#1b3447'; pop('aa5', t, w('screened') - .4, .35, 60);
+  });
+// 24 eight years of silence, Tena Bar
+scene(`<div class="abs" id="ab0" style="left:160px;top:180px"><div class="big" style="font-size:200px;color:#e6f1f6" id="ab0n">1971</div></div>` + MO('ab1', 160, 410, 44, 'BILLS FOUND: 0 OF 10,000', 'color:#9dbccd;font-weight:bold') +
+  CH('ab2', 160, 520, 'Feb 10 · 1980') + TX('ab3', 160, 570, 110, 'A family picnic') + MO('ab4', 160, 720, 44, 'TENA BAR · COLUMBIA RIVER', 'color:#ff6b3d;font-weight:bold') +
+  MAP('ab5', 1000, 150, 800, 860, [-123.25, -122.25, 45.35, 46.25], { riverW: 22, cities: [['PORTLAND', -122.68, 45.52, 'a'], ['VANCOUVER, WA', -122.66, 45.64, 'b'], ['TENA BAR', -122.77, 45.73, 'c', 'end']] }),
+  (t, w, s) => {
+    pop('ab0', t, s + .05); cnt('ab0n', t, s + .3, w('silence') - s + .6, 1971, 1979, v => String(Math.round(v))); pop('ab1', t, w('not') - .2, .3, 15);
+    pop('ab2', t, w('february') - .2, .3, 15); if (t > w('february')) $('ab0n').textContent = '1980'; rgb('ab0n', t > w('february') && t < w('february') + .25 ? 6 : 0);
+    pop('ab3', t, w('picnic') - .3, .3); pop('ab4', t, w('tena') - .2, .3, 15);
+    pop('ab5', t, s + .2, .4); ['a', 'b', 'c'].forEach((k, i) => { const el = $('ab5_' + k); const tt = [w('vancouver') + .3, w('vancouver'), w('tena')][i]; el.style.opacity = p(t, tt - .1, .3); });
+  });
+// 25 Brian Ingram finds the money
+scene(`<div class="abs" id="ac0" style="left:0;top:620px;width:1920px;height:460px;background:linear-gradient(180deg,#8a7552,#5e4e35);"></div>` +
+  [0, 1, 2].map(i => `<div class="abs" id="ac${i + 1}" style="left:${560 + i * 290}px;top:700px;width:250px;height:120px;border-radius:10px;background:#3e5a44;border:4px solid #a8c29b;box-shadow:0 10px 20px rgba(0,0,0,.4)"><div style="position:absolute;left:60px;top:-4px;width:18px;height:120px;background:#c98a4b"></div><div style="position:absolute;left:170px;top:-4px;width:18px;height:120px;background:#c98a4b"></div></div>`).join('') +
+  P('ac4', 160, 180, 760, 190, `<div class="chip" style="position:absolute;left:40px;top:30px;font-size:26px">The finder · age 8</div><div class="anton" style="position:absolute;left:40px;top:72px;font-size:84px">Brian Ingram</div>`) +
+  ROW('ac5', 'Serial numbers match', 160, 410, false, 60) +
+  `<div class="abs" id="ac6" style="left:1060px;top:170px;text-align:right;width:700px"><div class="big" id="ac6n" style="font-size:150px;color:#e6f1f6">0</div><div class="lbl26" style="font-size:30px">$20 BILLS</div></div>` +
+  `<div class="abs" id="ac7" style="left:1060px;top:400px;text-align:right;width:700px"><div class="big" id="ac7n" style="font-size:150px">$0</div></div>`,
+  (t, w, s) => {
+    pop('ac0', t, s, .4, 80); pop('ac4', t, w('brian') - .2, .35); const th = w('three') - .1;
+    [1, 2, 3].forEach(i => { const k = p(t, th + (i - 1) * .2, .5); const el = $('ac' + i); el.style.opacity = k; el.style.transform = `translateY(${(1 - eo(k)) * 70}px) rotate(${(i - 2) * 6}deg)`; sfx('ac' + i, { t: th + (i - 1) * .2, fx: 'thump', g: .5 }); });
+    tk('ac5', t, w('match')); const tb = w('two') - .1; pop('ac6', t, tb - .1); cnt('ac6n', t, tb, .9, 0, 290); const tf = w('five') - .1; pop('ac7', t, tf - .1); cnt('ac7n', t, tf, .9, 0, 5800, fmt);
+  });
+// 26 how did it get there?
+scene(TX('ad0', 160, 170, 100, 'The only money ever found') + MO('ad1', 160, 300, 44, '', 'color:#ff6b3d;font-weight:bold') +
+  [['Washed down the river?', I.wave(), 'wash'], ['Buried by someone?', I.shovel(), 'bury'], ['Fell from the sky?', I.sky(), 'fall']].map(([a, ic], i) => TILE('ad' + (i + 2), 160 + i * 545, 400, 510, 380, ic, a)).join('') + ST('ad5', 560, 840, 'No theory fits everything', 64),
+  (t, w, s) => {
+    pop('ad0', t, s + .05); const tq = w('questions') - .1; ty('ad1', t, tq, tq + 1.2, 'STILL MISSING: $194,200 · NEVER SPENT, NEVER FOUND');
+    ['wash', 'bury', 'fall'].forEach((k, i) => pop('ad' + (i + 2), t, w(k) - .4, .35, 60)); stp('ad5', t, w('theory') - .1, -4);
+  });
+// 27 suspects, DNA, particles
+scene(`<div class="abs" id="ae0" style="left:160px;top:180px;width:820px;height:300px"></div>` + TX('ae1', 160, 470, 96, 'Hundreds of suspects') +
+  ROW('ae2', 'Some confess', 160, 590, false, 58) + ROW('ae3', 'Named by relatives', 160, 700, false, 58) +
+  TILE('ae4', 1060, 180, 700, 330, I.dna(), 'Partial DNA', 'FROM THE TIE') + TILE('ae5', 1060, 540, 700, 330, I.dots(), 'Tiny particles', 'PURE TITANIUM · CERIUM · MORE') + ST('ae6', 260, 840, 'None of it proven', 72),
+  (t, w, s) => {
+    const g = $('ae0'); if (!g.children.length) { let h = ''; for (let i = 0; i < 14; i++) h += `<div id="fd${i}" style="position:absolute;left:${(i % 7) * 115}px;top:${Math.floor(i / 7) * 120}px">${I.folder(100)}</div>`; g.innerHTML = h; }
+    const th = w('hundreds') - .1; for (let i = 0; i < 14; i++) pop($('fd' + i), t, th + i * .05, .2, 20); pop('ae1', t, th - .1, .3);
+    tk('ae2', t, w('confess')); tk('ae3', t, w('relatives')); pop('ae4', t, w('dna') - .3, .35, 60); pop('ae5', t, w('particles') - .3, .35, 60); stp('ae6', t, w('proven') - .1, -5);
+  });
+// 28 FBI stops investigating
+scene(DOC('af0', 260, 170, 1400, 560, 'FBI SEATTLE · UPDATE · JULY 2016', 'RECONSTRUCTION', [['CASE   ', 'af0a', 1], ['STATUS ', 'af0b', 1], ['REASON ', 'af0c', 1]]) + ST('af1', 1250, 590, '45 years', 60) +
+  ROW('af2', 'Tips wanted: parachute pieces', 260, 770, false, 56) + ROW('af3', 'Tips wanted: the money', 260, 880, false, 56) + MO('af4', 260, 965, 26, 'SOURCE: FBI SEATTLE PRESS RELEASE, 2016', 'color:#9dbccd'),
+  (t, w, s) => {
+    const k = p(t, s, .5); $('af0').style.opacity = k; $('af0').style.transform = `rotate(-1deg) translateY(${(1 - eo(k)) * 100}px)`;
+    ty('af0a', t, s + .3, s + 1.2, 'NORJAK · FLIGHT 305'); stp('af1', t, w('forty-five') - .05, -8);
+    ty('af0b', t, w('no') - .1, w('investigate') + .3, 'NO LONGER ACTIVE'); ty('af0c', t, w('other') - .2, w('priorities') + .4, '"OTHER INVESTIGATIVE\n          PRIORITIES"');
+    tk('af2', t, w('parachutes')); tk('af3', t, w('money')); pop('af4', t, s + .8, .3, 10);
+  });
+// 29 what we actually know
+scene(CH('ag0', 160, 170, '// What we actually know') + ROW('ag1', '$20 in cash', 160, 230, false, 64) + ROW('ag2', 'He gave a name', 160, 350, false, 64) + ROW('ag3', 'Calm · polite · precise', 160, 470, false, 64) + ROW('ag4', 'Jumped with $200,000', 160, 590, false, 64) +
+  `<div class="abs" id="ag5" style="left:1250px;top:150px;width:520px;text-align:center"><div class="anton glow" style="font-size:520px;line-height:1;color:#ff6b3d">?</div><div class="lbl26" style="font-size:34px">EVERYTHING ELSE</div></div>`,
+  (t, w, s) => {
+    pop('ag0', t, s + .05); tk('ag1', t, w('twenty')); tk('ag2', t, w('name')); tk('ag3', t, w('calm')); tk('ag4', t, w('jumped'));
+    const tg = w('guess') - .2; const k = p(t, tg, .35); $('ag5').style.opacity = k; $('ag5').style.transform = `scale(${1.3 - .3 * eo(k)})`; rgb($('ag5').firstChild, t > tg && t < tg + .4 ? 12 : 0); sfx('ag5', { t: tg, fx: 'thump' });
+  });
+// 30 twist
+scene(`<div class="abs" id="ah0" style="left:0;top:0;width:1920px;height:1080px">${TX('ah1', 0, 170, 300, 'D.B.', 'left:0;right:0;text-align:center')}${ST('ah2', 1220, 260, 'Myth', 110)}<div class="abs quote" id="ah3" style="left:260px;top:560px;width:1400px;text-align:center"></div>${MO('ah4', 0, 760, 30, '— FBI, "A BYTE OUT OF HISTORY: D.B. COOPER" (2006)', 'left:0;right:0;text-align:center;color:#9dbccd')}</div>` +
+  `<div class="abs" id="ah5" style="left:0;top:0;width:1920px;height:1080px">${TX('ah6', 0, 220, 120, 'The most famous name', 'left:0;right:0;text-align:center')}${TX('ah7', 0, 380, 100, 'he never said', 'left:0;right:0;text-align:center;color:#9dbccd')}${TX('ah8', 0, 560, 100, 'The man who jumped', 'left:0;right:0;text-align:center')}${TX('ah9', 0, 690, 190, 'Never named', 'left:0;right:0;text-align:center;color:#ff6b3d')}</div>`,
+  (t, w, s) => {
+    glt('ah1', t, s + .05, .35); $('ah1').style.left = '0px'; stp('ah2', t, w('myth') - .05, -10);
+    ty('ah3', t, w('myth') - .3, w('press') + .3, '“Apparently a myth created by the press.”'); pop('ah4', t, w('press') + .1, .3, 10);
+    const ts = w('so') - .15; $('ah0').style.opacity = 1 - p(t, ts, .3); const k5 = p(t, ts, .3); $('ah5').style.opacity = k5;
+    pop('ah6', t, w('famous') - .3, .3); pop('ah7', t, w('never') - .2, .3, 20); pop('ah8', t, w('jumped') - .3, .3);
+    const tn = w('named') - .1; const k = p(t, tn, .3); $('ah9').style.opacity = k; $('ah9').style.transform = `scale(${1.25 - .25 * eo(k)})`; rgb('ah9', t > tn && t < tn + .35 ? 14 * (1 - (t - tn) / .35) : 0); sfx('ah9', { t: tn, fx: 'thump' });
+    if (t > tn && t < tn + .2) $('flash').style.opacity = .35;
+  });
+// 31 CTA
+scene(`<div class="abs" id="ai0" style="left:0;top:0;width:1920px;height:1080px;opacity:.6">${forest('ai0f', 720, 360, 40, 31)}</div>` + TX('ai1', 0, 230, 170, 'Did he survive?', 'left:0;right:0;text-align:center') + TX('ai2', 0, 440, 84, 'Or did the forest keep him?', 'left:0;right:0;text-align:center;color:#9dbccd') +
+  CH('ai3', 0, 620, 'Tell me in the comments ↓', 'left:0;right:0;text-align:center;font-size:40px'),
+  (t, w, s) => {
+    pop('ai0', t, s, .6, 60); $('ai0').style.opacity = +$('ai0').style.opacity * .6; pop('ai1', t, w('survive') - .3, .35); pop('ai2', t, w('forest') - .3, .35, 20); pop('ai3', t, w('comments') - .4, .35, 20);
+    $('ai1').style.left = '0px'; $('ai2').style.left = '0px'; $('ai3').style.left = '0px';
+    const fo = p(t, DUR - .6, .6); $('stage').style.opacity = 1 - fo;
+  });
+
+// ---- build DOM
+if (SC.length !== B.length) console.error('SCENES ' + SC.length + ' vs BLOCKS ' + B.length);
+const host = $('scenes');
+SC.forEach((sc, i) => { const d = document.createElement('div'); d.className = 'scene'; d.id = 's' + i; d.innerHTML = sc.html; host.appendChild(d); sc.el = d; });
+const SCT = SC.map((_, i) => i === 0 ? 0 : S[i]).concat([DUR]);
+
+const gc = $('grain'), gx = gc.getContext('2d'); const gimg = gx.createImageData(640, 360);
+function grain(f) { let s = f * 9301 + 49297; const d = gimg.data; for (let i = 0; i < d.length; i += 4) { s = (s * 1103515245 + 12345) & 0x7fffffff; const v = s >> 23; d[i] = d[i + 1] = d[i + 2] = v; d[i + 3] = 255; } gx.putImageData(gimg, 0, 0); }
+
+function render(t) {
+  const f = Math.round(t * 30);
+  let gl = 0;
+  $('flash').style.opacity = 0; $('scenes').style.transform = '';
+  for (let i = 0; i < SC.length; i++) {
+    const a = SCT[i], b = SCT[i + 1];
+    const vis = t >= a - 0.001 && t < b;
+    const el = SC[i].el;
+    el.style.display = vis ? 'block' : 'none';
+    if (!vis) continue;
+    const k = (t - a) / (b - a);
+    const sinceCut = t - a;
+    let jx = 0; if (i > 0 && sinceCut < .22) { gl = 1 - sinceCut / .22; jx = (rnd(f) - .5) * 60 * gl; }
+    el.style.opacity = i === 0 ? p(t, 0, .3) : 1;
+    el.style.transform = `translateX(${jx}px) scale(${1 + k * .035})`;
+    const bi = i; SC[i].run(t, (pre, n = 0) => W(bi, pre, n), S[i]);
+  }
+  if (gl > 0) $('flash').style.opacity = Math.max(+$('flash').style.opacity, gl * .5);
+  $('stage').style.filter = gl > 0 ? `hue-rotate(${(rnd(f + 3) - .5) * 40 * gl}deg)` : 'none';
+  grain(f % 12);
+  $('grain').style.transform = `translate(${rnd(f) * 40}px,${rnd(f + 1) * 40}px)`;
+  $('hud').style.opacity = p(t, .3, .4);
+}
+window.seek = t => render(t);
+window.collectSFX = () => { for (let i = 0; i < SC.length; i++) { render(S[i] + B[i].dur * .5); } const ev = Object.values(SFX); for (let i = 1; i < SC.length; i++) { ev.push({ t: S[i], fx: 'whoosh' }, { t: S[i], fx: 'glitch' }); } return ev.sort((a, b) => a.t - b.t); };
+render(0);
+</script>
+</body></html>

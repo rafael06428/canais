@@ -18,9 +18,9 @@ GAP = 0.45
 PROXY = os.environ.get("HTTPS_PROXY") or None
 
 
-async def block(i, text):
+async def tts(text, tries):
     last = None
-    for attempt in range(10):   # o serviço da Edge às vezes derruba conexões: tenta de novo
+    for attempt in range(tries):   # o serviço da Edge às vezes derruba conexões: tenta de novo
         try:
             try:
                 com = edge_tts.Communicate(text, VOICE, rate=RATE, boundary="WordBoundary", proxy=PROXY)
@@ -32,11 +32,48 @@ async def block(i, text):
                 elif ch["type"] == "WordBoundary":
                     words.append({"w": ch["text"], "t": ch["offset"] / 1e7, "d": ch["duration"] / 1e7})
             if not audio: raise RuntimeError("empty audio")
-            open(f"b{i}.mp3", "wb").write(audio)
-            return words
+            return words, bytes(audio)
         except Exception as e:
-            last = e; await asyncio.sleep(2 + 2 * attempt)
+            last = e; await asyncio.sleep(min(6, 1 + attempt))
     raise last
+
+
+def dur_of(path):
+    return float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path]).decode())
+
+
+async def block(i, text):
+    # cache: a block that already has audio + word times for the same text is not requested again
+    cache = f"b{i}.words.json"
+    if os.path.exists(cache) and os.path.exists(f"b{i}.mp3"):
+        c0 = json.load(open(cache))
+        if c0.get("text") == text: return c0["words"]
+    try:
+        words, audio = await tts(text, 4)
+        open(f"b{i}.mp3", "wb").write(audio)
+    except Exception:
+        # the service sometimes refuses a whole block: synthesize it piece by piece (sentences, then comma parts)
+        import re
+        parts = [x for x in re.split(r"(?<=[.?!])\s+", text) if x.strip()]
+        words, t0, wavs = [], 0.0, []
+        for j, part in enumerate(parts):
+            try:
+                ws, au = await tts(part, 8)
+                pieces = [(ws, au)]
+            except Exception:
+                pieces = []
+                for q in [x for x in re.split(r"(?<=,)\s+", part) if x.strip()]:
+                    pieces.append(await tts(q, 20))
+            for k, (ws, au) in enumerate(pieces):
+                fn = f"b{i}_{j}_{k}"
+                open(fn + ".mp3", "wb").write(au)
+                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", fn + ".mp3", "-ar", "48000", "-ac", "1", fn + ".wav"], check=True)
+                words += [{**w, "t": w["t"] + t0} for w in ws]
+                t0 += dur_of(fn + ".wav"); wavs.append(fn + ".wav")
+        open(f"b{i}_parts.txt", "w").write("".join(f"file '{w}'\n" for w in wavs))
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", f"b{i}_parts.txt", "-c:a", "libmp3lame", "-b:a", "192k", f"b{i}.mp3"], check=True)
+    json.dump({"text": text, "words": words}, open(cache, "w"))
+    return words
 
 
 async def main():

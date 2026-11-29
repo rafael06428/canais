@@ -1,0 +1,66 @@
+[
+ {
+  "slug": "name",
+  "hook": [
+   "D.B. COOPER",
+   "WASN'T HIS",
+   "*NAME*"
+  ],
+  "segments": [
+   [
+    336.04,
+    353.21
+   ],
+   [
+    471.83,
+    486.72
+   ]
+  ]
+ },
+ {
+  "slug": "money",
+  "hook": [
+   "A BOY FOUND",
+   "*D.B. COOPER'S*",
+   "CASH"
+  ],
+  "segments": [
+   [
+    373.73,
+    418.34
+   ]
+  ]
+ },
+ {
+  "slug": "plan",
+  "hook": [
+   "HIS FLIGHT PLAN",
+   "WAS AN",
+   "*ESCAPE PLAN*"
+  ],
+  "segments": [
+   [
+    212.51,
+    247.74
+   ],
+   [
+    262.77,
+    277.25
+   ]
+  ]
+ },
+ {
+  "slug": "evidence",
+  "hook": [
+   "WHAT HE LEFT",
+   "ON THE",
+   "*PLANE*"
+  ],
+  "segments": [
+   [
+    294.15,
+    335.84
+   ]
+  ]
+ }
+]
