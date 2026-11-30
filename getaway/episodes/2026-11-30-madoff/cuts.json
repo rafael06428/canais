@@ -1,0 +1,66 @@
+[
+ {
+  "slug": "paper",
+  "hook": [
+   "MADOFF'S $65 BILLION",
+   "MOSTLY *NEVER*",
+   "EXISTED"
+  ],
+  "segments": [
+   [
+    386.13,
+    403.88
+   ],
+   [
+    480.53,
+    490.39
+   ]
+  ]
+ },
+ {
+  "slug": "machine",
+  "hook": [
+   "HOW THE",
+   "*PONZI*",
+   "MACHINE WORKED"
+  ],
+  "segments": [
+   [
+    122.92,
+    153.7
+   ]
+  ]
+ },
+ {
+  "slug": "warned",
+  "hook": [
+   "THE SEC WAS",
+   "WARNED",
+   "*6 TIMES*"
+  ],
+  "segments": [
+   [
+    197.56,
+    211.97
+   ],
+   [
+    269.86,
+    292.66
+   ]
+  ]
+ },
+ {
+  "slug": "arrest",
+  "hook": [
+   "\"THERE IS NO",
+   "*INNOCENT*",
+   "EXPLANATION\""
+  ],
+  "segments": [
+   [
+    344.65,
+    377.66
+   ]
+  ]
+ }
+]

@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+:root{--bg:#06131f;--ice:#e6f1f6;--or:#ff6b3d;--cy:#7fd6ff;--sub:#9dbccd;--red:#ff3b47;--panel:#0b1d2c;--line:#1b3447}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#000}
+#stage{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,#0b2233 0%,#06131f 55%,#030a11 100%);overflow:hidden;font-family:Inter,sans-serif;color:var(--ice)}
+.scene{position:absolute;inset:0;opacity:0;transform-origin:50% 50%;display:none}
+.abs{position:absolute}
+.anton{font-family:Anton,sans-serif;letter-spacing:1px;text-transform:uppercase}
+.mono{font-family:"DejaVu Sans Mono",monospace}
+.chip{font-family:"DejaVu Sans Mono",monospace;font-size:28px;letter-spacing:6px;color:var(--or);text-transform:uppercase;white-space:nowrap}
+.panel{background:linear-gradient(180deg,#0d2233,#091826);border:2px solid var(--line);border-radius:22px;box-shadow:0 30px 80px rgba(0,0,0,.55)}
+.sub{color:var(--sub)}
+.glow{text-shadow:0 0 30px rgba(255,107,61,.35)}
+#grid{position:absolute;inset:0;background-image:linear-gradient(rgba(127,214,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(127,214,255,.05) 1px,transparent 1px);background-size:80px 80px}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 50%,rgba(0,0,0,.7) 100%);pointer-events:none}
+#grain{position:absolute;left:-40px;top:-40px;width:2000px;height:1160px;opacity:.10;mix-blend-mode:overlay;pointer-events:none}
+#scan{position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 4px);pointer-events:none}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none;mix-blend-mode:overlay}
+#hud{position:absolute;inset:0;pointer-events:none}
+.hudL{left:70px;top:48px;font-family:Anton;font-size:30px;letter-spacing:2px}
+.hudR{right:70px;top:54px;font-family:"DejaVu Sans Mono";font-size:22px;letter-spacing:4px;color:var(--sub)}
+.row{position:absolute;height:110px;display:flex;align-items:center;gap:34px;white-space:nowrap}
+.box{width:62px;height:62px;border:4px solid var(--sub);border-radius:12px;position:relative;flex:none}
+.box .fill{position:absolute;inset:-4px;border-radius:12px;background:var(--or)}
+.box svg{position:absolute;inset:-4px}
+.rowtxt{font-family:Anton;font-size:64px;text-transform:uppercase;letter-spacing:1px}
+.big{font-family:Anton;font-size:170px;line-height:1;color:var(--or)}
+.stamp{position:absolute;border:8px solid var(--red);color:var(--red);font-family:Anton;font-size:84px;padding:6px 36px;letter-spacing:4px;border-radius:10px;text-transform:uppercase;white-space:nowrap;background:rgba(6,19,31,.55)}
+.paper{position:absolute;background:#e8e1cf;border-radius:10px;color:#1d1a16;font-family:"DejaVu Sans Mono",monospace;padding:44px 56px;box-shadow:0 40px 120px rgba(0,0,0,.7)}
+.paper .hdr{font-size:27px;letter-spacing:4px;border-bottom:3px solid #1d1a16;padding-bottom:16px;display:flex;justify-content:space-between}
+.paper .f{font-size:46px;margin-top:28px;white-space:pre}
+.paper .lbl{color:#6f675a;font-size:28px;letter-spacing:4px}
+.paper .stamp{background:transparent}
+.clock{padding:18px 40px;font-family:"DejaVu Sans Mono",monospace;font-size:96px;color:var(--or);font-weight:bold;letter-spacing:4px;min-width:420px;height:150px;white-space:nowrap}
+.tlab{font-family:Anton;font-size:52px;text-transform:uppercase;text-align:center;line-height:1.05}
+.tsm2{font-size:26px;letter-spacing:4px;color:var(--or);text-align:center}
+.ring{position:absolute;width:250px;height:250px}
+.ringnum{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:Anton;font-size:100px}
+.ringlab{position:absolute;left:-40px;right:-40px;top:270px;text-align:center;font-family:"DejaVu Sans Mono";font-size:28px;letter-spacing:5px;color:var(--sub)}
+.strike{position:absolute;left:-10px;right:-10px;top:50%;height:12px;background:var(--red);transform-origin:0 50%;transform:scaleX(0)}
+.quote{font-size:60px;line-height:1.3;font-style:italic;font-weight:500}
+.lbl26{font-family:"DejaVu Sans Mono";font-size:26px;letter-spacing:4px;color:var(--sub);white-space:nowrap}
+.city{font-family:"DejaVu Sans Mono";font-size:30px;letter-spacing:3px;fill:#e6f1f6}
+</style></head>
+<body>
+<div id="stage">
+  <div id="grid"></div>
+  <div id="scenes"></div>
+  <div id="hud"><div class="abs hudL" id="brand">THE GETAWAY <span style="color:var(--or)">CASE</span></div><div class="abs hudR" id="hudr">CASE FILE · BLMIS · 2008</div></div>
+  <canvas id="grain" width="640" height="360" style="display:none"></canvas>
+  <div id="scan"></div>
+  <div id="vig"></div>
+  <div id="flash"></div>
+</div>
+<script src="timing.js"></script>
+<script>
+const T = window.TIMING;
+const B = T.blocks;
+const MISS = [];
+const W = (b, pre, n = 0) => { const ws = B[b].words; let k = 0; const P = pre.toLowerCase(); for (const w of ws) { if (w.w.toLowerCase().replace(/^[^a-z0-9$]+/, '').startsWith(P)) { if (k === n) return w.t; k++; } } if (!MISS.includes(b + ':' + pre)) { MISS.push(b + ':' + pre); console.error('MISS ' + b + ' ' + pre); } return B[b].start + B[b].dur * .5; };
+const S = B.map(b => b.start);
+const DUR = T.total + 1.2;
+window.DUR = DUR;
+const $ = id => document.getElementById(id);
+const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const p = (t, a, d) => cl((t - a) / d);
+const eo = x => 1 - Math.pow(1 - x, 3);
+const eb = x => { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+const rnd = s => { const x = Math.sin(s * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+function pop(el, t, a, d = .35, dy = 40) { if (typeof el === 'string') el = $(el); const k = p(t, a, d); el.style.opacity = k; el.style.transform = `translateY(${(1 - eo(k)) * dy}px) scale(${.92 + .08 * eb(k)})`; }
+function slideX(el, t, a, d = .4, dx = -80) { if (typeof el === 'string') el = $(el); const k = p(t, a, d); el.style.opacity = k; el.style.transform = `translateX(${(1 - eo(k)) * dx}px)`; }
+function stamp(el, t, a, rot = -8) { const k = p(t, a, .22); el.style.opacity = k; el.style.transform = `rotate(${rot}deg) scale(${2.2 - 1.2 * eo(k)})`; }
+function type(el, t, a, b, txt) { const n = Math.round(cl((t - a) / (b - a)) * txt.length); el.textContent = txt.slice(0, n); return n < txt.length && t >= a; }
+function rgb(el, amt) { if (typeof el === 'string') el = $(el); el.style.textShadow = amt > 0 ? `${-amt}px 0 rgba(255,42,109,.85), ${amt}px 0 rgba(42,244,255,.85)` : ''; }
+const fmt = n => '$' + Math.round(n).toLocaleString('en-US');
+const num = n => Math.round(n).toLocaleString('en-US');
+
+// ---- sound events collected from the helpers
+const SFX = {}; const sfx = (k, o) => { SFX[k] = o; }; window.SFX = SFX;
+function tk(id, t, a, red = false) { const r = $(id); slideX(r, t, a - .45, .35, -60); const k = p(t, a, .22); const f = r.querySelector('.fill'); f.style.opacity = k; f.style.transform = `scale(${.6 + .4 * eb(k)})`; r.querySelector('path').style.strokeDashoffset = (red ? 90 : 60) * (1 - p(t, a + .08, .25)); sfx(id, { t: a, fx: red ? 'thump' : 'tick', g: red ? .45 : 1 }); }
+function stp(id, t, a, rot = -8) { stamp($(id), t, a, rot); sfx(id, { t: a, fx: 'thump' }); }
+function ty(id, t, a, b, txt) { sfx(id, { t: a, fx: 'typing', d: Math.max(.2, b - a) }); return type($(id), t, a, b, txt); }
+function cnt(id, t, a, d, v0, v1, f = num) { $(id).textContent = f(v0 + (v1 - v0) * eo(p(t, a, d))); sfx(id, { t: a, fx: 'rattle', d }); }
+function glt(id, t, a, d = .3) { const el = $(id); const k = p(t, a, d); el.style.opacity = k; el.style.transform = `translateX(${(1 - eo(k)) * -70}px)`; rgb(el, k > 0 && k < 1 ? 10 * (1 - k) : (t - a < .6 && t > a ? 4 : 0)); }
+function dim(ids, t, a, to = .25) { const k = p(t, a, .4); ids.forEach(i => { const el = $(i); el.style.opacity = Math.min(+el.style.opacity || 1, 1 - (1 - to) * k); }); }
+
+// ---- HTML builders
+const P = (id, x, y, w, h, inner = '', ex = '') => `<div class="abs panel" id="${id}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;${ex}">${inner}</div>`;
+const TX = (id, x, y, fs, txt, ex = '') => `<div class="abs anton" id="${id}" style="left:${x}px;top:${y}px;font-size:${fs}px;line-height:1.05;white-space:nowrap;${ex}">${txt}</div>`;
+const MO = (id, x, y, fs, txt, ex = '') => `<div class="abs mono" id="${id}" style="left:${x}px;top:${y}px;font-size:${fs}px;letter-spacing:4px;white-space:nowrap;${ex}">${txt}</div>`;
+const CH = (id, x, y, txt, ex = '') => `<div class="abs chip" id="${id}" style="left:${x}px;top:${y}px;${ex}">${txt}</div>`;
+const ST = (id, x, y, txt, fs = 84, ex = '') => `<div class="stamp" id="${id}" style="left:${x}px;top:${y}px;font-size:${fs}px;${ex}">${txt}</div>`;
+const CLK = (id, x, y) => `<div class="abs panel clock" id="${id}" style="left:${x}px;top:${y}px"><span id="${id}t"></span></div>`;
+const ROW = (id, txt, x, y, red = false, fs = 64) => `<div class="row" id="${id}" style="left:${x}px;top:${y}px"><div class="box"><div class="fill" style="${red ? 'background:#ff3b47' : ''}"></div><svg width="70" height="70" viewBox="0 0 70 70"><path d="${red ? 'M22 22 L48 48 M48 22 L22 48' : 'M17 36 L30 49 L54 22'}" fill="none" stroke="#06131f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="${red ? 90 : 60}" stroke-dashoffset="${red ? 90 : 60}"/></svg></div><div class="rowtxt" style="font-size:${fs}px">${txt}</div></div>`;
+const TILE = (id, x, y, w, h, icon, label, sub = '') => P(id, x, y, w, h, `${icon}<div class="tlab">${label}</div>${sub ? `<div class="tsm2 mono">${sub}</div>` : ''}`, 'display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:20px');
+const DOC = (id, x, y, w, h, hl, hr, fields, ex = '') => `<div class="paper" id="${id}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;${ex}"><div class="hdr"><span>${hl}</span><span style="color:#8a7f6e">${hr}</span></div>${fields.map(([l, fid, pad]) => `<div class="f"><span class="lbl">${l}</span>${' '.repeat(pad || 3)}<span id="${fid}"></span></div>`).join('')}</div>`;
+const RING = (id, x, y, col, lab) => `<div class="ring" style="left:${x}px;top:${y}px" id="${id}"><svg width="250" height="250"><circle cx="125" cy="125" r="105" fill="none" stroke="#1b3447" stroke-width="16"/><circle id="${id}c" cx="125" cy="125" r="105" fill="none" stroke="${col}" stroke-width="16" stroke-linecap="round" stroke-dasharray="660" stroke-dashoffset="660" transform="rotate(-90 125 125)"/></svg><div class="ringnum" id="${id}n">0</div><div class="ringlab">${lab}</div></div>`;
+function ringSet(id, t, a, d, v, max) { const k = eo(p(t, a, d)); $(id + 'c').style.strokeDashoffset = 660 * (1 - k * Math.min(1, v / max) * .999); $(id + 'n').textContent = Math.round(v * k); sfx(id, { t: a, fx: 'rattle', d }); }
+
+// ---- icons (all drawn by code)
+const I = {
+  person: (w = 300, mark = '') => `<svg width="${w}" height="${w * 1.1}" viewBox="0 0 300 330"><circle cx="150" cy="105" r="70" fill="#132a3b" stroke="#9dbccd" stroke-width="6"/><path d="M30 330 Q30 200 150 200 Q270 200 270 330" fill="#132a3b" stroke="#9dbccd" stroke-width="6"/><path d="M135 200 L150 300 L165 200 Z" fill="#06131f"/>${mark ? `<text x="150" y="128" text-anchor="middle" font-family="Anton" font-size="70" fill="#ff6b3d">${mark}</text>` : ''}</svg>`,
+  tower: (h = 300) => `<svg width="${h * .62}" height="${h}" viewBox="0 0 186 300"><rect x="10" y="288" width="166" height="10" fill="#1b3447"/>${[0, 1, 2].map(i => `<rect x="${30 + i * 14}" y="${30 + i * 0}" width="${126 - i * 28}" height="${258}" rx="${40 - i * 8}" fill="#132a3b" stroke="#e6f1f6" stroke-width="4" transform="translate(0 ${i * 70}) scale(1 ${1 - i * .27})"/>`).join('')}${[...Array(10)].map((_, i) => `<line x1="40" y1="${60 + i * 22}" x2="146" y2="${60 + i * 22}" stroke="#7fd6ff" stroke-width="2" opacity=".35"/>`).join('')}</svg>`,
+  buoy: (w = 180) => `<svg width="${w}" height="${w}" viewBox="0 0 180 180"><circle cx="90" cy="90" r="62" fill="none" stroke="#e6f1f6" stroke-width="30"/>${[0, 1, 2, 3].map(i => `<path d="M90 28 A62 62 0 0 1 134 46" fill="none" stroke="#ff6b3d" stroke-width="30" transform="rotate(${i * 90 + 20} 90 90)"/>`).join('')}</svg>`,
+  screen: (w = 200) => `<svg width="${w}" height="${w * .8}" viewBox="0 0 200 160"><rect x="15" y="12" width="170" height="110" rx="10" fill="#132a3b" stroke="#e6f1f6" stroke-width="6"/><path d="M35 95 L70 70 L100 82 L135 45 L165 55" fill="none" stroke="#7fd6ff" stroke-width="7" stroke-linecap="round"/><rect x="85" y="122" width="30" height="18" fill="#9dbccd"/><rect x="55" y="140" width="90" height="10" rx="4" fill="#9dbccd"/></svg>`,
+  door: (w = 170) => `<svg width="${w}" height="${w * 1.2}" viewBox="0 0 170 204"><rect x="30" y="10" width="110" height="190" rx="6" fill="#132a3b" stroke="#e6f1f6" stroke-width="6"/><rect x="70" y="95" width="44" height="40" rx="6" fill="#ff6b3d"/><path d="M78 95 V80 Q92 62 106 80 V95" fill="none" stroke="#ff6b3d" stroke-width="7"/></svg>`,
+  paper: (w = 150, n = 4) => `<svg width="${w}" height="${w * 1.2}" viewBox="0 0 150 180"><rect x="15" y="10" width="120" height="160" rx="6" fill="#e8e1cf"/>${[...Array(n)].map((_, i) => `<line x1="32" y1="${45 + i * 28}" x2="${i % 2 ? 98 : 118}" y2="${45 + i * 28}" stroke="#6f675a" stroke-width="7"/>`).join('')}<rect x="32" y="22" width="50" height="9" fill="#ff6b3d"/></svg>`,
+  news: (w = 200) => `<svg width="${w}" height="${w * .8}" viewBox="0 0 200 160"><rect x="10" y="10" width="180" height="140" rx="6" fill="#e8e1cf"/><rect x="25" y="22" width="150" height="20" fill="#1d1a16"/><rect x="25" y="55" width="70" height="80" fill="#9a907c"/>${[0, 1, 2, 3, 4].map(i => `<line x1="108" y1="${60 + i * 17}" x2="175" y2="${60 + i * 17}" stroke="#6f675a" stroke-width="6"/>`).join('')}</svg>`,
+  bank: (w = 200) => `<svg width="${w}" height="${w * .85}" viewBox="0 0 200 170"><path d="M15 55 L100 12 L185 55 Z" fill="#132a3b" stroke="#e6f1f6" stroke-width="6"/>${[0, 1, 2, 3].map(i => `<rect x="${35 + i * 38}" y="65" width="18" height="70" fill="#9dbccd"/>`).join('')}<rect x="15" y="140" width="170" height="16" fill="#e6f1f6"/><text x="100" y="48" text-anchor="middle" font-family="Anton" font-size="30" fill="#ff6b3d">$</text></svg>`,
+  market: (w = 200) => `<svg width="${w}" height="${w * .7}" viewBox="0 0 200 140"><rect x="10" y="10" width="180" height="120" rx="10" fill="#132a3b" stroke="#9dbccd" stroke-width="5"/>${[0, 1, 2, 3, 4, 5].map(i => { const h = 20 + rnd(i + 3) * 60; return `<rect x="${28 + i * 27}" y="${110 - h}" width="16" height="${h}" fill="${i % 2 ? '#7fd6ff' : '#ff6b3d'}"/>`; }).join('')}</svg>`,
+  flag: (w = 50) => `<svg width="${w}" height="${w}" viewBox="0 0 50 50"><line x1="10" y1="4" x2="10" y2="48" stroke="#e6f1f6" stroke-width="4"/><path d="M12 6 L44 14 L12 24 Z" fill="#ff3b47"/></svg>`,
+  office: (w = 170) => `<svg width="${w}" height="${w}" viewBox="0 0 170 170"><rect x="40" y="70" width="90" height="80" fill="#132a3b" stroke="#e6f1f6" stroke-width="5"/><path d="M30 72 L85 35 L140 72" fill="none" stroke="#e6f1f6" stroke-width="5"/><rect x="74" y="110" width="22" height="40" fill="#ff6b3d"/><rect x="52" y="88" width="16" height="14" fill="#7fd6ff"/><rect x="102" y="88" width="16" height="14" fill="#7fd6ff"/></svg>`,
+  folder: (w = 110) => `<svg width="${w}" height="${w * .8}" viewBox="0 0 110 88"><path d="M5 18 H40 L48 8 H105 V82 H5 Z" fill="#132a3b" stroke="#9dbccd" stroke-width="4"/><rect x="18" y="34" width="60" height="6" fill="#ff6b3d"/><rect x="18" y="50" width="45" height="6" fill="#9dbccd"/></svg>`,
+  gavel: (w = 200) => `<svg width="${w}" height="${w * .8}" viewBox="0 0 200 160"><g transform="rotate(-30 100 70)"><rect x="55" y="30" width="90" height="40" rx="8" fill="#c98a4b" stroke="#e6f1f6" stroke-width="5"/><rect x="95" y="70" width="12" height="80" fill="#9dbccd"/></g><rect x="40" y="135" width="120" height="16" rx="4" fill="#e6f1f6"/></svg>`,
+  tank: (w = 180) => `<svg width="${w}" height="${w * 1.3}" viewBox="0 0 180 234"><rect x="20" y="10" width="140" height="210" rx="16" fill="#0d2233" stroke="#e6f1f6" stroke-width="6"/><rect id="TANKFILL" x="30" y="20" width="120" height="190" rx="10" fill="#7fd6ff" opacity=".8"/></svg>`,
+};
+const SRC = (id, txt, y = 990) => MO(id, 160, y, 26, txt, 'color:#9dbccd');
+const Q = (id, x, y, w, h, label) => P(id, x, y, w, h, `<div class="quote" id="${id}t" style="position:absolute;left:44px;top:40px;right:44px;font-size:56px"></div><div class="lbl26" style="position:absolute;left:44px;bottom:30px;color:#ff6b3d">${label}</div>`);
+const ARW = (id, x1, y1, x2, y2, col = '#9dbccd') => { const L = Math.hypot(x2 - x1, y2 - y1); return `<svg class="abs" style="left:0;top:0;overflow:visible" width="1920" height="1080"><line id="${id}" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${col}" stroke-width="8" stroke-linecap="round" stroke-dasharray="${L}" stroke-dashoffset="${L}" data-l="${L}"/></svg>`; };
+function draw(id, t, a, d = .4) { const el = $(id); el.style.strokeDashoffset = (+el.dataset.l) * (1 - eo(p(t, a, d))); }
+const B$ = v => '$' + v.toFixed(1) + 'B';
+// ---- scenes: one per narration block
+const SC = [];
+function scene(html, run) { SC.push({ html, run }); }
+
+// 0 cold open: the confession
+scene(CH('a0', 160, 160, '// Case file · New York') + TX('a1', 150, 200, 150, '') +
+  TILE('a2', 160, 450, 380, 360, I.person(190), 'Age 70', 'WALL STREET NAME') + TILE('a3', 580, 450, 380, 360, `<div style="display:flex;gap:10px">${I.person(120)}${I.person(120)}</div>`, 'His two sons', 'SENIOR EMPLOYEES') +
+  Q('a4', 1020, 430, 760, 380, 'CRIMINAL COMPLAINT · SDNY · DEC 2008') + ST('a5', 1180, 200, 'Fraud', 90),
+  (t, w, s) => {
+    pop('a0', t, s + .05); ty('a1', t, s + .2, w('new') + .3, 'December 2008'); rgb('a1', t > w('new') + .3 && t < w('new') + .5 ? 6 : 0);
+    pop('a2', t, w('seventy') - .2, .35, 60); pop('a3', t, w('sons') - .2, .35, 60); stp('a5', t, w('fraud'), -8);
+    pop('a4', t, w('according') - .2, .35); ty('a4t', t, w('basically') - .05, w('scheme') + .4, '“Basically, a giant Ponzi scheme.”');
+  });
+// 1 $65B on paper / never existed / six warnings
+scene(MO('b0', 160, 170, 30, 'ON PAPER · CLIENT ACCOUNT STATEMENTS', 'color:#9dbccd') + `<div class="abs big" id="b1" style="left:150px;top:210px;font-size:230px">$0<div class="strike" id="b1s"></div></div>` +
+  TILE('b2', 160, 560, 330, 300, I.paper(110), 'Statements') + TILE('b3', 520, 560, 330, 300, I.paper(110, 5), 'Trade confirms') + TILE('b4', 880, 560, 330, 300, I.paper(110, 3), 'Year-end reports') +
+  ST('b5', 980, 250, 'Never existed', 80) + RING('b6', 1420, 520, '#ff3b47', 'WARNINGS'),
+  (t, w, s) => {
+    pop('b0', t, s + .05, .3, 15); const m = w('sixty'); pop('b1', t, s + .2); $('b1').firstChild.textContent = B$(64.8 * eo(p(t, m - .1, 1.4))); sfx('b1', { t: m - .1, fx: 'rattle', d: 1.4 });
+    pop('b2', t, w('statements') - .15, .3, 50); pop('b3', t, w('confirmations') - .15, .3, 50); pop('b4', t, w('year') - .15, .3, 50);
+    const tn = w('never'); $('b1s').style.transform = `scaleX(${eo(p(t, tn, .3))})`; stp('b5', t, tn + .1, -6); dim(['b2', 'b3', 'b4'], t, tn, .35);
+    pop('b6', t, w('government') - .1); ringSet('b6', t, w('six', 1) - .1, .8, 6, 6);
+  });
+// 2 title
+scene(CH('c0', 160, 190, '// This is the case of') + TX('c1', 150, 230, 210, 'Bernie Madoff') +
+  ROW('c2', 'How it actually worked', 160, 540) + ROW('c3', 'The warnings', 160, 670) + ROW('c4', 'Where the money went', 160, 800) +
+  `<div class="abs" id="c5" style="left:1380px;top:500px">${I.folder(340)}</div>`,
+  (t, w, s) => {
+    pop('c0', t, s + .05); glt('c1', t, w('bernie') - .15, .35); tk('c2', t, w('worked')); tk('c3', t, w('warnings')); tk('c4', t, w('money'));
+    pop('c5', t, w('worked') - .2, .4, 60); $('c5').style.transform += ` rotate(${-6 + 3 * Math.sin(t)}deg)`;
+  });
+// 3 1960 → Nasdaq chairman
+scene(CH('d0', 160, 160, '// The firm') + TX('d1', 150, 200, 210, '1960') +
+  TILE('d2', 160, 500, 380, 340, I.buoy(150), 'Lifeguard savings') + TILE('d3', 580, 500, 380, 340, I.screen(170), 'Electronic trading', 'A PIONEER') +
+  P('d4', 1060, 200, 700, 260, `<div class="lbl26" style="position:absolute;left:40px;top:30px">GROWTH</div><div class="abs anton" style="left:40px;top:70px;font-size:130px;color:#ff6b3d"><span id="d4n">0</span> DECADES</div>`) +
+  P('d5', 1060, 520, 700, 320, `<div class="lbl26" style="position:absolute;left:40px;top:30px">EARLY 1990s</div><div class="abs anton" style="left:40px;top:80px;font-size:96px;line-height:1.05">CHAIRMAN<br><span style="color:#7fd6ff">NASDAQ</span></div>`),
+  (t, w, s) => {
+    pop('d0', t, s + .05); glt('d1', t, w('in 19') - .2, .35); pop('d2', t, w('lifeguard') - .2, .35, 60);
+    pop('d4', t, w('three') - .2); cnt('d4n', t, w('three'), .8, 0, 3); pop('d3', t, w('electronic') - .2, .35, 60); pop('d5', t, w('chairman') - .2, .35, 60); stamp($('d5'), t, w('chairman') - .2, -2); sfx('d5', { t: w('chairman'), fx: 'thump' });
+  });
+// 4 the second business, exclusive
+scene(P('e0', 160, 170, 760, 300, `<div class="lbl26" style="position:absolute;left:40px;top:30px">BUSINESS 1</div><div class="abs anton" style="left:40px;top:80px;font-size:92px">Trading</div><div class="lbl26" style="position:absolute;left:40px;top:220px;color:#7fd6ff">REAL · FLOORS 18-19</div>`) +
+  P('e1', 1000, 170, 760, 300, `<div class="lbl26" style="position:absolute;left:40px;top:30px">BUSINESS 2 · PRIVATE</div><div class="abs anton" style="left:40px;top:80px;font-size:92px;color:#ff6b3d">Advisory</div><div class="lbl26" style="position:absolute;left:40px;top:220px;color:#9dbccd">INVESTMENT ADVISORY · FLOOR 17</div>`) +
+  ROW('e2', 'Introduction only', 160, 560) + ROW('e3', 'Sometimes: no', 160, 690, true) + `<div class="abs" id="e4" style="left:1060px;top:540px">${I.door(190)}</div>` + TX('e5', 1300, 600, 100, 'Everyone<br>wants in', 'color:#ff6b3d'),
+  (t, w, s) => {
+    pop('e0', t, w('reputation') - .1, .35, 60); pop('e1', t, w('second') - .15, .35, 60); pop('e4', t, w('getting') - .2, .35, 50);
+    tk('e2', t, w('introduction')); tk('e3', t, w('says'), true); pop('e5', t, w('want') - .2, .35);
+  });
+// 5 steady returns
+scene(TX('f0', 150, 170, 220, '10–12%') + MO('f1', 165, 420, 32, 'A YEAR · WHAT HE PROMISED', 'color:#9dbccd') +
+  P('f2', 980, 170, 780, 440, `<div class="lbl26" style="position:absolute;left:36px;top:26px">ACCOUNT VALUE · ILLUSTRATION</div><svg style="position:absolute;left:30px;top:70px" width="720" height="340"><line x1="0" y1="330" x2="720" y2="330" stroke="#1b3447" stroke-width="4"/><path id="f2p" d="M10 320 ${[...Array(24)].map((_, i) => `L${40 + i * 28} ${310 - i * 12 - rnd(i) * 6}`).join(' ')}" fill="none" stroke="#ff6b3d" stroke-width="10" stroke-linecap="round" stroke-dasharray="1200" stroke-dashoffset="1200"/></svg>`) +
+  P('f3', 160, 560, 760, 380, `<div class="lbl26" style="position:absolute;left:36px;top:26px">MONTHS · UP <span style="color:#7fd6ff">■</span> DOWN <span style="color:#ff3b47">■</span></div><div id="f3g" style="position:absolute;left:36px;top:80px;width:700px"></div>`) +
+  TX('f4', 1000, 700, 100, 'Good markets<br>and bad', ''),
+  (t, w, s) => {
+    glt('f0', t, w('ten') - .2, .35); pop('f1', t, w('year') - .1, .3, 15);
+    pop('f2', t, w('month') - .3, .35); $('f2p').style.strokeDashoffset = 1200 * (1 - p(t, w('month'), 2.5)); sfx('f2', { t: w('month'), fx: 'rattle', d: 1.5 });
+    pop('f4', t, w('good') - .2, .35, 40);
+    pop('f3', t, w('feeder') - .2, .35); const g = $('f3g'); if (!g.children.length) { let h = ''; for (let i = 0; i < 48; i++) { const red = [9, 31].includes(i); h += `<div id="fm${i}" style="position:absolute;left:${(i % 12) * 58}px;top:${Math.floor(i / 12) * 62}px;width:46px;height:46px;border-radius:6px;background:${red ? '#ff3b47' : '#7fd6ff'}"></div>`; } g.innerHTML = h; }
+    const tl = w('losing') - .6; for (let i = 0; i < 48; i++) { $('fm' + i).style.opacity = p(t, tl + i * .03, .15); }
+  });
+// 6 split-strike
+scene(CH('g0', 160, 160, '// The official explanation') + TX('g1', 150, 200, 120, 'Split-strike conversion') +
+  ROW('g2', 'Buy blue-chip stocks', 160, 420, false, 60) + ROW('g3', 'Sell calls: cap the gains', 160, 540, false, 60) + ROW('g4', 'Buy puts: limit losses', 160, 660, false, 60) + ROW('g5', 'Perfect timing', 160, 780, false, 60) +
+  P('g6', 1180, 400, 600, 480, `<div class="lbl26" style="position:absolute;left:30px;top:24px">THE "COLLAR"</div><svg style="position:absolute;left:20px;top:60px" width="560" height="400"><line id="g6a" x1="0" y1="90" x2="560" y2="90" stroke="#ff6b3d" stroke-width="6" stroke-dasharray="14 10" opacity="0"/><line id="g6b" x1="0" y1="310" x2="560" y2="310" stroke="#7fd6ff" stroke-width="6" stroke-dasharray="14 10" opacity="0"/><path id="g6p" d="M0 200 ${[...Array(28)].map((_, i) => `L${20 + i * 20} ${200 + Math.sin(i * .9) * 90 * (i % 3 ? 1 : 1.5)}`).join(' ')}" fill="none" stroke="#e6f1f6" stroke-width="6" stroke-dasharray="1500" stroke-dashoffset="1500"/><text x="10" y="76" class="city" style="fill:#ff6b3d;font-size:26px">CAP</text><text x="10" y="350" class="city" style="fill:#7fd6ff;font-size:26px">FLOOR</text></svg>`),
+  (t, w, s) => {
+    pop('g0', t, s + .05); glt('g1', t, w('split') - .15, .35); tk('g2', t, w('blue')); tk('g3', t, w('sell')); tk('g4', t, w('put')); tk('g5', t, w('perfectly'));
+    pop('g6', t, w('blue') - .2, .35); $('g6p').style.strokeDashoffset = 1500 * (1 - p(t, w('blue'), 3)); $('g6a').style.opacity = p(t, w('cap'), .3); $('g6b').style.opacity = p(t, w('limit'), .3);
+  });
+// 7 floor 17
+scene(TX('h0', 150, 180, 110, 'Sounds sophisticated') + ST('h1', 260, 400, 'Fiction', 110) + ROW('h2', 'Trades not being made', 160, 720, true, 64) +
+  `<div class="abs" id="h3" style="left:1240px;top:110px">${I.tower(860)}<div id="h3f" style="position:absolute;left:95px;top:400px;width:345px;height:40px;background:#ff6b3d;opacity:0;border-radius:6px"></div></div>` +
+  P('h4', 860, 420, 300, 150, `<div class="abs anton" style="left:30px;top:20px;font-size:90px;color:#ff6b3d">17TH</div>`, 'border-color:#ff6b3d') + MO('h5', 860, 600, 26, '"LIPSTICK BUILDING"', 'color:#9dbccd') + MO('h6', 860, 640, 26, 'MANHATTAN', 'color:#9dbccd'),
+  (t, w, s) => {
+    pop('h0', t, s + .05); stp('h1', t, w('fiction'), -10); pop('h3', t, w('because') - .3, .5, 80);
+    const tf = w('seventeenth'); $('h3f').style.opacity = t > tf ? (.6 + .4 * Math.sin((t - tf) * 6)) : 0; slideX('h4', t, tf - .1, .35, 60); sfx('h3f', { t: tf, fx: 'thump', g: .6 });
+    pop('h5', t, w('lipstick') - .1, .3, 15); pop('h6', t, w('manhattan') - .1, .3, 15); tk('h2', t, w('not'), true);
+  });
+// 8 the machine
+scene(TILE('i0', 120, 220, 460, 300, I.person(120, '$'), 'New investors') + TILE('i1', 730, 220, 460, 300, I.bank(160), 'Bank account') + TILE('i2', 1340, 220, 460, 300, I.person(120), 'Older investors', 'WITHDRAW') +
+  ARW('i3', 590, 370, 715, 370, '#ff6b3d') + ARW('i4', 1200, 370, 1325, 370, '#ff6b3d') + TILE('i5', 730, 600, 460, 230, I.market(150), 'Stock market') + ST('i6', 820, 640, 'Not used', 64) +
+  TX('i7', 0, 880, 110, '= A Ponzi scheme', 'left:0;right:0;text-align:center;color:#ff6b3d'),
+  (t, w, s) => {
+    pop('i0', t, w('new') - .2, .35, 60); pop('i5', t, w('market') - .3, .35, 60); stp('i6', t, w('market') + .3, -8);
+    pop('i1', t, w('bank') - .2, .35, 60); draw('i3', t, w('bank') - .1, .4); pop('i2', t, w('older') - .2, .35, 60); draw('i4', t, w('paid') - .1, .4);
+    pop('i7', t, w('definition') - .1, .35); $('i7').style.left = '0px';
+  });
+// 9 paperwork / DiPascali
+scene(`<div class="abs" id="j0" style="left:160px;top:200px;width:700px;height:700px">${[0, 1, 2, 3, 4, 5].map(i => `<div class="paper" id="j0p${i}" style="left:${i * 40}px;top:${i * 50}px;width:520px;height:420px;padding:30px 36px"><div class="hdr" style="font-size:22px"><span>${['STATEMENT', 'TRADE CONFIRM', 'STATEMENT', 'YEAR-END', 'TRADE CONFIRM', 'STATEMENT'][i]}</span><span style="color:#8a7f6e">RECON.</span></div>${[0, 1, 2, 3, 4].map(k => `<div style="height:14px;background:#cfc6b0;margin-top:26px;width:${60 + rnd(i * 7 + k) * 40}%"></div>`).join('')}</div>`).join('')}</div>` +
+  TILE('j1', 1000, 170, 760, 300, `<div style="display:flex;align-items:center;gap:30px">${I.person(130)}<div class="anton" style="font-size:64px;text-align:left;line-height:1.05">Frank<br>DiPascali</div></div>`, '', 'LONGTIME DEPUTY · PLEADED GUILTY 2009') +
+  ROW('j2', 'Look up old prices', 1000, 560, false, 60) + ROW('j3', 'Invent the trades', 1000, 690, false, 60) + SRC('j4', 'SOURCE: DiPASCALI PLEA HEARING, U.S. DISTRICT COURT, AUG 2009 (CNN/FORTUNE)', 960),
+  (t, w, s) => {
+    const tp = w('paperwork') - .3; for (let i = 0; i < 6; i++) { const a = tp + i * .25; const k = p(t, a, .3); const el = $('j0p' + i); el.style.opacity = k; el.style.transform = `rotate(${(rnd(i) - .5) * 10}deg) translateY(${(1 - eo(k)) * -120}px)`; sfx('j0p' + i, { t: a, fx: 'thump', g: .35 }); }
+    pop('j1', t, w('deputy') - .3, .35, 60); tk('j2', t, w('looked')); tk('j3', t, w('created')); pop('j4', t, w('court') - .1, .3, 10);
+  });
+// 10 picking the past
+scene(P('k0', 160, 170, 980, 560, `<div class="lbl26" style="position:absolute;left:36px;top:26px">PRICE HISTORY · ALREADY IN THE PAPER · ILLUSTRATION</div><svg style="position:absolute;left:30px;top:70px;overflow:visible" width="920" height="460"><path d="M0 250 ${[...Array(30)].map((_, i) => `L${30 + i * 30} ${250 + Math.sin(i * .7) * 120 + (rnd(i) - .5) * 60}`).join(' ')}" fill="none" stroke="#7fd6ff" stroke-width="6"/><g id="k0lo" opacity="0"><circle cx="${30 + 2 * 30}" cy="${250 + Math.sin(2 * .7) * 120 + (rnd(2) - .5) * 60}" r="24" fill="none" stroke="#7fd6ff" stroke-width="7"/><text x="${30 + 2 * 30}" y="${250 + Math.sin(2 * .7) * 120 + (rnd(2) - .5) * 60 + 80}" text-anchor="middle" font-family="Anton" font-size="52" fill="#7fd6ff">BUY</text></g><g id="k0hi" opacity="0"><circle cx="${30 + 6 * 30}" cy="${250 + Math.sin(6 * .7) * 120 + (rnd(6) - .5) * 60}" r="24" fill="none" stroke="#ff6b3d" stroke-width="7"/><text x="${30 + 6 * 30}" y="${250 + Math.sin(6 * .7) * 120 + (rnd(6) - .5) * 60 - 44}" text-anchor="middle" font-family="Anton" font-size="52" fill="#ff6b3d">SELL</text></g></svg>`) +
+  `<div class="abs" id="k1" style="left:1220px;top:170px">${I.news(300)}</div>` + Q('k2', 1200, 470, 600, 470, 'DiPASCALI · IN COURT · 2009') + ROW('k3', 'Every month: on target', 160, 800, false, 60),
+  (t, w, s) => {
+    pop('k0', t, s + .05, .4); pop('k1', t, w('newspaper') - .3, .35, 60); $('k0lo').style.opacity = p(t, w('low') - .1, .2); $('k0hi').style.opacity = p(t, w('high') - .1, .2); sfx('k0lo', { t: w('low'), fx: 'tick' }); sfx('k0hi', { t: w('high'), fx: 'tick' });
+    tk('k3', t, w('land')); pop('k2', t, w('summed') - .2, .35); ty('k2t', t, w('fake') - .5, w('fictitious') + .4, '“It was all fake. It was all fictitious.”');
+  });
+// 11 when did it start
+scene(TX('l0', 150, 170, 130, 'When did it start?') + ST('l1', 1250, 190, 'Disputed', 90) +
+  `<div class="abs" id="l2" style="left:200px;top:560px;width:1520px;height:12px;background:#1b3447;border-radius:6px"><div id="l2f" style="position:absolute;left:0;top:0;height:12px;width:100%;background:#9dbccd;transform-origin:0 50%;border-radius:6px"></div></div>` +
+  [['1970', 0], ['1980', 1], ['1990', 2], ['2000', 3], ['2008', 3.8]].map(([y, i]) => MO('l3' + y, 200 + i * 400 - 40, 600, 30, y, 'color:#9dbccd')).join('') +
+  [['l4', 'Madoff', 'EARLY 1990s', 2.1, 360, '#e6f1f6'], ['l5', 'DiPascali', "LATE '80s – EARLY '90s", 1.75, 680, '#7fd6ff'], ['l6', 'Ex-employees', '1970s', .4, 360, '#ff6b3d']].map(([id, who, when, x, y, c]) => `<div class="abs" id="${id}" style="left:${200 + x * 400 - 8}px;top:${y}px"><div style="position:absolute;left:0;top:${y < 560 ? 130 : -100}px;width:16px;height:${y < 560 ? 66 : 96}px;background:${c}"></div><div class="anton" style="font-size:64px;color:${c};white-space:nowrap">${who}</div><div class="lbl26" style="color:${c}">${when}</div></div>`).join(''),
+  (t, w, s) => {
+    pop('l0', t, s + .05); stp('l1', t, w('disputed'), -7); pop('l2', t, s + .3, .4); $('l2f').style.transform = `scaleX(${eo(p(t, s + .3, 1))})`; ['1970', '1980', '1990', '2000', '2008'].forEach((y, i) => pop('l3' + y, t, s + .4 + i * .12, .3, 15));
+    pop('l4', t, w('madoff') - .1, .35); pop('l5', t, w('dipascali') - .1, .35); pop('l6', t, w('seventies') - .6, .35);
+  });
+// 12 the auditor
+scene(TX('m0', 150, 170, 130, 'Who checks the books?') + TILE('m1', 160, 420, 520, 420, I.office(190), 'Tiny accounting firm', 'NORTH OF NEW YORK CITY') +
+  TX('m2', 800, 430, 230, 'Billions', 'color:#ff6b3d') + MO('m3', 810, 690, 30, 'CLAIMED UNDER MANAGEMENT', 'color:#9dbccd') + ST('m4', 900, 800, 'Pleaded guilty', 80) + SRC('m5', 'THE FIRM\'S ACCOUNTANT PLEADED GUILTY TO FEDERAL CHARGES (2009)', 980),
+  (t, w, s) => {
+    pop('m0', t, s + .05); pop('m1', t, w('tiny') - .2, .35, 60); glt('m2', t, w('billions') - .2, .35); pop('m3', t, w('billions') + .1, .3, 15); stp('m4', t, w('pleaded'), -6); pop('m5', t, w('pleaded') + .3, .3, 10);
+  });
+// 13 Markopolos 2000
+scene(CH('n0', 160, 160, '// Warning #1') + TX('n1', 150, 200, 170, '') +
+  TILE('n2', 160, 470, 520, 420, `<div style="display:flex;align-items:center;gap:24px">${I.person(150)}<div class="anton" style="font-size:58px;text-align:left;line-height:1.05">Harry<br>Markopolos</div></div>`, '', 'FINANCIAL ANALYST · BOSTON') +
+  DOC('n3', 920, 220, 840, 500, 'COMPLAINT TO THE SEC', 'RECONSTRUCTION', [['TO       ', 'n3a', 1], ['SUBJECT  ', 'n3b', 1], ['PAGES    ', 'n3c', 1]]) + ROW('n4', "The numbers don't work", 920, 790, true, 60) + SRC('n5', 'SOURCE: SEC OFFICE OF INSPECTOR GENERAL, REPORT OIG-509 (2009)', 990),
+  (t, w, s) => {
+    pop('n0', t, s + .05); ty('n1', t, s + .2, w('may 2') + .3, 'May 2000'); pop('n2', t, w('harry') - .3, .35, 60);
+    const k = p(t, w('sec') - .3, .4); const c = $('n3'); c.style.opacity = k; c.style.transform = `rotate(1.5deg) translateY(${(1 - eo(k)) * 100}px)`;
+    ty('n3a', t, w('sec'), w('sec') + .6, 'SEC · BOSTON'); ty('n3b', t, w('madoff'), w('madoff') + .8, 'MADOFF RETURNS');
+    cnt('n3c', t, w('eight') - .1, .7, 1, 8); tk('n4', t, w('could')); pop('n5', t, s + 1, .3, 10);
+  });
+// 14 the math
+scene(CH('o0', 160, 160, "// Markopolos's argument") + TX('o1', 150, 200, 130, 'Simple math') +
+  P('o2', 160, 400, 760, 520, `<div class="lbl26" style="position:absolute;left:36px;top:26px">INDEX OPTIONS · ILLUSTRATION</div><div id="o2a" style="position:absolute;left:90px;bottom:90px;width:200px;height:340px;background:#ff6b3d;transform-origin:50% 100%;transform:scaleY(0)"></div><div id="o2b" style="position:absolute;left:440px;bottom:90px;width:200px;height:110px;background:#7fd6ff;transform-origin:50% 100%;transform:scaleY(0)"></div><div class="lbl26" style="position:absolute;left:80px;bottom:36px;color:#ff6b3d">NEEDED</div><div class="lbl26" style="position:absolute;left:420px;bottom:36px;color:#7fd6ff">AVAILABLE?</div>`) +
+  P('o3', 1000, 400, 760, 520, `<div class="lbl26" style="position:absolute;left:36px;top:26px">RETURNS · ILLUSTRATION</div><svg style="position:absolute;left:30px;top:70px" width="700" height="420"><path id="o3a" d="M0 330 ${[...Array(34)].map((_, i) => `L${20 + i * 20} ${330 - i * 6 + Math.sin(i * 1.3) * 60 + (rnd(i) - .5) * 70}`).join(' ')}" fill="none" stroke="#9dbccd" stroke-width="6" stroke-dasharray="1800" stroke-dashoffset="1800"/><path id="o3b" d="M0 380 L680 60" fill="none" stroke="#ff6b3d" stroke-width="10" stroke-dasharray="760" stroke-dashoffset="760"/><text x="400" y="400" class="city" style="fill:#9dbccd;font-size:28px">REAL MARKET</text><text id="o3t" x="380" y="110" class="city" style="fill:#ff6b3d;font-size:30px;opacity:0">MADOFF</text></svg>`),
+  (t, w, s) => {
+    pop('o0', t, s + .05); glt('o1', t, w('math') - .2, .35); pop('o2', t, w('strategy') - .2, .35, 60);
+    $('o2a').style.transform = `scaleY(${eo(p(t, w('more') - .1, .6))})`; $('o2b').style.transform = `scaleY(${eo(p(t, w('seemed') - .1, .6))})`; sfx('o2a', { t: w('more'), fx: 'rattle', d: .6 });
+    pop('o3', t, w('smooth') - .3, .35, 60); $('o3a').style.strokeDashoffset = 1800 * (1 - p(t, w('wobble') - .6, 1.4)); $('o3b').style.strokeDashoffset = 760 * (1 - p(t, w('straight') - .5, 1)); $('o3t').style.opacity = p(t, w('straight'), .3);
+  });
+// 15 2001
+scene(CH('q0', 160, 160, '// Warning #2') + TX('q1', 150, 200, 170, '') + DOC('q2', 160, 430, 800, 380, 'COMPLAINT #2', 'RECONSTRUCTION', [['FILED    ', 'q2a', 1], ['RESULT   ', 'q2b', 1]]) + ST('q3', 420, 700, 'Not pursued', 74) +
+  P('q4', 1040, 200, 720, 200, `<div class="lbl26" style="position:absolute;left:36px;top:26px">TIME TO DECIDE</div><div class="abs anton" style="left:36px;top:66px;font-size:100px;color:#ff6b3d">1 DAY</div>`) +
+  `<div class="abs" id="q5" style="left:1050px;top:460px;display:flex;gap:30px">${I.news(220)}${I.news(220)}</div>` + TX('q6', 1050, 680, 60, '', 'color:#e6f1f6;white-space:normal;width:720px;line-height:1.15') + MO('q7', 1050, 880, 26, 'MARHEDGE · BARRON\'S · MAY 2001', 'color:#9dbccd'),
+  (t, w, s) => {
+    pop('q0', t, s + .05); ty('q1', t, s + .2, w('march') + .3, 'March 2001'); pop('q2', t, w('files') - .2, .35, 60); ty('q2a', t, w('files'), w('files') + .6, 'MARCH 2001');
+    ty('q2b', t, w('pursue') - .3, w('pursue') + .3, 'DROPPED'); stp('q3', t, w('pursue'), -8); pop('q4', t, w('one') - .2, .35);
+    pop('q5', t, w('publications') - .3, .35, 60); ty('q6', t, w('ask'), w('possible') + .3, '"How are these returns possible?"'); pop('q7', t, w('publications'), .3, 10);
+  });
+// 16 2005 memo, 30 red flags
+scene(CH('r0', 160, 160, '// Warning #3 · October 2005') + `<div class="paper" id="r1" style="left:160px;top:220px;width:900px;height:640px"><div class="hdr"><span>SUBMISSION TO THE SEC</span><span style="color:#8a7f6e">RECONSTRUCTION</span></div><div id="r1t" style="font-family:Anton;font-size:84px;line-height:1.08;margin-top:40px;color:#1d1a16;white-space:normal"></div><div class="lbl" style="margin-top:30px">H. MARKOPOLOS · OCT 2005</div></div>` +
+  P('r2', 1140, 220, 620, 640, `<div class="lbl26" style="position:absolute;left:36px;top:26px">RED FLAGS LISTED</div><div class="abs anton" id="r2n" style="left:36px;top:60px;font-size:150px;color:#ff3b47">0</div><div id="r2g" style="position:absolute;left:36px;top:260px;width:560px"></div>`),
+  (t, w, s) => {
+    pop('r0', t, s + .05); const k = p(t, w('famous') - .3, .4); $('r1').style.opacity = k; $('r1').style.transform = `rotate(-1.5deg) translateY(${(1 - eo(k)) * 100}px)`;
+    ty('r1t', t, w('world') - .1, w('fraud') + .3, "THE WORLD'S LARGEST HEDGE FUND IS A FRAUD"); rgb('r1t', 0);
+    pop('r2', t, w('lists') - .3, .35); cnt('r2n', t, w('thirty') - .2, 1, 0, 30);
+    const g = $('r2g'); if (!g.children.length) { let h = ''; for (let i = 0; i < 30; i++) h += `<div id="rf${i}" style="position:absolute;left:${(i % 6) * 90}px;top:${Math.floor(i / 6) * 66}px">${I.flag(56)}</div>`; g.innerHTML = h; }
+    for (let i = 0; i < 30; i++) $('rf' + i).style.opacity = p(t, w('thirty') - .2 + i * .033, .1);
+  });
+// 17 the investigation closes
+scene(CH('u0', 160, 160, '// SEC investigation') + ROW('u1', 'Investigation opened', 160, 240) + ROW('u2', 'Madoff questioned', 160, 360) + ROW('u3', 'Records requested', 160, 480) + ROW('u4', 'Registers as adviser', 160, 600) +
+  ST('u5', 1180, 300, 'Case closed', 96) + ROW('u6', 'Ponzi scheme: not found', 160, 780, true, 72),
+  (t, w, s) => {
+    pop('u0', t, s + .05); tk('u1', t, w('investigation')); tk('u2', t, w('question')); tk('u3', t, w('records')); tk('u4', t, w('register')); stp('u5', t, w('closed'), -8); tk('u6', t, w('found'), true);
+  });
+// 18 OIG report
+scene(DOC('v0', 160, 170, 860, 420, 'SEC INSPECTOR GENERAL', 'OIG-509', [['YEAR     ', 'v0a', 1], ['SUBJECT  ', 'v0b', 1]]) + RING('v1', 1300, 190, '#ff3b47', 'COMPLAINTS') +
+  `<div class="abs" id="v2" style="left:200px;top:700px;width:1520px;height:10px;background:#1b3447"></div>` + MO('v3', 170, 730, 30, '1992', 'color:#9dbccd') + MO('v4', 1640, 730, 30, '2008', 'color:#9dbccd') +
+  [0, 1, 2, 3, 4, 5].map(i => `<div class="abs" id="v5${i}" style="left:${200 + [10, 560, 680, 1030, 1110, 1400][i]}px;top:660px">${I.flag(70)}</div>`).join('') + ROW('v6', 'Never verified with a third party', 160, 820, true, 64),
+  (t, w, s) => {
+    const k = p(t, s, .4); $('v0').style.opacity = k; $('v0').style.transform = `rotate(-1deg) translateY(${(1 - eo(k)) * 100}px)`;
+    ty('v0a', t, w('in 2009'), w('in 2009') + .5, '2009'); ty('v0b', t, w('wrong') - .6, w('wrong') + .3, 'WHAT WENT WRONG');
+    pop('v2', t, w('june') - .2, .3); pop('v3', t, w('june'), .3, 10); pop('v4', t, w('december') - .1, .3, 10);
+    pop('v1', t, w('six') - .2); ringSet('v1', t, w('six'), 1, 6, 6); for (let i = 0; i < 6; i++) { pop('v5' + i, t, w('six') + i * .16, .25, 30); sfx('v5' + i, { t: w('six') + i * .16, fx: 'tick', g: .6 }); }
+    tk('v6', t, w('never'), true);
+  });
+// 19 the clearinghouse
+scene(TILE('w0', 160, 200, 480, 330, I.person(130), 'Madoff') + TILE('w1', 720, 200, 480, 330, I.folder(150), 'SEC staff') + TILE('w2', 1280, 200, 480, 330, I.bank(150), 'Clearinghouse', 'DEPOSITORY TRUST CO.') +
+  ARW('w3', 650, 365, 705, 365, '#ff6b3d') + ARW('w4', 960, 545, 1520, 545, '#9dbccd') + ST('w5', 1150, 520, 'Not asked', 60) + Q('w6', 160, 640, 1600, 280, 'SEC INSPECTOR GENERAL · ON CHECKING IN 1992'),
+  (t, w, s) => {
+    pop('w2', t, w('depository') - .3, .35, 60); pop('w0', t, w('staff') - .3, .35, 60); pop('w1', t, w('staff') - .1, .35, 60); draw('w3', t, w('himself') - .3, .4);
+    draw('w4', t, w('checking') - .3, .6); stp('w5', t, w('checking') + .2, -6);
+    pop('w6', t, w('excellent') - .4, .35); ty('w6t', t, w('excellent') - .1, w('fraud') + .3, '“An excellent chance of uncovering the fraud.”');
+  });
+// 20 the crisis
+scene(TX('x0', 150, 170, 170, 'Fall 2008') + MO('x1', 160, 380, 30, 'NOT A REGULATOR · THE MARKET', 'color:#9dbccd') +
+  P('x2', 160, 460, 820, 440, `<div class="lbl26" style="position:absolute;left:36px;top:26px">FINANCIAL CRISIS · ILLUSTRATION</div><svg style="position:absolute;left:30px;top:70px" width="760" height="340"><path id="x2p" d="M0 60 ${[...Array(30)].map((_, i) => `L${25 + i * 25} ${60 + (i > 12 ? (i - 12) * 15 : 0) + (rnd(i) - .5) * 30}`).join(' ')}" fill="none" stroke="#ff3b47" stroke-width="8" stroke-dasharray="1400" stroke-dashoffset="1400"/></svg>`) +
+  P('x3', 1060, 200, 700, 380, `<div class="lbl26" style="position:absolute;left:36px;top:26px">WITHDRAWAL REQUESTS · REPORTED</div><div class="abs anton" id="x3n" style="left:36px;top:80px;font-size:180px;color:#ff6b3d">$0</div>`) +
+  TX('x4', 1060, 680, 84, 'Everybody wants<br>their money. <span style="color:#ff6b3d">At once.</span>'),
+  (t, w, s) => {
+    glt('x0', t, s + .1, .35); pop('x1', t, w('regulator') - .1, .3, 15); pop('x2', t, w('crisis') - .3, .35, 60); $('x2p').style.strokeDashoffset = 1400 * (1 - p(t, w('crisis'), 1.6)); sfx('x2', { t: w('crisis'), fx: 'rattle', d: 1 });
+    pop('x3', t, w('withdrawal') - .2, .35); $('x3n').textContent = B$(7 * eo(p(t, w('seven') - .1, 1))).replace('.0B', 'B'); sfx('x3', { t: w('seven'), fx: 'rattle', d: 1 }); pop('x4', t, w('everybody') - .2, .35);
+  });
+// 21 running dry, Dec 10
+scene(`<div class="abs" id="y0" style="left:200px;top:200px">${I.tank(300)}<div class="lbl26" style="margin-top:14px">THE ACCOUNT THAT PAYS</div></div>` + CH('y1', 700, 200, '// Wednesday') + TX('y2', 690, 240, 170, 'Dec 10') +
+  ROW('y3', 'His brother', 700, 500, false, 60) + ROW('y4', 'His two sons', 700, 620, false, 60) + ST('y5', 820, 800, 'A fraud · nearly bankrupt', 70),
+  (t, w, s) => {
+    pop('y0', t, s + .05, .4); const f = 1 - .93 * eo(p(t, w('dry') - 1, 1.6)); const tf = document.querySelector('#y0 #TANKFILL'); tf.setAttribute('height', 190 * f); tf.setAttribute('y', 20 + 190 * (1 - f)); tf.setAttribute('fill', f < .3 ? '#ff3b47' : '#7fd6ff');
+    pop('y1', t, w('december', 1) - .2); glt('y2', t, w('december', 1) - .1, .35); tk('y3', t, w('brother')); tk('y4', t, w('sons')); stp('y5', t, w('bankrupt') - .1, -5);
+  });
+// 22 Dec 11, the arrest
+scene(TILE('z0', 160, 160, 440, 260, I.person(100), 'His sons') + TILE('z1', 740, 160, 440, 260, I.folder(120), 'Lawyers') + TILE('z2', 1320, 160, 440, 260, I.bank(120), 'Authorities') +
+  ARW('z3', 610, 290, 725, 290, '#ff6b3d') + ARW('z4', 1190, 290, 1305, 290, '#ff6b3d') + TX('z5', 150, 470, 120, 'Dec 11 · morning') + MO('z6', 160, 610, 30, 'FBI AGENTS · MANHATTAN APARTMENT', 'color:#9dbccd') +
+  Q('z7', 160, 680, 1600, 270, 'FBI CRIMINAL COMPLAINT · DEC 11, 2008'),
+  (t, w, s) => {
+    pop('z0', t, s + .05, .35, 60); pop('z1', t, w('lawyers') - .2, .35, 60); draw('z3', t, w('lawyers') - .3, .3); pop('z2', t, w('authorities') - .2, .35, 60); draw('z4', t, w('authorities') - .3, .3);
+    glt('z5', t, w('morning') - .3, .35); pop('z6', t, w('agents') - .2, .3, 15);
+    pop('z7', t, w('asks') - .2, .35); const qa = w('there', 1); ty('z7t', t, qa - .05, qa + 2.0, '“There is no innocent explanation.”');
+  });
+// 23 plea and sentence
+scene(TX('aa0', 150, 160, 120, 'March 12, 2009') + P('aa1', 160, 320, 560, 300, `<div class="lbl26" style="position:absolute;left:36px;top:26px">GUILTY PLEA · FEDERAL FELONIES</div><div class="abs anton" id="aa1n" style="left:36px;top:70px;font-size:170px;color:#ff6b3d">0</div>`) +
+  ROW('aa2', 'No trial', 800, 400, true, 72) + `<div class="abs" id="aa3" style="left:1300px;top:300px">${I.gavel(380)}</div>` +
+  P('aa4', 160, 680, 560, 260, `<div class="lbl26" style="position:absolute;left:36px;top:26px">JUNE 29 · SENTENCE · MAXIMUM</div><div class="abs anton" style="left:36px;top:66px;font-size:140px;color:#ff3b47"><span id="aa4n">0</span> YRS</div>`) +
+  Q('aa5', 800, 640, 960, 300, 'JUDGE DENNY CHIN · JUNE 29, 2009'),
+  (t, w, s) => {
+    glt('aa0', t, s + .1, .35); pop('aa1', t, w('eleven') - .3, .35); cnt('aa1n', t, w('eleven') - .1, .6, 0, 11); tk('aa2', t, w('trial')); pop('aa3', t, w('judge') - .3, .35, 60);
+    const g = w('sentences'); $('aa3').style.transform += ` rotate(${-10 * Math.sin(p(t, g, .4) * Math.PI)}deg)`; sfx('aa3', { t: g + .2, fx: 'thump' });
+    pop('aa4', t, w('hundred') - .4, .35); cnt('aa4n', t, w('hundred') - .2, 1.2, 0, 150);
+    pop('aa5', t, w('objectively') - .3, .35); ty('aa5t', t, w('objectively') - .1, w('staggering') + .4, '“Objectively speaking, the fraud was staggering.”');
+  });
+// 24 2021
+scene(TX('ab0', 0, 230, 260, '2021', 'left:0;right:0;text-align:center;color:#9dbccd') + MO('ab1', 0, 540, 34, 'DIES IN A FEDERAL PRISON MEDICAL CENTER · AGE 82', 'left:0;right:0;text-align:center;color:#e6f1f6') +
+  TX('ab2', 0, 700, 110, 'But the money story <span style="color:#ff6b3d">goes on →</span>', 'left:0;right:0;text-align:center'),
+  (t, w, s) => {
+    pop('ab0', t, s + .05); pop('ab1', t, w('dies') + .4, .35, 20); pop('ab2', t, w('story') - .3, .35, 30); ['ab0', 'ab1', 'ab2'].forEach(i => $(i).style.left = '0px');
+  });
+// 25 $64.8B vs $17.5B
+scene(CH('ac0', 160, 160, '// The part most people never hear') +
+  MO('ac1', 160, 260, 30, 'ON THE FAKE STATEMENTS', 'color:#9dbccd') + `<div class="abs" id="ac2" style="left:160px;top:310px;width:1600px;height:170px;background:#1b3447;border-radius:12px;overflow:hidden"><div id="ac2a" style="position:absolute;left:0;top:0;height:170px;width:27%;background:#7fd6ff;transform-origin:0 50%"></div><div id="ac2b" style="position:absolute;left:27%;top:0;height:170px;width:73%;background:repeating-linear-gradient(45deg,#ff6b3d 0 26px,#d9552f 26px 52px);transform-origin:0 50%"></div><div class="abs anton" id="ac2n" style="right:40px;top:12px;font-size:130px;color:#06131f">$64.8B</div></div>` +
+  `<div class="abs lbl26" id="ac3" style="left:160px;top:500px;color:#7fd6ff">■ REAL DEPOSITS</div><div class="abs lbl26" id="ac4" style="left:700px;top:500px;color:#ff6b3d">■ INVENTED GAINS</div>` +
+  MO('ac5', 160, 610, 30, 'CASH ACTUALLY PUT IN AND LOST · ESTIMATE', 'color:#9dbccd') + `<div class="abs" id="ac6" style="left:160px;top:660px;height:170px;width:440px;background:#7fd6ff;border-radius:12px;transform-origin:0 50%"></div>` + TX('ac7', 640, 670, 150, '≈ $17.5B') + SRC('ac8', 'SOURCES: SIPA TRUSTEE · FINAL STATEMENTS TOTAL ($64.8B) AS WIDELY REPORTED', 900),
+  (t, w, s) => {
+    pop('ac0', t, s + .05); pop('ac1', t, w('figure') - .3, .3, 15); pop('ac2', t, w('figure') - .2, .3);
+    $('ac2a').style.transform = `scaleX(${eo(p(t, w('deposits') - .2, .5))})`; $('ac3').style.opacity = p(t, w('deposits') - .2, .3);
+    $('ac2b').style.transform = `scaleX(${eo(p(t, w('invented') - .2, .8))})`; $('ac4').style.opacity = p(t, w('invented') - .2, .3); $('ac2n').style.opacity = p(t, w('invented') + .5, .3); sfx('ac2b', { t: w('invented'), fx: 'rattle', d: .8 });
+    pop('ac5', t, w('cash') - .2, .3, 15); $('ac6').style.transform = `scaleX(${eo(p(t, w('smaller') - .2, .6))})`; $('ac6').style.opacity = p(t, w('smaller') - .2, .1);
+    glt('ac7', t, w('seventeen') - .1, .35); pop('ac8', t, w('seventeen') + .5, .3, 10);
+  });
+// 26 the trustee
+scene(CH('ad0', 160, 160, '// December 2008 · court-appointed') + TX('ad1', 150, 200, 150, 'The trustee') + MO('ad2', 160, 380, 34, 'IRVING PICARD · SIPA TRUSTEE', 'color:#7fd6ff') +
+  TILE('ad3', 160, 480, 520, 380, I.person(120, '+'), 'Took out more', 'THAN THEY PUT IN') + ARW('ad4', 700, 670, 860, 670, '#ff6b3d') +
+  P('ad5', 880, 480, 880, 380, `<div class="lbl26" style="position:absolute;left:36px;top:26px">CLAWBACK</div><div id="ad5g" style="position:absolute;left:36px;top:80px;width:820px"></div>`),
+  (t, w, s) => {
+    pop('ad0', t, s + .05); glt('ad1', t, w('trustee') - .2, .35); pop('ad2', t, w('picard') - .1, .3, 15); pop('ad3', t, w('flowed') - .3, .35, 60); draw('ad4', t, w('more') - .2, .4);
+    pop('ad5', t, w('lawsuit') - .3, .3); const g = $('ad5g'); if (!g.children.length) { let h = ''; for (let i = 0; i < 16; i++) h += `<div id="adp${i}" style="position:absolute;left:${(i % 8) * 100}px;top:${Math.floor(i / 8) * 130}px">${I.paper(80, i % 2 ? 3 : 4)}</div>`; g.innerHTML = h; }
+    const a = w('lawsuit') - .1, b = w('settlement') - .1; for (let i = 0; i < 16; i++) { const tt = (i < 8 ? a : b) + (i % 8) * .12; pop('adp' + i, t, tt, .2, 30); sfx('adp' + i, { t: tt, fx: 'tick', g: .5 }); }
+  });
+// 27 the recoveries
+scene(P('ae0', 160, 170, 820, 360, `<div class="lbl26" style="position:absolute;left:36px;top:26px">TRUSTEE · RECOVERED OR AGREED</div><div class="abs anton" id="ae0n" style="left:36px;top:80px;font-size:200px;color:#7fd6ff">$0</div>`) +
+  P('ae1', 1040, 170, 720, 360, `<div class="lbl26" style="position:absolute;left:36px;top:26px">MADOFF VICTIM FUND · U.S. DOJ</div><div class="abs anton" id="ae1n" style="left:36px;top:80px;font-size:200px;color:#ff6b3d">$0</div>`) +
+  P('ae2', 160, 600, 820, 330, `<div class="lbl26" style="position:absolute;left:36px;top:26px">VICTIMS PAID BY THE FUND</div><div class="abs anton" id="ae2n" style="left:36px;top:70px;font-size:170px">0</div>`) +
+  RING('ae3', 1270, 610, '#7fd6ff', 'COUNTRIES'),
+  (t, w, s) => {
+    pop('ae0', t, w('trustee') - .2, .35); $('ae0n').textContent = B$(15.5 * eo(p(t, w('fifteen') - .1, 1.2))); sfx('ae0', { t: w('fifteen'), fx: 'rattle', d: 1.2 });
+    pop('ae1', t, w('separately') - .2, .35); $('ae1n').textContent = B$(4.3 * eo(p(t, w('four') - .1, 1))); sfx('ae1', { t: w('four'), fx: 'rattle', d: 1 });
+    pop('ae2', t, w('forty') - .3, .35); cnt('ae2n', t, w('forty') - .1, 1, 0, 40930);
+    pop('ae3', t, w('countries') - 1.2); ringSet('ae3', t, w('countries') - 1, 1, 127, 127);
+  });
+// 28 94%
+scene(`<div class="abs" id="af0" style="left:200px;top:220px;width:560px;height:560px"><svg width="560" height="560"><circle cx="280" cy="280" r="240" fill="none" stroke="#1b3447" stroke-width="40"/><circle id="af0c" cx="280" cy="280" r="240" fill="none" stroke="#7fd6ff" stroke-width="40" stroke-linecap="round" stroke-dasharray="1508" stroke-dashoffset="1508" transform="rotate(-90 280 280)"/></svg><div class="abs anton" id="af0n" style="left:0;right:0;top:190px;text-align:center;font-size:170px">0%</div></div>` +
+  MO('af1', 860, 260, 30, 'FINAL PAYMENT · DECEMBER 2024', 'color:#9dbccd') + TX('af2', 850, 310, 110, 'Of fraud losses<br>recovered') + MO('af3', 860, 580, 26, "FUND VICTIMS' TOTAL RECOVERIES · U.S. DOJ: 93.71%", 'color:#9dbccd') + TX('af4', 850, 700, 120, '16 years <span style="color:#ff6b3d">later</span>'),
+  (t, w, s) => {
+    pop('af0', t, s + .05, .4); pop('af1', t, w('final') - .2, .3, 15); const k = eo(p(t, w('ninety') - .2, 1.4)); $('af0c').style.strokeDashoffset = 1508 * (1 - .94 * k); $('af0n').textContent = Math.round(94 * k) + '%'; sfx('af0', { t: w('ninety') - .2, fx: 'rattle', d: 1.4 });
+    pop('af2', t, w('recoveries') - .2, .35); pop('af3', t, w('losses'), .3, 10); glt('af4', t, w('sixteen') - .2, .35);
+  });
+// 29 the damage, open questions
+scene(ROW('ag0', 'Families lost savings', 160, 200, true) + ROW('ag1', 'Charities shut down', 160, 320, true) + ROW('ag2', 'Years of waiting', 160, 440, true) +
+  CH('ag3', 160, 620, '// Still not fully answered') + TX('ag4', 150, 670, 80, '? When the fake trading began') + TX('ag5', 150, 790, 80, '? How it lasted so long'),
+  (t, w, s) => {
+    tk('ag0', t, w('families'), true); tk('ag1', t, w('charities'), true); tk('ag2', t, w('waited'), true); pop('ag3', t, w('questions') - .2);
+    glt('ag4', t, w('when') - .2, .35); glt('ag5', t, w('plain') - .6, .35); dim(['ag0', 'ag1', 'ag2'], t, w('questions'), .35);
+  });
+// 30 the twist
+scene(CH('ah0', 160, 160, '// The twist') + TX('ah1', 150, 220, 90, 'Not the regulators') + TX('ah2', 150, 340, 90, 'Not an auditor') +
+  `<div class="strike" id="ah1s" style="left:140px;right:auto;width:900px;top:268px"></div><div class="strike" id="ah2s" style="left:140px;right:auto;width:720px;top:388px"></div>` +
+  TX('ah3', 150, 540, 130, 'The money <span style="color:#ff6b3d">ran out</span>') + TX('ah4', 150, 730, 130, 'He told <span style="color:#ff6b3d">his sons</span>'),
+  (t, w, s) => {
+    pop('ah0', t, s + .05); pop('ah1', t, w('regulators') - .3, .3); $('ah1s').style.transform = `scaleX(${eo(p(t, w('again', 1), .3))})`; pop('ah2', t, w('auditor') - .3, .3); $('ah2s').style.transform = `scaleX(${eo(p(t, w('auditor') + .4, .3))})`;
+    sfx('ah1s', { t: w('again', 1), fx: 'thump', g: .5 }); sfx('ah2s', { t: w('auditor') + .4, fx: 'thump', g: .5 });
+    glt('ah3', t, w('ran') - .3, .35); glt('ah4', t, w('confessed') - .2, .35); dim(['ah1', 'ah2', 'ah1s', 'ah2s'], t, w('ran') - .3, .3);
+  });
+// 31 big twist line
+scene(`<div class="abs anton" id="ai0" style="left:0;right:0;top:200px;text-align:center;font-size:230px;line-height:1">$65 billion<div class="strike" id="ai0s" style="left:330px;right:330px"></div></div>` +
+  TX('ai1', 0, 480, 150, 'Mostly <span style="color:#ff6b3d">never existed</span>', 'left:0;right:0;text-align:center') +
+  MO('ai2', 0, 720, 44, '', 'left:0;right:0;text-align:center;color:#9dbccd'),
+  (t, w, s) => {
+    pop('ai0', t, s + .05); $('ai0').style.left = '0px'; const tn = w('never'); $('ai0s').style.transform = `scaleX(${eo(p(t, tn - .1, .3))})`; $('ai0').style.color = t > tn ? '#5d7180' : '#e6f1f6';
+    glt('ai1', t, tn - .1, .35); $('ai1').style.left = '0px'; rgb('ai1', t > tn && t < tn + .35 ? 12 : 0); sfx('ai1', { t: tn, fx: 'thump' });
+    ty('ai2', t, w('numbers') - .1, w('floor') + .4, 'NUMBERS, TYPED ONTO PAPER · FLOOR 17');
+  });
+// 32 CTA
+scene(TX('aj0', 0, 230, 140, 'The ignored warnings?', 'left:0;right:0;text-align:center') + TX('aj1', 0, 430, 100, 'Or the money that came back?', 'left:0;right:0;text-align:center;color:#ff6b3d') +
+  CH('aj2', 0, 640, 'Tell me in the comments ↓', 'left:0;right:0;text-align:center;font-size:40px') + MO('aj3', 0, 760, 34, 'FOLLOW THE GETAWAY CASE · TRUE STORIES FROM THE RECORDS', 'left:0;right:0;text-align:center;color:#9dbccd'),
+  (t, w, s) => {
+    pop('aj0', t, w('warnings') - .4, .35); pop('aj1', t, w('came') - .4, .35, 20); pop('aj2', t, w('comments') - .4, .35, 20); pop('aj3', t, w('follow') - .3, .35, 20);
+    ['aj0', 'aj1', 'aj2', 'aj3'].forEach(i => $(i).style.left = '0px');
+    const fo = p(t, DUR - .6, .6); $('stage').style.opacity = 1 - fo;
+  });
+
+// ---- build DOM
+if (SC.length !== B.length) console.error('SCENES ' + SC.length + ' vs BLOCKS ' + B.length);
+const host = $('scenes');
+SC.forEach((sc, i) => { const d = document.createElement('div'); d.className = 'scene'; d.id = 's' + i; d.innerHTML = sc.html; host.appendChild(d); sc.el = d; });
+const SCT = SC.map((_, i) => i === 0 ? 0 : S[i]).concat([DUR]);
+
+const gc = $('grain'), gx = gc.getContext('2d'); const gimg = gx.createImageData(640, 360);
+function grain(f) { let s = f * 9301 + 49297; const d = gimg.data; for (let i = 0; i < d.length; i += 4) { s = (s * 1103515245 + 12345) & 0x7fffffff; const v = s >> 23; d[i] = d[i + 1] = d[i + 2] = v; d[i + 3] = 255; } gx.putImageData(gimg, 0, 0); }
+
+function render(t) {
+  const f = Math.round(t * 30);
+  let gl = 0;
+  $('flash').style.opacity = 0; $('scenes').style.transform = '';
+  for (let i = 0; i < SC.length; i++) {
+    const a = SCT[i], b = SCT[i + 1];
+    const vis = t >= a - 0.001 && t < b;
+    const el = SC[i].el;
+    el.style.display = vis ? 'block' : 'none';
+    if (!vis) continue;
+    const k = (t - a) / (b - a);
+    const sinceCut = t - a;
+    let jx = 0; if (i > 0 && sinceCut < .22) { gl = 1 - sinceCut / .22; jx = (rnd(f) - .5) * 60 * gl; }
+    el.style.opacity = i === 0 ? p(t, 0, .3) : 1;
+    el.style.transform = `translateX(${jx}px) scale(${1 + k * .035})`;
+    const bi = i; SC[i].run(t, (pre, n = 0) => W(bi, pre, n), S[i]);
+  }
+  if (gl > 0) $('flash').style.opacity = Math.max(+$('flash').style.opacity, gl * .5);
+  $('stage').style.filter = gl > 0 ? `hue-rotate(${(rnd(f + 3) - .5) * 40 * gl}deg)` : 'none';
+  grain(f % 12);
+  $('grain').style.transform = `translate(${rnd(f) * 40}px,${rnd(f + 1) * 40}px)`;
+  $('hud').style.opacity = p(t, .3, .4);
+}
+window.seek = t => render(t);
+window.collectSFX = () => { for (let i = 0; i < SC.length; i++) { render(S[i] + B[i].dur * .5); } const ev = Object.values(SFX); for (let i = 1; i < SC.length; i++) { ev.push({ t: S[i], fx: 'whoosh' }, { t: S[i], fx: 'glitch' }); } return ev.sort((a, b) => a.t - b.t); };
+render(0);
+</script>
+</body></html>
