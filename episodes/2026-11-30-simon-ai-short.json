@@ -1,0 +1,47 @@
+{
+ "slug": "simon-cat",
+ "title": "The Cat That Won a War Medal",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "chapters": [],
+ "shorts": [
+  {
+   "label": "ABLE SEACAT SIMON",
+   "title": "The Cat That Won a War Medal on a Trapped Warship #Shorts",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+6%",
+   "standalone": true,
+   "style": "ai",
+   "description": "In 1949, the British warship HMS Amethyst was trapped on the Yangtze River for about 100 days. Her wounded cat, Simon, kept hunting the rats. Newest full story: {LONG_URL}\n\nAI-generated visuals and AI narration, based on historical accounts (PDSA, Wikipedia, Time, Veterans Affairs Canada).\n\n#History #Cats #RoyalNavy #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "a ship's cat named Simon.",
+     "prompt": "vertical 9:16 cinematic photo-realistic history scene, 1940s, natural light, film grain, no text, no letters. a black and white cat sitting proudly on the grey steel deck of a 1940s British navy warship, sailors in white caps behind, warm light"
+    },
+    {
+     "text": "1949. The British warship Amethyst is sailing up the Yangtze River in China.",
+     "prompt": "vertical 9:16 cinematic photo-realistic history scene, 1940s, natural light, film grain, no text, no letters. a grey 1940s navy frigate sailing on a wide brown river, green hills on both banks, hazy morning light, seen from a distance"
+    },
+    {
+     "text": "Guns on the shore open fire. The captain is killed, and the ship runs aground.",
+     "prompt": "vertical 9:16 cinematic photo-realistic history scene, 1940s, natural light, film grain, no text, no letters. a grey navy warship stuck on a muddy river bank, smoke rising from its deck, splashes in the water nearby, overcast sky, distant view, no people visible"
+    },
+    {
+     "text": "Simon is badly wounded, but he survives.",
+     "prompt": "vertical 9:16 cinematic photo-realistic history scene, 1940s, natural light, film grain, no text, no letters. a black and white cat with a small white bandage lying on a folded navy blanket in a ship's sick bay, a kind sailor gently petting it, soft lamp light"
+    },
+    {
+     "text": "For about a hundred days, the ship is trapped. Rats invade the food stores.",
+     "prompt": "vertical 9:16 cinematic photo-realistic history scene, 1940s, natural light, film grain, no text, no letters. dim storeroom on a 1940s ship, wooden crates and sacks of flour, two rats near the sacks, a single bulb, moody shadows"
+    },
+    {
+     "text": "So Simon goes to work, hunting rats every night, and the sailors' spirits come back.",
+     "prompt": "vertical 9:16 cinematic photo-realistic history scene, 1940s, natural light, film grain, no text, no letters. a black and white cat crouching to pounce between wooden crates in a dim ship storeroom at night, intense focused eyes, lamp light"
+    },
+    {
+     "text": "He's named Able Seacat, and awarded the Dickin Medal, for animals in war. The only cat ever to win it was",
+     "prompt": null
+    }
+   ]
+  }
+ ]
+}

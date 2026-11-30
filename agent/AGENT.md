@@ -236,6 +236,20 @@ In the **built-in browser** (`mcp__remote-devices__Claude_Browser__*`), tab on `
   (lean and come back), `tiltAt`, `waterY` (clips the hull at the waterline); items `bell` (diving bell, y0→y), `gears`, `pontoon` (name).
   People in the water: put them at y≈770 and add a `raw` sea band `<rect y="615" height="110">` in front.
 
+**Notes from 2026-11-30 (SS Central America 1857, everything worked end to end in ~3 h):**
+- New 1857 cartoon pieces (engine.js): roles you57, herndon, easton (top hat), addie, woman57, miner, stoker, johnsen, child57, thompson;
+  Richard III roles richard, langley, digger, prof; hats `top`, `peak` (naval cap), `hard`; pose `bucket` (bailing line);
+  ship `steamer:true` (side-wheeler: black hull, deckhouse, turning paddle box, funnel smoke; `stopped`, `smoke:false`, `flagDown` = US flag
+  upside down) and `masts:2` (brig); items `gold` (bars + coins, `n`), `rov` (deep-sea robot with light beam), `plank` (floating wreckage);
+  pigeon colours `c`/`hc`/`wc` (white seabird); backgrounds `engine` (boiler room: `fires:false`, `flood`/`flood0`/`floodDur` rising water),
+  `saloon` (ship dining saloon, `sway`), `tropic` (Panama coast), `carpark` (`R:false`, `dig:true`), `bank` (1857 stone bank).
+- Big `text` items (fs ≥ 56, long words) get cut in the 9:16 crop: don't use such a scene as a Short's first block (the loop shows it again).
+- Long render took ~50 min with WORKERS=2. The long published first (publish dir with `shorts: []`) while Shorts rendered; then a second
+  publish dir with all 6 Shorts in posting order. Every scheduled Short showed "Ainda estamos verificando": click its Ok (JS), wait ~90 s,
+  then click `#done-button` once "Verificações concluídas" shows ("Vídeo programado").
+- Related video: one browser_batch per Short (edit page → JS scrollIntoView "Vídeo relacionado" → screenshot → click (680,330) → wait 3 →
+  click (115,200) → JS click `ytcp-button#save`) worked for all 6.
+
 The thumbnail upload is skipped automatically until the channel is phone-verified. Once it is verified, the custom thumbnail goes up with the long video.
 
 ### 5. Wrap up

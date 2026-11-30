@@ -1,0 +1,3028 @@
+{
+ "slug": "central-america-1857",
+ "title": "24 Hours on the Ship of Gold, 1857",
+ "title_yt": "24 Hours on the Ship of Gold, 1857: Would You Have Survived?",
+ "description": "September 1857. You're sailing home from the California Gold Rush on the steamship SS Central America, with four years of gold in a belt around your waist. In the hold: ten to fifteen tons more. Then a hurricane hits, the ship springs a leak, and the engines die. Hour by hour, what would you have done, and would you have survived?\n\n{CHAPTERS}\n\nSources: Wikipedia, \"SS Central America\"; National Geographic (2025), \"How one shipwreck and a cargo of lost gold sparked a U.S. financial panic\"; Smithsonian National Postal Museum, \"Sinking of the Central America and its rebirth\"; Popular Science (2026), \"The mysterious golden shipwreck that led to decades of lawsuits\"; 1857 newspaper reports and survivor statements reprinted by GenealogyBank.\n\nSources disagree on several details: the number of people on board (about 560 to 600; most give 578), the dead (425 or more), how much gold was aboard (10 to 15 tons) and its value, and the exact times. Captain Johnsen's story about the bird is his own account. The main character is fictional; the ship, the storm, the events and the named people are real. Animated story, with AI-assisted narration, based on historical accounts.\n\n#History #POV #Shipwreck",
+ "tags": [
+  "ss central america",
+  "ship of gold",
+  "shipwreck",
+  "1857",
+  "gold rush",
+  "hurricane",
+  "panic of 1857",
+  "tommy thompson",
+  "would you survive",
+  "history",
+  "pov history",
+  "animated history",
+  "sunken treasure",
+  "true story"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "thumb_text": "SINKING WITH\n10 TONS OF GOLD",
+ "thumb_scene": 55,
+ "thumb_t": 3.5,
+ "thumb_dx": 360,
+ "title_card": {
+  "after_scene": 4,
+  "lines": [
+   "24 HOURS ON THE SHIP OF GOLD",
+   "WOULD YOU HAVE SURVIVED?"
+  ]
+ },
+ "style": "cartoon",
+ "chapters": [
+  {
+   "title": "",
+   "yt_chapter": "Intro",
+   "scenes": [
+    {
+     "text": "Thirty hours from now, this ship will be at the bottom of the Atlantic Ocean. And she's carrying tons of California gold.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "steamer": true,
+        "x": 640,
+        "y": 470,
+        "s": 1.05,
+        "waterY": 518.3
+       }
+      ],
+      "time": "day",
+      "storm": 1,
+      "badge": [
+       "SEPT 11, 1857",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Some of that gold is yours. It's sewn into a belt, tied around your waist. Remember that belt.",
+     "v": {
+      "bg": "saloon",
+      "items": [
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 640,
+        "y": 650,
+        "s": 1.15,
+        "face": "look"
+       },
+       {
+        "k": "text",
+        "text": "REMEMBER THE BELT",
+        "fs": 56,
+        "y": 130,
+        "at": "@remember"
+       }
+      ],
+      "cam": "zoom",
+      "zoomAt": 0.4,
+      "cx": 640,
+      "cy": 520,
+      "focus": 640
+     }
+    },
+    {
+     "text": "More than five hundred and seventy people are on board. Fewer than one in three will see land again.",
+     "v": {
+      "bg": "black",
+      "items": [
+       {
+        "k": "count",
+        "to": 578,
+        "at": 0.4,
+        "dur": 1.8,
+        "fs": 150,
+        "y": 360
+       },
+       {
+        "k": "text",
+        "text": "ON BOARD",
+        "fs": 56,
+        "y": 480,
+        "c": "#fff",
+        "at": "@board"
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Hour by hour, you'll face the choices they faced. And by the end, you'll know whether you would have survived.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 640,
+        "y": 640,
+        "s": 1.1,
+        "face": "worry"
+       }
+      ],
+      "storm": 1,
+      "time": "grey",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "SEPTEMBER 3  ·  ASPINWALL",
+   "yt_chapter": "Sept 3: Leaving Panama",
+   "scenes": [
+    {
+     "text": "September third, 1857. Aspinwall, on the Caribbean coast of Panama. The air is hot and wet, and smells of coal smoke.",
+     "v": {
+      "bg": "tropic",
+      "items": [
+       {
+        "k": "ship",
+        "steamer": true,
+        "x": 760,
+        "y": 470,
+        "s": 0.8,
+        "waterY": 506.8
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "SEPT 3, 1857",
+       "ASPINWALL, PANAMA"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "You spent four years digging in the California gold fields. Now you're going home to the East, with everything you've earned.",
+     "v": {
+      "bg": "tropic",
+      "items": [
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 560,
+        "y": 660,
+        "s": 1.1,
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "miner",
+        "x": 780,
+        "y": 660,
+        "s": 1,
+        "face": "happy"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "GOING HOME!",
+       "x": 560,
+       "y": 220
+      },
+      "focus": 600
+     }
+    },
+    {
+     "text": "You came by steamer down the Pacific from San Francisco, then crossed Panama by train, through the jungle.",
+     "v": {
+      "bg": "tropic",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"380\" y=\"470\" width=\"220\" height=\"110\" fill=\"#3a3a40\"/><rect x=\"520\" y=\"410\" width=\"80\" height=\"70\" fill=\"#5a3a2a\"/><path d=\"M400 470 L400 420 L440 420 L450 470Z\" fill=\"#2a2a2e\"/><path d=\"M380 580 L340 600 L380 600Z\" fill=\"#b8322a\"/><rect x=\"620\" y=\"480\" width=\"260\" height=\"100\" fill=\"#8a5a34\"/><rect x=\"900\" y=\"480\" width=\"260\" height=\"100\" fill=\"#8a5a34\"/><circle cx=\"420\" cy=\"600\" r=\"24\" fill=\"#2a2a2e\"/><circle cx=\"560\" cy=\"600\" r=\"24\" fill=\"#2a2a2e\"/><circle cx=\"680\" cy=\"600\" r=\"24\" fill=\"#2a2a2e\"/><circle cx=\"820\" cy=\"600\" r=\"24\" fill=\"#2a2a2e\"/><circle cx=\"960\" cy=\"600\" r=\"24\" fill=\"#2a2a2e\"/><circle cx=\"1100\" cy=\"600\" r=\"24\" fill=\"#2a2a2e\"/></g><g fill=\"#5a5a60\" opacity=\".6\"><circle cx=\"420\" cy=\"380\" r=\"26\"/><circle cx=\"380\" cy=\"330\" r=\"34\"/><circle cx=\"330\" cy=\"270\" r=\"44\"/></g>"
+       }
+      ],
+      "time": "day",
+      "cam": "right",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Now, the last leg. The steamship Central America will take you to Havana, then up the coast to New York.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "paper",
+        "x": 640,
+        "y": 360,
+        "title": "NEW YORK",
+        "sub": "via Havana  ·  Central America",
+        "at": 0.4,
+        "fs": 64
+       }
+      ],
+      "color": "#2f4a6a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "She's a side-wheeler, almost eighty-five meters long, with two huge paddle wheels turned by coal-fired steam engines.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "steamer": true,
+        "x": 640,
+        "y": 470,
+        "s": 1.15,
+        "waterY": 522.9
+       }
+      ],
+      "time": "day",
+      "cam": "out",
+      "focus": 640
+     }
+    },
+    {
+     "text": "In her hold, in boxes and bags, are thousands of gold coins and bars, fresh from the San Francisco Mint. Most historians put it at ten to fifteen tons.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "gold",
+        "x": 640,
+        "y": 560,
+        "s": 1.3,
+        "n": 9
+       },
+       {
+        "k": "text",
+        "text": "10-15 TONS OF GOLD",
+        "fs": 60,
+        "y": 150,
+        "at": "@historians"
+       }
+      ],
+      "fx": [
+       "dark"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "It's meant for the banks of New York, and those banks badly need it.",
+     "v": {
+      "bg": "bank",
+      "items": [
+       {
+        "k": "p",
+        "role": "gent",
+        "x": 640,
+        "y": 660,
+        "s": 1,
+        "face": "worry"
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "And the passengers carry their own gold too. In trunks, in pockets, in belts like yours.",
+     "v": {
+      "bg": "saloon",
+      "items": [
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 460,
+        "y": 650,
+        "s": 1.05,
+        "face": "calm"
+       },
+       {
+        "k": "p",
+        "role": "miner",
+        "x": 700,
+        "y": 650,
+        "s": 1,
+        "face": "happy"
+       },
+       {
+        "k": "gold",
+        "x": 980,
+        "y": 600,
+        "s": 0.6,
+        "n": 3
+       }
+      ],
+      "sway": 2,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Your captain is William Lewis Herndon, a forty-three-year-old navy officer. Years ago, he explored the Amazon River.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "herndon",
+        "x": 640,
+        "y": 640,
+        "s": 1.15,
+        "face": "calm"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "WELCOME ABOARD",
+       "x": 640,
+       "y": 220
+      },
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "SEPTEMBER 8  ·  HAVANA",
+   "yt_chapter": "Sept 8: Havana",
+   "scenes": [
+    {
+     "text": "Five days later, after a stop in Havana, the ship turns north into the open Atlantic.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "steamer": true,
+        "x": 640,
+        "y": 470,
+        "s": 1,
+        "waterY": 516,
+        "dx": -120,
+        "dxDur": 6
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "SEPT 8, 1857",
+       "HAVANA"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "That evening, at the captain's table, sit a young couple on their honeymoon. Ansel Easton, and his new wife, Addie.",
+     "v": {
+      "bg": "saloon",
+      "items": [
+       {
+        "k": "p",
+        "role": "easton",
+        "x": 470,
+        "y": 650,
+        "s": 1.05,
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "addie",
+        "x": 720,
+        "y": 650,
+        "s": 1,
+        "face": "happy"
+       }
+      ],
+      "time": "night",
+      "sway": 2,
+      "focus": 600
+     }
+    },
+    {
+     "text": "They married in San Francisco a few weeks ago. Now they're sailing east to meet his family.",
+     "v": {
+      "bg": "saloon",
+      "items": [
+       {
+        "k": "p",
+        "role": "easton",
+        "x": 540,
+        "y": 650,
+        "s": 1.05,
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "addie",
+        "x": 740,
+        "y": 650,
+        "s": 1,
+        "face": "happy"
+       }
+      ],
+      "time": "night",
+      "sway": 2,
+      "bubble": {
+       "text": "JUST MARRIED",
+       "x": 640,
+       "y": 200,
+       "tail": "center"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "According to one account, Captain Herndon tells the table that if his ship ever goes down, he won't survive her. He'll go down with her.",
+     "v": {
+      "bg": "saloon",
+      "items": [
+       {
+        "k": "p",
+        "role": "herndon",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "face": "stern"
+       }
+      ],
+      "time": "night",
+      "sway": 2,
+      "bubble": {
+       "text": "I GO WITH HER",
+       "x": 640,
+       "y": 210
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Everyone laughs. It's a fine evening, and the sea is calm.",
+     "v": {
+      "bg": "saloon",
+      "items": [
+       {
+        "k": "p",
+        "role": "easton",
+        "x": 380,
+        "y": 650,
+        "s": 1,
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "addie",
+        "x": 560,
+        "y": 650,
+        "s": 0.95,
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 860,
+        "y": 650,
+        "s": 1,
+        "face": "happy"
+       }
+      ],
+      "time": "night",
+      "sway": 2,
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "SEPTEMBER 9  ·  THE STORM",
+   "yt_chapter": "Sept 9: The storm",
+   "scenes": [
+    {
+     "text": "Wednesday, September ninth. Somewhere off the coast of the Carolinas, the wind starts to rise.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "steamer": true,
+        "x": 640,
+        "y": 470,
+        "s": 1,
+        "waterY": 516
+       }
+      ],
+      "storm": 1,
+      "time": "grey",
+      "fx": [
+       "wind"
+      ],
+      "badge": [
+       "SEPT 9, 1857",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Nobody on board knows it, but a hurricane is coming up from the south, straight across your path.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g stroke=\"#fff\" stroke-width=\"16\" fill=\"none\" opacity=\".85\"><path d=\"M640 360 m-120 0 a120 120 0 1 1 120 120\"/><path d=\"M640 360 m-60 0 a60 60 0 1 1 60 60\"/></g>"
+       },
+       {
+        "k": "text",
+        "text": "HURRICANE",
+        "fs": 90,
+        "y": 170,
+        "at": "@hurricane"
+       }
+      ],
+      "color": "#3a4a5a",
+      "cam": "zoom",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Today, it would be called a Category Two. Winds of more than a hundred and sixty kilometers an hour.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "steamer": true,
+        "x": 640,
+        "y": 470,
+        "s": 1,
+        "waterY": 516
+       },
+       {
+        "k": "count",
+        "to": 160,
+        "post": " KM/H",
+        "at": "@hundred",
+        "dur": 1.6,
+        "fs": 90,
+        "y": 170
+       }
+      ],
+      "storm": 2,
+      "time": "grey",
+      "focus": 640
+     }
+    },
+    {
+     "text": "By Thursday, the waves are as tall as houses. The ship rolls so far that people are thrown out of their bunks.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 560,
+        "y": 640,
+        "s": 1.05,
+        "pose": "cling",
+        "face": "shock"
+       },
+       {
+        "k": "p",
+        "role": "miner",
+        "x": 820,
+        "y": 640,
+        "s": 1,
+        "pose": "cling",
+        "face": "worry"
+       }
+      ],
+      "storm": 3,
+      "time": "grey",
+      "fx": [
+       "rain"
+      ],
+      "badge": [
+       "SEPT 10, 1857",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Down in the saloon, chairs and plates slide from wall to wall. Most passengers are seasick, and terrified.",
+     "v": {
+      "bg": "saloon",
+      "items": [
+       {
+        "k": "p",
+        "role": "addie",
+        "x": 460,
+        "y": 650,
+        "s": 1,
+        "face": "worry",
+        "pose": "cling"
+       },
+       {
+        "k": "p",
+        "role": "woman57",
+        "x": 760,
+        "y": 650,
+        "s": 1,
+        "face": "shock"
+       },
+       {
+        "k": "debris",
+        "n": 6,
+        "y": 380,
+        "h": 160
+       }
+      ],
+      "sway": 18,
+      "shakeAt": 0.5,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Do you stay in your cabin, holding on? Or go up on deck, where at least you can see what's coming?",
+     "v": {
+      "bg": "saloon",
+      "items": [
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 640,
+        "y": 650,
+        "s": 1.05,
+        "face": "worry"
+       }
+      ],
+      "sway": 14,
+      "bubble": {
+       "text": "STAY?",
+       "x": 360,
+       "y": 230
+      },
+      "bubble2": {
+       "text": "GO UP?",
+       "x": 920,
+       "y": 230,
+       "at": "@deck",
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "You stay below, and try to sleep. Your belt is still tied around your waist.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 640,
+        "y": 640,
+        "s": 1,
+        "face": "worry",
+        "pose": "sit"
+       }
+      ],
+      "storm": 2,
+      "fx": [
+       "dark"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "FRIDAY 11 AM  ·  THE LEAK",
+   "yt_chapter": "Friday 11 AM: The leak",
+   "scenes": [
+    {
+     "text": "Friday morning, September eleventh. Around eleven o'clock, word spreads through the ship. She's leaking.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 520,
+        "y": 640,
+        "s": 1.05,
+        "face": "shock"
+       },
+       {
+        "k": "p",
+        "role": "stoker",
+        "x": 800,
+        "y": 640,
+        "s": 1,
+        "face": "worry",
+        "pose": "point"
+       }
+      ],
+      "storm": 3,
+      "time": "grey",
+      "fx": [
+       "rain"
+      ],
+      "badge": [
+       "SEPT 11, 1857",
+       "11 AM"
+      ],
+      "bubble": {
+       "text": "WE'RE LEAKING!",
+       "x": 820,
+       "y": 220
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Nobody is sure where the water comes in. Many historians think it was a seal around one of the paddle wheel shafts that gave way.",
+     "v": {
+      "bg": "engine",
+      "items": [
+       {
+        "k": "p",
+        "role": "stoker",
+        "x": 640,
+        "y": 640,
+        "s": 1.05,
+        "face": "worry"
+       }
+      ],
+      "flood0": 0.12,
+      "focus": 640
+     }
+    },
+    {
+     "text": "The ship's own pumps can't keep up. In the engine room, the water is creeping toward the boilers.",
+     "v": {
+      "bg": "engine",
+      "items": [
+       {
+        "k": "p",
+        "role": "stoker",
+        "x": 460,
+        "y": 640,
+        "s": 1,
+        "face": "shock"
+       },
+       {
+        "k": "p",
+        "role": "stoker",
+        "x": 820,
+        "y": 640,
+        "s": 1,
+        "face": "worry",
+        "flip": true
+       }
+      ],
+      "flood": 0.2,
+      "flood0": 0.12,
+      "floodDur": 5,
+      "focus": 640
+     }
+    },
+    {
+     "text": "If the water reaches the fires, the engines die. And without the engines, the paddles stop, and the ship is helpless.",
+     "v": {
+      "bg": "engine",
+      "items": [
+       {
+        "k": "text",
+        "text": "NO FIRE = NO ENGINE",
+        "fs": 64,
+        "y": 160,
+        "at": "@engines"
+       }
+      ],
+      "flood0": 0.3,
+      "focus": 640
+     }
+    },
+    {
+     "text": "The stokers keep shoveling coal, up to their knees in hot, black water.",
+     "v": {
+      "bg": "engine",
+      "items": [
+       {
+        "k": "p",
+        "role": "stoker",
+        "x": 440,
+        "y": 640,
+        "s": 1,
+        "pose": "row",
+        "face": "stern"
+       },
+       {
+        "k": "p",
+        "role": "stoker",
+        "x": 840,
+        "y": 640,
+        "s": 1,
+        "pose": "row",
+        "face": "stern",
+        "flip": true
+       }
+      ],
+      "flood0": 0.32,
+      "fx": [
+       "glow"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "FRIDAY 2 PM  ·  THE FIRES GO OUT",
+   "yt_chapter": "Friday 2 PM: The fires go out",
+   "scenes": [
+    {
+     "text": "Early in the afternoon, it happens. The water reaches the fires, and with a hiss, they go out.",
+     "v": {
+      "bg": "engine",
+      "items": [
+       {
+        "k": "p",
+        "role": "stoker",
+        "x": 640,
+        "y": 640,
+        "s": 1,
+        "face": "shock"
+       }
+      ],
+      "fires": false,
+      "flood0": 0.4,
+      "badge": [
+       "SEPT 11, 1857",
+       "2 PM"
+      ],
+      "fx": [
+       "dark"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "The great paddle wheels stop turning. Now the ship just drifts, sideways to the waves, at the mercy of the hurricane.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "steamer": true,
+        "x": 640,
+        "y": 470,
+        "s": 1,
+        "waterY": 516,
+        "stopped": true,
+        "smoke": false,
+        "tilt": 6,
+        "tiltDur": 2
+       }
+      ],
+      "storm": 3,
+      "time": "grey",
+      "fx": [
+       "rain"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Captain Herndon gives an order. Every man on board, passengers included, will bail.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "herndon",
+        "x": 640,
+        "y": 640,
+        "s": 1.15,
+        "face": "stern",
+        "pose": "point"
+       }
+      ],
+      "storm": 3,
+      "time": "grey",
+      "fx": [
+       "rain"
+      ],
+      "bubble": {
+       "text": "EVERY MAN BAILS!",
+       "x": 640,
+       "y": 210
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "They form lines from the deep hold up to the deck. Buckets, barrels, pots from the kitchen, passed from hand to hand.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "p",
+        "role": "miner",
+        "x": 300,
+        "y": 640,
+        "s": 0.95,
+        "pose": "bucket",
+        "face": "stern"
+       },
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 560,
+        "y": 640,
+        "s": 0.95,
+        "pose": "bucket",
+        "face": "stern"
+       },
+       {
+        "k": "p",
+        "role": "stoker",
+        "x": 820,
+        "y": 640,
+        "s": 0.95,
+        "pose": "bucket",
+        "face": "stern"
+       },
+       {
+        "k": "p",
+        "role": "sailor2",
+        "x": 1060,
+        "y": 640,
+        "s": 0.95,
+        "pose": "bucket",
+        "face": "worry"
+       }
+      ],
+      "storm": 2,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Ansel Easton takes off his coat, kisses Addie, and goes below to join a line.",
+     "v": {
+      "bg": "saloon",
+      "items": [
+       {
+        "k": "p",
+        "role": "easton",
+        "x": 540,
+        "y": 650,
+        "s": 1.05,
+        "face": "stern"
+       },
+       {
+        "k": "p",
+        "role": "addie",
+        "x": 760,
+        "y": 650,
+        "s": 1,
+        "face": "sad"
+       }
+      ],
+      "sway": 14,
+      "bubble": {
+       "text": "I'LL BE BACK",
+       "x": 540,
+       "y": 210
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Do you join the line? You've got blisters, and your arms are shaking. Or do you rest, and let others do it?",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 640,
+        "y": 640,
+        "s": 1.05,
+        "pose": "bucket",
+        "face": "worry"
+       }
+      ],
+      "storm": 2,
+      "bubble": {
+       "text": "KEEP GOING?",
+       "x": 640,
+       "y": 210
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "You keep going. Hour after hour. All afternoon, and all through the night.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 500,
+        "y": 640,
+        "s": 1,
+        "pose": "bucket",
+        "face": "stern"
+       },
+       {
+        "k": "p",
+        "role": "miner",
+        "x": 780,
+        "y": 640,
+        "s": 1,
+        "pose": "bucket",
+        "face": "sad"
+       }
+      ],
+      "storm": 2,
+      "fx": [
+       "dark"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Some passengers later said the bailing almost worked. For a while, the water stopped rising.",
+     "v": {
+      "bg": "engine",
+      "items": [
+       {
+        "k": "p",
+        "role": "miner",
+        "x": 420,
+        "y": 640,
+        "s": 1,
+        "pose": "bucket",
+        "face": "stern"
+       },
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 760,
+        "y": 640,
+        "s": 1,
+        "pose": "bucket",
+        "face": "look"
+       }
+      ],
+      "fires": false,
+      "flood0": 0.42,
+      "fx": [
+       "dark"
+      ],
+      "bubble": {
+       "text": "IT'S WORKING!",
+       "x": 760,
+       "y": 210
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "The women help too. They make coffee and carry it down to the exhausted men in the lines.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "p",
+        "role": "addie",
+        "x": 460,
+        "y": 640,
+        "s": 0.95,
+        "face": "worry",
+        "pose": "hold"
+       },
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 760,
+        "y": 640,
+        "s": 1,
+        "pose": "bucket",
+        "face": "sad"
+       }
+      ],
+      "storm": 2,
+      "focus": 640
+     }
+    },
+    {
+     "text": "At the stern, the flag is flown upside down. The signal every sailor knows. A ship in distress.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "steamer": true,
+        "x": 640,
+        "y": 470,
+        "s": 1.15,
+        "waterY": 522.9,
+        "stopped": true,
+        "smoke": false,
+        "flagDown": true
+       }
+      ],
+      "storm": 2,
+      "time": "grey",
+      "fx": [
+       "rain"
+      ],
+      "cam": "zoom",
+      "zoomAt": 0.5,
+      "cx": 860,
+      "cy": 380,
+      "focus": 860
+     }
+    }
+   ]
+  },
+  {
+   "title": "SATURDAY  ·  THE BRIG MARINE",
+   "yt_chapter": "Saturday: The brig Marine",
+   "scenes": [
+    {
+     "text": "Saturday, September twelfth. In the afternoon, the wind eases a little. And then, someone shouts. A sail!",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 560,
+        "y": 640,
+        "s": 1.05,
+        "face": "shock",
+        "pose": "point"
+       },
+       {
+        "k": "p",
+        "role": "miner",
+        "x": 820,
+        "y": 640,
+        "s": 1,
+        "face": "happy",
+        "pose": "armsup"
+       }
+      ],
+      "storm": 1,
+      "time": "grey",
+      "badge": [
+       "SEPT 12, 1857",
+       "AFTERNOON"
+      ],
+      "bubble": {
+       "text": "A SAIL!",
+       "x": 820,
+       "y": 210,
+       "at": "@sail"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "It's a small sailing ship from Boston, the brig Marine. She's been battered by the same storm, but she comes close.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "masts": 2,
+        "sails": "set",
+        "x": 900,
+        "y": 460,
+        "s": 0.6,
+        "waterY": 487.6,
+        "broken": 1
+       },
+       {
+        "k": "ship",
+        "steamer": true,
+        "x": 360,
+        "y": 480,
+        "s": 0.8,
+        "waterY": 516.8,
+        "stopped": true,
+        "smoke": false,
+        "flagDown": true
+       }
+      ],
+      "storm": 1,
+      "time": "grey",
+      "focus": 640
+     }
+    },
+    {
+     "text": "The Central America has only three boats left. Captain Herndon decides who goes first. Women and children.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "herndon",
+        "x": 640,
+        "y": 640,
+        "s": 1.15,
+        "face": "stern",
+        "pose": "point"
+       },
+       {
+        "k": "text",
+        "text": "3 BOATS",
+        "fs": 100,
+        "y": 200,
+        "at": "@three"
+       }
+      ],
+      "storm": 1,
+      "time": "grey",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Addie Easton refuses to leave her husband. Ansel promises her he'll be on the next boat.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "addie",
+        "x": 520,
+        "y": 640,
+        "s": 1,
+        "face": "sad"
+       },
+       {
+        "k": "p",
+        "role": "easton",
+        "x": 760,
+        "y": 640,
+        "s": 1.05,
+        "face": "stern"
+       }
+      ],
+      "storm": 1,
+      "time": "grey",
+      "bubble": {
+       "text": "NEXT BOAT!",
+       "x": 760,
+       "y": 210
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "The boats are lowered into huge waves. Mothers and children are passed down, some of them in slings and baskets.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "boat",
+        "x": 560,
+        "y": 560,
+        "s": 1.2
+       },
+       {
+        "k": "p",
+        "role": "woman57",
+        "x": 500,
+        "y": 560,
+        "s": 0.6,
+        "face": "worry"
+       },
+       {
+        "k": "p",
+        "role": "child57",
+        "x": 600,
+        "y": 560,
+        "s": 0.45,
+        "face": "shock"
+       },
+       {
+        "k": "p",
+        "role": "sailor",
+        "x": 680,
+        "y": 560,
+        "s": 0.6,
+        "pose": "row"
+       }
+      ],
+      "storm": 2,
+      "time": "grey",
+      "focus": 600
+     }
+    },
+    {
+     "text": "It takes hours, rowing back and forth. Around a hundred people reach the Marine, almost all of them women and children.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "masts": 2,
+        "sails": "set",
+        "x": 880,
+        "y": 460,
+        "s": 0.6,
+        "waterY": 487.6,
+        "broken": 1
+       },
+       {
+        "k": "boat",
+        "x": 520,
+        "y": 560,
+        "s": 1,
+        "dx": 200,
+        "dxDur": 6
+       },
+       {
+        "k": "count",
+        "to": 100,
+        "pre": "~",
+        "at": 1,
+        "dur": 1.8,
+        "fs": 90,
+        "y": 170
+       }
+      ],
+      "storm": 1,
+      "time": "dusk",
+      "focus": 700
+     }
+    },
+    {
+     "text": "But the boats are damaged, the crews are exhausted, and the ships drift further apart. The next boat never comes.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "steamer": true,
+        "x": 400,
+        "y": 480,
+        "s": 0.8,
+        "waterY": 516.8,
+        "stopped": true,
+        "smoke": false,
+        "flagDown": true
+       },
+       {
+        "k": "ship",
+        "masts": 2,
+        "sails": "set",
+        "x": 1050,
+        "y": 450,
+        "s": 0.4,
+        "waterY": 468.4,
+        "broken": 1
+       }
+      ],
+      "storm": 2,
+      "time": "dusk",
+      "fx": [
+       "rain"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "You watch the Marine get smaller and smaller. Your gold is still around your waist.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 640,
+        "y": 640,
+        "s": 1.1,
+        "face": "sad"
+       }
+      ],
+      "storm": 2,
+      "time": "dusk",
+      "fx": [
+       "rain"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "SATURDAY 8 PM  ·  THE LAST WAVE",
+   "yt_chapter": "Saturday 8 PM: The last wave",
+   "scenes": [
+    {
+     "text": "Evening falls. The water in the hold is rising faster now. The bailers can't keep up anymore.",
+     "v": {
+      "bg": "engine",
+      "items": [
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 640,
+        "y": 640,
+        "s": 1,
+        "pose": "bucket",
+        "face": "shock"
+       }
+      ],
+      "fires": false,
+      "flood": 0.25,
+      "flood0": 0.5,
+      "floodDur": 6,
+      "fx": [
+       "dark"
+      ],
+      "badge": [
+       "SEPT 12, 1857",
+       "7 PM"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Captain Herndon puts on his full uniform. Rockets are fired into the dark, hoping someone, anyone, will see.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "steamer": true,
+        "x": 640,
+        "y": 480,
+        "s": 1,
+        "waterY": 526,
+        "stopped": true,
+        "smoke": false,
+        "tilt": 8,
+        "tiltDur": 3
+       },
+       {
+        "k": "raw",
+        "svg": "<g fill=\"#ffb02e\"><circle cx=\"760\" cy=\"120\" r=\"10\"/><circle cx=\"800\" cy=\"140\" r=\"6\"/><circle cx=\"720\" cy=\"150\" r=\"6\"/></g>"
+       }
+      ],
+      "storm": 2,
+      "time": "night",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Life preservers are handed out. They're cork vests, tied around the chest.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 560,
+        "y": 640,
+        "s": 1.05,
+        "face": "worry",
+        "look": {
+         "scarf": "#d8b878",
+         "sash": "#d8b878"
+        }
+       },
+       {
+        "k": "p",
+        "role": "sailor",
+        "x": 820,
+        "y": 640,
+        "s": 1,
+        "face": "stern",
+        "pose": "hold"
+       }
+      ],
+      "storm": 2,
+      "time": "night",
+      "focus": 640
+     }
+    },
+    {
+     "text": "And now, the choice. Your gold belt weighs as much as a small child. In the water, it could drag you under.",
+     "v": {
+      "bg": "black",
+      "items": [
+       {
+        "k": "gold",
+        "x": 640,
+        "y": 500,
+        "s": 1.2,
+        "n": 6
+       },
+       {
+        "k": "text",
+        "text": "KEEP IT?",
+        "fs": 96,
+        "y": 180,
+        "c": "#fff",
+        "at": "@choice"
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "All around you, men are cutting their belts loose. Some pour years of gold dust onto the deck, or throw it into the sea.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "miner",
+        "x": 420,
+        "y": 640,
+        "s": 1,
+        "face": "sad",
+        "pose": "armsup"
+       },
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 720,
+        "y": 640,
+        "s": 1.05,
+        "face": "shock"
+       },
+       {
+        "k": "gold",
+        "x": 980,
+        "y": 660,
+        "s": 0.5,
+        "n": 3
+       }
+      ],
+      "storm": 2,
+      "time": "night",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Do you keep the gold you spent four years digging? Or do you let it go?",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 640,
+        "y": 640,
+        "s": 1.1,
+        "face": "worry"
+       }
+      ],
+      "storm": 2,
+      "time": "night",
+      "bubble": {
+       "text": "KEEP IT?",
+       "x": 360,
+       "y": 230
+      },
+      "bubble2": {
+       "text": "LET IT GO?",
+       "x": 920,
+       "y": 230,
+       "at": "@go",
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "You unbuckle the belt. It hits the deck with a thud. Four years, gone.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 560,
+        "y": 640,
+        "s": 1.05,
+        "face": "sad"
+       },
+       {
+        "k": "gold",
+        "x": 820,
+        "y": 660,
+        "s": 0.6,
+        "n": 3
+       }
+      ],
+      "storm": 2,
+      "time": "night",
+      "shakeAt": "@thud",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Around eight o'clock, a huge wave crashes over the ship. She shudders. And then, she starts to go down, stern first.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "steamer": true,
+        "x": 640,
+        "y": 470,
+        "s": 1.05,
+        "waterY": 518.3,
+        "stopped": true,
+        "smoke": false,
+        "tilt": -14,
+        "tiltDur": 2,
+        "sink": 1.4,
+        "sinkAt": 1.5,
+        "sinkDur": 5
+       },
+       {
+        "k": "wave",
+        "at": 0.2,
+        "dur": 1.6
+       }
+      ],
+      "storm": 3,
+      "time": "night",
+      "badge": [
+       "SEPT 12, 1857",
+       "8 PM"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "The last time anyone sees Captain Herndon, he's standing by the wheelhouse, cap in his hand, head bowed.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "herndon",
+        "x": 640,
+        "y": 640,
+        "s": 1.15,
+        "face": "sad",
+        "look": {
+         "hat": "none"
+        }
+       }
+      ],
+      "storm": 2,
+      "time": "night",
+      "fx": [
+       "rain"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "The suction pulls hundreds of people under. When you come up, gasping, the ship is gone.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "debris",
+        "n": 10,
+        "y": 440,
+        "h": 120
+       },
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 640,
+        "y": 770,
+        "s": 1.05,
+        "pose": "cling",
+        "face": "shock"
+       },
+       {
+        "k": "raw",
+        "svg": "<rect y=\"615\" width=\"1280\" height=\"110\" fill=\"#1f3e5a\" opacity=\".96\"/><path d=\"M0 617 Q160 607 320 617 T640 617 T960 617 T1280 617\" stroke=\"#9cc0d8\" stroke-width=\"5\" fill=\"none\"/>"
+       }
+      ],
+      "storm": 2,
+      "time": "night",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "THE NIGHT  ·  IN THE WATER",
+   "yt_chapter": "The night in the water",
+   "scenes": [
+    {
+     "text": "It's dark. The sea is warm, but the waves are still huge. Around you, hundreds of voices are calling out in the night.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "p",
+        "role": "miner",
+        "x": 360,
+        "y": 770,
+        "s": 0.9,
+        "pose": "cling",
+        "face": "worry"
+       },
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 640,
+        "y": 770,
+        "s": 1,
+        "pose": "cling",
+        "face": "worry"
+       },
+       {
+        "k": "p",
+        "role": "stoker",
+        "x": 940,
+        "y": 770,
+        "s": 0.9,
+        "pose": "cling",
+        "face": "shock"
+       },
+       {
+        "k": "raw",
+        "svg": "<rect y=\"615\" width=\"1280\" height=\"110\" fill=\"#1f3e5a\" opacity=\".96\"/><path d=\"M0 617 Q160 607 320 617 T640 617 T960 617 T1280 617\" stroke=\"#9cc0d8\" stroke-width=\"5\" fill=\"none\"/>"
+       }
+      ],
+      "storm": 2,
+      "time": "night",
+      "focus": 640
+     }
+    },
+    {
+     "text": "You grab a piece of the broken deck. Planks, doors and crates are your only hope now.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "plank",
+        "x": 640,
+        "y": 612,
+        "w": 360
+       },
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 640,
+        "y": 770,
+        "s": 1,
+        "pose": "cling",
+        "face": "stern"
+       },
+       {
+        "k": "raw",
+        "svg": "<rect y=\"615\" width=\"1280\" height=\"110\" fill=\"#1f3e5a\" opacity=\".96\"/><path d=\"M0 617 Q160 607 320 617 T640 617 T960 617 T1280 617\" stroke=\"#9cc0d8\" stroke-width=\"5\" fill=\"none\"/>"
+       }
+      ],
+      "storm": 2,
+      "time": "night",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Hold on to the wreckage with strangers, or swim off alone toward a light you think you saw?",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "plank",
+        "x": 520,
+        "y": 612,
+        "w": 320
+       },
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 520,
+        "y": 770,
+        "s": 1,
+        "pose": "cling",
+        "face": "worry"
+       },
+       {
+        "k": "p",
+        "role": "miner",
+        "x": 700,
+        "y": 770,
+        "s": 0.9,
+        "pose": "cling",
+        "face": "sad"
+       },
+       {
+        "k": "raw",
+        "svg": "<rect y=\"615\" width=\"1280\" height=\"110\" fill=\"#1f3e5a\" opacity=\".96\"/><path d=\"M0 617 Q160 607 320 617 T640 617 T960 617 T1280 617\" stroke=\"#9cc0d8\" stroke-width=\"5\" fill=\"none\"/>"
+       }
+      ],
+      "storm": 1,
+      "time": "night",
+      "bubble": {
+       "text": "STAY?",
+       "x": 360,
+       "y": 260
+      },
+      "bubble2": {
+       "text": "SWIM?",
+       "x": 940,
+       "y": 260,
+       "at": "@swim",
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Meanwhile, a few miles away, a Norwegian ship is sailing through the night. The bark Ellen, carrying wood from Central America to Europe.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "masts": 3,
+        "sails": "set",
+        "x": 640,
+        "y": 460,
+        "s": 0.75,
+        "waterY": 494.5
+       }
+      ],
+      "storm": 1,
+      "time": "night",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Her captain, Anders Johnsen, later said that a seabird circled his ship and flew at his face, again and again.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "johnsen",
+        "x": 560,
+        "y": 640,
+        "s": 1.1,
+        "face": "shock",
+        "pose": "cover"
+       },
+       {
+        "k": "pigeon",
+        "x": 820,
+        "y": 260,
+        "fly": true,
+        "dx": -200,
+        "dur": 3,
+        "c": "#f3efe6",
+        "hc": "#f3efe6",
+        "wc": "#d8d8d8"
+       }
+      ],
+      "storm": 1,
+      "time": "night",
+      "focus": 640
+     }
+    },
+    {
+     "text": "He took it as a sign, and changed course. Whether it was luck, or the bird, nobody can say.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "masts": 3,
+        "sails": "set",
+        "x": 640,
+        "y": 460,
+        "s": 0.75,
+        "waterY": 494.5,
+        "dx": -120,
+        "dxDur": 6
+       },
+       {
+        "k": "pigeon",
+        "x": 900,
+        "y": 160,
+        "fly": true,
+        "s": 0.6,
+        "c": "#f3efe6",
+        "hc": "#f3efe6",
+        "wc": "#d8d8d8",
+        "dx": -300,
+        "dur": 6
+       }
+      ],
+      "storm": 1,
+      "time": "night",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Around one in the morning, his crew hears voices in the water. Dozens of them.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "johnsen",
+        "x": 640,
+        "y": 640,
+        "s": 1.1,
+        "face": "shock"
+       }
+      ],
+      "storm": 1,
+      "time": "night",
+      "bubble": {
+       "text": "HELP! OVER HERE!",
+       "x": 640,
+       "y": 200,
+       "tail": "center"
+      },
+      "badge": [
+       "SEPT 13, 1857",
+       "1 AM"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Johnsen sails right into the field of wreckage, and his men throw ropes and buoys to anyone they can reach.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "masts": 3,
+        "sails": "set",
+        "x": 780,
+        "y": 450,
+        "s": 0.7,
+        "waterY": 482.2
+       },
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 380,
+        "y": 770,
+        "s": 1,
+        "pose": "armsup",
+        "face": "shock"
+       },
+       {
+        "k": "p",
+        "role": "miner",
+        "x": 560,
+        "y": 770,
+        "s": 0.9,
+        "pose": "armsup",
+        "face": "worry"
+       },
+       {
+        "k": "raw",
+        "svg": "<rect y=\"615\" width=\"1280\" height=\"110\" fill=\"#1f3e5a\" opacity=\".96\"/><path d=\"M0 617 Q160 607 320 617 T640 617 T960 617 T1280 617\" stroke=\"#9cc0d8\" stroke-width=\"5\" fill=\"none\"/>"
+       }
+      ],
+      "storm": 1,
+      "time": "night",
+      "focus": 600
+     }
+    },
+    {
+     "text": "One of the men they pull out of the sea is Ansel Easton.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "easton",
+        "x": 640,
+        "y": 640,
+        "s": 1.05,
+        "face": "sad",
+        "shiver": true
+       },
+       {
+        "k": "p",
+        "role": "johnsen",
+        "x": 880,
+        "y": 640,
+        "s": 1,
+        "face": "calm"
+       }
+      ],
+      "time": "night",
+      "bubble": {
+       "text": "ADDIE...",
+       "x": 640,
+       "y": 210
+      },
+      "focus": 700
+     }
+    },
+    {
+     "text": "They search until late the next morning. In all, about fifty men are saved by the Ellen.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "masts": 3,
+        "sails": "set",
+        "x": 640,
+        "y": 460,
+        "s": 0.8,
+        "waterY": 496.8
+       },
+       {
+        "k": "count",
+        "to": 50,
+        "pre": "~",
+        "post": " SAVED",
+        "at": 0.5,
+        "dur": 1.5,
+        "fs": 90,
+        "y": 170
+       }
+      ],
+      "time": "dawn",
+      "badge": [
+       "SEPT 13, 1857",
+       "MORNING"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "More than a week later, another ship finds three more survivors, adrift hundreds of kilometers away.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "boat",
+        "x": 640,
+        "y": 560,
+        "s": 1.1
+       },
+       {
+        "k": "p",
+        "role": "sailor2",
+        "x": 560,
+        "y": 560,
+        "s": 0.6,
+        "face": "sad",
+        "shiver": true
+       },
+       {
+        "k": "p",
+        "role": "miner",
+        "x": 640,
+        "y": 560,
+        "s": 0.6,
+        "face": "sad"
+       },
+       {
+        "k": "p",
+        "role": "stoker",
+        "x": 720,
+        "y": 560,
+        "s": 0.6,
+        "face": "sad"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "SEPT 21, 1857",
+       null
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "AFTERMATH  ·  THE PANIC",
+   "yt_chapter": "Aftermath: the Panic of 1857",
+   "scenes": [
+    {
+     "text": "About a week after the sinking, in Norfolk, Virginia, Addie Easton gets news she barely dared hope for. Ansel is alive.",
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "p",
+        "role": "addie",
+        "x": 500,
+        "y": 640,
+        "s": 1,
+        "face": "happy",
+        "pose": "cheer"
+       },
+       {
+        "k": "p",
+        "role": "easton",
+        "x": 760,
+        "y": 640,
+        "s": 1.05,
+        "face": "happy"
+       }
+      ],
+      "wall": "#b8a080",
+      "time": "day",
+      "badge": [
+       "SEPT 1857",
+       "NORFOLK, VIRGINIA"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "She later wrote that great joy is too deep for words.",
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "p",
+        "role": "addie",
+        "x": 540,
+        "y": 640,
+        "s": 1,
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "easton",
+        "x": 740,
+        "y": 640,
+        "s": 1.05,
+        "face": "happy"
+       }
+      ],
+      "wall": "#b8a080",
+      "time": "day",
+      "fx": [
+       "sepia"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "But about four hundred and twenty-five people were lost. Captain Herndon was among them.",
+     "v": {
+      "bg": "black",
+      "items": [
+       {
+        "k": "count",
+        "to": 425,
+        "at": 0.3,
+        "dur": 1.8,
+        "fs": 150,
+        "y": 380
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "And the gold was gone too. In New York, banks were already shaky. Now, the money they were waiting for lay at the bottom of the sea.",
+     "v": {
+      "bg": "bank",
+      "items": [
+       {
+        "k": "p",
+        "role": "gent",
+        "x": 420,
+        "y": 660,
+        "s": 1,
+        "face": "shock"
+       },
+       {
+        "k": "p",
+        "role": "gent2",
+        "x": 660,
+        "y": 660,
+        "s": 1,
+        "face": "worry"
+       },
+       {
+        "k": "p",
+        "role": "woman57",
+        "x": 900,
+        "y": 660,
+        "s": 0.95,
+        "face": "worry"
+       }
+      ],
+      "time": "grey",
+      "badge": [
+       "OCT 1857",
+       "NEW YORK"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Historians count the loss as one of the sparks of the Panic of 1857, one of America's first worldwide financial crises.",
+     "v": {
+      "bg": "desk",
+      "items": [
+       {
+        "k": "paper",
+        "x": 640,
+        "y": 360,
+        "title": "PANIC!",
+        "sub": "Banks suspend payments, 1857",
+        "at": 0.4,
+        "fs": 90
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Captain Herndon was honored as a hero. Two years later, his daughter married a man who would become president of the United States, Chester Arthur.",
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "p",
+        "role": "herndon",
+        "x": 640,
+        "y": 640,
+        "s": 1.1,
+        "face": "calm"
+       }
+      ],
+      "wall": "#a89070",
+      "fx": [
+       "sepia"
+      ],
+      "badge": [
+       "1859",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "And for more than a hundred and thirty years, the ship of gold lay somewhere in the deep, dark Atlantic. Nobody knew exactly where.",
+     "v": {
+      "bg": "underwater",
+      "items": [
+       {
+        "k": "text",
+        "text": "WHERE?",
+        "fs": 110,
+        "y": 300,
+        "at": "@where"
+       }
+      ],
+      "fx": [
+       "night"
+      ],
+      "badge": [
+       "1857 - 1987",
+       null
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "1988  ·  THE SHIP OF GOLD",
+   "yt_chapter": "1988: The ship of gold",
+   "scenes": [
+    {
+     "text": "In the 1980s, an engineer from Ohio named Tommy Thompson decided to find her.",
+     "v": {
+      "bg": "office",
+      "items": [
+       {
+        "k": "p",
+        "role": "thompson",
+        "x": 640,
+        "y": 660,
+        "s": 1.1,
+        "face": "look"
+       }
+      ],
+      "badge": [
+       "1985",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "He used a kind of math called Bayesian search theory. It combines old eyewitness reports, winds and currents into a map of probabilities.",
+     "v": {
+      "bg": "desk",
+      "items": [
+       {
+        "k": "p",
+        "role": "thompson",
+        "x": 420,
+        "y": 660,
+        "s": 1,
+        "face": "calm",
+        "pose": "point"
+       },
+       {
+        "k": "raw",
+        "svg": "<g><rect x=\"620\" y=\"150\" width=\"480\" height=\"320\" fill=\"#f3efe6\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><rect x=\"640\" y=\"170\" width=\"50\" height=\"50\" fill=\"#b8322a\" opacity=\"0.1\"/><rect x=\"696\" y=\"170\" width=\"50\" height=\"50\" fill=\"#b8322a\" opacity=\"0.3\"/><rect x=\"752\" y=\"170\" width=\"50\" height=\"50\" fill=\"#b8322a\" opacity=\"0.6\"/><rect x=\"808\" y=\"170\" width=\"50\" height=\"50\" fill=\"#b8322a\" opacity=\"0.9\"/><rect x=\"864\" y=\"170\" width=\"50\" height=\"50\" fill=\"#b8322a\" opacity=\"0.5\"/><rect x=\"920\" y=\"170\" width=\"50\" height=\"50\" fill=\"#b8322a\" opacity=\"0.2\"/><rect x=\"976\" y=\"170\" width=\"50\" height=\"50\" fill=\"#b8322a\" opacity=\"0.1\"/><rect x=\"1032\" y=\"170\" width=\"50\" height=\"50\" fill=\"#b8322a\" opacity=\"0.05\"/><rect x=\"640\" y=\"226\" width=\"50\" height=\"50\" fill=\"#b8322a\" opacity=\"0.3\"/><rect x=\"696\" y=\"226\" width=\"50\" height=\"50\" fill=\"#b8322a\" opacity=\"0.6\"/><rect x=\"752\" y=\"226\" width=\"50\" height=\"50\" fill=\"#b8322a\" opacity=\"0.9\"/><rect x=\"808\" y=\"226\" width=\"50\" height=\"50\" fill=\"#b8322a\" opacity=\"0.5\"/><rect x=\"864\" y=\"226\" width=\"50\" height=\"50\" fill=\"#b8322a\" opacity=\"0.2\"/><rect x=\"920\" y=\"226\" width=\"50\" height=\"50\" fill=\"#b8322a\" opacity=\"0.1\"/><rect x=\"976\" y=\"226\" width=\"50\" height=\"50\" fill=\"#b8322a\" opacity=\"0.05\"/><rect x=\"1032\" y=\"226\" width=\"50\" height=\"50\" fill=\"#b8322a\" opacity=\"0.1\"/><rect x=\"640\" y=\"282\" width=\"50\" height=\"50\" fill=\"#b8322a\" opacity=\"0.6\"/><rect x=\"696\" y=\"282\" width=\"50\" height=\"50\" fill=\"#b8322a\" opacity=\"0.9\"/><rect x=\"752\" y=\"282\" width=\"50\" height=\"50\" fill=\"#b8322a\" opacity=\"0.5\"/><rect x=\"808\" y=\"282\" width=\"50\" height=\"50\" fill=\"#b8322a\" opacity=\"0.2\"/><rect x=\"864\" y=\"282\" width=\"50\" height=\"50\" fill=\"#b8322a\" opacity=\"0.1\"/><rect x=\"920\" y=\"282\" width=\"50\" height=\"50\" fill=\"#b8322a\" opacity=\"0.05\"/><rect x=\"976\" y=\"282\" width=\"50\" height=\"50\" fill=\"#b8322a\" opacity=\"0.1\"/><rect x=\"1032\" y=\"282\" width=\"50\" height=\"50\" fill=\"#b8322a\" opacity=\"0.3\"/><rect x=\"640\" y=\"338\" width=\"50\" height=\"50\" fill=\"#b8322a\" opacity=\"0.9\"/><rect x=\"696\" y=\"338\" width=\"50\" height=\"50\" fill=\"#b8322a\" opacity=\"0.5\"/><rect x=\"752\" y=\"338\" width=\"50\" height=\"50\" fill=\"#b8322a\" opacity=\"0.2\"/><rect x=\"808\" y=\"338\" width=\"50\" height=\"50\" fill=\"#b8322a\" opacity=\"0.1\"/><rect x=\"864\" y=\"338\" width=\"50\" height=\"50\" fill=\"#b8322a\" opacity=\"0.05\"/><rect x=\"920\" y=\"338\" width=\"50\" height=\"50\" fill=\"#b8322a\" opacity=\"0.1\"/><rect x=\"976\" y=\"338\" width=\"50\" height=\"50\" fill=\"#b8322a\" opacity=\"0.3\"/><rect x=\"1032\" y=\"338\" width=\"50\" height=\"50\" fill=\"#b8322a\" opacity=\"0.6\"/><rect x=\"640\" y=\"394\" width=\"50\" height=\"50\" fill=\"#b8322a\" opacity=\"0.5\"/><rect x=\"696\" y=\"394\" width=\"50\" height=\"50\" fill=\"#b8322a\" opacity=\"0.2\"/><rect x=\"752\" y=\"394\" width=\"50\" height=\"50\" fill=\"#b8322a\" opacity=\"0.1\"/><rect x=\"808\" y=\"394\" width=\"50\" height=\"50\" fill=\"#b8322a\" opacity=\"0.05\"/><rect x=\"864\" y=\"394\" width=\"50\" height=\"50\" fill=\"#b8322a\" opacity=\"0.1\"/><rect x=\"920\" y=\"394\" width=\"50\" height=\"50\" fill=\"#b8322a\" opacity=\"0.3\"/><rect x=\"976\" y=\"394\" width=\"50\" height=\"50\" fill=\"#b8322a\" opacity=\"0.6\"/><rect x=\"1032\" y=\"394\" width=\"50\" height=\"50\" fill=\"#b8322a\" opacity=\"0.9\"/></g>"
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "In 1986, his team scanned an area of about fourteen hundred square miles of seabed with sonar, about a hundred and sixty miles off the Carolinas.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "boat",
+        "x": 640,
+        "y": 540,
+        "s": 1.4
+       },
+       {
+        "k": "text",
+        "text": "1,400 SQ MILES",
+        "fs": 72,
+        "y": 170,
+        "at": "@fourteen"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "1986",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Then, in 1988, a remote-controlled robot went down more than two kilometers, into total darkness.",
+     "v": {
+      "bg": "underwater",
+      "items": [
+       {
+        "k": "rov",
+        "x": 640,
+        "y": 260,
+        "dx": 0,
+        "s": 1
+       }
+      ],
+      "fx": [
+       "night"
+      ],
+      "badge": [
+       "1988",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Its lights found a paddle wheel. Then a field of something glowing on the seabed. Gold. Coins and bars, scattered like bricks.",
+     "v": {
+      "bg": "underwater",
+      "items": [
+       {
+        "k": "rov",
+        "x": 900,
+        "y": 240,
+        "s": 0.8
+       },
+       {
+        "k": "wreck",
+        "x": 560,
+        "y": 600,
+        "s": 1,
+        "lightAt": 0.3
+       },
+       {
+        "k": "gold",
+        "x": 400,
+        "y": 660,
+        "s": 0.8,
+        "n": 6
+       }
+      ],
+      "fx": [
+       "night"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "One bar, nicknamed the Eureka bar, weighs more than thirty-five kilos. Years later, it was sold for eight million dollars.",
+     "v": {
+      "bg": "museum",
+      "items": [
+       {
+        "k": "gold",
+        "x": 640,
+        "y": 520,
+        "s": 1.6,
+        "n": 1
+       },
+       {
+        "k": "count",
+        "to": 8,
+        "pre": "$",
+        "post": " MILLION",
+        "at": "@eight",
+        "dur": 1.2,
+        "fs": 80,
+        "y": 170
+       }
+      ],
+      "badge": [
+       "TODAY",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "But the sea gave back more than gold. Daguerreotype portraits. A cup marked To my mother. A pair of work pants that may be the oldest jeans ever found.",
+     "v": {
+      "bg": "museum",
+      "items": [
+       {
+        "k": "p",
+        "role": "scientist",
+        "x": 460,
+        "y": 660,
+        "s": 1,
+        "face": "happy",
+        "pose": "point"
+       },
+       {
+        "k": "paper",
+        "x": 860,
+        "y": 360,
+        "title": "TO MY MOTHER",
+        "sub": "cup, 1857",
+        "at": 0.5,
+        "fs": 44
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "And a steamer trunk belonging to Ansel and Addie Easton, with their clothes still inside.",
+     "v": {
+      "bg": "museum",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g><rect x=\"470\" y=\"380\" width=\"340\" height=\"200\" rx=\"14\" fill=\"#6b4a2e\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M470 440 L810 440\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><rect x=\"620\" y=\"420\" width=\"40\" height=\"40\" fill=\"#d9b44a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g>"
+       },
+       {
+        "k": "text",
+        "text": "THE EASTONS' TRUNK",
+        "fs": 56,
+        "y": 200,
+        "at": "@trunk"
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "The find also brought years of lawsuits over who owned the gold, and Thompson himself ended up in prison. But that's another story.",
+     "v": {
+      "bg": "office",
+      "items": [
+       {
+        "k": "p",
+        "role": "thompson",
+        "x": 640,
+        "y": 660,
+        "s": 1.05,
+        "face": "worry"
+       }
+      ],
+      "fx": [
+       "sepia"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "THE ANSWER  ·  WOULD YOU HAVE SURVIVED?",
+   "yt_chapter": "Would you have survived?",
+   "scenes": [
+    {
+     "text": "So, would you have survived? Out of about five hundred and seventy-eight people, around a hundred and fifty-three lived.",
+     "v": {
+      "bg": "black",
+      "items": [
+       {
+        "k": "count",
+        "to": 153,
+        "at": 0.3,
+        "dur": 1.8,
+        "fs": 150,
+        "y": 330
+       },
+       {
+        "k": "text",
+        "text": "OUT OF 578",
+        "fs": 60,
+        "y": 480,
+        "c": "#fff",
+        "at": "@hundred"
+       }
+      ],
+      "badge": [
+       "SEPT 1857",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "If you were a woman or a child, your chances were good. Almost all of them reached the Marine.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "addie",
+        "x": 560,
+        "y": 640,
+        "s": 1,
+        "face": "calm"
+       },
+       {
+        "k": "p",
+        "role": "child57",
+        "x": 760,
+        "y": 640,
+        "s": 0.65,
+        "face": "calm"
+       }
+      ],
+      "storm": 1,
+      "time": "dusk",
+      "focus": 640
+     }
+    },
+    {
+     "text": "If you were a man, it came down to the last hours. Your strength, a piece of floating wreckage, and a ship that happened to sail by in the night.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "plank",
+        "x": 640,
+        "y": 612,
+        "w": 360
+       },
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 640,
+        "y": 770,
+        "s": 1,
+        "pose": "cling",
+        "face": "stern"
+       },
+       {
+        "k": "raw",
+        "svg": "<rect y=\"615\" width=\"1280\" height=\"110\" fill=\"#1f3e5a\" opacity=\".96\"/><path d=\"M0 617 Q160 607 320 617 T640 617 T960 617 T1280 617\" stroke=\"#9cc0d8\" stroke-width=\"5\" fill=\"none\"/>"
+       }
+      ],
+      "time": "night",
+      "storm": 1,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Remember the gold belt? Survivors said many men who kept their gold went straight down. The ones who let it go had a better chance.",
+     "v": {
+      "bg": "black",
+      "items": [
+       {
+        "k": "gold",
+        "x": 640,
+        "y": 500,
+        "s": 1.1,
+        "n": 6
+       },
+       {
+        "k": "text",
+        "text": "LET IT GO",
+        "fs": 90,
+        "y": 200,
+        "c": "#ffd21f",
+        "at": "@go"
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Which choice would you have made? Keep your gold, or let it go? Tell me in the comments. And subscribe, for a new true story every day.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 640,
+        "y": 640,
+        "s": 1.05,
+        "face": "look"
+       }
+      ],
+      "time": "night",
+      "storm": 1,
+      "bubble": {
+       "text": "KEEP IT?",
+       "x": 330,
+       "y": 230
+      },
+      "bubble2": {
+       "text": "LET IT GO?",
+       "x": 960,
+       "y": 280,
+       "at": 2.0,
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    }
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "label": "30 HOURS",
+   "footer": "Subscribe: a new true story every day",
+   "title": "You Have 30 Hours on a Ship Carrying 10 Tons of Gold #Shorts",
+   "description": "September 1857: the steamship Central America sails into a hurricane with tons of California gold. You're carrying some of it. Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #POV #Shipwreck #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "that belt could drown you.",
+     "prompt": null,
+     "src": 54,
+     "fx": 690
+    },
+    {
+     "text": "1857. You're sailing home from the California Gold Rush, with four years of gold sewn into a belt.",
+     "prompt": null,
+     "src": 5
+    },
+    {
+     "text": "A hurricane hits. The ship springs a leak, and the engines die.",
+     "prompt": null,
+     "src": 31
+    },
+    {
+     "text": "For a day and a night, every man bails with buckets.",
+     "prompt": null,
+     "src": 33
+    },
+    {
+     "text": "Now she's sinking. Your belt weighs as much as a small child.",
+     "prompt": null,
+     "src": 51
+    },
+    {
+     "text": "Around you, men throw their gold into the sea. Do you keep yours? Because in the water,",
+     "prompt": null,
+     "src": 53
+    }
+   ]
+  },
+  {
+   "label": "FOUND UNDER A CAR PARK",
+   "title": "Found Under a Parking Lot: A Lost King of England #Shorts",
+   "footer": "Subscribe: a new true story every day",
+   "standalone": true,
+   "style": "cartoon",
+   "description": "In 2012, archaeologists dug up a city car park in Leicester and found King Richard III, missing for 527 years. Newest full story: {LONG_URL}\n\nAnimated story based on historical accounts. Sources: University of Leicester; Scientific American; AFP via Phys.org.\n\n#History #RichardIII #Archaeology #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "were parking right on top of a king.",
+     "prompt": null,
+     "v": {
+      "bg": "carpark",
+      "items": [
+       {
+        "k": "p",
+        "role": "richard",
+        "x": 640,
+        "y": 560,
+        "s": 0.9,
+        "face": "calm"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "2012",
+       "LEICESTER"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "1485. King Richard the Third is killed in battle at Bosworth.",
+     "prompt": null,
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "p",
+        "role": "richard",
+        "x": 640,
+        "y": 640,
+        "s": 1.1,
+        "face": "stern",
+        "pose": "point"
+       }
+      ],
+      "time": "dusk",
+      "fx": [
+       "sepia"
+      ],
+      "badge": [
+       "1485",
+       "BOSWORTH"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "He's buried in a Leicester friary. Later, it's torn down, and the grave is lost.",
+     "prompt": null,
+     "v": {
+      "bg": "church",
+      "items": [
+       {
+        "k": "text",
+        "text": "LOST",
+        "fs": 120,
+        "y": 300,
+        "at": "@lost"
+       }
+      ],
+      "fx": [
+       "sepia"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "In 2012, writer Philippa Langley is sure he's under a city car park.",
+     "prompt": null,
+     "v": {
+      "bg": "carpark",
+      "items": [
+       {
+        "k": "p",
+        "role": "langley",
+        "x": 640,
+        "y": 660,
+        "s": 1.1,
+        "face": "look",
+        "pose": "point"
+       }
+      ],
+      "R": false,
+      "time": "day",
+      "badge": [
+       "2012",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "On day one of the dig, they find a skeleton with a curved spine and ten wounds.",
+     "prompt": null,
+     "v": {
+      "bg": "carpark",
+      "items": [
+       {
+        "k": "p",
+        "role": "digger",
+        "x": 420,
+        "y": 640,
+        "s": 1,
+        "face": "shock"
+       },
+       {
+        "k": "text",
+        "text": "10 WOUNDS",
+        "fs": 90,
+        "y": 160,
+        "at": "@ten"
+       }
+      ],
+      "R": false,
+      "dig": true,
+      "time": "day",
+      "focus": 520
+     }
+    },
+    {
+     "text": "DNA from a relative of his sister proves it.",
+     "prompt": null,
+     "v": {
+      "bg": "museum",
+      "items": [
+       {
+        "k": "p",
+        "role": "prof",
+        "x": 640,
+        "y": 660,
+        "s": 1.05,
+        "face": "happy",
+        "pose": "point"
+       },
+       {
+        "k": "text",
+        "text": "DNA MATCH",
+        "fs": 100,
+        "y": 200,
+        "at": "@dna"
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Right above him, a parking space had a painted R. It meant Reserved. For years, drivers",
+     "prompt": null,
+     "v": {
+      "bg": "carpark",
+      "items": [
+       {
+        "k": "text",
+        "text": "R = RESERVED",
+        "fs": 80,
+        "y": 120,
+        "at": "@reserved"
+       }
+      ],
+      "time": "day",
+      "cam": "zoom",
+      "zoomAt": 0.3,
+      "cx": 640,
+      "cy": 520,
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "label": "3 BOATS",
+   "footer": "Subscribe: a new true story every day",
+   "title": "3 Boats for 578 People on a Sinking Ship #Shorts",
+   "description": "September 12, 1857: the SS Central America is sinking in a hurricane, and a small brig comes to help. Who gets the boats? Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #POV #Shipwreck #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "only three boats.",
+     "prompt": null,
+     "src": 42
+    },
+    {
+     "text": "1857. The steamship Central America is sinking in a hurricane, with nearly six hundred people aboard.",
+     "prompt": null,
+     "src": 31
+    },
+    {
+     "text": "A small brig, the Marine, comes alongside. The captain decides: women and children first.",
+     "prompt": null,
+     "src": 41,
+     "fx": 880
+    },
+    {
+     "text": "Addie Easton won't leave her husband. He promises he'll take the next boat.",
+     "prompt": null,
+     "src": 43
+    },
+    {
+     "text": "Around a hundred people make it across. But the ships drift apart, and the next boat never comes.",
+     "prompt": null,
+     "src": 45
+    },
+    {
+     "text": "That night, the ship sinks. Ansel is pulled from the sea hours later. Nearly six hundred people, and",
+     "prompt": null,
+     "src": 66
+    }
+   ]
+  },
+  {
+   "label": "THE BIRD",
+   "footer": "Subscribe: a new true story every day",
+   "title": "The Bird That Turned a Ship Toward 50 Drowning Men #Shorts",
+   "description": "September 1857: hundreds are in the water after the SS Central America sinks. A Norwegian captain said a seabird changed his course. Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #Shipwreck #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "flew straight at his face.",
+     "prompt": null,
+     "src": 62
+    },
+    {
+     "text": "September 1857. The steamship Central America sinks in a hurricane, off the Carolinas.",
+     "prompt": null,
+     "src": 55
+    },
+    {
+     "text": "Hundreds of people are in the water, at night, clinging to wreckage.",
+     "prompt": null,
+     "src": 58
+    },
+    {
+     "text": "Miles away, Captain Anders Johnsen of the bark Ellen is sailing on.",
+     "prompt": null,
+     "src": 61
+    },
+    {
+     "text": "He later said a bird made him change course. Around one in the morning, his crew heard voices.",
+     "prompt": null,
+     "src": 64
+    },
+    {
+     "text": "They pulled about fifty men out of the sea. All because a seabird circled his ship, and",
+     "prompt": null,
+     "src": 67
+    }
+   ]
+  },
+  {
+   "label": "FOUND 2 KM DOWN",
+   "footer": "Subscribe: a new true story every day",
+   "title": "Found 2 Kilometers Deep: A Ship Full of Gold Rush Gold #Shorts",
+   "description": "In 1988, Tommy Thompson's team found the SS Central America, lost in 1857 with tons of California gold. Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #Shipwreck #Gold #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "gold, scattered like bricks.",
+     "prompt": null,
+     "src": 80,
+     "fx": 470
+    },
+    {
+     "text": "In 1857, the steamship Central America sank in a hurricane with ten to fifteen tons of California gold.",
+     "prompt": null,
+     "src": 9
+    },
+    {
+     "text": "For a hundred and thirty years, nobody knew where.",
+     "prompt": null,
+     "src": 75
+    },
+    {
+     "text": "Then an Ohio engineer, Tommy Thompson, used probability math to map where she should be.",
+     "prompt": null,
+     "src": 77,
+     "fx": 600
+    },
+    {
+     "text": "In 1988, his robot went down more than two kilometers.",
+     "prompt": null,
+     "src": 79
+    },
+    {
+     "text": "One gold bar later sold for eight million dollars. And on the seabed, his lights found",
+     "prompt": null,
+     "src": 81
+    }
+   ]
+  }
+ ]
+}

@@ -8,7 +8,7 @@ const ease = x => { x = clamp(x); return x < .5 ? 2 * x * x : 1 - Math.pow(-2 * 
 const back = x => { x = clamp(x); const c = 1.9; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
 const rnd = i => { const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
-const INDOOR = ['museum', 'below', 'cellar', 'room', 'desk', 'church', 'plain', 'black', 'underwater', 'club', 'lounge', 'foyer', 'kitchen', 'hospital', 'office'];
+const INDOOR = ['engine', 'saloon', 'museum', 'below', 'cellar', 'room', 'desk', 'church', 'plain', 'black', 'underwater', 'club', 'lounge', 'foyer', 'kitchen', 'hospital', 'office'];
 const K = '#1a1a1a';
 let SHORT = null;   // set while drawing a vertical Short: {x0}      // outline colour
 const SW = 4;             // outline width
@@ -77,6 +77,22 @@ const ROLES = {
   engineer56:{ coat: '#4a5a6a', hair: '#3a2a1c', glasses: 1, tie: '#7a1f1f', lapel: 1 },
   tv61:     { coat: '#5a4636', hat: 'fedora', hatc: '#3a2e24', tie: '#2a4a6a', lapel: 1 },
   bear:     { bear: 1 },
+  // 1857 SS Central America
+  you57:    { coat: '#7a5a3a', hat: 'brim', hatc: '#5a4632', hair: '#4a2f1c', beard: 1, scarf: '#b8322a' },
+  herndon:  { coat: '#1d2f4f', hat: 'peak', hatc: '#1d2f4f', beard: 1, hair: '#7a6a58', long: 1, cuffs: '#e2bd4e' },
+  easton:   { coat: '#2a2a30', hat: 'top', hatc: '#1a1a1e', hair: '#3a2a1c', bow: '#1a1a1a', lapel: 1, long: 1 },
+  addie:    { dress: '#5b3a6e', bonnet: '#f3efe6' },
+  woman57:  { dress: '#3a5a4a', bonnet: '#f3efe6' },
+  miner:    { coat: '#8a6a3a', hat: 'brim', hatc: '#6b5a40', beard: 1, hair: '#6b4a2a' },
+  stoker:   { coat: '#3a3a3e', cap: 'knit', capc: '#2a2a2e', beard: 1, hair: '#2a2018' },
+  johnsen:  { coat: '#2a3440', hat: 'peak', hatc: '#2a3440', beard: 1, hair: '#d8c8a8', long: 1 },
+  child57:  { dress: '#8a5a3a', bonnet: '#f3efe6' },
+  thompson: { coat: '#3a5a7a', hair: '#5a4030', beard: 1, glasses: 1 },
+  // Richard III
+  richard:  { coat: '#3a1e3a', crown: 1, hair: '#3a2a1c', long: 1, cuffs: '#e2bd4e', sash: '#b8322a' },
+  langley:  { dress: '#2f5d8c', hair: '#c89a4a', bob: 1 },
+  digger:   { coat: '#e0662a', hat: 'hard', hatc: '#f3efe6', hair: '#3a2a1c' },
+  prof:     { coat: '#4a4a52', hair: '#9a9a9a', glasses: 1, tie: '#2a4a6a', lapel: 1 },
 };
 const FACES = {
   calm:  (b) => b ? `<path d="M-19 -4 L-7 -4 M7 -4 L19 -4" stroke="${K}" stroke-width="4" stroke-linecap="round"/>` : `<ellipse cx="-13" cy="-4" rx="4" ry="6"/><ellipse cx="13" cy="-4" rx="4" ry="6"/>`,
@@ -123,6 +139,7 @@ function person(it, t, lt, wind) {
   else if (P === 'pray') arms = L(`M-28 72 L-6 112 L0 76 M28 72 L6 112 L0 76`);
   else if (P === 'hold') { arms = L(`M-28 72 L-46 132 M28 72 L70 104`); extra = lantern(70, 104, t, 1); }
   else if (P === 'row') arms = L(`M-28 72 L${40 + Math.sin(t * 3) * 25} 110 M28 72 L${60 + Math.sin(t * 3) * 25} 112`) + `<path d="M${10 + Math.sin(t * 3) * 25} 100 L${140 + Math.sin(t * 3) * 30} 190" stroke="#7a4e2d" stroke-width="8" stroke-linecap="round"/>`;
+  else if (P === 'bucket') { const by = Math.sin(t * 3 + seed) * 10; arms = L(`M-28 72 L44 ${116 + by} M28 72 L70 ${110 + by}`); extra = `<g transform="translate(58,${120 + by})"><path d="M-22 -6 L22 -6 L16 34 L-16 34Z" fill="#8a6a44" stroke="${K}" stroke-width="3.5"/><path d="M-22 -6 Q0 -30 22 -6" stroke="${K}" stroke-width="3" fill="none"/><ellipse cx="0" cy="-4" rx="20" ry="5" fill="#7ab8d8"/></g>`; }
   else if (P === 'cover') arms = L(`M-28 72 L-40 0 L-6 -40 M28 72 L40 0 L6 -40`);
   else if (P === 'sleep') arms = '';
   else arms = L(walking ? `M-28 72 L${-44 - sw} 130 M28 72 L${44 + sw} 130` : `M-28 72 L-46 132 M28 72 L46 132`);
@@ -172,6 +189,9 @@ function person(it, t, lt, wind) {
   if (R.hat === 'brodie') front += `<path d="M-72 -14 Q0 -2 72 -14 Q60 -24 40 -26 Q30 -66 0 -66 Q-30 -66 -40 -26 Q-60 -24 -72 -14Z" fill="${R.hatc}" stroke="${K}" stroke-width="3.5"/>`;
   if (R.hat === 'hood') { back += `<circle r="60" fill="${R.hatc}" stroke="${K}" stroke-width="4"/>`; front += `<path d="M-58 -2 Q-56 -60 0 -62 Q56 -60 58 -2 Q46 -40 0 -42 Q-46 -40 -58 -2Z" fill="${R.hatc}" stroke="${K}" stroke-width="3"/>`; }
   if (R.hat === 'brim') front += `<path d="M-74 -14 Q0 -34 74 -14 Q62 -2 0 -10 Q-62 -2 -74 -14Z" fill="${R.hatc}" stroke="${K}" stroke-width="3.5"/><path d="M-34 -20 L-30 -64 Q0 -74 30 -64 L34 -20 Z" fill="${R.hatc}" stroke="${K}" stroke-width="3.5"/><path d="M-33 -28 L33 -28" stroke="#5a4a2a" stroke-width="5"/>` + (R.feather ? `<path d="M24 -30 Q70 -80 40 -96 Q50 -60 18 -36Z" fill="${R.feather}" stroke="${K}" stroke-width="3"/>` : '');
+  if (R.hat === 'top') front += `<path d="M-60 -16 Q0 -28 60 -16 Q56 -6 0 -12 Q-56 -6 -60 -16Z" fill="${R.hatc}" stroke="${K}" stroke-width="3.5"/><rect x="-34" y="-100" width="68" height="86" rx="4" fill="${R.hatc}" stroke="${K}" stroke-width="3.5"/><path d="M-33 -28 L33 -28" stroke="#5a4a5a" stroke-width="8"/>`;
+  if (R.hat === 'peak') front += `<path d="M-50 -38 Q0 -70 50 -38 L42 -22 L-42 -22Z" fill="${R.hatc}" stroke="${K}" stroke-width="3.5"/><rect x="-42" y="-32" width="84" height="12" fill="#151518" stroke="${K}" stroke-width="3"/><path d="M-42 -20 Q-6 -2 40 -16 L42 -20Z" fill="#151518" stroke="${K}" stroke-width="3"/><circle cx="0" cy="-44" r="6" fill="#e2bd4e" stroke="${K}" stroke-width="2"/>`;
+  if (R.hat === 'hard') front += `<path d="M-60 -14 L60 -14 L56 -6 L-56 -6Z" fill="${R.hatc}" stroke="${K}" stroke-width="3.5"/><path d="M-42 -14 Q-40 -62 0 -62 Q40 -62 42 -14 Z" fill="${R.hatc}" stroke="${K}" stroke-width="3.5"/>`;
   if (R.hat === 'beanie') front += `<path d="M-42 -14 Q-40 -58 0 -58 Q40 -58 42 -14 Z" fill="${R.hatc}" stroke="${K}" stroke-width="3.5"/>`;
   if (R.glasses) front += `<circle cx="-13" cy="-4" r="11" fill="none" stroke="${K}" stroke-width="3"/><circle cx="13" cy="-4" r="11" fill="none" stroke="${K}" stroke-width="3"/><path d="M-2 -4 L2 -4" stroke="${K}" stroke-width="3"/>`;
   if (R.bonnet) front += `<path d="M-48 8 Q-52 -52 0 -54 Q52 -52 48 8 Q40 -30 0 -32 Q-40 -30 -48 8Z" fill="${R.bonnet}" stroke="${K}" stroke-width="3.5"/>`;
@@ -232,6 +252,19 @@ function ship(it, t, lt, storm) {
      <g transform="translate(-246,-36)"><ellipse rx="22" ry="14" fill="#e0b021" stroke="${K}" stroke-width="3"/><circle cx="-16" cy="-8" r="11" fill="#e0b021" stroke="${K}" stroke-width="3"/><path d="M-22 -16 q-6 -8 2 -10 M-12 -18 q0 -9 7 -6" stroke="${K}" stroke-width="2.5" fill="none"/></g>
      ${it.flags !== false ? `<path d="M262 -132 L262 -200" stroke="${K}" stroke-width="4"/><path d="M262 -200 L${320 + Math.sin(t * 5) * 6} -190 L262 -176 Z" fill="#2f5d9c" stroke="${K}" stroke-width="2"/><path d="M262 -188 L${312 + Math.sin(t * 5) * 6} -188" stroke="#e0b021" stroke-width="5"/>` : ''}`;
     if (it.nsails != null) masts = mast(-110, 250, 0) + mast(10, 300, 1) + mast(120, 230, 2);
+  }
+  if (it.masts === 2) masts = mast(-90, 250, 0) + mast(70, 270, 1);
+  if (it.steamer) {   // 1850s side-wheel steamer: black hull, white deckhouse, paddle box, funnel with smoke
+    const ang = it.stopped ? 0 : t * 120, win = lights ? '#ffd27a' : '#2b3040';
+    const smoke = it.smoke === false ? '' : Array.from({ length: 7 }, (_, i) => { const k = (t * .35 + i / 7) % 1; return `<circle cx="${30 + 120 * k}" cy="${-190 - k * 110}" r="${14 + k * 34}" fill="#4a4a50" opacity="${.65 * (1 - k)}"/>`; }).join('');
+    const fd = it.flagDown ? `<path d="M262 -30 L262 -150" stroke="${K}" stroke-width="4"/><g transform="translate(262,-150)">${[0, 1, 2, 3, 4, 5].map(i => `<rect x="0" y="${i * 8}" width="${74 + Math.sin(t * 6 + i) * 3}" height="8" fill="${i % 2 ? '#f3efe6' : '#b8322a'}"/>`).join('')}<rect x="0" y="24" width="30" height="24" fill="#2f4a8c"/><rect x="0" y="0" width="76" height="48" fill="none" stroke="${K}" stroke-width="2.5"/></g>` : '';
+    H = `${smoke}<rect x="8" y="-200" width="40" height="150" fill="#1e1e22" stroke="${K}" stroke-width="${SW}"/><rect x="8" y="-196" width="40" height="16" fill="#b8322a" stroke="${K}" stroke-width="3"/>
+     <path d="M-262 -26 L-236 52 Q0 84 236 52 L272 -34 Z" fill="#1e1e22" stroke="${K}" stroke-width="${SW}" stroke-linejoin="round"/>
+     <path d="M-256 -10 Q0 12 264 -20" stroke="#b8322a" stroke-width="6" fill="none"/>
+     <rect x="-210" y="-66" width="400" height="42" fill="#ece5d4" stroke="${K}" stroke-width="4"/>${Array.from({ length: 12 }, (_, i) => `<rect x="${-196 + i * 32}" y="-56" width="16" height="18" rx="3" fill="${win}" stroke="${K}" stroke-width="2"/>`).join('')}
+     <path d="M-262 -26 L-300 -60" stroke="${K}" stroke-width="7"/>
+     <g transform="translate(-30,-24)"><path d="M-84 0 A84 84 0 0 1 84 0 Z" fill="#ece5d4" stroke="${K}" stroke-width="${SW}"/>${Array.from({ length: 6 }, (_, i) => { const a = (ang + i * 30) * Math.PI / 180; return `<path d="M0 0 L${Math.cos(a) * 70} ${-Math.abs(Math.sin(a)) * 70}" stroke="#8a6a44" stroke-width="5"/>`; }).join('')}<path d="M-84 0 A84 84 0 0 1 84 0" fill="none" stroke="${K}" stroke-width="${SW}"/></g>${fd}`;
+    masts = mast(-170, 230, 0) + mast(150, 210, broken > 1 ? 1 : 3);
   }
   let g = `<g transform="translate(${x},${y}) rotate(${roll * flip}) scale(${flip * s},${s})">${masts}${H}${lamp}</g>`;
   if (it.waterY != null) {   // clip below the waterline and draw a foam line
@@ -400,8 +433,8 @@ function match(it, t, lt) {
 function pigeon(it, t, lt) {   // flying or standing pigeon; dx/dy move it, flap when flying
   const k = ease(lt / (it.dur || 4)), x = (it.x || 640) + (it.dx || 0) * k, y = (it.y || 300) + (it.dy || 0) * k + (it.fly ? Math.sin(t * 6) * 6 : 0), s = it.s || 1;
   const fl = it.fly ? Math.sin(t * 22) * 28 : 0;
-  return `<g transform="translate(${x},${y}) scale(${(it.flip ? -1 : 1) * s},${s})"><path d="M-50 10 Q-10 -30 40 -6 Q60 4 40 18 Q0 34 -50 10Z" fill="#7a8090" stroke="${K}" stroke-width="3.5"/><circle cx="44" cy="-14" r="18" fill="#6a7080" stroke="${K}" stroke-width="3.5"/><path d="M60 -16 L74 -10 L60 -6Z" fill="#e0a040" stroke="${K}" stroke-width="2"/><circle cx="48" cy="-18" r="${it.hurt ? 0 : 3.5}" fill="${K}"/>${it.hurt ? `<path d="M43 -22 L53 -14 M53 -22 L43 -14" stroke="${K}" stroke-width="3"/>` : ''}
-   <path d="M-10 0 Q-30 ${-50 - fl} 10 ${-60 - fl} Q20 -20 10 0Z" fill="#8a90a0" stroke="${K}" stroke-width="3.5"/><path d="M-50 10 L-74 0 L-70 20Z" fill="#5a6070" stroke="${K}" stroke-width="3"/>${it.note ? `<rect x="-6" y="24" width="18" height="12" rx="3" fill="#f3efe6" stroke="${K}" stroke-width="2"/>` : ''}${it.fly ? '' : `<path d="M-6 30 L-8 46 M10 30 L12 46" stroke="#d07a50" stroke-width="4"/>`}</g>`;
+  return `<g transform="translate(${x},${y}) scale(${(it.flip ? -1 : 1) * s},${s})"><path d="M-50 10 Q-10 -30 40 -6 Q60 4 40 18 Q0 34 -50 10Z" fill="${it.c || '#7a8090'}" stroke="${K}" stroke-width="3.5"/><circle cx="44" cy="-14" r="18" fill="${it.hc || '#6a7080'}" stroke="${K}" stroke-width="3.5"/><path d="M60 -16 L74 -10 L60 -6Z" fill="#e0a040" stroke="${K}" stroke-width="2"/><circle cx="48" cy="-18" r="${it.hurt ? 0 : 3.5}" fill="${K}"/>${it.hurt ? `<path d="M43 -22 L53 -14 M53 -22 L43 -14" stroke="${K}" stroke-width="3"/>` : ''}
+   <path d="M-10 0 Q-30 ${-50 - fl} 10 ${-60 - fl} Q20 -20 10 0Z" fill="${it.wc || '#8a90a0'}" stroke="${K}" stroke-width="3.5"/><path d="M-50 10 L-74 0 L-70 20Z" fill="#5a6070" stroke="${K}" stroke-width="3"/>${it.note ? `<rect x="-6" y="24" width="18" height="12" rx="3" fill="#f3efe6" stroke="${K}" stroke-width="2"/>` : ''}${it.fly ? '' : `<path d="M-6 30 L-8 46 M10 30 L12 46" stroke="#d07a50" stroke-width="4"/>`}</g>`;
 }
 function car(it, t, lt) {   // 1940s car or fire engine (truck: true)
   const x = (it.x || 640) + (it.dx || 0) * ease(lt / (it.dxDur || 4)), y = it.y || 600, s = it.s || 1, c = it.c || (it.truck ? '#c0302a' : '#2a3a4a');
@@ -569,6 +602,30 @@ const BG = {
     o += `<path d="M-20 420 L180 380 L260 420 L420 360 L520 410 L700 390 L900 350 L1000 405 L1300 370 L1300 430 L-20 430Z" fill="#f7fbfc" stroke="${K}" stroke-width="3"/>`;
     return o;
   },
+  engine(v, t) {  // steamer engine room: two boilers with furnace doors; v.fires false = dead; v.flood 0-1 rising water
+    const lit = v.fires !== false, fl = v.flood ? v.flood * ease((v._lt || 0) / (v.floodDur || 4)) + (v.flood0 || 0) : (v.flood0 || 0);
+    let o = `<rect width="1280" height="720" fill="#2e2a26"/>${Array.from({ length: 8 }, (_, i) => `<rect x="${i * 170}" y="0" width="16" height="720" fill="#3a3530"/>`).join('')}<path d="M-20 90 L1300 90 M-20 120 L1300 120" stroke="#5a4a3a" stroke-width="14"/>`;
+    o += [330, 950].map(cx => `<rect x="${cx - 220}" y="230" width="440" height="330" rx="60" fill="#5a4a3e" stroke="${K}" stroke-width="${SW}"/>${[0, 1].map(j => `<rect x="${cx - 150 + j * 170}" y="400" width="130" height="100" rx="10" fill="${lit ? '#ff8a2a' : '#1a1614'}" stroke="${K}" stroke-width="5"/>`).join('')}${lit ? `<circle cx="${cx}" cy="450" r="${200 + Math.sin(t * 9) * 8}" fill="url(#glow)" opacity=".6"/>` : ''}`).join('');
+    o += `<rect y="560" width="1280" height="160" fill="#3a3430"/>`;
+    if (fl > 0) { const wy = 700 - fl * 420; o += `<rect y="${wy}" width="1280" height="${740 - wy}" fill="#2f5468" opacity=".88"/>${waves(t, wy + 4, 1, '#bfe3f2')}`; }
+    return o; },
+  saloon(v, t) {  // dining saloon: wood panels, red curtains, swinging lamps
+    const sw = Math.sin(t * 1.3) * (v.sway ?? 6);
+    return `<rect width="1280" height="720" fill="#7a4e2e"/>${Array.from({ length: 7 }, (_, i) => `<rect x="${30 + i * 180}" y="140" width="140" height="300" fill="#6a4226" stroke="#4a2e1a" stroke-width="6"/>`).join('')}${[240, 640, 1040].map(x => `<circle cx="${x}" cy="250" r="44" fill="${v.time === 'night' ? '#1c2a44' : '#9fc3e0'}" stroke="#d9b44a" stroke-width="8"/><path d="M${x - 70} 160 Q${x - 60} 260 ${x - 80} 380 L${x - 50} 380 Q${x - 40} 260 ${x - 40} 160Z M${x + 70} 160 Q${x + 60} 260 ${x + 80} 380 L${x + 50} 380 Q${x + 40} 260 ${x + 40} 160Z" fill="#9a2a2a" stroke="${K}" stroke-width="3"/>`).join('')}
+     <rect y="0" width="1280" height="70" fill="#4a2e1a"/>${[420, 860].map(x => `<g transform="rotate(${sw} ${x} 70)"><path d="M${x} 70 L${x} 150" stroke="${K}" stroke-width="4"/>${lantern(x, 170, t, 1.2)}</g>`).join('')}<rect y="560" width="1280" height="160" fill="#5a3a22"/>${Array.from({ length: 6 }, (_, i) => `<path d="M0 ${580 + i * 26} L1280 ${580 + i * 26}" stroke="#4a2e1a" stroke-width="2"/>`).join('')}`; },
+  tropic(v, t) {  // Panama coast: green hills, palms, pier
+    const key = skyKey(v);
+    return skyBg(v, t, 430) + `<path d="M-20 430 Q200 250 420 360 Q600 220 820 340 Q1040 260 1300 380 L1300 440 L-20 440Z" fill="#4e8a4a" stroke="${K}" stroke-width="${SW}"/><rect y="430" width="1280" height="290" fill="${SEA[key]}"/>${waves(t, 460, v.storm || 0, '#d6eef8')}
+     <rect x="-20" y="590" width="1320" height="150" fill="#a8885a" stroke="${K}" stroke-width="${SW}"/>${Array.from({ length: 14 }, (_, i) => `<path d="M${i * 100} 590 L${i * 100} 740" stroke="#7a6040" stroke-width="3"/>`).join('')}
+     ${[90, 1180].map((x, i) => `<path d="M${x} 600 Q${x + 20} 450 ${x + (i ? -10 : 10)} 300" stroke="#7a5a3a" stroke-width="16" fill="none"/>${[-60, -20, 20, 60].map(a => `<path d="M${x + (i ? -10 : 10)} 300 q${a * 1.6} ${-30 + Math.abs(a) * .3 + Math.sin(t * 2 + a) * 4} ${a * 2.4} ${30 + Math.abs(a) * .6}" stroke="#3e7a3a" stroke-width="18" fill="none" stroke-linecap="round"/>`).join('')}`).join('')}`; },
+  carpark(v, t) { // Leicester car park: brick wall, asphalt, white bay lines, optional painted R
+    return `<rect width="1280" height="720" fill="#9fc3e0"/><rect y="120" width="1280" height="300" fill="#a0584a" stroke="${K}" stroke-width="${SW}"/>${Array.from({ length: 10 }, (_, i) => `<path d="M0 ${150 + i * 28} L1280 ${150 + i * 28}" stroke="#86463a" stroke-width="3"/>`).join('')}${[200, 640, 1080].map(x => `<rect x="${x - 70}" y="200" width="140" height="110" fill="#d8e4ea" stroke="${K}" stroke-width="5"/>`).join('')}
+     <path d="M-20 420 L1300 420 L1300 740 L-20 740Z" fill="#55585e" stroke="${K}" stroke-width="${SW}"/>${[120, 420, 860, 1160].map(x => `<path d="M${x} 440 L${x + (x - 640) * .25} 740" stroke="#f3efe6" stroke-width="10"/>`).join('')}
+     ${v.R !== false ? `<text x="640" y="640" text-anchor="middle" font-size="150" font-weight="900" fill="#f3efe6" opacity=".92" transform="scale(1,.7)" style="transform-origin:640px 600px">R</text>` : ''}
+     ${v.dig ? `<path d="M300 560 L980 560 L940 720 L340 720Z" fill="#7a5a3a" stroke="${K}" stroke-width="${SW}"/><path d="M300 560 L980 560" stroke="#3a2a1a" stroke-width="8"/>` : ''}`; },
+  bank(v, t) {    // 1857 New York: stone bank with columns
+    return skyBg(v, t, 600) + `<rect x="140" y="140" width="1000" height="470" fill="#d8cdb8" stroke="${K}" stroke-width="${SW}"/><path d="M110 150 L640 40 L1170 150Z" fill="#cfc3aa" stroke="${K}" stroke-width="${SW}"/>${[230, 400, 570, 710, 880, 1050].map(x => `<rect x="${x - 26}" y="190" width="52" height="400" fill="#e8e0cc" stroke="${K}" stroke-width="4"/>`).join('')}<text x="640" y="125" text-anchor="middle" font-size="44" font-weight="bold" fill="#5a4a3a">BANK</text>
+     <rect x="-20" y="600" width="1320" height="140" fill="#8a8478" stroke="${K}" stroke-width="${SW}"/>`; },
   black(v, t) { return `<rect width="1280" height="720" fill="${v.color || '#0c0f14'}"/>`; },
   plain(v, t) { return `<rect width="1280" height="720" fill="${v.color || '#e9e2d0'}"/>`; },
 };
@@ -616,6 +673,14 @@ function items(v, t, lt) {
       case 'piano': return piano(it);
       case 'wreck': return wreck(it, t, ilt);
       case 'raw': return it.svg || '';
+      case 'gold': { const x = it.x || 640, y = it.y || 560, s2 = it.s || 1, n = it.n || 6, sh = .5 + .5 * Math.sin(t * 4);
+        let o = ''; for (let i = 0; i < n; i++) { const r = Math.floor(i / 3), c = i % 3; o += `<path d="M${-110 + c * 74 + r * 36} ${-r * 34} l14 -22 l52 0 l14 22 Z" fill="#e8b928" stroke="${K}" stroke-width="3.5"/>`; }
+        for (let i = 0; i < 10; i++) o += `<ellipse cx="${-150 + i * 34}" cy="${18 + (i % 2) * 6}" rx="16" ry="7" fill="#f0c840" stroke="${K}" stroke-width="2.5"/>`;
+        return `<g transform="translate(${x},${y}) scale(${s2})"><circle cy="-30" r="160" fill="url(#lamp)" opacity="${.25 + .2 * sh}"/>${o}</g>`; }
+      case 'rov': { const x = (it.x || 640) + (it.dx || 0) * ease(ilt / (it.dxDur || 5)), y = (it.y || 300) + Math.sin(t * 1.5) * 8, s2 = it.s || 1;
+        return `<g transform="translate(${x},${y}) scale(${s2})"><path d="M-60 40 L-700 340 L-500 360 Z" fill="#fff8d0" opacity=".18"/><rect x="-90" y="-60" width="180" height="110" fill="#e8b928" stroke="${K}" stroke-width="${SW}"/><path d="M-90 -20 L90 -20 M-30 -60 L-30 50 M30 -60 L30 50" stroke="${K}" stroke-width="4"/><circle cx="-70" cy="38" r="12" fill="#fff8d0" stroke="${K}" stroke-width="3"/><circle cx="-40" cy="38" r="9" fill="#2a3040" stroke="${K}" stroke-width="3"/><rect x="60" y="-80" width="24" height="24" fill="#3a3a40" stroke="${K}" stroke-width="3"/><path d="M90 20 L130 40" stroke="${K}" stroke-width="6"/></g>`; }
+      case 'plank': { const x = it.x || 640, y = (it.y || 600) + Math.sin(t * 2 + (it.x || 0)) * 8, r = (it.r || 0) + Math.sin(t * 1.4 + (it.x || 0)) * 4, w = it.w || 260;
+        return `<g transform="translate(${x},${y}) rotate(${r})"><rect x="${-w / 2}" y="-14" width="${w}" height="28" rx="5" fill="#8a5a34" stroke="${K}" stroke-width="${SW}"/><path d="M${-w / 2 + 10} 0 L${w / 2 - 10} 0" stroke="#6b4226" stroke-width="3"/></g>`; }
       case 'bell': { const x = it.x || 640, d = it.y || 300, s2 = it.s || 1, k = ease(clamp(ilt / (it.dur || 3))), y = (it.y0 ?? d) + (d - (it.y0 ?? d)) * k;
         return `<path d="M${x} -20 L${x} ${y - 90 * s2}" stroke="${K}" stroke-width="4"/><g transform="translate(${x},${y}) scale(${s2})"><path d="M-70 40 L-60 -60 Q0 -110 60 -60 L70 40 Z" fill="#6a6f76" stroke="${K}" stroke-width="${SW}"/><path d="M-70 40 L70 40" stroke="#bfe8ff" stroke-width="6"/><path d="M-40 40 L-40 150 M40 40 L40 150" stroke="${K}" stroke-width="3"/><rect x="-55" y="150" width="110" height="14" fill="#555" stroke="${K}" stroke-width="3"/></g>`; }
       case 'gears': { const x = it.x || 640, y = it.y || 360, s2 = it.s || 1, sp = (it.spin ?? 1) * t * 40;
