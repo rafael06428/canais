@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+:root{--bg:#06131f;--ice:#e6f1f6;--or:#ff6b3d;--cy:#7fd6ff;--sub:#9dbccd;--red:#ff3b47;--panel:#0b1d2c;--line:#1b3447}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
+#stage{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,#0b2233 0%,#06131f 55%,#030a11 100%);overflow:hidden;font-family:Inter,sans-serif;color:var(--ice)}
+.scene{position:absolute;inset:0;opacity:0;transform-origin:50% 50%;display:none}
+.abs{position:absolute}
+.anton{font-family:Anton,sans-serif;letter-spacing:1px;text-transform:uppercase}
+.mono{font-family:"DejaVu Sans Mono",monospace}
+.chip{font-family:"DejaVu Sans Mono",monospace;font-size:28px;letter-spacing:6px;color:var(--or);text-transform:uppercase;white-space:nowrap}
+.panel{background:linear-gradient(180deg,#0d2233,#091826);border:2px solid var(--line);border-radius:22px;box-shadow:0 30px 80px rgba(0,0,0,.55)}
+.sub{color:var(--sub)}
+.glow{text-shadow:0 0 30px rgba(255,107,61,.35)}
+#grid{position:absolute;inset:0;background-image:linear-gradient(rgba(127,214,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(127,214,255,.05) 1px,transparent 1px);background-size:80px 80px}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 50%,rgba(0,0,0,.7) 100%);pointer-events:none}
+#grain{position:absolute;left:-40px;top:-40px;width:1160px;height:2000px;opacity:.10;mix-blend-mode:overlay;pointer-events:none}
+#scan{position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 4px);pointer-events:none}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none;mix-blend-mode:overlay}
+#hud{position:absolute;inset:0;pointer-events:none}
+.hudL{left:70px;top:110px;font-family:Anton;font-size:40px;letter-spacing:2px}
+.hudR{right:70px;top:54px;font-family:"DejaVu Sans Mono";font-size:22px;letter-spacing:4px;color:var(--sub)}
+.row{position:absolute;height:110px;display:flex;align-items:center;gap:34px;white-space:nowrap}
+.box{width:62px;height:62px;border:4px solid var(--sub);border-radius:12px;position:relative;flex:none}
+.box .fill{position:absolute;inset:-4px;border-radius:12px;background:var(--or)}
+.box svg{position:absolute;inset:-4px}
+.rowtxt{font-family:Anton;font-size:64px;text-transform:uppercase;letter-spacing:1px}
+.big{font-family:Anton;font-size:170px;line-height:1;color:var(--or)}
+.stamp{position:absolute;border:8px solid var(--red);color:var(--red);font-family:Anton;font-size:84px;padding:6px 36px;letter-spacing:4px;border-radius:10px;text-transform:uppercase;white-space:nowrap;background:rgba(6,19,31,.55)}
+.paper{position:absolute;background:#e8e1cf;border-radius:10px;color:#1d1a16;font-family:"DejaVu Sans Mono",monospace;padding:44px 56px;box-shadow:0 40px 120px rgba(0,0,0,.7)}
+.paper .hdr{font-size:27px;letter-spacing:4px;border-bottom:3px solid #1d1a16;padding-bottom:16px;display:flex;justify-content:space-between}
+.paper .f{font-size:46px;margin-top:28px;white-space:pre}
+.paper .lbl{color:#6f675a;font-size:28px;letter-spacing:4px}
+.paper .stamp{background:transparent}
+.clock{padding:18px 40px;font-family:"DejaVu Sans Mono",monospace;font-size:96px;color:var(--or);font-weight:bold;letter-spacing:4px;min-width:420px;height:150px;white-space:nowrap}
+.tlab{font-family:Anton;font-size:52px;text-transform:uppercase;text-align:center;line-height:1.05}
+.tsm2{font-size:26px;letter-spacing:4px;color:var(--or);text-align:center}
+.ring{position:absolute;width:250px;height:250px}
+.ringnum{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:Anton;font-size:100px}
+.ringlab{position:absolute;left:-40px;right:-40px;top:270px;text-align:center;font-family:"DejaVu Sans Mono";font-size:28px;letter-spacing:5px;color:var(--sub)}
+.strike{position:absolute;left:-10px;right:-10px;top:50%;height:12px;background:var(--red);transform-origin:0 50%;transform:scaleX(0)}
+.quote{font-size:60px;line-height:1.3;font-style:italic;font-weight:500}
+.lbl26{font-family:"DejaVu Sans Mono";font-size:26px;letter-spacing:4px;color:var(--sub);white-space:nowrap}
+.city{font-family:"DejaVu Sans Mono";font-size:30px;letter-spacing:3px;fill:#e6f1f6}
+#cap{position:absolute;left:60px;right:60px;top:1250px;text-align:center;font-family:Anton;font-size:92px;line-height:1.08;text-transform:uppercase;color:#e6f1f6;text-shadow:0 6px 0 #06131f,0 0 30px rgba(0,0,0,.8)}
+#cap b{color:#ff6b3d;font-weight:normal}
+</style></head>
+<body>
+<div id="stage">
+  <div id="grid"></div>
+  <div id="scenes"></div>
+  <div id="hud"><div class="abs hudL" id="brand">THE GETAWAY <span style="color:var(--or)">CASE</span></div></div>
+  <div id="cap"></div>
+  <canvas id="grain" width="360" height="640" style="display:none"></canvas>
+  <div id="scan"></div>
+  <div id="vig"></div>
+  <div id="flash"></div>
+</div>
+<script src="timing.js"></script>
+<script>
+const T = window.TIMING;
+const B = T.blocks;
+const MISS = [];
+const W = (b, pre, n = 0) => { const ws = B[b].words; let k = 0; const P = pre.toLowerCase(); for (const w of ws) { if (w.w.toLowerCase().replace(/^[^a-z0-9$]+/, '').startsWith(P)) { if (k === n) return w.t; k++; } } if (!MISS.includes(b + ':' + pre)) { MISS.push(b + ':' + pre); console.error('MISS ' + b + ' ' + pre); } return B[b].start + B[b].dur * .5; };
+const S = B.map(b => b.start);
+const DUR = T.total + 1.2;
+window.DUR = DUR;
+const $ = id => document.getElementById(id);
+const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const p = (t, a, d) => cl((t - a) / d);
+const eo = x => 1 - Math.pow(1 - x, 3);
+const eb = x => { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+const rnd = s => { const x = Math.sin(s * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+function pop(el, t, a, d = .35, dy = 40) { if (typeof el === 'string') el = $(el); const k = p(t, a, d); el.style.opacity = k; el.style.transform = `translateY(${(1 - eo(k)) * dy}px) scale(${.92 + .08 * eb(k)})`; }
+function slideX(el, t, a, d = .4, dx = -80) { if (typeof el === 'string') el = $(el); const k = p(t, a, d); el.style.opacity = k; el.style.transform = `translateX(${(1 - eo(k)) * dx}px)`; }
+function stamp(el, t, a, rot = -8) { const k = p(t, a, .22); el.style.opacity = k; el.style.transform = `rotate(${rot}deg) scale(${2.2 - 1.2 * eo(k)})`; }
+function type(el, t, a, b, txt) { const n = Math.round(cl((t - a) / (b - a)) * txt.length); el.textContent = txt.slice(0, n); return n < txt.length && t >= a; }
+function rgb(el, amt) { if (typeof el === 'string') el = $(el); el.style.textShadow = amt > 0 ? `${-amt}px 0 rgba(255,42,109,.85), ${amt}px 0 rgba(42,244,255,.85)` : ''; }
+const fmt = n => '$' + Math.round(n).toLocaleString('en-US');
+const num = n => Math.round(n).toLocaleString('en-US');
+
+// ---- sound events collected from the helpers
+const SFX = {}; const sfx = (k, o) => { SFX[k] = o; }; window.SFX = SFX;
+function tk(id, t, a, red = false) { const r = $(id); slideX(r, t, a - .45, .35, -60); const k = p(t, a, .22); const f = r.querySelector('.fill'); f.style.opacity = k; f.style.transform = `scale(${.6 + .4 * eb(k)})`; r.querySelector('path').style.strokeDashoffset = (red ? 90 : 60) * (1 - p(t, a + .08, .25)); sfx(id, { t: a, fx: red ? 'thump' : 'tick', g: red ? .45 : 1 }); }
+function stp(id, t, a, rot = -8) { stamp($(id), t, a, rot); sfx(id, { t: a, fx: 'thump' }); }
+function ty(id, t, a, b, txt) { sfx(id, { t: a, fx: 'typing', d: Math.max(.2, b - a) }); return type($(id), t, a, b, txt); }
+function cnt(id, t, a, d, v0, v1, f = num) { $(id).textContent = f(v0 + (v1 - v0) * eo(p(t, a, d))); sfx(id, { t: a, fx: 'rattle', d }); }
+function glt(id, t, a, d = .3) { const el = $(id); const k = p(t, a, d); el.style.opacity = k; el.style.transform = `translateX(${(1 - eo(k)) * -70}px)`; rgb(el, k > 0 && k < 1 ? 10 * (1 - k) : (t - a < .6 && t > a ? 4 : 0)); }
+function dim(ids, t, a, to = .25) { const k = p(t, a, .4); ids.forEach(i => { const el = $(i); el.style.opacity = Math.min(+el.style.opacity || 1, 1 - (1 - to) * k); }); }
+
+// ---- HTML builders
+const P = (id, x, y, w, h, inner = '', ex = '') => `<div class="abs panel" id="${id}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;${ex}">${inner}</div>`;
+const TX = (id, x, y, fs, txt, ex = '') => `<div class="abs anton" id="${id}" style="left:${x}px;top:${y}px;font-size:${fs}px;line-height:1.05;white-space:nowrap;${ex}">${txt}</div>`;
+const MO = (id, x, y, fs, txt, ex = '') => `<div class="abs mono" id="${id}" style="left:${x}px;top:${y}px;font-size:${fs}px;letter-spacing:4px;white-space:nowrap;${ex}">${txt}</div>`;
+const CH = (id, x, y, txt, ex = '') => `<div class="abs chip" id="${id}" style="left:${x}px;top:${y}px;${ex}">${txt}</div>`;
+const ST = (id, x, y, txt, fs = 84, ex = '') => `<div class="stamp" id="${id}" style="left:${x}px;top:${y}px;font-size:${fs}px;${ex}">${txt}</div>`;
+const CLK = (id, x, y) => `<div class="abs panel clock" id="${id}" style="left:${x}px;top:${y}px"><span id="${id}t"></span></div>`;
+const ROW = (id, txt, x, y, red = false, fs = 64) => `<div class="row" id="${id}" style="left:${x}px;top:${y}px"><div class="box"><div class="fill" style="${red ? 'background:#ff3b47' : ''}"></div><svg width="70" height="70" viewBox="0 0 70 70"><path d="${red ? 'M22 22 L48 48 M48 22 L22 48' : 'M17 36 L30 49 L54 22'}" fill="none" stroke="#06131f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="${red ? 90 : 60}" stroke-dashoffset="${red ? 90 : 60}"/></svg></div><div class="rowtxt" style="font-size:${fs}px">${txt}</div></div>`;
+const TILE = (id, x, y, w, h, icon, label, sub = '') => P(id, x, y, w, h, `${icon}<div class="tlab">${label}</div>${sub ? `<div class="tsm2 mono">${sub}</div>` : ''}`, 'display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:20px');
+const DOC = (id, x, y, w, h, hl, hr, fields, ex = '') => `<div class="paper" id="${id}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;${ex}"><div class="hdr"><span>${hl}</span><span style="color:#8a7f6e">${hr}</span></div>${fields.map(([l, fid, pad]) => `<div class="f"><span class="lbl">${l}</span>${' '.repeat(pad || 3)}<span id="${fid}"></span></div>`).join('')}</div>`;
+const RING = (id, x, y, col, lab) => `<div class="ring" style="left:${x}px;top:${y}px" id="${id}"><svg width="250" height="250"><circle cx="125" cy="125" r="105" fill="none" stroke="#1b3447" stroke-width="16"/><circle id="${id}c" cx="125" cy="125" r="105" fill="none" stroke="${col}" stroke-width="16" stroke-linecap="round" stroke-dasharray="660" stroke-dashoffset="660" transform="rotate(-90 125 125)"/></svg><div class="ringnum" id="${id}n">0</div><div class="ringlab">${lab}</div></div>`;
+function ringSet(id, t, a, d, v, max) { const k = eo(p(t, a, d)); $(id + 'c').style.strokeDashoffset = 660 * (1 - k * Math.min(1, v / max) * .999); $(id + 'n').textContent = Math.round(v * k); sfx(id, { t: a, fx: 'rattle', d }); }
+
+
+// ---- icons (all drawn by code)
+const I = {
+  person: (w = 300, mark = '') => `<svg width="${w}" height="${w * 1.1}" viewBox="0 0 300 330"><circle cx="150" cy="105" r="70" fill="#132a3b" stroke="#9dbccd" stroke-width="6"/><path d="M30 330 Q30 200 150 200 Q270 200 270 330" fill="#132a3b" stroke="#9dbccd" stroke-width="6"/><path d="M135 200 L150 300 L165 200 Z" fill="#06131f"/>${mark ? `<text x="150" y="128" text-anchor="middle" font-family="Anton" font-size="70" fill="#ff6b3d">${mark}</text>` : ''}</svg>`,
+  tower: (h = 300) => `<svg width="${h * .62}" height="${h}" viewBox="0 0 186 300"><rect x="10" y="288" width="166" height="10" fill="#1b3447"/>${[0, 1, 2].map(i => `<rect x="${30 + i * 14}" y="${30 + i * 0}" width="${126 - i * 28}" height="${258}" rx="${40 - i * 8}" fill="#132a3b" stroke="#e6f1f6" stroke-width="4" transform="translate(0 ${i * 70}) scale(1 ${1 - i * .27})"/>`).join('')}${[...Array(10)].map((_, i) => `<line x1="40" y1="${60 + i * 22}" x2="146" y2="${60 + i * 22}" stroke="#7fd6ff" stroke-width="2" opacity=".35"/>`).join('')}</svg>`,
+  buoy: (w = 180) => `<svg width="${w}" height="${w}" viewBox="0 0 180 180"><circle cx="90" cy="90" r="62" fill="none" stroke="#e6f1f6" stroke-width="30"/>${[0, 1, 2, 3].map(i => `<path d="M90 28 A62 62 0 0 1 134 46" fill="none" stroke="#ff6b3d" stroke-width="30" transform="rotate(${i * 90 + 20} 90 90)"/>`).join('')}</svg>`,
+  screen: (w = 200) => `<svg width="${w}" height="${w * .8}" viewBox="0 0 200 160"><rect x="15" y="12" width="170" height="110" rx="10" fill="#132a3b" stroke="#e6f1f6" stroke-width="6"/><path d="M35 95 L70 70 L100 82 L135 45 L165 55" fill="none" stroke="#7fd6ff" stroke-width="7" stroke-linecap="round"/><rect x="85" y="122" width="30" height="18" fill="#9dbccd"/><rect x="55" y="140" width="90" height="10" rx="4" fill="#9dbccd"/></svg>`,
+  door: (w = 170) => `<svg width="${w}" height="${w * 1.2}" viewBox="0 0 170 204"><rect x="30" y="10" width="110" height="190" rx="6" fill="#132a3b" stroke="#e6f1f6" stroke-width="6"/><rect x="70" y="95" width="44" height="40" rx="6" fill="#ff6b3d"/><path d="M78 95 V80 Q92 62 106 80 V95" fill="none" stroke="#ff6b3d" stroke-width="7"/></svg>`,
+  paper: (w = 150, n = 4) => `<svg width="${w}" height="${w * 1.2}" viewBox="0 0 150 180"><rect x="15" y="10" width="120" height="160" rx="6" fill="#e8e1cf"/>${[...Array(n)].map((_, i) => `<line x1="32" y1="${45 + i * 28}" x2="${i % 2 ? 98 : 118}" y2="${45 + i * 28}" stroke="#6f675a" stroke-width="7"/>`).join('')}<rect x="32" y="22" width="50" height="9" fill="#ff6b3d"/></svg>`,
+  news: (w = 200) => `<svg width="${w}" height="${w * .8}" viewBox="0 0 200 160"><rect x="10" y="10" width="180" height="140" rx="6" fill="#e8e1cf"/><rect x="25" y="22" width="150" height="20" fill="#1d1a16"/><rect x="25" y="55" width="70" height="80" fill="#9a907c"/>${[0, 1, 2, 3, 4].map(i => `<line x1="108" y1="${60 + i * 17}" x2="175" y2="${60 + i * 17}" stroke="#6f675a" stroke-width="6"/>`).join('')}</svg>`,
+  bank: (w = 200) => `<svg width="${w}" height="${w * .85}" viewBox="0 0 200 170"><path d="M15 55 L100 12 L185 55 Z" fill="#132a3b" stroke="#e6f1f6" stroke-width="6"/>${[0, 1, 2, 3].map(i => `<rect x="${35 + i * 38}" y="65" width="18" height="70" fill="#9dbccd"/>`).join('')}<rect x="15" y="140" width="170" height="16" fill="#e6f1f6"/><text x="100" y="48" text-anchor="middle" font-family="Anton" font-size="30" fill="#ff6b3d">$</text></svg>`,
+  market: (w = 200) => `<svg width="${w}" height="${w * .7}" viewBox="0 0 200 140"><rect x="10" y="10" width="180" height="120" rx="10" fill="#132a3b" stroke="#9dbccd" stroke-width="5"/>${[0, 1, 2, 3, 4, 5].map(i => { const h = 20 + rnd(i + 3) * 60; return `<rect x="${28 + i * 27}" y="${110 - h}" width="16" height="${h}" fill="${i % 2 ? '#7fd6ff' : '#ff6b3d'}"/>`; }).join('')}</svg>`,
+  flag: (w = 50) => `<svg width="${w}" height="${w}" viewBox="0 0 50 50"><line x1="10" y1="4" x2="10" y2="48" stroke="#e6f1f6" stroke-width="4"/><path d="M12 6 L44 14 L12 24 Z" fill="#ff3b47"/></svg>`,
+  office: (w = 170) => `<svg width="${w}" height="${w}" viewBox="0 0 170 170"><rect x="40" y="70" width="90" height="80" fill="#132a3b" stroke="#e6f1f6" stroke-width="5"/><path d="M30 72 L85 35 L140 72" fill="none" stroke="#e6f1f6" stroke-width="5"/><rect x="74" y="110" width="22" height="40" fill="#ff6b3d"/><rect x="52" y="88" width="16" height="14" fill="#7fd6ff"/><rect x="102" y="88" width="16" height="14" fill="#7fd6ff"/></svg>`,
+  folder: (w = 110) => `<svg width="${w}" height="${w * .8}" viewBox="0 0 110 88"><path d="M5 18 H40 L48 8 H105 V82 H5 Z" fill="#132a3b" stroke="#9dbccd" stroke-width="4"/><rect x="18" y="34" width="60" height="6" fill="#ff6b3d"/><rect x="18" y="50" width="45" height="6" fill="#9dbccd"/></svg>`,
+  gavel: (w = 200) => `<svg width="${w}" height="${w * .8}" viewBox="0 0 200 160"><g transform="rotate(-30 100 70)"><rect x="55" y="30" width="90" height="40" rx="8" fill="#c98a4b" stroke="#e6f1f6" stroke-width="5"/><rect x="95" y="70" width="12" height="80" fill="#9dbccd"/></g><rect x="40" y="135" width="120" height="16" rx="4" fill="#e6f1f6"/></svg>`,
+  tank: (w = 180) => `<svg width="${w}" height="${w * 1.3}" viewBox="0 0 180 234"><rect x="20" y="10" width="140" height="210" rx="16" fill="#0d2233" stroke="#e6f1f6" stroke-width="6"/><rect id="TANKFILL" x="30" y="20" width="120" height="190" rx="10" fill="#7fd6ff" opacity=".8"/></svg>`,
+};
+const SRC = (id, txt, y = 990) => MO(id, 160, y, 26, txt, 'color:#9dbccd');
+const Q = (id, x, y, w, h, label) => P(id, x, y, w, h, `<div class="quote" id="${id}t" style="position:absolute;left:44px;top:40px;right:44px;font-size:56px"></div><div class="lbl26" style="position:absolute;left:44px;bottom:30px;color:#ff6b3d">${label}</div>`);
+const ARW = (id, x1, y1, x2, y2, col = '#9dbccd') => { const L = Math.hypot(x2 - x1, y2 - y1); return `<svg class="abs" style="left:0;top:0;overflow:visible" width="1920" height="1080"><line id="${id}" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${col}" stroke-width="8" stroke-linecap="round" stroke-dasharray="${L}" stroke-dashoffset="${L}" data-l="${L}"/></svg>`; };
+function draw(id, t, a, d = .4) { const el = $(id); el.style.strokeDashoffset = (+el.dataset.l) * (1 - eo(p(t, a, d))); }
+const B$ = v => '$' + v.toFixed(1) + 'B';
+
+// ---- scenes: one per narration block (vertical 1080x1920, keep text between y 200 and 1230; caption sits at 1250-1440)
+const SC = [];
+function scene(html, run) { SC.push({ html, run }); }
+/*SCENES*/
+
+// ---- build DOM
+if (SC.length !== B.length) console.error('SCENES ' + SC.length + ' vs BLOCKS ' + B.length);
+const host = $('scenes');
+SC.forEach((sc, i) => { const d = document.createElement('div'); d.className = 'scene'; d.id = 's' + i; d.innerHTML = sc.html; host.appendChild(d); sc.el = d; });
+const SCT = SC.map((_, i) => i === 0 ? 0 : S[i]).concat([DUR]);
+// word-by-word caption chunks (max 3 words), spoken word in orange
+const CH3 = []; { let cur = []; B.forEach(b => { b.words.forEach(w => { if (/ /.test(w.w.trim())) { if (cur.length) CH3.push(cur); CH3.push([w]); cur = []; return; } cur.push(w); if (cur.length === 3 || /[.?!:,]$/.test(w.w)) { CH3.push(cur); cur = []; } }); if (cur.length) { CH3.push(cur); cur = []; } }); }
+function caption(t) { let h = ''; for (const ch of CH3) { const a = ch[0].t, z = ch[ch.length - 1].t + Math.max(ch[ch.length - 1].d, .25) + .15; if (t >= a && t < z) { h = ch.map(w => t >= w.t && (w === ch[ch.length - 1] || t < ch[ch.indexOf(w) + 1].t) ? `<b>${w.w.replace(/[<>]/g, '')}</b>` : w.w.replace(/[<>]/g, '')).join(' '); break; } } $('cap').innerHTML = h; }
+const gc = $('grain'), gx = gc.getContext('2d'); const gimg = gx.createImageData(360, 640);
+function grain(f) { let s = f * 9301 + 49297; const d = gimg.data; for (let i = 0; i < d.length; i += 4) { s = (s * 1103515245 + 12345) & 0x7fffffff; const v = s >> 23; d[i] = d[i + 1] = d[i + 2] = v; d[i + 3] = 255; } gx.putImageData(gimg, 0, 0); }
+function render(t) {
+  const f = Math.round(t * 30); let gl = 0;
+  $('flash').style.opacity = 0;
+  for (let i = 0; i < SC.length; i++) {
+    const a = SCT[i], b = SCT[i + 1]; const vis = t >= a - 0.001 && t < b; const el = SC[i].el;
+    el.style.display = vis ? 'block' : 'none'; if (!vis) continue;
+    const k = (t - a) / (b - a); const sinceCut = t - a;
+    let jx = 0; if (i > 0 && sinceCut < .2) { gl = 1 - sinceCut / .2; jx = (rnd(f) - .5) * 50 * gl; }
+    el.style.opacity = 1; el.style.transform = `translateX(${jx}px) scale(${1 + k * .05})`;
+    const bi = i; SC[i].run(t, (pre, n = 0) => W(bi, pre, n), S[i]);
+  }
+  if (gl > 0) $('flash').style.opacity = gl * .5;
+  $('stage').style.filter = gl > 0 ? `hue-rotate(${(rnd(f + 3) - .5) * 40 * gl}deg)` : 'none';
+  caption(t); grain(f % 12); $('grain').style.transform = `translate(${rnd(f) * 40}px,${rnd(f + 1) * 40}px)`;
+}
+window.seek = t => render(t);
+window.collectSFX = () => { for (let i = 0; i < SC.length; i++) { render(S[i] + B[i].dur * .5); } const ev = Object.values(SFX); for (let i = 1; i < SC.length; i++) { ev.push({ t: S[i], fx: 'whoosh' }, { t: S[i], fx: 'glitch' }); } return ev.sort((a, b) => a.t - b.t); };
+render(0);
+</script>
+</body></html>

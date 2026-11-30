@@ -6,7 +6,7 @@ Owner talks Portuguese: every message to the owner is in Portuguese, short.
 Separate from **You Were There POV** (`agent/AGENT.md`, ID `UCqNclACz0xvuvrYg3RP6BkQ`): never touch that channel's videos or files.
 
 ## Cadence (owner's decision, 2026-11-28 night: "post more, more often")
-- **One long video EVERY DAY** (8 to 10 min, 16:9) + **4 vertical cuts (Shorts)** of it, so the channel gets **1 long + 4 Shorts per day**.
+- **One long video EVERY DAY** (8 to 10 min, 16:9) + **4 Shorts** about it (3 built natively in vertical + 1 re-cut, see step 6), so the channel gets **1 long + 4 Shorts per day**.
 - Every run starts by reading `getaway/state.json`. If `last_long` is already **today** (America/Sao_Paulo), **stop quietly** (no notification).
 - Everything is uploaded in this run, scheduled with YouTube's **Programar** (times in Brasília, fuso "(GMT-0300) Horário local"):
   - long video: **day D 15:00** (≈ 1 pm US Eastern, best time for the US audience);
@@ -77,24 +77,50 @@ Fix overlaps, cut text, empty frames. Repeat until clean.
 
 ### 5. Render, sound, thumbnail
 ```
-NODE_PATH=$(npm root -g) node render.cjs     # 2 workers, ~25-35 min for 9 min: run in background and poll
-# sfx.json: whoosh+glitch at each scene start, tick on checks/digits, thump on stamps, typing during typed text, rattle on counters
+NODE_PATH=$(npm root -g) node sfx.cjs        # sfx.json from the page's helpers (whoosh+glitch per scene, ticks, thumps, typing, rattles); also prints word-lookup MISSes
+NODE_PATH=$(npm root -g) node render.cjs     # 2 workers, ~15-25 min for 8-9 min: run in background (nohup) and poll
 python3 mix.py && bash finish.sh             # long.mp4
 ```
 Thumbnail: edit `thumb.html` (1280x720: one record/object on the left, 3-4 huge words on the right, orange keyword) → `node thumb.cjs` → Read `thumb.jpg`.
 Check `long.mp4`: ffprobe duration (8-12 min, never over 15 min), extract 4 frames and Read them.
 Chapters: build "0:00 Intro" + one line per section from `voice.json` block starts and put them in the description.
 
-### 6. Cuts → 4 Shorts
-Write `/home/claude/gc/cuts.json` (see `getaway/episodes/2026-11-27-abagnale/cuts.json`): 4 cuts of **25-45 s**, each made of 1-3 segments
-`[t0, t1]` taken from block boundaries in `voice.json`, each standing alone with its own hook (2-3 lines, one *orange* word) and a strong last line.
-Types: (1) the shocking number/fact, (2) the method step by step, (3) the evidence/record, (4) the twist or quote.
-`python3 /home/claude/canais/getaway/cuts.py /home/claude/gc` → Read every `cuts/<slug>.jpg`.
-Short titles: one concrete strange detail + "#Shorts" (e.g. "Inmate #25367: The Catch Me If You Can Con Man's Prison Card #Shorts").
-Description: hook line, "Full story: {LONG_URL}", short sources line, AI line, 3 hashtags.
+### 6. Four Shorts (owner, 2026-11-30: "Shorts must be different, more viral")
+Research behind it (vendor blogs + YouTube 2023, see 2026-11-30 chat): viewers decide in 1-2 s; 20-45 s story Shorts; something new on screen every
+2-3 s; big word-by-word captions above the bottom 25 % and away from the right 15 %; one fact or question per Short (never a random slice of the long);
+end on the strongest line so the loop restarts cleanly (no "follow/subscribe" outro); watch "Viewed vs swiped away" (>70 %) and "Avg % viewed".
+Every day, 4 different formats (rotate the wording, never copy a script structure word for word):
+| slot | format | how |
+|---|---|---|
+| D 18:00 | **Myth vs Record** ("Everyone thinks X. The record says Y.") | native vertical |
+| D 21:00 | **Best moment, re-cut** (strongest quote/evidence block of the long) | `cuts.py` with `intro` |
+| D+1 09:00 | **5 facts that sound made up** (rapid-fire, each fact 1 scene, last line "And not one of these is made up.") | native vertical |
+| D+1 12:00 | **POV** ("POV: you are the FBI agent on Dec 11, 2008…") or **open question** (alternate days; never accuse living people) | native vertical |
+
+**Native vertical Short** (built from scratch, 1080x1920, 20-40 s, 60-110 words, 5-8 blocks of 1-2 sentences, 1 block = 1 scene):
+```
+mkdir -p /home/claude/gc/shorts/<slug> && cd /home/claude/gc/shorts/<slug>
+cp /home/claude/canais/getaway/engine/{voice.py,mix.py,finish.sh,render.cjs,shot.cjs,sfx.cjs} .
+# script.json = blocks. Block 0 is the hook: the most surprising fact in <= 10 words, also on screen AT FRAME 0 (no fade-in from empty).
+# scenes.js = scene(html, run) calls, same helpers as the long page (W/pop/stp/ty/cnt/ringSet/TILE/DOC/I.* icons).
+python3 voice.py
+python3 -c "t=open('/home/claude/canais/getaway/engine/short_template.html').read();open('index.html','w').write(t.replace('/*SCENES*/',open('scenes.js').read()))"
+NODE_PATH=$(npm root -g) VW=1080 VH=1920 node sfx.cjs            # sfx.json + lists word-lookup MISSes (fix them: TTS merges "May 2000", "in 1992"…)
+NODE_PATH=$(npm root -g) VW=1080 VH=1920 node shot.cjs 0.05 3 8 … # check frames (Read a sheet), then:
+NODE_PATH=$(npm root -g) VW=1080 VH=1920 node render.cjs && python3 mix.py && bash finish.sh && mv long.mp4 short.mp4
+```
+Layout of the template: brand at top, keep all text between y 200 and 1230 and x 70-1010; the page draws its own word-by-word caption at y 1250-1440
+(spoken word orange); bottom 480 px stay clear for YouTube's title/buttons. Text ≥ 90 px for titles, ≥ 30 px labels. Example: `episodes/2026-11-30-madoff/shorts/facts/`.
+
+**Re-cut Short** (`cuts.json` entry with `"intro"`): `python3 /home/claude/canais/getaway/cuts.py /home/claude/gc <slug>` voices a new one-sentence hook
+("FBI agents asked Bernie Madoff for an innocent explanation. This was his answer."), shows it over a slowly zooming still, then 1-2 block segments of the long
+(15-25 s), zoomed 1.12x, with captions. The segment must END on the payoff line so the loop goes back to the hook. Read every `cuts/<slug>.jpg`.
+
+Titles: one concrete strange detail + "#Shorts", no clickbait the video doesn't pay off. Description: hook line, "Full story: {LONG_URL}", short sources line,
+AI line, 3 hashtags (#Shorts #TrueCrime #<Topic>).
 
 ### 7. Publish (built-in browser on the owner's PC)
-1. `upload_src.json` (see the Abagnale example): stamp `YYYYMMDD-<slug>`, items: long (file `long.mp4`, thumb `thumb.jpg`, `publish_at` D 15:00) and the 4 cuts
+1. `upload_src.json` (see the Abagnale example): stamp `YYYYMMDD-<slug>`, items: long (file `long.mp4`, thumb `thumb.jpg`, `publish_at` D 15:00) and the 4 Shorts (file `shorts/<slug>/short.mp4` for native ones, `cuts/<slug>.mp4` for the re-cut)
    with their `publish_at` (D 18:00, D 21:00, D+1 09:00, D+1 12:00). `python3 /home/claude/canais/getaway/publish.py /home/claude/gc /home/claude/canais` → puts files on branch **`media-getaway`**
    (never use `media`, which belongs to the other agent) and prints the upload.json URL.
 2. **Don't disturb the other agent.** The You Were There POV agent uses the same built-in browser from 9:13. Before switching channel, check the Studio tab
@@ -113,13 +139,19 @@ Description: hook line, "Full story: {LONG_URL}", short sources line, AI line, 3
      `gcSchedule(document.querySelector('ytcp-uploads-dialog'), 'YYYY-MM-DD HH:MM')` → click `#done-button` (Programar). If scheduling fails twice,
      publish it as Público right away (never leave a draft) and say so in the notification.
    - "Ainda estamos verificando seu conteúdo": click Ok, keep the dialog open until "Verificações concluídas", then click Programar.
-5. Verify: Conteúdo > Vídeos shows the long as **Programado** for D 15:00 and Conteúdo > Shorts shows the 4 cuts **Programado** at their times
+5. Distribution (owner, 2026-11-30): on the **previous day's long** (already public), post a question comment as the channel
+   (watch page, scroll to comments with JS `ytd-comments#comments` → `scrollBy`, type in "Adicione um comentário…", click **Comentar**), e.g.
+   "Which part surprised you most: X or Y? Sources are in the description." Then try ⋮ > **Fixar no topo** and the Shorts' **Vídeo relacionado**
+   (Short `/edit` → pencil next to "Vídeo relacionado"). On 2026-11-30 both opened "Verifique seu número de telefone": while the channel is not
+   phone-verified, click **Cancelar** and move on (the owner was told; once verified, pin the comment and link every Short to its long).
+6. Verify: Conteúdo > Vídeos shows the long as **Programado** for D 15:00 and Conteúdo > Shorts shows the 4 cuts **Programado** at their times
    (18h, 21h, 09h and 12h of the next day).
-6. **Switch Studio back to You Were There POV** (same menu) and check `location.href` contains `UCqNclACz0xvuvrYg3RP6BkQ`. Always, even after an error.
+7. **Switch Studio back to You Were There POV** (same menu) and check `location.href` contains `UCqNclACz0xvuvrYg3RP6BkQ`. Always, even after an error.
 
 ### 8. Wrap up
 - Update `getaway/state.json`: `last_long` = D, append to `videos` {date, slug, kind:"long", title, url, publish_at} and one entry per cut (kind "cut").
-- Save the episode sources in `getaway/episodes/<YYYY-MM-DD>-<slug>/` (script.json, voice.json, meta.json, cuts.json, upload_src.json, sfx.json, index.html).
+- Save the episode sources in `getaway/episodes/<YYYY-MM-DD>-<slug>/` (script.json, voice.json, meta.json, cuts.json, upload_src.json, sfx.json, index.html)
+  and each native Short's script.json, scenes.js, voice.json under `shorts/<slug>/`.
 - Commit on `main` and push (end the message with the attribution lines from the system reminder).
 - One **PushNotification** in Portuguese: topic, long link + time, the 4 Shorts times.
 - On a failure you can't fix in 2 tries: notify the owner in Portuguese with what failed and what is ready, switch Studio back to You Were There POV, stop.

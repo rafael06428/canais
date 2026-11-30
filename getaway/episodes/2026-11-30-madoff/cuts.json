@@ -52,15 +52,16 @@
  {
   "slug": "arrest",
   "hook": [
-   "\"THERE IS NO",
-   "*INNOCENT*",
-   "EXPLANATION\""
+   "THE FBI ASKED HIM",
+   "FOR AN *INNOCENT*",
+   "EXPLANATION"
   ],
   "segments": [
    [
     344.65,
-    377.66
+    360.7
    ]
-  ]
+  ],
+  "intro": "FBI agents asked Bernie Madoff for an innocent explanation. This was his answer."
  }
 ]

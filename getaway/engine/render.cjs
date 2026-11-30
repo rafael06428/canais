@@ -1,11 +1,11 @@
 // Renderiza a página quadro a quadro (30 fps) em 2 workers, cada um gera um mp4; depois concat.
 const { chromium } = require('playwright');
 const { spawn } = require('child_process');
-const FPS = 30, WORKERS = 2;
+const FPS = 30, WORKERS = 2, VW = +process.env.VW || 1920, VH = +process.env.VH || 1080;
 (async () => {
   const b = await chromium.launch();
-  const probe = await b.newPage({ viewport: { width: 1920, height: 1080 } });
-  await probe.goto('file://' + __dirname + '/index.html'); await probe.waitForTimeout(400);
+  const probe = await b.newPage({ viewport: { width: VW, height: VH } });
+  await probe.goto('file://' + process.cwd() + '/' + (process.env.PAGE || 'index.html')); await probe.waitForTimeout(400);
   const DUR = await probe.evaluate(() => window.DUR); await probe.close();
   const total = Math.ceil(DUR * FPS);
   const per = Math.ceil(total / WORKERS);
@@ -13,9 +13,9 @@ const FPS = 30, WORKERS = 2;
   for (let w = 0; w < WORKERS; w++) {
     jobs.push((async () => {
       const a = w * per, z = Math.min(total, a + per);
-      const pg = await b.newPage({ viewport: { width: 1920, height: 1080 } });
+      const pg = await b.newPage({ viewport: { width: VW, height: VH } });
       pg.on('pageerror', e => console.log('ERR', e.message));
-      await pg.goto('file://' + __dirname + '/index.html'); await pg.waitForTimeout(400);
+      await pg.goto('file://' + process.cwd() + '/' + (process.env.PAGE || 'index.html')); await pg.waitForTimeout(400);
       const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-pix_fmt', 'yuv420p', '-r', String(FPS), `part${w}.mp4`]);
       for (let f = a; f < z; f++) {
         await pg.evaluate(t => window.seek(t), f / FPS);
