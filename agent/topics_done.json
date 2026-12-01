@@ -293,5 +293,65 @@
    "The Whale That Sank a Ship on Purpose (864) -> The Cat That Won a War Medal on a Trapped Warship"
   ],
   "pending": []
+ },
+ {
+  "date": "2026-12-01",
+  "slug": "wager-1741",
+  "title": "24 Hours on the Wager Shipwreck, 1741: Would You Have Survived?",
+  "style": "cartoon",
+  "long_url": "https://youtu.be/W7KP_19rAXE",
+  "shorts": [
+   {
+    "title": "You Have 1 Boat for 81 Men at the End of the World",
+    "url": "https://youtube.com/shorts/81nYQddlyMk",
+    "kind": "cut",
+    "style": "cartoon",
+    "publish_at": "2026-12-01 14:00"
+   },
+   {
+    "title": "The Pig That Swam Away From a Sinking Warship",
+    "url": "https://youtube.com/shorts/uud1ykB7-jA",
+    "kind": "standalone",
+    "style": "ai",
+    "publish_at": "2026-12-01 17:30",
+    "story": "Tirpitz the pig, SMS Dresden scuttled off Robinson Crusoe Island, March 1915",
+    "copied_formula": "The Whale That Sank a Ship on Purpose (animal doing something, 866 views)"
+   },
+   {
+    "title": "A Room Full of Brandy Decided Who Drowned on This Shipwreck",
+    "url": "https://youtube.com/shorts/RB4DHj9TLi8",
+    "kind": "cut",
+    "style": "cartoon",
+    "publish_at": "2026-12-01 21:00"
+   },
+   {
+    "title": "Found in the Arctic After 168 Years: A Ship With Its Plates Still Stacked",
+    "url": "https://youtube.com/shorts/aYeEleyGM1Y",
+    "kind": "standalone",
+    "style": "cartoon",
+    "publish_at": "2026-12-02 00:30",
+    "story": "HMS Terror (Franklin expedition) found in Terror Bay 2016 after Inuk hunter Sammy Kogvik's tip",
+    "copied_formula": "Found in Tsunami Debris: A Young Man and His Dog (discovery, 713 views, published 11-24)"
+   },
+   {
+    "title": "Your Paycheck Decided If You Were Hanged for Mutiny",
+    "url": "https://youtube.com/shorts/JXPbP4TbVSs",
+    "kind": "cut",
+    "style": "cartoon",
+    "publish_at": "2026-12-02 04:00"
+   },
+   {
+    "title": "You're 17 and Shipwrecked at the End of the World",
+    "url": "https://youtube.com/shorts/Dxsm8UPll3I",
+    "kind": "cut",
+    "style": "cartoon",
+    "publish_at": "2026-12-02 07:30"
+   }
+  ],
+  "copied_formula": [
+   "Found in Tsunami Debris (713, 3-10 days old) -> Found in the Arctic After 168 Years (HMS Terror)",
+   "The Whale That Sank a Ship on Purpose (866) -> The Pig That Swam Away From a Sinking Warship"
+  ],
+  "pending": []
  }
 ]

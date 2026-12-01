@@ -1,0 +1,3296 @@
+{
+ "slug": "wager-1741",
+ "title": "24 Hours on the Wager, 1741",
+ "title_yt": "24 Hours on the Wager Shipwreck, 1741: Would You Have Survived?",
+ "description": "May 1741. You're a young seaman on HMS Wager, part of Commodore Anson's squadron, sailing up the coast of Patagonia after a brutal passage around Cape Horn. Scurvy has crippled the crew, the captain is injured, and there's land where there shouldn't be. Then, at 4:30 in the morning, the rocks. Hour by hour, what would you have done, and would you have survived?\n\n{CHAPTERS}\n\nSources: Wikipedia, \"HMS Wager (1739)\", \"Wager Mutiny\", \"George Anson's voyage around the world\", \"John Byron\", \"John Bulkeley\"; The Conversation (2023) on David Grann's \"The Wager\"; CBS News 60 Minutes (2023); Damn Interesting, \"Dead Reckoning\"; World Archaeology and Divernet on the 2006-2007 wreck expeditions; the published narratives of John Bulkeley and John Cummins (1743) and John Byron (1768).\n\nSources disagree on several details: the size of the crew (120 to 250, depending on whether marines and invalids are counted), how many reached shore (about 140 to 145), dates of the boat voyages, and how many men finally came home. The main character is fictional; the ship, the wreck and the named people are real. Animated story, with AI-assisted narration, based on historical accounts.\n\n#History #POV #Shipwreck",
+ "tags": [
+  "hms wager",
+  "the wager",
+  "wager mutiny",
+  "shipwreck",
+  "1741",
+  "anson",
+  "john byron",
+  "patagonia",
+  "castaways",
+  "would you survive",
+  "history",
+  "pov history",
+  "animated history",
+  "true story",
+  "david grann"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "thumb_text": "SHIPWRECKED AT\nWORLD'S END",
+ "thumb_scene": 34,
+ "thumb_t": 3.0,
+ "thumb_dx": 340,
+ "title_card": {
+  "after_scene": 4,
+  "lines": [
+   "24 HOURS ON THE WAGER",
+   "WOULD YOU HAVE SURVIVED?"
+  ]
+ },
+ "style": "cartoon",
+ "chapters": [
+  {
+   "title": "",
+   "yt_chapter": "Intro",
+   "scenes": [
+    {
+     "text": "Twenty-four hours from now, your ship will be smashed on the rocks, at the very end of the world.",
+     "v": {
+      "bg": "wagersea",
+      "items": [
+       {
+        "k": "rocks",
+        "x": 640,
+        "y": 640,
+        "s": 1.3,
+        "n": 7
+       },
+       {
+        "k": "ship",
+        "x": 640,
+        "y": 470,
+        "s": 0.8,
+        "waterY": 506.8,
+        "broken": 1,
+        "tilt": 8,
+        "tiltDur": 2
+       }
+      ],
+      "storm": 2,
+      "time": "stormnight",
+      "fx": [
+       "rain"
+      ],
+      "badge": [
+       "MAY 13, 1741",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "And somewhere below your feet, there's a locked room full of brandy and wine. Remember that room.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "barrel",
+        "x": 480,
+        "y": 600,
+        "s": 1.1,
+        "label": "BRANDY"
+       },
+       {
+        "k": "barrel",
+        "x": 640,
+        "y": 600,
+        "s": 1.1
+       },
+       {
+        "k": "barrel",
+        "x": 800,
+        "y": 600,
+        "s": 1.1,
+        "label": "WINE"
+       },
+       {
+        "k": "text",
+        "text": "REMEMBER THIS ROOM",
+        "fs": 56,
+        "y": 130,
+        "at": "@remember"
+       }
+      ],
+      "fx": [
+       "dark"
+      ],
+      "cam": "zoom",
+      "zoomAt": 0.4,
+      "cx": 640,
+      "cy": 500,
+      "focus": 640
+     }
+    },
+    {
+     "text": "What happens after the wreck will become one of the strangest survival stories ever told. Starvation. Mutiny. Murder. And two groups who come home with two different stories.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "face": "worry"
+       }
+      ],
+      "storm": 1,
+      "wreck": true,
+      "fx": [
+       "rain"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Hour by hour, you'll face the choices they faced. And by the end, you'll know whether you would have survived.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 640,
+        "y": 640,
+        "s": 1.1,
+        "face": "stern"
+       }
+      ],
+      "storm": 2,
+      "time": "grey",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "1740  ·  THE SQUADRON",
+   "yt_chapter": "1740: The squadron",
+   "scenes": [
+    {
+     "text": "September eighteenth, 1740. Six British warships sail from Spithead, on the south coast of England.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "x": 400,
+        "y": 470,
+        "s": 0.6,
+        "waterY": 497.6,
+        "sails": "set"
+       },
+       {
+        "k": "ship",
+        "x": 760,
+        "y": 450,
+        "s": 0.5,
+        "waterY": 473.0,
+        "sails": "set"
+       },
+       {
+        "k": "ship",
+        "x": 1060,
+        "y": 480,
+        "s": 0.55,
+        "waterY": 505.3,
+        "sails": "set"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "SEPT 18, 1740",
+       "SPITHEAD"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Britain is at war with Spain. Their commander, George Anson, has orders to sail around South America and raid Spain's Pacific empire.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M520 60 Q600 160 590 260 Q580 380 620 470 Q650 560 700 640 L760 700 L700 700 Q600 600 560 500 Q520 380 540 260 Q545 160 500 70Z\" fill=\"#c9b88a\"/><path d=\"M760 60 Q900 120 980 200 Q1060 300 1000 420 Q930 520 820 600 L760 700\" fill=\"none\"/></g><circle cx=\"548\" cy=\"470\" r=\"14\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/>"
+       },
+       {
+        "k": "p",
+        "role": "admiral",
+        "x": 300,
+        "y": 640,
+        "s": 1.1,
+        "face": "stern",
+        "pose": "point"
+       }
+      ],
+      "color": "#2f4a6a",
+      "focus": 560
+     }
+    },
+    {
+     "text": "You're a young seaman on the smallest of the warships, the Wager. She used to be a merchant ship, built to carry spices and cloth from India.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 640,
+        "y": 640,
+        "s": 1.1,
+        "face": "calm"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "THE WAGER",
+       "x": 640,
+       "y": 210
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Now her hold is crammed with the squadron's supplies. Spare guns. Shot. Barrels of food. And spirits for the crew.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "barrel",
+        "x": 360,
+        "y": 600
+       },
+       {
+        "k": "barrel",
+        "x": 480,
+        "y": 600
+       },
+       {
+        "k": "cannon",
+        "x": 800,
+        "y": 600,
+        "s": 1
+       },
+       {
+        "k": "barrel",
+        "x": 1060,
+        "y": 600
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "She also carries soldiers. Many are old, sick men called invalids. Some can barely walk.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "p",
+        "role": "marine41",
+        "x": 460,
+        "y": 640,
+        "s": 1,
+        "face": "sad"
+       },
+       {
+        "k": "p",
+        "role": "townsman",
+        "x": 760,
+        "y": 640,
+        "s": 0.95,
+        "face": "worry",
+        "look": {
+         "wig": "#d8d0c0",
+         "hat": "none"
+        }
+       }
+      ],
+      "focus": 620
+     }
+    },
+    {
+     "text": "Your captain is Dandy Kidd. And your first big test is waiting at the bottom of the world. Cape Horn.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "officer",
+        "x": 640,
+        "y": 640,
+        "s": 1.15,
+        "face": "stern"
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "MARCH 1741  ·  CAPE HORN",
+   "yt_chapter": "March 1741: Cape Horn",
+   "scenes": [
+    {
+     "text": "March, 1741. The Wager rounds Cape Horn, in the cold southern autumn.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "x": 640,
+        "y": 470,
+        "s": 0.9,
+        "waterY": 511.4,
+        "broken": 1
+       }
+      ],
+      "storm": 3,
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "badge": [
+       "MARCH 1741",
+       "CAPE HORN"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "For weeks, the wind and waves never stop. Sails rip. Ropes freeze. Men fall from the rigging.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 520,
+        "y": 640,
+        "s": 1.05,
+        "pose": "cling",
+        "face": "shock"
+       },
+       {
+        "k": "p",
+        "role": "tar41",
+        "x": 820,
+        "y": 640,
+        "s": 1,
+        "pose": "cling",
+        "face": "worry"
+       }
+      ],
+      "storm": 3,
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "And a worse enemy is already on board. Scurvy. There's no fresh fruit or vegetables, and bodies start falling apart.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "text",
+        "text": "SCURVY",
+        "fs": 110,
+        "y": 200,
+        "at": "@scurvy",
+        "c": "#e8c14a"
+       }
+      ],
+      "fx": [
+       "dark"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Gums swell. Teeth come loose. Old wounds, healed years ago, open up again.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "p",
+        "role": "tar41",
+        "x": 640,
+        "y": 640,
+        "s": 1.1,
+        "face": "sad",
+        "pose": "sit"
+       }
+      ],
+      "fx": [
+       "dark"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Across the squadron, hundreds of men die. They're buried at sea, one after another.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "x": 640,
+        "y": 470,
+        "s": 0.9,
+        "waterY": 511.4,
+        "broken": 1
+       }
+      ],
+      "time": "grey",
+      "storm": 1,
+      "fx": [
+       "sepia"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Captain Kidd is dead too. He fell ill before the Horn. His replacement is Lieutenant David Cheap.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "cheap",
+        "x": 640,
+        "y": 640,
+        "s": 1.15,
+        "face": "stern",
+        "look": {
+         "sling": 0
+        }
+       }
+      ],
+      "time": "grey",
+      "storm": 1,
+      "bubble": {
+       "text": "I COMMAND NOW",
+       "x": 640,
+       "y": 210
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Cheap is brave, stubborn, and proud. He's never commanded a ship this size before.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "cheap",
+        "x": 560,
+        "y": 640,
+        "s": 1.1,
+        "face": "stern",
+        "look": {
+         "sling": 0
+        }
+       },
+       {
+        "k": "p",
+        "role": "you",
+        "x": 840,
+        "y": 640,
+        "s": 1,
+        "face": "worry"
+       }
+      ],
+      "time": "grey",
+      "focus": 680
+     }
+    },
+    {
+     "text": "Then, in the storms, the Wager loses sight of the other ships. Now you're alone.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "x": 640,
+        "y": 470,
+        "s": 0.8,
+        "waterY": 506.8,
+        "broken": 1
+       }
+      ],
+      "storm": 2,
+      "time": "grey",
+      "fx": [
+       "rain"
+      ],
+      "cam": "out",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Cheap's orders say to meet the squadron at an island off the coast of Chile. He's determined to get there.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M520 60 Q600 160 590 260 Q580 380 620 470 Q650 560 700 640 L760 700 L700 700 Q600 600 560 500 Q520 380 540 260 Q545 160 500 70Z\" fill=\"#c9b88a\"/><path d=\"M760 60 Q900 120 980 200 Q1060 300 1000 420 Q930 520 820 600 L760 700\" fill=\"none\"/></g><circle cx=\"548\" cy=\"470\" r=\"14\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/>"
+       },
+       {
+        "k": "p",
+        "role": "cheap",
+        "x": 300,
+        "y": 640,
+        "s": 1.05,
+        "face": "stern",
+        "pose": "point",
+        "look": {
+         "sling": 0
+        }
+       }
+      ],
+      "color": "#2f4a6a",
+      "focus": 560
+     }
+    }
+   ]
+  },
+  {
+   "title": "MAY 13  ·  9 AM  ·  LAND?",
+   "yt_chapter": "May 13, 9 AM: Land?",
+   "scenes": [
+    {
+     "text": "May thirteenth, 1741. Nine in the morning. You're running north, along a coast nobody on board has seen.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 640,
+        "y": 640,
+        "s": 1.05,
+        "face": "look"
+       }
+      ],
+      "storm": 2,
+      "time": "grey",
+      "fx": [
+       "rain"
+      ],
+      "badge": [
+       "MAY 13, 1741",
+       "9 AM"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "The carpenter, John Cummins, stares through the rain. He thinks he sees land to the west.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "cummins",
+        "x": 560,
+        "y": 640,
+        "s": 1.1,
+        "face": "worry",
+        "pose": "point"
+       }
+      ],
+      "storm": 2,
+      "time": "grey",
+      "fx": [
+       "rain"
+      ],
+      "bubble": {
+       "text": "LAND?",
+       "x": 600,
+       "y": 210
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Land to the west means you're inside a giant bay. A trap, with rocks on every side.",
+     "v": {
+      "bg": "wagersea",
+      "items": [
+       {
+        "k": "rocks",
+        "x": 320,
+        "y": 640,
+        "n": 4
+       },
+       {
+        "k": "rocks",
+        "x": 1000,
+        "y": 650,
+        "n": 4
+       }
+      ],
+      "storm": 2,
+      "time": "grey",
+      "fx": [
+       "rain"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "But the officer of the watch, Lieutenant Baynes, sees nothing. He doesn't report it to the captain.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "baynes",
+        "x": 640,
+        "y": 640,
+        "s": 1.1,
+        "face": "calm"
+       }
+      ],
+      "storm": 2,
+      "time": "grey",
+      "fx": [
+       "rain"
+      ],
+      "bubble": {
+       "text": "NOTHING THERE",
+       "x": 640,
+       "y": 210
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Two in the afternoon. Now everybody can see it. Mountains, close, to the west and northwest.",
+     "v": {
+      "bg": "wagersea",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 640,
+        "y": 650,
+        "s": 1,
+        "face": "shock",
+        "pose": "point"
+       }
+      ],
+      "storm": 2,
+      "time": "grey",
+      "badge": [
+       "MAY 13, 1741",
+       "2 PM"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "All hands are called on deck. But scurvy has left only a few men strong enough to haul the sails.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 440,
+        "y": 640,
+        "s": 1,
+        "face": "stern",
+        "pose": "cling"
+       },
+       {
+        "k": "p",
+        "role": "tar41",
+        "x": 700,
+        "y": 640,
+        "s": 0.95,
+        "face": "sad"
+       },
+       {
+        "k": "p",
+        "role": "marine41",
+        "x": 940,
+        "y": 640,
+        "s": 0.95,
+        "face": "sad"
+       }
+      ],
+      "storm": 2,
+      "time": "grey",
+      "fx": [
+       "rain"
+      ],
+      "bubble": {
+       "text": "ALL HANDS!",
+       "x": 440,
+       "y": 210
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Captain Cheap rushes forward. On the wet ladder, he slips and falls. His shoulder is dislocated.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "cheap",
+        "x": 640,
+        "y": 640,
+        "s": 1.1,
+        "face": "shock",
+        "lean": -25
+       }
+      ],
+      "storm": 2,
+      "time": "grey",
+      "fx": [
+       "rain"
+      ],
+      "shakeAt": 0.8,
+      "focus": 640
+     }
+    },
+    {
+     "text": "He's carried below, in terrible pain. Now the ship has no captain on deck.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "p",
+        "role": "cheap",
+        "x": 640,
+        "y": 640,
+        "s": 1.1,
+        "face": "sad",
+        "pose": "sit"
+       }
+      ],
+      "fx": [
+       "dark"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Do you go up into the rigging, in the dark and the freezing rain, to fight the sails? Or do you stay below, with the sick?",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 640,
+        "y": 640,
+        "s": 1.05,
+        "face": "worry"
+       }
+      ],
+      "storm": 2,
+      "time": "dusk",
+      "bubble": {
+       "text": "GO UP?",
+       "x": 360,
+       "y": 230
+      },
+      "bubble2": {
+       "text": "STAY BELOW?",
+       "x": 920,
+       "y": 230,
+       "at": "@stay",
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "You climb. All night, the crew tries to claw the ship away from the shore.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 560,
+        "y": 640,
+        "s": 1,
+        "pose": "cling",
+        "face": "stern"
+       },
+       {
+        "k": "p",
+        "role": "tar41",
+        "x": 820,
+        "y": 640,
+        "s": 1,
+        "pose": "cling",
+        "face": "stern"
+       }
+      ],
+      "storm": 3,
+      "time": "stormnight",
+      "fx": [
+       "rain"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "MAY 14  ·  4:30 AM  ·  THE ROCKS",
+   "yt_chapter": "May 14, 4:30 AM: The rocks",
+   "scenes": [
+    {
+     "text": "May fourteenth. Four thirty in the morning. It's still pitch dark.",
+     "v": {
+      "bg": "black",
+      "items": [
+       {
+        "k": "text",
+        "text": "4:30 AM",
+        "fs": 130,
+        "y": 360,
+        "c": "#fff",
+        "at": 0.3
+       }
+      ],
+      "badge": [
+       "MAY 14, 1741",
+       "4:30 AM"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Then, a shudder runs through the whole ship. She's struck a rock.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 640,
+        "y": 640,
+        "s": 1.05,
+        "face": "shock",
+        "pose": "cling"
+       }
+      ],
+      "storm": 3,
+      "time": "stormnight",
+      "fx": [
+       "rain",
+       "shake"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "She hits again, and again. The tiller snaps. Now nobody can steer.",
+     "v": {
+      "bg": "wagersea",
+      "items": [
+       {
+        "k": "rocks",
+        "x": 640,
+        "y": 650,
+        "s": 1.2,
+        "n": 6
+       },
+       {
+        "k": "ship",
+        "x": 640,
+        "y": 470,
+        "s": 0.8,
+        "waterY": 506.8,
+        "broken": 1,
+        "tilt": 10,
+        "tiltDur": 1
+       }
+      ],
+      "storm": 3,
+      "time": "stormnight",
+      "fx": [
+       "rain"
+      ],
+      "shakeAt": 0.4,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Water pours into the hold. Some of the sick men are too weak to leave their hammocks. They never come up.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<rect y=\"600\" width=\"1280\" height=\"120\" fill=\"#2f5468\" opacity=\".85\"/>"
+       }
+      ],
+      "storm": 2,
+      "fx": [
+       "dark"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Waves sweep the deck. Men cling to anything they can find.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 480,
+        "y": 640,
+        "s": 1,
+        "pose": "cling",
+        "face": "shock"
+       },
+       {
+        "k": "p",
+        "role": "tar41",
+        "x": 760,
+        "y": 640,
+        "s": 1,
+        "pose": "cling",
+        "face": "shock"
+       },
+       {
+        "k": "wave",
+        "dur": 1.6
+       }
+      ],
+      "storm": 3,
+      "time": "stormnight",
+      "fx": [
+       "rain"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "As the sky gets lighter, the ship strikes one last time, and sticks fast between the rocks.",
+     "v": {
+      "bg": "wagersea",
+      "items": [
+       {
+        "k": "rocks",
+        "x": 640,
+        "y": 650,
+        "s": 1.2,
+        "n": 6
+       },
+       {
+        "k": "ship",
+        "x": 640,
+        "y": 480,
+        "s": 0.8,
+        "waterY": 516.8,
+        "broken": 2,
+        "tilt": 14
+       }
+      ],
+      "storm": 2,
+      "time": "dawn",
+      "fx": [
+       "rain"
+      ],
+      "shakeAt": 1,
+      "focus": 640
+     }
+    },
+    {
+     "text": "She's not sinking yet. She's stuck, within sight of an island of black rock and dark, dripping forest.",
+     "v": {
+      "bg": "island",
+      "items": [],
+      "storm": 1,
+      "wreck": true,
+      "wreckX": 900,
+      "time": "dawn",
+      "fx": [
+       "rain"
+      ],
+      "cam": "out",
+      "focus": 700
+     }
+    },
+    {
+     "text": "This is the coast of Patagonia, in southern Chile. Winter is coming. And on this coast, it rains on most days of the year.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M520 60 Q600 160 590 260 Q580 380 620 470 Q650 560 700 640 L760 700 L700 700 Q600 600 560 500 Q520 380 540 260 Q545 160 500 70Z\" fill=\"#c9b88a\"/><path d=\"M760 60 Q900 120 980 200 Q1060 300 1000 420 Q930 520 820 600 L760 700\" fill=\"none\"/></g><circle cx=\"548\" cy=\"470\" r=\"14\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/>"
+       },
+       {
+        "k": "text",
+        "text": "WAGER ISLAND",
+        "fs": 56,
+        "y": 120,
+        "at": "@Patagonia"
+       }
+      ],
+      "color": "#2f4a6a",
+      "focus": 560
+     }
+    }
+   ]
+  },
+  {
+   "title": "MAY 14  ·  MORNING  ·  THE BRANDY",
+   "yt_chapter": "May 14, morning: The brandy",
+   "scenes": [
+    {
+     "text": "The officers start getting the boats over the side. The sick go first.",
+     "v": {
+      "bg": "wagersea",
+      "items": [
+       {
+        "k": "boat",
+        "x": 520,
+        "y": 600
+       },
+       {
+        "k": "rocks",
+        "x": 1060,
+        "y": 650,
+        "n": 3
+       }
+      ],
+      "storm": 1,
+      "time": "dawn",
+      "fx": [
+       "rain"
+      ],
+      "focus": 600
+     }
+    },
+    {
+     "text": "But some of the crew have other plans. They break into the locked room. The brandy and the wine.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "p",
+        "role": "king41",
+        "x": 520,
+        "y": 640,
+        "s": 1.05,
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "tar41",
+        "x": 780,
+        "y": 640,
+        "s": 1,
+        "face": "happy"
+       },
+       {
+        "k": "barrel",
+        "x": 1050,
+        "y": 600,
+        "label": "BRANDY"
+       }
+      ],
+      "fx": [
+       "dark"
+      ],
+      "bubble": {
+       "text": "IT'S OURS!",
+       "x": 520,
+       "y": 200
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "They smash open the officers' chests. They put on the officers' fine coats, with gold lace, and swagger around the deck.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "king41",
+        "x": 640,
+        "y": 640,
+        "s": 1.15,
+        "face": "happy",
+        "pose": "armsup"
+       }
+      ],
+      "storm": 1,
+      "time": "dawn",
+      "fx": [
+       "rain"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Among them, by several accounts, is the boatswain, John King. He's supposed to keep order. Instead, he's drinking.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "king41",
+        "x": 640,
+        "y": 640,
+        "s": 1.15,
+        "face": "happy"
+       }
+      ],
+      "storm": 1,
+      "time": "dawn",
+      "bubble": {
+       "text": "THE BOSUN?!",
+       "x": 640,
+       "y": 210
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "They're having the party of their lives. And some of them refuse to leave the ship at all.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "king41",
+        "x": 520,
+        "y": 640,
+        "s": 1.05,
+        "face": "stern",
+        "pose": "point"
+       },
+       {
+        "k": "p",
+        "role": "tar41",
+        "x": 800,
+        "y": 640,
+        "s": 1,
+        "face": "happy"
+       }
+      ],
+      "storm": 1,
+      "time": "dawn",
+      "bubble": {
+       "text": "WE STAY!",
+       "x": 800,
+       "y": 210
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "So here's your choice. The brandy is right there. It's warm, and you're freezing and terrified.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 520,
+        "y": 640,
+        "s": 1.05,
+        "face": "worry"
+       },
+       {
+        "k": "barrel",
+        "x": 820,
+        "y": 600,
+        "s": 1.2,
+        "label": "BRANDY"
+       }
+      ],
+      "fx": [
+       "dark"
+      ],
+      "bubble": {
+       "text": "ONE DRINK?",
+       "x": 520,
+       "y": 210
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Or the boat. A small, open boat, heading for a freezing, empty shore.",
+     "v": {
+      "bg": "wagersea",
+      "items": [
+       {
+        "k": "boat",
+        "x": 640,
+        "y": 600,
+        "s": 1.2
+       }
+      ],
+      "storm": 1,
+      "time": "dawn",
+      "fx": [
+       "rain"
+      ],
+      "bubble": {
+       "text": "THE BOAT?",
+       "x": 640,
+       "y": 230
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "You take the boat. Rowing through the cold spray, you watch the Wager shrink behind you.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 640,
+        "y": 760,
+        "s": 0.9,
+        "pose": "row",
+        "face": "stern"
+       },
+       {
+        "k": "boat",
+        "x": 640,
+        "y": 640,
+        "s": 1.3
+       }
+      ],
+      "storm": 1,
+      "wreck": true,
+      "wreckX": 1060,
+      "time": "dawn",
+      "fx": [
+       "rain"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "MAY 14  ·  AFTERNOON  ·  ASHORE",
+   "yt_chapter": "May 14, afternoon: Ashore",
+   "scenes": [
+    {
+     "text": "You stagger onto a beach of slippery rocks. Behind it, the forest is so thick you can barely push into it.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 640,
+        "y": 650,
+        "s": 1.05,
+        "face": "worry",
+        "pose": "walk"
+       }
+      ],
+      "storm": 1,
+      "fx": [
+       "rain"
+      ],
+      "badge": [
+       "MAY 14, 1741",
+       "AFTERNOON"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Over the next day or two, about a hundred and forty men make it ashore. Soaked, starving, and sick.",
+     "v": {
+      "bg": "black",
+      "items": [
+       {
+        "k": "count",
+        "to": 140,
+        "pre": "ABOUT ",
+        "at": 0.4,
+        "dur": 1.6,
+        "fs": 130,
+        "y": 360
+       },
+       {
+        "k": "text",
+        "text": "ASHORE",
+        "fs": 60,
+        "y": 480,
+        "c": "#fff",
+        "at": "@ashore"
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Captain Cheap is brought ashore too, his arm strapped to his chest. He's still in command. Or so he thinks.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "cheap",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "face": "stern"
+       }
+      ],
+      "storm": 1,
+      "fx": [
+       "rain"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "It rains. It keeps raining. The wind cuts straight through your wet clothes.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 500,
+        "y": 650,
+        "s": 1,
+        "face": "sad",
+        "shiver": 1
+       },
+       {
+        "k": "p",
+        "role": "tar41",
+        "x": 760,
+        "y": 650,
+        "s": 0.95,
+        "face": "sad",
+        "shiver": 1
+       }
+      ],
+      "storm": 2,
+      "fx": [
+       "rain"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "For shelter, the men drag sails and spars up from the beach and build crude tents.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 560,
+        "y": 650,
+        "s": 1,
+        "face": "stern",
+        "pose": "hold"
+       },
+       {
+        "k": "p",
+        "role": "cummins",
+        "x": 800,
+        "y": 650,
+        "s": 1,
+        "face": "stern"
+       }
+      ],
+      "hut": true,
+      "hutX": 1040,
+      "storm": 1,
+      "fx": [
+       "rain"
+      ],
+      "focus": 760
+     }
+    },
+    {
+     "text": "Food? Almost nothing. Whatever floats ashore from the wreck, and shellfish scraped off the rocks.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "shells",
+        "x": 640,
+        "y": 650,
+        "n": 8
+       },
+       {
+        "k": "p",
+        "role": "you",
+        "x": 640,
+        "y": 640,
+        "s": 1,
+        "face": "worry",
+        "pose": "kneel"
+       }
+      ],
+      "storm": 1,
+      "fx": [
+       "rain"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "And one green plant that grows along the shore. Wild celery. Nobody knows it yet, but it's what slowly starts curing their scurvy.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "celery",
+        "x": 480,
+        "y": 650,
+        "s": 1.2
+       },
+       {
+        "k": "p",
+        "role": "you",
+        "x": 760,
+        "y": 650,
+        "s": 1,
+        "face": "look",
+        "pose": "point"
+       }
+      ],
+      "storm": 1,
+      "focus": 620
+     }
+    },
+    {
+     "text": "That first night, you lie in a wet tent, listening to the surf. Out on the wreck, the men who stayed aboard are still drinking.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "campfire",
+        "x": 640,
+        "y": 640
+       }
+      ],
+      "hut": true,
+      "hutX": 1000,
+      "time": "night",
+      "storm": 1,
+      "wreck": true,
+      "wreckX": 380,
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "MAY 15  ·  THE SHIP BREAKS",
+   "yt_chapter": "May 15: The ship breaks",
+   "scenes": [
+    {
+     "text": "According to Byron, some of them even fire one of the ship's guns toward the shore.",
+     "v": {
+      "bg": "wagersea",
+      "items": [
+       {
+        "k": "rocks",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "n": 6
+       },
+       {
+        "k": "ship",
+        "x": 640,
+        "y": 480,
+        "s": 0.8,
+        "waterY": 516.8,
+        "broken": 2,
+        "tilt": 14,
+        "lights": true
+       }
+      ],
+      "storm": 1,
+      "time": "night",
+      "fx": [
+       "rain"
+      ],
+      "shakeAt": 1.5,
+      "bubble": {
+       "text": "BOOM",
+       "x": 900,
+       "y": 200,
+       "at": 1.5
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "The next day, Friday, the wind rises again. The Wager breaks in the middle.",
+     "v": {
+      "bg": "wagersea",
+      "items": [
+       {
+        "k": "rocks",
+        "x": 640,
+        "y": 650,
+        "s": 1.2,
+        "n": 6
+       },
+       {
+        "k": "ship",
+        "x": 640,
+        "y": 480,
+        "s": 0.8,
+        "waterY": 516.8,
+        "broken": 3,
+        "tilt": 14,
+        "sink": 0.3,
+        "sinkAt": 0.8
+       }
+      ],
+      "storm": 3,
+      "time": "grey",
+      "fx": [
+       "rain"
+      ],
+      "badge": [
+       "MAY 15, 1741",
+       null
+      ],
+      "shakeAt": 1,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Many of the drunken men are still below decks. Most of them drown. Only a few are pulled out alive.",
+     "v": {
+      "bg": "black",
+      "items": [
+       {
+        "k": "text",
+        "text": "MOST OF THEM DROWNED",
+        "fs": 60,
+        "y": 360,
+        "c": "#fff",
+        "at": 0.4
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Some come ashore still wearing stolen lace and gold buttons. Cheap is furious.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "king41",
+        "x": 500,
+        "y": 650,
+        "s": 1.05,
+        "face": "worry"
+       },
+       {
+        "k": "p",
+        "role": "cheap",
+        "x": 800,
+        "y": 650,
+        "s": 1.1,
+        "face": "stern"
+       }
+      ],
+      "storm": 1,
+      "fx": [
+       "rain"
+      ],
+      "bubble": {
+       "text": "THIEVES!",
+       "x": 800,
+       "y": 210
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Twenty-four hours ago, you were on a warship. Now you're a castaway on an island with no name.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "face": "sad"
+       }
+      ],
+      "storm": 1,
+      "wreck": true,
+      "wreckX": 1040,
+      "time": "dusk",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "JUNE 1741  ·  ISLAND OF MISERY",
+   "yt_chapter": "June 1741: Island of misery",
+   "scenes": [
+    {
+     "text": "The weeks pass. The men name the hill above the camp Mount Misery.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "text",
+        "text": "MOUNT MISERY",
+        "fs": 60,
+        "y": 100,
+        "at": "@Misery"
+       }
+      ],
+      "mount": true,
+      "storm": 1,
+      "fx": [
+       "rain"
+      ],
+      "badge": [
+       "JUNE 1741",
+       "WAGER ISLAND"
+      ],
+      "focus": 420
+     }
+    },
+    {
+     "text": "Food is everything now. Stealing it becomes the worst crime on the island.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "tar41",
+        "x": 560,
+        "y": 650,
+        "s": 1,
+        "face": "worry",
+        "pose": "hold"
+       },
+       {
+        "k": "p",
+        "role": "you",
+        "x": 820,
+        "y": 650,
+        "s": 1,
+        "face": "shock"
+       }
+      ],
+      "storm": 1,
+      "fx": [
+       "rain"
+      ],
+      "focus": 680
+     }
+    },
+    {
+     "text": "One of the young officers, seventeen-year-old midshipman John Byron, has a dog that follows him everywhere.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "byron",
+        "x": 560,
+        "y": 650,
+        "s": 1.05,
+        "face": "happy"
+       },
+       {
+        "k": "dog",
+        "x": 780,
+        "y": 640,
+        "s": 0.9
+       }
+      ],
+      "storm": 1,
+      "focus": 660
+     }
+    },
+    {
+     "text": "One day, starving men take the dog. Byron later admits that, weeks after, hunger drove him to eat what was left.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "byron",
+        "x": 640,
+        "y": 650,
+        "s": 1.05,
+        "face": "sad"
+       }
+      ],
+      "storm": 1,
+      "fx": [
+       "rain"
+      ],
+      "time": "dusk",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Then, one morning, canoes appear. Local people, who have lived in these cold channels for thousands of years.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "canoe",
+        "x": 760,
+        "y": 545,
+        "s": 0.9,
+        "dx": 180,
+        "dxDur": 6
+       },
+       {
+        "k": "p",
+        "role": "kaw",
+        "x": 760,
+        "y": 530,
+        "s": 0.5,
+        "face": "calm",
+        "dx": 180,
+        "dxDur": 6
+       }
+      ],
+      "storm": 0,
+      "time": "grey",
+      "focus": 860
+     }
+    },
+    {
+     "text": "They're the Kawésqar, or Chono, as the castaways call them. They travel by canoe, and even keep a small fire burning inside it.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "canoe",
+        "x": 900,
+        "y": 548,
+        "s": 1.1
+       },
+       {
+        "k": "p",
+        "role": "kaw",
+        "x": 830,
+        "y": 534,
+        "s": 0.52,
+        "face": "calm"
+       },
+       {
+        "k": "p",
+        "role": "kawwoman",
+        "x": 980,
+        "y": 534,
+        "s": 0.52,
+        "face": "calm"
+       }
+      ],
+      "time": "grey",
+      "cam": "zoom",
+      "zoomAt": 0.4,
+      "cx": 900,
+      "cy": 480,
+      "focus": 900
+     }
+    },
+    {
+     "text": "They trade mussels and shellfish for cloth and other goods. For a while, they help the starving strangers survive.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "kaw",
+        "x": 520,
+        "y": 650,
+        "s": 1,
+        "face": "calm"
+       },
+       {
+        "k": "p",
+        "role": "you",
+        "x": 780,
+        "y": 650,
+        "s": 1,
+        "face": "happy"
+       }
+      ],
+      "time": "grey",
+      "bubble": {
+       "text": "FOOD!",
+       "x": 780,
+       "y": 210
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "But some of the castaways treat them badly. And one day, the canoes simply leave.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "canoe",
+        "x": 1000,
+        "y": 545,
+        "s": 0.8,
+        "dx": 400,
+        "dxDur": 6
+       },
+       {
+        "k": "p",
+        "role": "kaw",
+        "x": 1000,
+        "y": 532,
+        "s": 0.45,
+        "face": "calm",
+        "dx": 400,
+        "dxDur": 6
+       }
+      ],
+      "time": "grey",
+      "storm": 1,
+      "focus": 1000
+     }
+    },
+    {
+     "text": "June tenth. Someone fires a gun near the camp. Cheap thinks it's the start of a mutiny.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "cheap",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "face": "shock"
+       }
+      ],
+      "storm": 1,
+      "time": "grey",
+      "badge": [
+       "JUNE 10, 1741",
+       null
+      ],
+      "bubble": {
+       "text": "MUTINY?!",
+       "x": 640,
+       "y": 210
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "He storms out and confronts a young midshipman, Henry Cozens, who had been arguing with the officers.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "cheap",
+        "x": 520,
+        "y": 650,
+        "s": 1.1,
+        "face": "stern",
+        "pose": "point"
+       },
+       {
+        "k": "p",
+        "role": "byron",
+        "x": 800,
+        "y": 650,
+        "s": 1,
+        "face": "worry",
+        "look": {
+         "coat": "#3a5a7a"
+        }
+       }
+      ],
+      "storm": 1,
+      "time": "grey",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Cheap draws his pistol and shoots Cozens in the face, at point-blank range.",
+     "v": {
+      "bg": "black",
+      "items": [
+       {
+        "k": "text",
+        "text": "BANG",
+        "fs": 150,
+        "y": 360,
+        "c": "#e8c14a",
+        "at": 0.3
+       }
+      ],
+      "shakeAt": 0.3,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Cozens lives about two weeks, and dies. From that day, many of the men hate their captain.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 500,
+        "y": 650,
+        "s": 1,
+        "face": "sad"
+       },
+       {
+        "k": "p",
+        "role": "tar41",
+        "x": 760,
+        "y": 650,
+        "s": 1,
+        "face": "stern"
+       }
+      ],
+      "storm": 1,
+      "time": "dusk",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "OCTOBER 13  ·  THE SPLIT",
+   "yt_chapter": "Oct 13: The split",
+   "scenes": [
+    {
+     "text": "Meanwhile, the gunner, John Bulkeley, has a plan. He's been keeping a careful journal of everything that happens.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "bulkeley",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "face": "stern",
+        "pose": "write"
+       }
+      ],
+      "storm": 1,
+      "time": "grey",
+      "badge": [
+       "AUTUMN 1741",
+       "WAGER ISLAND"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "The carpenter, Cummins, has been cutting the ship's longboat in half, and building it longer, so it can carry dozens of men.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "cummins",
+        "x": 400,
+        "y": 650,
+        "s": 1,
+        "face": "stern",
+        "pose": "hold"
+       },
+       {
+        "k": "longboat",
+        "x": 820,
+        "y": 620,
+        "s": 1,
+        "n": 0,
+        "sail": false
+       }
+      ],
+      "storm": 1,
+      "time": "grey",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Bulkeley wants to sail south, back through the Strait of Magellan, and then up the Atlantic, to Brazil.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M520 60 Q600 160 590 260 Q580 380 620 470 Q650 560 700 640 L760 700 L700 700 Q600 600 560 500 Q520 380 540 260 Q545 160 500 70Z\" fill=\"#c9b88a\"/><path d=\"M760 60 Q900 120 980 200 Q1060 300 1000 420 Q930 520 820 600 L760 700\" fill=\"none\"/></g><circle cx=\"548\" cy=\"470\" r=\"14\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/>"
+       },
+       {
+        "k": "p",
+        "role": "bulkeley",
+        "x": 300,
+        "y": 640,
+        "s": 1.05,
+        "face": "stern",
+        "pose": "point"
+       }
+      ],
+      "color": "#2f4a6a",
+      "focus": 560
+     }
+    },
+    {
+     "text": "Cheap wants to go north, toward the Spanish, to find the squadron and carry out his orders.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "cheap",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "face": "stern",
+        "pose": "point"
+       }
+      ],
+      "storm": 1,
+      "time": "grey",
+      "bubble": {
+       "text": "NORTH!",
+       "x": 640,
+       "y": 210
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Most of the men side with Bulkeley. They arrest the captain, and decide to leave him behind.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "bulkeley",
+        "x": 440,
+        "y": 650,
+        "s": 1.05,
+        "face": "stern"
+       },
+       {
+        "k": "p",
+        "role": "cummins",
+        "x": 640,
+        "y": 650,
+        "s": 1,
+        "face": "stern"
+       },
+       {
+        "k": "p",
+        "role": "cheap",
+        "x": 900,
+        "y": 650,
+        "s": 1.05,
+        "face": "stern"
+       }
+      ],
+      "storm": 1,
+      "time": "grey",
+      "bubble": {
+       "text": "WE GO SOUTH",
+       "x": 440,
+       "y": 210
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "October thirteenth, at noon, the lengthened boat sets sail. They call her the Speedwell. With two smaller boats, eighty-one men leave.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "longboat",
+        "x": 640,
+        "y": 560,
+        "s": 1.1,
+        "name": "SPEEDWELL"
+       }
+      ],
+      "storm": 1,
+      "time": "grey",
+      "badge": [
+       "OCT 13, 1741",
+       "NOON"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Here's your choice. The Speedwell, with most of the crew, and a voyage of thousands of miles in an open boat.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 640,
+        "y": 650,
+        "s": 1,
+        "face": "worry"
+       },
+       {
+        "k": "longboat",
+        "x": 880,
+        "y": 520,
+        "s": 0.7,
+        "name": "SPEEDWELL"
+       }
+      ],
+      "storm": 1,
+      "time": "grey",
+      "bubble": {
+       "text": "THE BOAT?",
+       "x": 560,
+       "y": 220
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Or the captain. Twenty men, a smashed-up barge, and the most dangerous coast you've ever seen.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 500,
+        "y": 650,
+        "s": 1,
+        "face": "worry"
+       },
+       {
+        "k": "p",
+        "role": "cheap",
+        "x": 780,
+        "y": 650,
+        "s": 1.05,
+        "face": "stern"
+       }
+      ],
+      "storm": 1,
+      "time": "grey",
+      "bubble": {
+       "text": "THE CAPTAIN?",
+       "x": 500,
+       "y": 220
+      },
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "THE SPEEDWELL  ·  2,000 MILES",
+   "yt_chapter": "The Speedwell: 2,000 miles",
+   "scenes": [
+    {
+     "text": "If you board the Speedwell, you're packed in like cargo. No room to lie down. Freezing spray all day.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "longboat",
+        "x": 640,
+        "y": 560,
+        "s": 1.4,
+        "name": "SPEEDWELL"
+       }
+      ],
+      "storm": 2,
+      "time": "grey",
+      "fx": [
+       "rain"
+      ],
+      "badge": [
+       "1741-1742",
+       "THE VOYAGE"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "They pass through the Strait of Magellan. Men die of hunger and cold along the way.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "longboat",
+        "x": 640,
+        "y": 560,
+        "s": 1,
+        "name": "SPEEDWELL",
+        "dx": -200,
+        "dxDur": 7
+       }
+      ],
+      "storm": 1,
+      "time": "dusk",
+      "fx": [
+       "sepia"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Some men ask to be put ashore. Later, on the coast of Argentina, eight are left behind on a beach.",
+     "v": {
+      "bg": "sands",
+      "items": [
+       {
+        "k": "p",
+        "role": "marine41",
+        "x": 420,
+        "y": 640,
+        "s": 0.9,
+        "face": "sad"
+       },
+       {
+        "k": "p",
+        "role": "tar41",
+        "x": 640,
+        "y": 640,
+        "s": 0.9,
+        "face": "sad"
+       },
+       {
+        "k": "longboat",
+        "x": 980,
+        "y": 500,
+        "s": 0.6,
+        "dx": 200,
+        "dxDur": 6
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "January twenty-eighth, 1742. After three and a half months, the Speedwell reaches Rio Grande, in Brazil.",
+     "v": {
+      "bg": "tropic",
+      "items": [
+       {
+        "k": "longboat",
+        "x": 640,
+        "y": 560,
+        "s": 1,
+        "name": "SPEEDWELL"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "JAN 28, 1742",
+       "BRAZIL"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Of the eighty-one who left, about thirty are still alive. One of the greatest small-boat voyages in history.",
+     "v": {
+      "bg": "black",
+      "items": [
+       {
+        "k": "count",
+        "to": 30,
+        "pre": "ABOUT ",
+        "at": 0.4,
+        "dur": 1.4,
+        "fs": 130,
+        "y": 360
+       },
+       {
+        "k": "text",
+        "text": "STILL ALIVE",
+        "fs": 60,
+        "y": 480,
+        "c": "#fff",
+        "at": "@alive"
+       }
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "BYRON  ·  THE CAPTAIN'S MEN",
+   "yt_chapter": "Byron: The captain's men",
+   "scenes": [
+    {
+     "text": "And John Byron? At first, he left with Bulkeley. Then he changed his mind.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "byron",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "face": "worry"
+       }
+      ],
+      "storm": 1,
+      "time": "grey",
+      "badge": [
+       "OCT 1741",
+       "WAGER ISLAND"
+      ],
+      "bubble": {
+       "text": "GO BACK?",
+       "x": 640,
+       "y": 210
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "He and a few others turned their boat around, and rowed back to the island, to stay with their captain.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "boat",
+        "x": 640,
+        "y": 600,
+        "s": 1.2
+       },
+       {
+        "k": "p",
+        "role": "byron",
+        "x": 640,
+        "y": 600,
+        "s": 0.7,
+        "face": "stern",
+        "pose": "row"
+       }
+      ],
+      "storm": 1,
+      "time": "grey",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Cheap's group tries to row north. The sea beats them back. Four marines are left ashore, and never seen again.",
+     "v": {
+      "bg": "wagersea",
+      "items": [
+       {
+        "k": "boat",
+        "x": 640,
+        "y": 560,
+        "s": 1.2,
+        "flip": true
+       },
+       {
+        "k": "rocks",
+        "x": 1050,
+        "y": 640,
+        "n": 3
+       }
+      ],
+      "storm": 2,
+      "time": "grey",
+      "fx": [
+       "rain"
+      ],
+      "badge": [
+       "LATE 1741",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "At last, a Chono guide, Martín Olleta, agrees to lead them north by canoe, in exchange for their boat.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "kaw",
+        "x": 520,
+        "y": 650,
+        "s": 1.05,
+        "face": "calm",
+        "pose": "point"
+       },
+       {
+        "k": "p",
+        "role": "cheap",
+        "x": 800,
+        "y": 650,
+        "s": 1.05,
+        "face": "stern"
+       }
+      ],
+      "time": "grey",
+      "badge": [
+       "1742",
+       null
+      ],
+      "bubble": {
+       "text": "THIS WAY",
+       "x": 520,
+       "y": 210
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "The journey takes months. Man after man dies of hunger. Byron later described himself as close to death.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "byron",
+        "x": 560,
+        "y": 650,
+        "s": 1,
+        "face": "sad",
+        "pose": "walk"
+       },
+       {
+        "k": "p",
+        "role": "cheap",
+        "x": 820,
+        "y": 650,
+        "s": 1,
+        "face": "sad",
+        "pose": "walk"
+       }
+      ],
+      "storm": 1,
+      "fx": [
+       "rain"
+      ],
+      "focus": 680
+     }
+    },
+    {
+     "text": "In the end, only four of them reach the Spanish island of Chiloé. Cheap, Byron, and two other officers.",
+     "v": {
+      "bg": "black",
+      "items": [
+       {
+        "k": "count",
+        "to": 4,
+        "at": 0.4,
+        "dur": 1,
+        "fs": 170,
+        "y": 360
+       },
+       {
+        "k": "text",
+        "text": "REACH CHILOÉ",
+        "fs": 60,
+        "y": 490,
+        "c": "#fff",
+        "at": "@Chiloé"
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "They're prisoners of the Spanish for years. Byron won't see England again until he's in his twenties.",
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "p",
+        "role": "byron",
+        "x": 500,
+        "y": 640,
+        "s": 1,
+        "face": "sad"
+       },
+       {
+        "k": "p",
+        "role": "spanish",
+        "x": 800,
+        "y": 640,
+        "s": 1.05,
+        "face": "stern"
+       }
+      ],
+      "wall": "#d8c8a8",
+      "time": "day",
+      "badge": [
+       "1742",
+       "CHILOÉ"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "1746  ·  TWO STORIES",
+   "yt_chapter": "1746: Two stories",
+   "scenes": [
+    {
+     "text": "When Bulkeley's men get home, they tell their story first. The captain, they say, was a tyrant and a murderer.",
+     "v": {
+      "bg": "london",
+      "items": [
+       {
+        "k": "p",
+        "role": "bulkeley",
+        "x": 640,
+        "y": 640,
+        "s": 1.1,
+        "face": "stern",
+        "pose": "point"
+       }
+      ],
+      "time": "grey",
+      "badge": [
+       "1743",
+       "ENGLAND"
+      ],
+      "bubble": {
+       "text": "HE WAS A TYRANT!",
+       "x": 640,
+       "y": 210
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Then Cheap and Byron come back, years later. They call Bulkeley's men mutineers. And mutiny means the gallows.",
+     "v": {
+      "bg": "london",
+      "items": [
+       {
+        "k": "p",
+        "role": "cheap",
+        "x": 500,
+        "y": 640,
+        "s": 1.1,
+        "face": "stern"
+       },
+       {
+        "k": "p",
+        "role": "byron",
+        "x": 760,
+        "y": 640,
+        "s": 1,
+        "face": "stern"
+       }
+      ],
+      "time": "grey",
+      "badge": [
+       "YEARS LATER",
+       null
+      ],
+      "bubble": {
+       "text": "MUTINEERS!",
+       "x": 500,
+       "y": 210
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "April fifteenth, 1746. A court-martial in Portsmouth. Everybody waits for the hangings.",
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "p",
+        "role": "admiral",
+        "x": 640,
+        "y": 640,
+        "s": 1.15,
+        "face": "stern"
+       }
+      ],
+      "wall": "#c8b08a",
+      "time": "day",
+      "badge": [
+       "APR 15, 1746",
+       "PORTSMOUTH"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "But the court only asks about one thing. The loss of the ship. And everyone is acquitted. Only Lieutenant Baynes is scolded, for that land he never reported.",
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "p",
+        "role": "baynes",
+        "x": 640,
+        "y": 640,
+        "s": 1.1,
+        "face": "sad"
+       }
+      ],
+      "wall": "#c8b08a",
+      "time": "day",
+      "bubble": {
+       "text": "ACQUITTED",
+       "x": 640,
+       "y": 210
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "There's no mutiny trial at all. One argument went like this. The moment the ship was wrecked, the men's pay stopped. So were they still under navy rules at all?",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "paper",
+        "x": 640,
+        "y": 360,
+        "title": "NO SHIP = NO PAY",
+        "sub": "no pay = no navy rules?",
+        "at": 0.4,
+        "fs": 40
+       }
+      ],
+      "color": "#3a3a42",
+      "focus": 640
+     }
+    },
+    {
+     "text": "The navy soon closed that loophole. A new law said crews of wrecked ships stayed under naval discipline.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "paper",
+        "x": 640,
+        "y": 360,
+        "title": "LOOPHOLE CLOSED",
+        "sub": "1747",
+        "at": 0.4,
+        "fs": 44
+       }
+      ],
+      "color": "#2f4a6a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Byron went on to become an admiral. In 1768, he published his own account of the wreck.",
+     "v": {
+      "bg": "desk",
+      "items": [
+       {
+        "k": "p",
+        "role": "byron",
+        "x": 640,
+        "y": 640,
+        "s": 1.1,
+        "face": "calm",
+        "pose": "write",
+        "look": {
+         "hat": "none",
+         "wig": "#e9e4da"
+        }
+       }
+      ],
+      "badge": [
+       "1768",
+       "LONDON"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Decades later, his grandson, the poet Lord Byron, used it for a shipwreck in his famous poem, Don Juan.",
+     "v": {
+      "bg": "desk",
+      "items": [
+       {
+        "k": "paper",
+        "x": 640,
+        "y": 330,
+        "title": "DON JUAN",
+        "sub": "Lord Byron",
+        "at": 0.4,
+        "fs": 64
+       }
+      ],
+      "badge": [
+       "1819",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "And the Wager herself? In 2006, an expedition found timbers on the island that match her age. Today, after a huge earthquake in 1962 lifted the coast, part of the wreck lies on dry land.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "scientist",
+        "x": 520,
+        "y": 650,
+        "s": 1,
+        "face": "happy",
+        "pose": "point"
+       },
+       {
+        "k": "raw",
+        "svg": "<g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M720 640 L1160 620 L1140 660 L740 676Z\" fill=\"#6b4a2e\"/><path d=\"M780 640 L790 560\" stroke=\"#6b4a2e\" stroke-width=\"14\"/><path d=\"M860 640 L870 560\" stroke=\"#6b4a2e\" stroke-width=\"14\"/><path d=\"M940 640 L950 560\" stroke=\"#6b4a2e\" stroke-width=\"14\"/><path d=\"M1020 640 L1030 560\" stroke=\"#6b4a2e\" stroke-width=\"14\"/><path d=\"M1100 640 L1110 560\" stroke=\"#6b4a2e\" stroke-width=\"14\"/></g>"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "2006",
+       "WAGER ISLAND"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "THE ANSWER",
+   "yt_chapter": "The answer",
+   "scenes": [
+    {
+     "text": "So, would you have survived?",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "face": "look"
+       }
+      ],
+      "storm": 1,
+      "wreck": true,
+      "wreckX": 1040,
+      "time": "grey",
+      "badge": [
+       "1741",
+       "WAGER ISLAND"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "About a hundred and forty men reached that beach. Only a few dozen ever saw England again.",
+     "v": {
+      "bg": "black",
+      "items": [
+       {
+        "k": "text",
+        "text": "ONLY A FEW DOZEN",
+        "fs": 80,
+        "y": 320,
+        "c": "#fff",
+        "at": 0.4
+       },
+       {
+        "k": "text",
+        "text": "CAME HOME",
+        "fs": 60,
+        "y": 430,
+        "c": "#e8c14a",
+        "at": "@England"
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Remember the room full of brandy? Most of the men who broke into it, and stayed aboard, drowned when the ship broke apart.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "barrel",
+        "x": 520,
+        "y": 600,
+        "s": 1.2,
+        "label": "BRANDY"
+       },
+       {
+        "k": "barrel",
+        "x": 760,
+        "y": 600,
+        "s": 1.2,
+        "label": "WINE"
+       }
+      ],
+      "fx": [
+       "dark"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "If you made it ashore, your chances depended on three things. A strong body. A group that stuck together. And a boat.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 500,
+        "y": 650,
+        "s": 1,
+        "face": "stern"
+       },
+       {
+        "k": "p",
+        "role": "cummins",
+        "x": 760,
+        "y": 650,
+        "s": 1,
+        "face": "stern"
+       }
+      ],
+      "storm": 1,
+      "time": "grey",
+      "bubble": {
+       "text": "STICK TOGETHER",
+       "x": 640,
+       "y": 210,
+       "tail": "center"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "And you'd have needed luck, and people who knew those cold channels far better than any navy did.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "canoe",
+        "x": 880,
+        "y": 548,
+        "s": 1
+       },
+       {
+        "k": "p",
+        "role": "kaw",
+        "x": 880,
+        "y": 534,
+        "s": 0.5,
+        "face": "calm"
+       }
+      ],
+      "time": "dusk",
+      "focus": 880
+     }
+    },
+    {
+     "text": "Which choice would you have made? The Speedwell, or the captain? Tell me in the comments. And subscribe, for a new true story every day.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 640,
+        "y": 650,
+        "s": 1.05,
+        "face": "look"
+       }
+      ],
+      "storm": 1,
+      "time": "dusk",
+      "bubble": {
+       "text": "SPEEDWELL?",
+       "x": 330,
+       "y": 230
+      },
+      "bubble2": {
+       "text": "THE CAPTAIN?",
+       "x": 960,
+       "y": 280,
+       "at": 2.0,
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    }
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "label": "1 BOAT, 81 MEN",
+   "footer": "Subscribe: a new true story every day",
+   "title": "You Have 1 Boat for 81 Men at the End of the World #Shorts",
+   "description": "1741: the British warship Wager is wrecked off Patagonia. Months later, the castaways split. Would you get in the boat? Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #POV #Shipwreck #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "Do you get in the boat?",
+     "prompt": null,
+     "src": 76
+    },
+    {
+     "text": "1741. Your warship, the Wager, is wrecked on an island off Chile.",
+     "prompt": null,
+     "src": 34
+    },
+    {
+     "text": "Five months of rain, hunger, and a captain who shot one of his own men.",
+     "prompt": null,
+     "src": 66
+    },
+    {
+     "text": "The carpenter has rebuilt the longboat, longer. Eighty-one men plan to sail it two thousand miles, to Brazil.",
+     "prompt": null,
+     "src": 71,
+     "fx": 470
+    },
+    {
+     "text": "Or you stay with the captain, and twenty men, on the most dangerous coast on Earth.",
+     "prompt": null,
+     "src": 77
+    },
+    {
+     "text": "Of the eighty-one, about thirty make it. Of the captain's men, only four. So,",
+     "prompt": null,
+     "src": 82
+    }
+   ]
+  },
+  {
+   "label": "THE BRANDY",
+   "footer": "Subscribe: a new true story every day",
+   "title": "A Room Full of Brandy Decided Who Drowned on This Shipwreck #Shorts",
+   "description": "May 14, 1741: HMS Wager is stuck on the rocks off Patagonia. Some of the crew break into the spirit room and refuse to leave. Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #POV #Shipwreck #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "stayed with the brandy.",
+     "prompt": null,
+     "src": 101
+    },
+    {
+     "text": "May 1741. The British warship Wager smashes into rocks off Patagonia, at the end of the world, and gets stuck.",
+     "prompt": null,
+     "src": 34
+    },
+    {
+     "text": "The officers start sending the men ashore in the boats, the sick men first.",
+     "prompt": null,
+     "src": 37
+    },
+    {
+     "text": "But some sailors break into the locked spirit room, and put on the officers' gold-laced coats.",
+     "prompt": null,
+     "src": 39
+    },
+    {
+     "text": "They refuse to leave the ship. The next day, the wind rises, and the Wager breaks in two.",
+     "prompt": null,
+     "src": 54
+    },
+    {
+     "text": "Most of them drowned. Because when the boats left, they",
+     "prompt": null,
+     "src": 55
+    }
+   ]
+  },
+  {
+   "label": "FOUND IN THE ARCTIC",
+   "title": "Found in the Arctic After 168 Years: A Ship With Its Plates Still Stacked #Shorts",
+   "footer": "Subscribe: a new true story every day",
+   "standalone": true,
+   "style": "cartoon",
+   "description": "In 2016, an Inuk hunter's memory of a mast sticking out of the sea ice led searchers to HMS Terror, lost on the Franklin expedition. Newest full story: {LONG_URL}\n\nAnimated story based on historical accounts. Sources: National Geographic; The Guardian; Parks Canada.\n\n#History #Arctic #Shipwreck #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "plates still on the shelves.",
+     "prompt": null,
+     "v": {
+      "bg": "underwater",
+      "items": [
+       {
+        "k": "wreck",
+        "x": 640,
+        "y": 580,
+        "s": 0.55,
+        "name": "TERROR"
+       },
+       {
+        "k": "rov",
+        "x": 780,
+        "y": 250,
+        "s": 0.45
+       }
+      ],
+      "badge": [
+       "2016",
+       "TERROR BAY"
+      ],
+      "focus": 650
+     }
+    },
+    {
+     "text": "1845. Two British ships, Erebus and Terror, sail into the Arctic with a hundred and twenty-nine men.",
+     "prompt": null,
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "ship",
+        "x": 640,
+        "y": 440,
+        "s": 0.8,
+        "waterY": null,
+        "sails": "set"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "badge": [
+       "1845",
+       "THE ARCTIC"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "The ice traps them. In 1848, the crews abandon the ships. None of them ever come home.",
+     "prompt": null,
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "polar",
+        "x": 520,
+        "y": 640,
+        "s": 1,
+        "face": "sad",
+        "pose": "walk"
+       },
+       {
+        "k": "p",
+        "role": "polar",
+        "x": 760,
+        "y": 640,
+        "s": 0.95,
+        "face": "sad",
+        "pose": "walk"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Years ago, an Inuk hunter, Sammy Kogvik, saw a piece of wood, like a mast, sticking out of the sea ice.",
+     "prompt": null,
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "inuk",
+        "x": 520,
+        "y": 640,
+        "s": 1.05,
+        "face": "shock",
+        "pose": "point"
+       },
+       {
+        "k": "raw",
+        "svg": "<path d=\"M860 600 L872 420 L888 420 L880 600Z\" fill=\"#5a3a22\" stroke=\"#1a1a1a\" stroke-width=\"4\"/>"
+       }
+      ],
+      "time": "grey",
+      "focus": 660
+     }
+    },
+    {
+     "text": "In 2016, he told a search team. They sailed to the bay.",
+     "prompt": null,
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "x": 640,
+        "y": 470,
+        "s": 0.7,
+        "waterY": 502.2,
+        "masts": 2
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "SEPT 2016",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Twenty-four meters down sat Terror. Upright, hatches closed. Inside, a robot found a desk, wine bottles, and",
+     "prompt": null,
+     "v": {
+      "bg": "underwater",
+      "items": [
+       {
+        "k": "wreck",
+        "x": 640,
+        "y": 580,
+        "s": 0.55,
+        "name": "TERROR"
+       }
+      ],
+      "cam": "zoom",
+      "zoomAt": 0.3,
+      "cx": 640,
+      "cy": 520,
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "label": "NO PAY",
+   "footer": "Subscribe: a new true story every day",
+   "title": "Your Paycheck Decided If You Were Hanged for Mutiny #Shorts",
+   "description": "1741: after the wreck of HMS Wager, most of the crew left their captain behind. Back in England, the word was mutiny. So why was nobody tried for it? Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #Navy #Shipwreck #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "no ship, no pay.",
+     "prompt": null,
+     "src": 94
+    },
+    {
+     "text": "1741. The British warship Wager is wrecked on a frozen island off Chile.",
+     "prompt": null,
+     "src": 35
+    },
+    {
+     "text": "Months later, most of the crew arrest their captain, and sail away without him.",
+     "prompt": null,
+     "src": 74,
+     "fx": 560
+    },
+    {
+     "text": "In the navy, mutiny means the gallows. So back in England, everyone waits for the hangings.",
+     "prompt": null,
+     "src": 92
+    },
+    {
+     "text": "But nobody is tried for mutiny. One argument: when the ship was wrecked, the men's pay stopped. So were they still sailors at all?",
+     "prompt": null,
+     "src": 94
+    },
+    {
+     "text": "The navy closed that loophole soon after. It all came down to",
+     "prompt": null,
+     "src": 95
+    }
+   ]
+  },
+  {
+   "label": "BYRON, 17",
+   "footer": "Subscribe: a new true story every day",
+   "title": "You're 17 and Shipwrecked at the End of the World #Shorts",
+   "description": "John Byron was a 17-year-old midshipman when HMS Wager was wrecked off Patagonia in 1741. His story later inspired his grandson, the poet Lord Byron. Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #Shipwreck #Byron #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "survived the end of the world.",
+     "prompt": null,
+     "src": 89,
+     "fx": 520
+    },
+    {
+     "text": "1741. John Byron is seventeen when his warship, the Wager, is wrecked off Patagonia.",
+     "prompt": null,
+     "src": 60
+    },
+    {
+     "text": "Starving castaways take his dog. Later, so hungry, he eats what's left of it.",
+     "prompt": null,
+     "src": 61
+    },
+    {
+     "text": "Most of the crew sail away. Byron starts with them, then turns back, to stay with his captain.",
+     "prompt": null,
+     "src": 84
+    },
+    {
+     "text": "Months of hunger. Only four of them reach the Spanish, as prisoners.",
+     "prompt": null,
+     "src": 88
+    },
+    {
+     "text": "Years later, he got home. His grandson, the poet Lord Byron, used his story in a famous poem. Because at seventeen, his grandfather had",
+     "prompt": null,
+     "src": 97
+    }
+   ]
+  }
+ ]
+}

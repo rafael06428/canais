@@ -250,6 +250,21 @@ In the **built-in browser** (`mcp__remote-devices__Claude_Browser__*`), tab on `
 - Related video: one browser_batch per Short (edit page → JS scrollIntoView "Vídeo relacionado" → screenshot → click (680,330) → wait 3 →
   click (115,200) → JS click `ytcp-button#save`) worked for all 6.
 
+**Notes from 2026-12-01 (HMS Wager 1741, everything worked end to end in ~3 h):**
+- New 1741 cartoon pieces (engine.js): roles cheap (tricorn + wig + arm `sling`), byron, bulkeley, cummins, king41 (red coat + `lace`), baynes,
+  kaw / kawwoman (`fur` cape), spanish, marine41, tar41, pigman, franklin, inuk; backgrounds `island` (Patagonian island: dark mountains, scrub,
+  rocky beach; `wreck`/`wreckX` stranded ship offshore, `hut`/`hutX` sail tent, `mount` big hill; water is only the right half, x>700, y 470-590)
+  and `wagersea` (lee shore from the sea); items `rocks` (jagged rocks + foam, `n`), `canoe` (bark canoe with a fire), `campfire`, `celery`,
+  `shells`, `dog`, `pig` (`swim`), `longboat` (crew heads, `sail`, `name`), `barrel` (`label`).
+- Visual check before the voice is ready: copy episode.json to a scratch dir, write a fake voice.json (0.36 s per word) and cartoon/data.js,
+  then `python3 cartoon.py <dir> shots` and `render.cjs <dir> sshots k ...`; caught crop and text problems 30 min earlier.
+- In the 9:16 crop, big `paper`/`text` (fs >= 56) and long items get cut: use fs <= 44 for scenes a Short starts on; `wreck` with a name needs s<=.6.
+- Upload flow: one paste of upload.js plus a small helper (`runShort(uploadJsonUrl, i, when)` fills {LONG_URL}; `finishShort()` clicks Ok,
+  waits for "Verificações concluídas" and clicks Programar in the background, poll `window.__fin`) kept every JS call under the 45 s limit.
+  The Criar menu often needs 2-3 real clicks with a screenshot after each before "Enviar vídeos" shows (then click it at about (650, 58)).
+- Publishing the Shorts in two batches (publish dirs with slugs `<slug>-a`, `<slug>-b`) let 2 Shorts upload while the rest rendered.
+- Related video: if the picker opens empty, reopen it and wait 6 s.
+
 The thumbnail upload is skipped automatically until the channel is phone-verified. Once it is verified, the custom thumbnail goes up with the long video.
 
 ### 5. Wrap up

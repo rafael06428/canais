@@ -1,0 +1,47 @@
+{
+ "slug": "tirpitz-pig",
+ "title": "The Pig That Swam Away From a Sinking Warship",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "chapters": [],
+ "shorts": [
+  {
+   "label": "TIRPITZ THE PIG",
+   "title": "The Pig That Swam Away From a Sinking Warship #Shorts",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+6%",
+   "standalone": true,
+   "style": "ai",
+   "description": "March 1915: the German cruiser Dresden was scuttled off Robinson Crusoe Island, Chile. Her pig swam for it, and was pulled out by British sailors. Newest full story: {LONG_URL}\n\nAI-generated visuals and AI narration, based on historical accounts (Wikipedia, Royal Museums Greenwich, Imperial War Museums, Mental Floss).\n\n#History #Pigs #WW1 #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "swam toward the enemy.",
+     "prompt": "vertical 9:16 cinematic photo-realistic history scene, 1910s, natural light, film grain, no text, no letters. a pink farm pig swimming in calm blue sea water, only its head and snout above the water, small splashes, a grey steel warship far behind it, bright daylight"
+    },
+    {
+     "text": "1915. Off a remote Pacific island, British warships trap the German cruiser Dresden.",
+     "prompt": "vertical 9:16 cinematic photo-realistic history scene, 1910s, natural light, film grain, no text, no letters. a grey 1910s steel navy cruiser with three funnels anchored in a quiet bay below steep green volcanic mountains, seen from a distance, morning haze"
+    },
+    {
+     "text": "Her crew blow up their own ship and row ashore. But they leave someone behind.",
+     "prompt": "vertical 9:16 cinematic photo-realistic history scene, 1910s, natural light, film grain, no text, no letters. a grey 1910s warship in a bay with thick black smoke rising from its middle, small rowing boats full of sailors moving away toward the shore, distant view, no fire"
+    },
+    {
+     "text": "A pig, kept on board for fresh meat. As the ship goes down, the pig swims for it.",
+     "prompt": "vertical 9:16 cinematic photo-realistic history scene, 1910s, natural light, film grain, no text, no letters. a pink pig standing on the grey steel deck of an old warship, smoke drifting behind it, the deck tilted, dramatic light"
+    },
+    {
+     "text": "A British sailor dives in to save her, and she nearly drowns him.",
+     "prompt": "vertical 9:16 cinematic photo-realistic history scene, 1910s, natural light, film grain, no text, no letters. a young 1910s British navy sailor in the sea with his arm around a struggling pink pig, splashing water, a small wooden boat nearby, daylight"
+    },
+    {
+     "text": "The sailors name her Tirpitz, after a German admiral, and give her a joke Iron Cross.",
+     "prompt": "vertical 9:16 cinematic photo-realistic history scene, 1910s, natural light, film grain, no text, no letters. a pink pig wearing a small black iron cross medal on a ribbon around its neck, standing on a wooden ship deck, smiling British navy sailors in white caps around it, sunny"
+    },
+    {
+     "text": "Her head is still kept by the Imperial War Museum. All because one German pig",
+     "prompt": null
+    }
+   ]
+  }
+ ]
+}

@@ -88,6 +88,21 @@ const ROLES = {
   johnsen:  { coat: '#2a3440', hat: 'peak', hatc: '#2a3440', beard: 1, hair: '#d8c8a8', long: 1 },
   child57:  { dress: '#8a5a3a', bonnet: '#f3efe6' },
   thompson: { coat: '#3a5a7a', hair: '#5a4030', beard: 1, glasses: 1 },
+  // 1741 Wager pieces
+  cheap:    { coat: '#22385c', hat: 'tricorn', wig: '#e9e4da', long: 1, cuffs: '#d9b44a', sling: 1 },
+  byron:    { coat: '#22385c', hat: 'tricorn', hair: '#6b4a2a', cuffs: '#f3efe6' },
+  bulkeley: { coat: '#4a4a3a', cap: 'knit', capc: '#2a3a2a', hair: '#3a2a1c', beard: 1 },
+  cummins:  { coat: '#8a6a44', cap: 'knit', capc: '#6b4a2a', beard: 1, hair: '#8a6a4a' },
+  king41:   { coat: '#b8322a', hat: 'tricorn', hair: '#2a2018', beard: 1, long: 1, cuffs: '#e2bd4e', lace: 1 },
+  baynes:   { coat: '#2a3a5a', hat: 'tricorn', wig: '#d8d0c0', long: 1, cuffs: '#c9a54a' },
+  kaw:      { coat: '#7a5a3a', hair: '#1f1a14', fur: 1 },
+  kawwoman: { dress: '#6e5038', hair: '#1f1a14', bob: 1, fur: 1 },
+  spanish:  { coat: '#7a1f1f', hat: 'tricorn', wig: '#e9e4da', long: 1, cuffs: '#e2bd4e' },
+  marine41: { coat: '#b8322a', hat: 'tricorn', hair: '#5a4030', cuffs: '#f3efe6' },
+  tar41:    { coat: '#ece6d6', stripes: 1, cap: 'knit', capc: '#3b4a5a', hair: '#6b4a2a' },
+  pigman:   { coat: '#1f2c4a', hat: 'dixie', navy: 1, hair: '#6b4a2a' },
+  franklin: { coat: '#1d2f4f', hat: 'peak', hatc: '#1d2f4f', long: 1, cuffs: '#e2bd4e', hair: '#d8d0c0' },
+  inuk:     { coat: '#3a6a8a', hat: 'hood', hatc: '#b8322a', hair: '#1f1a14' },
   // Richard III
   richard:  { coat: '#3a1e3a', crown: 1, hair: '#3a2a1c', long: 1, cuffs: '#e2bd4e', sash: '#b8322a' },
   langley:  { dress: '#2f5d8c', hair: '#c89a4a', bob: 1 },
@@ -155,7 +170,7 @@ function person(it, t, lt, wind) {
     return `<g opacity="${op0}" transform="translate(${x},${y}) rotate(${lean}) scale(${sy0 * s},${s}) translate(0,-220)">${bl}<g transform="translate(0,${bob * .3})">${bb}${ba}</g>${bh}</g>`;
   }
   if (R.diver) body = `<path d="M-32 56 L32 56 L38 165 L-38 165 Z" fill="#1d1d24" stroke="${K}" stroke-width="${SW}"/><rect x="26" y="62" width="24" height="70" rx="10" fill="#e0b021" stroke="${K}" stroke-width="3"/>`;
-  else if (R.dress) body = `<path d="M-28 56 L28 56 L58 172 L-58 172 Z" fill="${R.dress}" stroke="${K}" stroke-width="${SW}" stroke-linejoin="round"/><path d="M-18 56 L0 84 L18 56" fill="#f3efe6" stroke="${K}" stroke-width="3"/>` + (R.apron ? `<path d="M-30 110 L30 110 L36 160 L-36 160 Z" fill="#f7f7f2" stroke="${K}" stroke-width="3"/>` : '');
+  else if (R.dress) body = `<path d="M-28 56 L28 56 L58 172 L-58 172 Z" fill="${R.dress}" stroke="${K}" stroke-width="${SW}" stroke-linejoin="round"/><path d="M-18 56 L0 84 L18 56" fill="#f3efe6" stroke="${K}" stroke-width="3"/>` + (R.fur ? `<path d="M-40 54 Q0 40 40 54 L48 106 Q0 122 -48 106 Z" fill="#a08060" stroke="${K}" stroke-width="3"/>` : '') + (R.apron ? `<path d="M-30 110 L30 110 L36 160 L-36 160 Z" fill="#f7f7f2" stroke="${K}" stroke-width="3"/>` : '');
   else {
     const bot = R.long ? 180 : 165;
     body = `<path d="M-30 56 L30 56 L40 ${bot} L-40 ${bot} Z" fill="${R.coat}" stroke="${K}" stroke-width="${SW}" stroke-linejoin="round"/>`;
@@ -170,6 +185,8 @@ function person(it, t, lt, wind) {
     if (R.navy) body += `<path d="M-30 56 L-34 88 L0 104 L34 88 L30 56 Z" fill="#26375c" stroke="${K}" stroke-width="3"/><path d="M-30 64 L-31 84 L0 98 L31 84 L30 64" stroke="#fff" stroke-width="2.5" fill="none"/><path d="M-8 92 L0 112 L8 92" fill="#1a1a1a"/>`;
     if (R.ruff) body += `<ellipse cx="0" cy="54" rx="40" ry="13" fill="#fbf8f0" stroke="${K}" stroke-width="3"/>${[-26, -13, 0, 13, 26].map(a => `<path d="M${a} 44 L${a} 64" stroke="#c8c0b0" stroke-width="2"/>`).join('')}`;
     if (R.collar) body += `<path d="M-34 54 L34 54 L28 80 Q0 90 -28 80 Z" fill="#fbf8f0" stroke="${K}" stroke-width="3"/>`;
+    if (R.fur) body += `<path d="M-38 54 Q0 40 38 54 L46 110 Q0 126 -46 110 Z" fill="#a08060" stroke="${K}" stroke-width="3"/>${[-30,-15,0,15,30].map(a=>`<path d="M${a} 108 l4 10" stroke="#6b4a2e" stroke-width="3"/>`).join('')}`;
+    if (R.lace) body += `<path d="M-14 58 Q0 90 14 58 L10 96 Q0 104 -10 96 Z" fill="#fbf8f0" stroke="${K}" stroke-width="2.5"/>`;
     if (R.bands) body += `<path d="M-6 58 L-8 82 L0 80 L8 82 L6 58Z" fill="#fff" stroke="${K}" stroke-width="2.5"/>`;
   }
   // head
@@ -206,7 +223,8 @@ function person(it, t, lt, wind) {
     return `<g transform="translate(${x},${y}) scale(${s})"><g transform="rotate(-80)">${head}</g></g>`;
   }
   const op = it.op != null ? it.op : 1;
-  return `<g opacity="${op}" transform="translate(${x + shiver},${y}) rotate(${lean}) scale(${sy * s},${s}) translate(0,-220)">${legs}<g transform="translate(0,${bob * .3})">${body}${arms}${extra}</g>${head}</g>`;
+  const sling = R.sling ? `<path d="M-26 60 L22 116 L-30 120 Z" fill="#f3efe6" stroke="${K}" stroke-width="3"/>` : '';
+  return `<g opacity="${op}" transform="translate(${x + shiver},${y}) rotate(${lean}) scale(${sy * s},${s}) translate(0,-220)">${legs}<g transform="translate(0,${bob * .3})">${body}${arms}${extra}${sling}</g>${head}</g>`;
 }
 
 // ---------- props ----------
@@ -626,6 +644,27 @@ const BG = {
   bank(v, t) {    // 1857 New York: stone bank with columns
     return skyBg(v, t, 600) + `<rect x="140" y="140" width="1000" height="470" fill="#d8cdb8" stroke="${K}" stroke-width="${SW}"/><path d="M110 150 L640 40 L1170 150Z" fill="#cfc3aa" stroke="${K}" stroke-width="${SW}"/>${[230, 400, 570, 710, 880, 1050].map(x => `<rect x="${x - 26}" y="190" width="52" height="400" fill="#e8e0cc" stroke="${K}" stroke-width="4"/>`).join('')}<text x="640" y="125" text-anchor="middle" font-size="44" font-weight="bold" fill="#5a4a3a">BANK</text>
      <rect x="-20" y="600" width="1320" height="140" fill="#8a8478" stroke="${K}" stroke-width="${SW}"/>`; },
+  island(v, t) {  // Wager Island 1741: grey sky, dark mountains, wet scrub forest, rocky shore; v.mount, v.hut, v.wreck, v.shore
+    const key = skyKey(v), st = v.storm || 0, hz = v.horizon || 470;
+    let o = skyBg(Object.assign({}, v, { time: v.time || 'grey' }), t, hz);
+    o += `<path d="M-20 ${hz} L80 250 L190 330 L300 190 L420 300 L520 230 L640 340 L760 210 L880 310 L1000 170 L1120 290 L1300 220 L1300 ${hz}Z" fill="#5a6470" opacity=".75"/>`;
+    o += `<path d="M1000 170 L1040 200 L980 210Z M300 190 L330 215 L275 218Z" fill="#eef2f4" opacity=".7"/>`;
+    o += `<rect y="${hz}" width="1280" height="${720 - hz}" fill="${SEA[key]}"/>` + waves(t, hz + 25, st, '#d6eef8');
+    if (v.wreck) { const wx = v.wreckX || 1020; o += `<g transform="translate(${wx},${hz + 18}) rotate(-8) scale(.45)"><path d="M-210 -10 L-190 60 Q0 90 190 60 L230 -30 L170 -24 L170 -60 L240 -66 L236 -30 Z" fill="#6b3f22" stroke="${K}" stroke-width="7"/><path d="M-110 -10 L-104 -80 M10 -10 L18 -120 L0 -110 M120 -10 L126 -60" stroke="#4a3020" stroke-width="14"/></g>` + `<path d="M${wx - 140} ${hz + 40} l40 -50 l30 30 l40 -60 l50 70 l40 -20 l40 30Z" fill="#2a2c30" stroke="${K}" stroke-width="4"/>`; }
+    const gy = v.mount ? 330 : 420;
+    o += `<path d="M-20 ${gy + 60} Q160 ${gy - 40} 360 ${gy + 20} Q520 ${gy + 70} 700 ${gy + 120} L700 740 L-20 740Z" fill="#3e5a3a" stroke="${K}" stroke-width="${SW}"/>`;
+    if (v.mount) o += `<path d="M-20 520 L120 220 Q200 150 280 210 L470 520Z" fill="#4a5a44" stroke="${K}" stroke-width="${SW}"/><path d="M120 220 Q200 150 280 210 L250 250 L200 220 L150 250Z" fill="#e8eef0" stroke="${K}" stroke-width="3"/>`;
+    o += Array.from({ length: 16 }, (_, i) => { const x = rnd(i + 40) * 640 - 20, y = gy + 40 + rnd(i + 41) * 160; return `<circle cx="${x}" cy="${y}" r="${30 + rnd(i) * 26}" fill="${['#2f4a2e', '#38563a', '#2a4030'][i % 3]}" stroke="${K}" stroke-width="3"/>`; }).join('');
+    o += `<path d="M-20 600 Q300 560 640 590 Q980 620 1300 580 L1300 740 L-20 740Z" fill="#6a6660" stroke="${K}" stroke-width="${SW}"/>` + Array.from({ length: 40 }, (_, i) => `<ellipse cx="${rnd(i) * 1280}" cy="${610 + rnd(i + 3) * 110}" rx="${10 + rnd(i + 1) * 18}" ry="${6 + rnd(i + 2) * 8}" fill="#4f4c48"/>`).join('');
+    if (v.hut) { const hx = v.hutX || 1000; o += `<g transform="translate(${hx},600)"><path d="M-150 0 L0 -170 L150 0Z" fill="#d8ccb0" stroke="${K}" stroke-width="${SW}"/><path d="M-150 0 L0 -170 L150 0" stroke="#8a6a44" stroke-width="10" fill="none"/><path d="M0 -170 L-20 -200 M0 -170 L20 -200" stroke="#6b4a2a" stroke-width="8"/><path d="M-40 0 L0 -80 L40 0Z" fill="#3a2e24"/>${[-90, -45, 45, 90].map(a => `<path d="M${a} -2 L${a * .2} -150" stroke="#b8a888" stroke-width="3"/>`).join('')}</g>`; }
+    return o;
+  },
+  wagersea(v, t) { // rocky lee shore seen from the deck at night/dawn: breakers on black rocks
+    const key = skyKey(v), st = v.storm || 0, hz = 400;
+    let o = skyBg(v, t, hz) + `<path d="M-20 ${hz} L100 300 L220 360 L380 260 L520 340 L700 280 L860 350 L1000 250 L1160 330 L1300 290 L1300 ${hz}Z" fill="#3e4650" opacity=".85"/>`;
+    o += `<rect y="${hz}" width="1280" height="${720 - hz}" fill="${SEA[key]}"/>` + waves(t, hz + 30, st, '#d6eef8');
+    return o;
+  },
   black(v, t) { return `<rect width="1280" height="720" fill="${v.color || '#0c0f14'}"/>`; },
   plain(v, t) { return `<rect width="1280" height="720" fill="${v.color || '#e9e2d0'}"/>`; },
 };
@@ -672,6 +711,27 @@ function items(v, t, lt) {
       case 'car': return car(it, t, ilt);
       case 'piano': return piano(it);
       case 'wreck': return wreck(it, t, ilt);
+      case 'rocks': { const x = it.x || 640, y = it.y || 600, s2 = it.s || 1, n = it.n || 5;
+        let o = ''; for (let i = 0; i < n; i++) { const rx = (i - (n - 1) / 2) * 90 + (rnd(i + 7) - .5) * 30, h = 60 + rnd(i + 3) * 90; o += `<path d="M${rx - 55} 20 L${rx - 25} ${-h} L${rx + 5} ${-h * .7} L${rx + 30} ${-h - 10} L${rx + 60} 20Z" fill="#2a2c30" stroke="${K}" stroke-width="4"/>`; }
+        const fo = Array.from({ length: 6 }, (_, i) => { const k = (t * .8 + i / 6) % 1; return `<ellipse cx="${(i - 2.5) * 80 + Math.sin(i) * 20}" cy="${10 - k * 50}" rx="${20 + k * 40}" ry="${6 + k * 8}" fill="#f4f8fa" opacity="${.85 * (1 - k)}"/>`; }).join('');
+        return `<g transform="translate(${x},${y}) scale(${s2})">${o}${it.foam !== false ? fo : ''}</g>`; }
+      case 'canoe': { const x = (it.x || 640) + (it.dx || 0) * ease(ilt / (it.dxDur || 6)), y = (it.y || 600) + Math.sin(t * 2 + (it.x || 0)) * 5, s2 = it.s || 1, f = Math.sin(t * 17) * 3;
+        return `<g transform="translate(${x},${y}) scale(${(it.flip ? -1 : 1) * s2},${s2})"><path d="M-170 -24 Q0 36 170 -24 L150 10 Q0 50 -150 10Z" fill="#8a6a44" stroke="${K}" stroke-width="${SW}"/><path d="M-160 -16 Q0 34 160 -16" stroke="#5a4028" stroke-width="4" fill="none"/>` + (it.fire !== false ? `<circle cx="0" cy="-18" r="40" fill="url(#glow)" opacity=".8"/><path d="M-10 -6 Q${-14 + f} -30 0 ${-46 + f} Q${14 + f} -30 10 -6Z" fill="#ffb02e" stroke="#e07a10" stroke-width="2"/><path d="M0 -50 q-10 -30 6 -60" stroke="#8a8a90" stroke-width="6" fill="none" opacity=".5"/>` : '') + `</g>`; }
+      case 'campfire': { const x = it.x || 640, y = it.y || 620, s2 = it.s || 1, f = Math.sin(t * 15) * 4, on = it.out == null || lt < it.out;
+        return `<g transform="translate(${x},${y}) scale(${s2})">${on ? `<circle cy="-30" r="110" fill="url(#glow)" opacity=".7"/>` : ''}<path d="M-50 0 L50 -16 M-50 -16 L50 0" stroke="#5a3a22" stroke-width="14" stroke-linecap="round"/>${on ? `<path d="M-30 -8 Q${-34 + f} -60 0 ${-96 + f} Q${34 + f} -60 30 -8Z" fill="#ff8a2a" stroke="#e05a10" stroke-width="3"/><path d="M-12 -8 Q${-14 + f} -40 0 ${-60 + f} Q${14 + f} -40 12 -8Z" fill="#ffd24a"/>` : `<path d="M0 -20 q-10 -30 6 -60" stroke="#8a8a90" stroke-width="6" fill="none" opacity=".5"/>`}</g>`; }
+      case 'celery': { const x = it.x || 640, y = it.y || 620, s2 = it.s || 1;
+        return `<g transform="translate(${x},${y}) scale(${s2})">${[-40, -20, 0, 20, 40].map((a, i) => `<path d="M0 0 Q${a * .4} -60 ${a} ${-110 - (i % 2) * 20}" stroke="#7aa84a" stroke-width="10" fill="none" stroke-linecap="round"/><circle cx="${a}" cy="${-118 - (i % 2) * 20}" r="20" fill="#5f9a3a" stroke="${K}" stroke-width="3"/>`).join('')}</g>`; }
+      case 'shells': { const x = it.x || 640, y = it.y || 640, n = it.n || 7;
+        return Array.from({ length: n }, (_, i) => `<g transform="translate(${x + (i - n / 2) * 46},${y + (i % 2) * 14})"><path d="M-18 6 Q0 -22 18 6Z" fill="#3a3c48" stroke="${K}" stroke-width="3"/><path d="M-10 4 L-4 -8 M0 4 L0 -12 M10 4 L4 -8" stroke="#6a6c78" stroke-width="2"/></g>`).join(''); }
+      case 'dog': { const x = (it.x || 640) + (it.dx || 0) * ease(ilt / (it.dxDur || 4)), y = it.y || 620, s2 = it.s || 1, w = Math.sin(t * 12) * 14;
+        return `<g transform="translate(${x},${y}) scale(${(it.flip ? -1 : 1) * s2},${s2})"><path d="M-40 -60 L-40 0 M-20 -60 L-20 0 M30 -60 L30 0 M45 -60 L45 0" stroke="${K}" stroke-width="7" stroke-linecap="round"/><ellipse cx="0" cy="-70" rx="62" ry="28" fill="${it.c || '#c8a070'}" stroke="${K}" stroke-width="4"/><path d="M-60 -78 q-30 ${-20 + w} -40 -40" stroke="${K}" stroke-width="7" fill="none" stroke-linecap="round"/><circle cx="62" cy="-104" r="26" fill="${it.c || '#c8a070'}" stroke="${K}" stroke-width="4"/><path d="M52 -128 L44 -100 L62 -110Z" fill="#8a6a44" stroke="${K}" stroke-width="3"/><circle cx="70" cy="-108" r="4"/><circle cx="88" cy="-98" r="5"/></g>`; }
+      case 'pig': { const x = (it.x || 640) + (it.dx || 0) * ease(ilt / (it.dxDur || 4)), y = (it.y || 620) + (it.swim ? Math.sin(t * 3) * 6 : 0), s2 = it.s || 1;
+        return `<g transform="translate(${x},${y}) scale(${(it.flip ? -1 : 1) * s2},${s2})">${it.swim ? '' : `<path d="M-40 -40 L-40 0 M-15 -40 L-15 0 M20 -40 L20 0 M40 -40 L40 0" stroke="${K}" stroke-width="9" stroke-linecap="round"/>`}<ellipse cx="0" cy="-56" rx="64" ry="38" fill="#f2b8b0" stroke="${K}" stroke-width="4"/><path d="M-62 -62 q-18 -10 -10 -24 q8 8 -2 14" stroke="${K}" stroke-width="4" fill="none"/><circle cx="62" cy="-74" r="30" fill="#f2b8b0" stroke="${K}" stroke-width="4"/><ellipse cx="90" cy="-70" rx="12" ry="10" fill="#e89a90" stroke="${K}" stroke-width="3"/><circle cx="87" cy="-70" r="2.5"/><circle cx="94" cy="-70" r="2.5"/><circle cx="66" cy="-84" r="4"/><path d="M48 -102 L40 -84 L58 -92Z" fill="#e89a90" stroke="${K}" stroke-width="3"/></g>`; }
+      case 'longboat': { const x = (it.x || 640) + (it.dx || 0) * ease(ilt / (it.dxDur || 6)), y = (it.y || 560) + Math.sin(t * 2 + (it.x || 0)) * (4 + st * 4), s2 = it.s || 1, r = Math.sin(t * 1.6 + (it.x || 0)) * (3 + st * 3);
+        const crew = Array.from({ length: it.n ?? 7 }, (_, i) => `<circle cx="${-120 + i * 40}" cy="${-30 - (i % 2) * 6}" r="17" fill="#fff" stroke="${K}" stroke-width="3"/><path d="M${-134 + i * 40} -40 Q${-120 + i * 40} -62 ${-106 + i * 40} -40" fill="${['#b8322a', '#3b4a5a', '#556b2f'][i % 3]}" stroke="${K}" stroke-width="2.5"/>`).join('');
+        const sail = it.sail !== false ? `<path d="M0 -20 L0 -260" stroke="#4a3020" stroke-width="8"/><path d="M6 -250 Q${90 + Math.sin(t * 2) * 8} -150 6 -40Z" fill="#f1e6cf" stroke="${K}" stroke-width="3"/><path d="M-6 -230 Q${-70 + Math.sin(t * 2) * 6} -150 -6 -60Z" fill="#e6dcc4" stroke="${K}" stroke-width="3"/>` : '';
+        return `<g transform="translate(${x},${y}) rotate(${r}) scale(${(it.flip ? -1 : 1) * s2},${s2})">${sail}${crew}<path d="M-170 -14 Q0 40 170 -14 L150 22 Q0 62 -150 22Z" fill="#7a4e2d" stroke="${K}" stroke-width="${SW}"/><path d="M-160 -6 Q0 40 160 -6" stroke="#c9a06a" stroke-width="4" fill="none"/>${it.name ? `<text x="0" y="28" text-anchor="middle" font-size="22" font-weight="bold" fill="#f3efe6">${it.name}</text>` : ''}</g>`; }
+      case 'barrel': { const x = it.x || 640, y = it.y || 600, s2 = it.s || 1; return `<g transform="translate(${x},${y}) scale(${s2})"><path d="M-40 0 Q-52 -60 -40 -120 L40 -120 Q52 -60 40 0Z" fill="#8a5a34" stroke="${K}" stroke-width="4"/><path d="M-46 -30 L46 -30 M-46 -90 L46 -90" stroke="#3a3a3a" stroke-width="7"/>${it.label ? `<text x="0" y="-52" text-anchor="middle" font-size="22" font-weight="bold" fill="#f3efe6">${it.label}</text>` : ''}</g>`; }
       case 'raw': return it.svg || '';
       case 'gold': { const x = it.x || 640, y = it.y || 560, s2 = it.s || 1, n = it.n || 6, sh = .5 + .5 * Math.sin(t * 4);
         let o = ''; for (let i = 0; i < n; i++) { const r = Math.floor(i / 3), c = i % 3; o += `<path d="M${-110 + c * 74 + r * 36} ${-r * 34} l14 -22 l52 0 l14 22 Z" fill="#e8b928" stroke="${K}" stroke-width="3.5"/>`; }
