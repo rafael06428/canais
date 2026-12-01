@@ -1,5 +1,5 @@
 {
- "last_long": "2026-11-30",
+ "last_long": "2026-12-01",
  "keep_media": [],
  "videos": [
   {
@@ -113,6 +113,46 @@
    "title": "\"There Is No Innocent Explanation\": Madoff's Arrest #Shorts",
    "url": "https://youtube.com/shorts/CRaJVGWgiuM",
    "publish_at": "2026-11-30 18:03"
+  },
+  {
+   "date": "2026-12-01",
+   "slug": "alcatraz-1962",
+   "kind": "long",
+   "title": "Escape From Alcatraz: Presumed Drowned, Still Wanted",
+   "url": "https://youtu.be/JMbGySmNZt0",
+   "publish_at": "2026-12-01 15:00"
+  },
+  {
+   "date": "2026-12-01",
+   "slug": "alcatraz-1962",
+   "kind": "short-native",
+   "title": "Did the Alcatraz Escapees Drown? No Body Was Ever Identified #Shorts",
+   "url": "https://youtube.com/shorts/PHLuJLXiVZ4",
+   "publish_at": "2026-12-01 18:00"
+  },
+  {
+   "date": "2026-12-01",
+   "slug": "alcatraz-1962",
+   "kind": "cut",
+   "title": "\"My Name Is John Anglin\": The Alcatraz Letter the FBI Tested #Shorts",
+   "url": "https://youtube.com/shorts/1SLJN7A4ZwY",
+   "publish_at": "2026-12-01 21:00"
+  },
+  {
+   "date": "2026-12-02",
+   "slug": "alcatraz-1962",
+   "kind": "short-native",
+   "title": "5 Alcatraz Escape Facts That Sound Made Up #Shorts",
+   "url": "https://youtube.com/shorts/910UfJYJJZs",
+   "publish_at": "2026-12-02 09:00"
+  },
+  {
+   "date": "2026-12-02",
+   "slug": "alcatraz-1962",
+   "kind": "short-native",
+   "title": "POV: You're the Alcatraz Guard Who Found the Fake Heads #Shorts",
+   "url": "https://youtube.com/shorts/GxY7Fqij8MM",
+   "publish_at": "2026-12-02 12:00"
   }
  ]
 }

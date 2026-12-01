@@ -121,7 +121,7 @@ AI line, 3 hashtags (#Shorts #TrueCrime #<Topic>).
 
 ### 7. Publish (built-in browser on the owner's PC)
 1. `upload_src.json` (see the Abagnale example): stamp `YYYYMMDD-<slug>`, items: long (file `long.mp4`, thumb `thumb.jpg`, `publish_at` D 15:00) and the 4 Shorts (file `shorts/<slug>/short.mp4` for native ones, `cuts/<slug>.mp4` for the re-cut)
-   with their `publish_at` (D 18:00, D 21:00, D+1 09:00, D+1 12:00). `python3 /home/claude/canais/getaway/publish.py /home/claude/gc /home/claude/canais` → puts files on branch **`media-getaway`**
+   with their `publish_at` (D 18:00, D 21:00, D+1 09:00, D+1 12:00). Copy each native `shorts/<slug>/short.mp4` to `cuts/<slug>.mp4` first and point the item there: publish.py names files by basename, so three `short.mp4` would overwrite each other. `python3 /home/claude/canais/getaway/publish.py /home/claude/gc /home/claude/canais` → puts files on branch **`media-getaway`**
    (never use `media`, which belongs to the other agent) and prints the upload.json URL.
 2. **Don't disturb the other agent.** The You Were There POV agent uses the same built-in browser from 9:13. Before switching channel, check the Studio tab
    has no upload in progress (`ytcp-uploads-dialog` visible with "Envio em"/"Enviando"); if it has, wait (up to 20 min), then go on.
@@ -157,6 +157,8 @@ AI line, 3 hashtags (#Shorts #TrueCrime #<Topic>).
 - On a failure you can't fix in 2 tries: notify the owner in Portuguese with what failed and what is ready, switch Studio back to You Were There POV, stop.
 
 ## Notes
+- edge-tts takes ~30 s per block. If you insert blocks into script.json after voicing, rename the cached `b<i>.*` files to their new indexes before re-running voice.py (the cache is per index). Scene element ids must never be `s<number>` (the page uses them for the scene containers).
+- Keep the long at 8 min or more (mid-roll ads need 8:00+): aim for ~1,300 words.
 - Upload limit before phone verification: ~10/day; 5 uploads per day is safe.
 - Shorts must be ≤ 60 s and vertical; cuts.py makes 1080x1920 with word-by-word captions (Anton, spoken word in orange).
 - Owner's channel profile (Portuguese): project doc `claude/canal-crime-real/perfil.md`.

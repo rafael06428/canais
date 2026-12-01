@@ -1,0 +1,17 @@
+[
+ {
+  "slug": "letter",
+  "hook": [
+   "A LETTER FROM",
+   "AN *ALCATRAZ*",
+   "ESCAPEE?"
+  ],
+  "intro": "In 2013, San Francisco police got a letter about the Alcatraz escape.",
+  "segments": [
+   [
+    441.65,
+    453.44
+   ]
+  ]
+ }
+]
