@@ -1,5 +1,5 @@
 {
- "last_long": "2026-12-01",
+ "last_long": "2026-12-02",
  "keep_media": [],
  "videos": [
   {
@@ -153,6 +153,46 @@
    "title": "POV: You're the Alcatraz Guard Who Found the Fake Heads #Shorts",
    "url": "https://youtube.com/shorts/GxY7Fqij8MM",
    "publish_at": "2026-12-02 12:00"
+  },
+  {
+   "date": "2026-12-02",
+   "slug": "theranos",
+   "kind": "long",
+   "title": "Theranos Was Worth $9 Billion. Its 2014 Revenue? About $100,000",
+   "url": "https://youtu.be/4O7L35K66dw",
+   "publish_at": "2026-12-02 15:00"
+  },
+  {
+   "date": "2026-12-02",
+   "slug": "theranos",
+   "kind": "short-native",
+   "title": "Elizabeth Holmes Was Found NOT Guilty on Every Patient Count #Shorts",
+   "url": "https://youtube.com/shorts/xlweqZgL23Y",
+   "publish_at": "2026-12-02 18:00"
+  },
+  {
+   "date": "2026-12-02",
+   "slug": "theranos",
+   "kind": "cut",
+   "title": "Theranos Told Investors Its Machine Was Used in Afghanistan #Shorts",
+   "url": "https://youtube.com/shorts/qpGHNWwJE1g",
+   "publish_at": "2026-12-02 21:00"
+  },
+  {
+   "date": "2026-12-03",
+   "slug": "theranos",
+   "kind": "short-native",
+   "title": "5 Theranos Facts That Sound Made Up #Shorts",
+   "url": "https://youtube.com/shorts/3z2lSPbKS-k",
+   "publish_at": "2026-12-03 09:00"
+  },
+  {
+   "date": "2026-12-03",
+   "slug": "theranos",
+   "kind": "short-native",
+   "title": "Theranos Voided 2 Years of Results. How Many Patients Acted on Them? #Shorts",
+   "url": "https://youtube.com/shorts/h_Zd6CgASZQ",
+   "publish_at": "2026-12-03 12:00"
   }
  ]
 }

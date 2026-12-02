@@ -102,6 +102,13 @@ window.gcSchedule = async (d, when) => {
   const day = [...m.querySelectorAll('.calendar-day')].find(x => x.innerText.trim() === String(D) && !/disabled/.test(x.className));
   if (!day) throw 'day not selectable ' + D;
   day.click(); await s(1200);   // clicar no dia fecha o calendário
+  // 2026-12-02: picking the day can reset the time to 00:00, and typing into the time box no longer updates the model.
+  // The time box opens a list of 15-min options: click the matching option (after the day).
+  if (JSON.parse(sch.getAttribute('model') || '{}').selectedTimeOfDayValue !== hh * 3600 + mm * 60) {
+    ti.click(); ti.focus(); await s(900);
+    const opt = [...document.querySelectorAll('tp-yt-paper-item, [role=option]')].find(e => e.innerText.trim() === hmTxt);
+    if (opt) { opt.scrollIntoView({ block: 'center' }); await s(300); opt.click(); await s(1000); }
+  }
   const mo = JSON.parse(sch.getAttribute('model') || '{}');
   const ok = mo.date && mo.date.year === Y && mo.date.month === M - 1 && mo.date.day === D && mo.selectedTimeOfDayValue === hh * 3600 + mm * 60 && (mo.selectedTimezoneIndex || 0) === 0;
   if (!ok) throw 'schedule did not stick: ' + sch.getAttribute('model');

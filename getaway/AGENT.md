@@ -162,3 +162,10 @@ AI line, 3 hashtags (#Shorts #TrueCrime #<Topic>).
 - Upload limit before phone verification: ~10/day; 5 uploads per day is safe.
 - Shorts must be ≤ 60 s and vertical; cuts.py makes 1080x1920 with word-by-word captions (Anton, spoken word in orange).
 - Owner's channel profile (Portuguese): project doc `claude/canal-crime-real/perfil.md`.
+- 2026-12-02 (Theranos run): at 8:20 Studio was still on The Getaway Case (a previous run had not switched back): always check `location.href` first.
+  All 5 uploads ended as **Rascunho** even though gcSchedule returned OK: the time box no longer takes typed text (model stayed at 00:00, tooltip
+  "Selecione um horário posterior"). Fix that worked for every draft: Editar rascunho → Avançar 3x → screenshot → pick the day in the calendar FIRST →
+  then click the time box and click the matching option in its 15-min list (`tp-yt-paper-item` with text "15:00") → model OK → Programar → "Vídeo programado".
+  upload.js gcSchedule now does that option click after the day. After each run, open Conteúdo > Vídeos/Shorts and confirm **Programado** before switching back.
+- A full `navigate` reloads Studio and drops the pasted functions; use the Shorts/Vídeos tabs inside the page when you still need them.
+- Pinning the question comment ("Fixar no topo") opened its confirm dialog and was clicked on 2026-12-02, but the comment did not show as pinned after reload.
