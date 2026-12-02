@@ -329,7 +329,7 @@ shorts = [
  # 4 cut: strange object (the banjo)
  {"label": "THE BANJO", "footer": FS, "title": "Shackleton Threw Away His Gold but Saved a Banjo #Shorts",
   "description": "When the ice crushed the Endurance in 1915, each man could keep two pounds of belongings. Shackleton dropped his gold coins in the snow, but saved Leonard Hussey's banjo. Full story: {LONG_URL}" + TAIL + "\n\n#History #Shackleton #Antarctica #Shorts" + SUB,
-  "blocks": [B("a banjo.", "A banjo, on a sheet of floating ice?"),
+  "blocks": [B("a banjo.", v=V("ice", [I("banjo", x=640, y=420, s=1.4, r=-20)], time="dusk", focus=640)),
              B("1915. Shackleton's ship is crushed by the Antarctic ice. Twenty-eight men must live on the frozen sea.", "Four in the afternoon. The ice attacks"),
              B("Each man can keep just two pounds of personal things. Shackleton drops his own gold coins in the snow.", "Shackleton shows the way.", fx=700),
              B("But he makes one exception, much heavier than two pounds. Leonard Hussey's banjo. He calls it food for the mind.", "But one thing is allowed", fx=670),

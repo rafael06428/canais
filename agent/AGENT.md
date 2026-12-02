@@ -265,6 +265,20 @@ In the **built-in browser** (`mcp__remote-devices__Claude_Browser__*`), tab on `
 - Publishing the Shorts in two batches (publish dirs with slugs `<slug>-a`, `<slug>-b`) let 2 Shorts upload while the rest rendered.
 - Related video: if the picker opens empty, reopen it and wait 6 s.
 
+**Notes from 2026-12-02 (Endurance 1915, everything worked end to end in ~3 h):**
+- New 1915/1876 cartoon pieces (engine.js): roles you15 (bearded "you"), shack, worsley, wild, hurley, blackb, hussey, mcnish, crean, sorlle;
+  plimsoll, owner76, tar76, wife76; any ship: `funnel:true` (Endurance-style funnel) and `name` (text on the hull); items `penguin` (dx),
+  `seal`, `tent` (hoop tent, `c`), `ridge` (pressure-ice slabs, `n`, `grow`/`growAt`/`growDur`; keep s <= .8 or they look like boxes),
+  `crack` (dark lead opening across the ice, `at`, `w`), `snug` (two upturned boats on a stone wall, `smoke`), `banjo` (`r`), `plimsoll`
+  (load-line mark), `coins`. Use the `ice` background for Antarctic floe camps and `island` (+ fx snow) for Elephant Island / South Georgia.
+- Running the Shorts render at the same time as the long (2 CPUs) made the long take ~75 min; total time is the same either way.
+- A Short whose loop picture is a scene with a big `text` item shows the text cut off for the last ~5 s: give the Short's first block
+  its own `"v"` (same scene without the text) instead of `"src"`.
+- `preview_start` opened the URL in the same tab (tabId seed), not a new one, so `ytUpload` was lost after the subtitles step; just
+  re-paste upload.js (with the `runJob`/`finishShort` helpers) on the upload page. Publishing the long, then all 6 Shorts with
+  `runJob(i, 'YYYY-MM-DD HH:MM')` → screenshot at `need-screenshot` → `__shot=true` → `finishShort()` took ~2 min per Short.
+- AI-style Short: the first voice came out at 42 s; trimmed to 73 words with rate +10% → 29.5 s. Keep AI Shorts under ~75 words.
+
 The thumbnail upload is skipped automatically until the channel is phone-verified. Once it is verified, the custom thumbnail goes up with the long video.
 
 ### 5. Wrap up

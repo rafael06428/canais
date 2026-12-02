@@ -3154,7 +3154,20 @@
     {
      "text": "a banjo.",
      "prompt": null,
-     "src": 38
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "banjo",
+        "x": 640,
+        "y": 420,
+        "s": 1.4,
+        "r": -20
+       }
+      ],
+      "time": "dusk",
+      "focus": 640
+     }
     },
     {
      "text": "1915. Shackleton's ship is crushed by the Antarctic ice. Twenty-eight men must live on the frozen sea.",
