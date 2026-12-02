@@ -1,0 +1,47 @@
+{
+ "slug": "paula-bottle",
+ "title": "Found in the Sand After 131 Years: A Message in a Bottle",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "chapters": [],
+ "shorts": [
+  {
+   "label": "THE BOTTLE",
+   "title": "Found in the Sand After 131 Years: A Message in a Bottle #Shorts",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+10%",
+   "standalone": true,
+   "style": "ai",
+   "description": "In January 2018, Tonya Illman found an old gin bottle in the dunes near Wedge Island, Western Australia. The note inside was thrown from the German ship Paula on June 12, 1886. Newest full story: {LONG_URL}\n\nAI-generated visuals and AI narration, based on historical accounts (Smithsonian Magazine, NPR, National Geographic, Western Australian Museum).\n\n#History #Ocean #Discovery #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "had waited a hundred and thirty-one years.",
+     "prompt": "vertical 9:16 cinematic photo-realistic close-up, natural light, film grain, no text, no letters. an old dark green square glass bottle lying half buried in pale beach sand, a small rolled yellowed paper inside it, warm afternoon sun, shallow depth of field"
+    },
+    {
+     "text": "2018. A woman walking the dunes of Western Australia finds an old glass bottle.",
+     "prompt": "vertical 9:16 cinematic photo-realistic photo, natural light, film grain, no text, no letters. a woman in a sun hat and shorts walking on white sand dunes near a turquoise sea, low bushes, bright summer daylight, seen from behind"
+    },
+    {
+     "text": "Inside is a damp, rolled-up note.",
+     "prompt": "vertical 9:16 cinematic photo-realistic close-up, natural light, film grain, no text, no letters. two hands holding an old dark green glass bottle up to the sunlight, a rolled yellowed paper visible inside the glass, sandy fingers, blue sky behind"
+    },
+    {
+     "text": "A printed German form. Handwritten date: June twelfth, 1886. Ship: Paula.",
+     "prompt": "vertical 9:16 cinematic photo-realistic close-up, natural light, film grain, no letters readable. an old yellowed paper form with faded printed lines and faint brown handwriting, unrolled on a wooden table, soft window light"
+    },
+    {
+     "text": "German sailors threw thousands of bottles overboard, to map the ocean currents.",
+     "prompt": "vertical 9:16 cinematic oil painting style, 1880s, film grain, no text, no letters. a bearded sailor in a dark wool coat on the deck of a wooden sailing ship throwing a glass bottle into a blue ocean, white sails above, bright daylight"
+    },
+    {
+     "text": "Experts found the ship's logbook. Same day. Same position. Same handwriting.",
+     "prompt": "vertical 9:16 cinematic photo-realistic close-up, natural light, film grain, no letters readable. an old leather-bound ship logbook open on a desk with columns of faded brown handwriting, a magnifying glass resting on the page, archive room light"
+    },
+    {
+     "text": "It's the oldest message in a bottle ever found. The note inside",
+     "prompt": null
+    }
+   ]
+  }
+ ]
+}

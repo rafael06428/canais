@@ -1,0 +1,3223 @@
+{
+ "slug": "endurance-1915",
+ "title": "24 Hours on the Endurance, 1915",
+ "title_yt": "24 Hours on the Endurance, 1915: Would You Have Survived?",
+ "description": "October 27, 1915. You're one of 28 men on Shackleton's ship Endurance, trapped for nine months in the Antarctic pack ice of the Weddell Sea. Now the ice is crushing her. You may keep two pounds of belongings. Then comes the ice camp, the open boats, Elephant Island and an 800-mile voyage in a lifeboat. Hour by hour, what would you have done, and would you have survived?\n\n{CHAPTERS}\n\nSources: Ernest Shackleton, \"South\" (1919); Royal Geographical Society, Endurance expedition timeline; Explorersweb, \"Loss of the Endurance, October 27, 1915\"; Scott Polar Research Institute, biography of Perce Blackborow; State Library of New South Wales, Frank Hurley collection; National Oceanography Centre and Falklands Maritime Heritage Trust on the 2022 discovery; Royal Museums Greenwich on Hussey's banjo; Wikipedia, \"Imperial Trans-Antarctic Expedition\".\n\nAccounts differ on some details (exact distances, the number of Hurley's glass plates, the wording of quotes). The famous \"Men wanted\" newspaper ad has never been found, and most historians think it is a legend. The main character is fictional; the ship and the named people are real. Animated story, with AI-assisted narration, based on historical accounts.\n\n#History #POV #Shackleton",
+ "tags": [
+  "shackleton",
+  "endurance",
+  "endurance shipwreck",
+  "antarctica",
+  "1915",
+  "weddell sea",
+  "elephant island",
+  "james caird",
+  "survival story",
+  "would you survive",
+  "history",
+  "pov history",
+  "animated history",
+  "true story",
+  "shipwreck"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "thumb_text": "TRAPPED\nIN THE ICE",
+ "thumb_scene": 28,
+ "thumb_t": 3.0,
+ "thumb_dx": 340,
+ "title_card": {
+  "after_scene": 4,
+  "lines": [
+   "24 HOURS ON THE ENDURANCE",
+   "WOULD YOU HAVE SURVIVED?"
+  ]
+ },
+ "style": "cartoon",
+ "chapters": [
+  {
+   "title": "",
+   "yt_chapter": "Intro",
+   "scenes": [
+    {
+     "text": "Twenty-four hours from now, the ice will crush your ship, more than a thousand miles from anyone who could save you.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "ship",
+        "x": 640,
+        "y": 470,
+        "s": 0.85,
+        "funnel": true,
+        "waterY": 504.0,
+        "tilt": 10,
+        "tiltDur": 3,
+        "broken": 1
+       },
+       {
+        "k": "ridge",
+        "x": 640,
+        "y": 575,
+        "s": 0.75,
+        "n": 10
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "badge": [
+       "OCT 27, 1915",
+       "WEDDELL SEA"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "When you step off it, you may keep two pounds of belongings. Less than a kilo. Remember that number. Two pounds.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "text",
+        "text": "2 POUNDS",
+        "fs": 130,
+        "y": 330,
+        "at": "@two"
+       },
+       {
+        "k": "text",
+        "text": "REMEMBER THIS",
+        "fs": 50,
+        "y": 460,
+        "c": "#fff",
+        "at": "@Remember"
+       }
+      ],
+      "color": "#2f4a6a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Twenty-eight men are about to begin one of the greatest survival stories ever told. Ice. Darkness. Open boats on the wildest sea on Earth.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "face": "worry"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Hour by hour, you'll face the choices they faced. And by the end, you'll know whether you would have survived.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 520,
+        "y": 650,
+        "s": 1.05,
+        "face": "stern"
+       },
+       {
+        "k": "ship",
+        "x": 980,
+        "y": 470,
+        "s": 0.55,
+        "funnel": true,
+        "waterY": 492.0,
+        "broken": 1
+       }
+      ],
+      "time": "dusk",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "DEC 1914  ·  SOUTH GEORGIA",
+   "yt_chapter": "Dec 1914: South Georgia",
+   "scenes": [
+    {
+     "text": "December fifth, 1914. A whaling station on South Georgia, a frozen island in the far South Atlantic.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "ship",
+        "x": 640,
+        "y": 520,
+        "s": 0.7,
+        "waterY": 552.2,
+        "funnel": true,
+        "sails": "set"
+       }
+      ],
+      "time": "day",
+      "fx": [
+       "snow"
+      ],
+      "mount": true,
+      "badge": [
+       "DEC 5, 1914",
+       "SOUTH GEORGIA"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "You're one of the crew of the Endurance, a strong wooden ship built in Norway for the ice.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 640,
+        "y": 640,
+        "s": 1.1,
+        "face": "calm"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "THE ENDURANCE",
+       "x": 640,
+       "y": 210
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Your leader is Sir Ernest Shackleton. His plan? To be the first to cross Antarctica on foot, from one coast to the other, right past the South Pole.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-20 720 L-20 560 Q200 520 330 430 Q380 360 420 300 Q440 260 470 250 Q470 300 440 360 Q420 450 520 540 Q700 600 900 600 Q1100 590 1300 620 L1300 720Z\" fill=\"#f4f9fb\"/><circle cx=\"560\" cy=\"200\" r=\"14\" fill=\"#c9b88a\"/><path d=\"M980 250 Q1040 230 1090 260 Q1050 280 980 250Z\" fill=\"#c9b88a\"/></g><text x=\"590\" y=\"190\" font-size=\"30\" font-weight=\"bold\" fill=\"#f3efe6\">ELEPHANT I.</text><text x=\"900\" y=\"320\" font-size=\"30\" font-weight=\"bold\" fill=\"#f3efe6\">SOUTH GEORGIA</text><text x=\"640\" y=\"470\" font-size=\"40\" font-weight=\"bold\" fill=\"#9cc0d8\">WEDDELL SEA</text>"
+       },
+       {
+        "k": "p",
+        "role": "shack",
+        "x": 250,
+        "y": 640,
+        "s": 1.1,
+        "face": "stern",
+        "pose": "point"
+       }
+      ],
+      "color": "#2f4a6a",
+      "focus": 560
+     }
+    },
+    {
+     "text": "You may have heard of his famous newspaper ad. Men wanted. Hazardous journey. Safe return doubtful. Historians have never found it. It's probably a legend.",
+     "v": {
+      "bg": "desk",
+      "items": [
+       {
+        "k": "paper",
+        "x": 640,
+        "y": 340,
+        "title": "MEN WANTED",
+        "sub": "safe return doubtful",
+        "at": 0.4,
+        "fs": 48
+       },
+       {
+        "k": "text",
+        "text": "A LEGEND?",
+        "fs": 60,
+        "y": 600,
+        "c": "#e8c14a",
+        "at": "@legend"
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "On board are sixty-nine sled dogs, a photographer named Frank Hurley, and a young stowaway, who sneaked aboard in Buenos Aires.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "hurley",
+        "x": 440,
+        "y": 640,
+        "s": 1,
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "blackb",
+        "x": 700,
+        "y": 640,
+        "s": 0.95,
+        "face": "worry"
+       },
+       {
+        "k": "dog",
+        "x": 960,
+        "y": 640,
+        "s": 0.7
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "The whalers here have a warning. The ice down south is worse this year than anyone can remember.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "sailor2",
+        "x": 520,
+        "y": 650,
+        "s": 1.05,
+        "face": "stern",
+        "pose": "point"
+       },
+       {
+        "k": "p",
+        "role": "shack",
+        "x": 800,
+        "y": 650,
+        "s": 1.05,
+        "face": "calm"
+       }
+      ],
+      "time": "day",
+      "fx": [
+       "snow"
+      ],
+      "bubble": {
+       "text": "BAD ICE!",
+       "x": 520,
+       "y": 210
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Do you sail anyway? Shackleton does. The Endurance turns south, toward the Weddell Sea.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "x": 640,
+        "y": 470,
+        "s": 0.8,
+        "waterY": 506.8,
+        "funnel": true,
+        "sails": "set",
+        "dx": -120,
+        "dxDur": 7
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "SOUTH!",
+       "x": 640,
+       "y": 160
+      },
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "JAN 1915  ·  BESET",
+   "yt_chapter": "Jan 1915: Beset",
+   "scenes": [
+    {
+     "text": "Two days later, you meet the first pack ice. For six weeks, the ship pushes and twists through it.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "ship",
+        "x": 640,
+        "y": 470,
+        "s": 0.8,
+        "funnel": true,
+        "waterY": 502.0,
+        "sails": "set"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "DEC 1914",
+       "THE PACK"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "January 1915. You're less than a hundred miles from the coast where you planned to land. One more day of open water.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 520,
+        "y": 650,
+        "s": 1,
+        "face": "happy",
+        "pose": "point"
+       },
+       {
+        "k": "ship",
+        "x": 960,
+        "y": 470,
+        "s": 0.55,
+        "funnel": true,
+        "waterY": 492.0
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "JAN 1915",
+       null
+      ],
+      "bubble": {
+       "text": "LAND!",
+       "x": 520,
+       "y": 210
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Then the wind swings. The ice closes around the ship, and freezes solid. The Endurance is stuck.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "ship",
+        "x": 640,
+        "y": 470,
+        "s": 0.85,
+        "funnel": true,
+        "waterY": 504.0
+       },
+       {
+        "k": "ridge",
+        "x": 640,
+        "y": 575,
+        "s": 0.75,
+        "n": 10,
+        "grow": true,
+        "growDur": 3
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "cam": "zoom",
+      "zoomAt": 0.5,
+      "cx": 640,
+      "cy": 450,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Sailors call it beset. You can't sail. You can't steer. You can only drift, wherever the ice takes you.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "text",
+        "text": "BESET",
+        "fs": 130,
+        "y": 250,
+        "at": "@beset"
+       },
+       {
+        "k": "ship",
+        "x": 640,
+        "y": 500,
+        "s": 0.6,
+        "funnel": true,
+        "waterY": 524.0
+       }
+      ],
+      "time": "grey",
+      "focus": 640
+     }
+    },
+    {
+     "text": "The crew tries to cut a channel with saws and picks. It's hopeless. The ice is several meters thick.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 480,
+        "y": 650,
+        "s": 1,
+        "face": "stern",
+        "pose": "hold"
+       },
+       {
+        "k": "p",
+        "role": "polar",
+        "x": 760,
+        "y": 650,
+        "s": 1,
+        "face": "worry",
+        "pose": "hold"
+       }
+      ],
+      "time": "grey",
+      "focus": 620
+     }
+    },
+    {
+     "text": "So here's your first choice. Panic, or settle in for the winter. Shackleton orders everyone to settle in.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "shack",
+        "x": 640,
+        "y": 640,
+        "s": 1.15,
+        "face": "stern"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "bubble": {
+       "text": "WE WAIT.",
+       "x": 640,
+       "y": 210
+      },
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "WINTER 1915  ·  THE DARK",
+   "yt_chapter": "Winter 1915: The dark",
+   "scenes": [
+    {
+     "text": "In May, the sun sets, and doesn't rise again for months. The Antarctic winter.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "ship",
+        "x": 640,
+        "y": 470,
+        "s": 0.8,
+        "funnel": true,
+        "waterY": 502.0,
+        "lights": true
+       }
+      ],
+      "time": "night",
+      "fx": [
+       "snow"
+      ],
+      "badge": [
+       "MAY 1915",
+       "WINTER"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "The men move into the ship's hold, and turn it into warm cabins. They nickname it the Ritz.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 440,
+        "y": 640,
+        "s": 1,
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "hurley",
+        "x": 700,
+        "y": 640,
+        "s": 1,
+        "face": "happy"
+       },
+       {
+        "k": "lantern",
+        "x": 960,
+        "y": 300
+       }
+      ],
+      "fx": [
+       "dark"
+      ],
+      "bubble": {
+       "text": "THE RITZ",
+       "x": 640,
+       "y": 200
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Outside, the dogs live in little ice kennels the men call dogloos.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "dog",
+        "x": 480,
+        "y": 650,
+        "s": 0.8
+       },
+       {
+        "k": "dog",
+        "x": 780,
+        "y": 650,
+        "s": 0.75,
+        "flip": true,
+        "c": "#6a5a4a"
+       }
+      ],
+      "time": "night",
+      "fx": [
+       "snow"
+      ],
+      "bubble": {
+       "text": "DOGLOOS",
+       "x": 640,
+       "y": 230
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "There are football matches on the ice, sled races, and songs. Shackleton knows boredom is as dangerous as the cold.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 440,
+        "y": 650,
+        "s": 1,
+        "face": "happy",
+        "pose": "run"
+       },
+       {
+        "k": "p",
+        "role": "polar",
+        "x": 800,
+        "y": 650,
+        "s": 1,
+        "face": "happy",
+        "pose": "cheer"
+       }
+      ],
+      "time": "dawn",
+      "focus": 620
+     }
+    },
+    {
+     "text": "And all the time, the ice is carrying you north, hundreds of miles, away from land.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-20 720 L-20 560 Q200 520 330 430 Q380 360 420 300 Q440 260 470 250 Q470 300 440 360 Q420 450 520 540 Q700 600 900 600 Q1100 590 1300 620 L1300 720Z\" fill=\"#f4f9fb\"/><circle cx=\"560\" cy=\"200\" r=\"14\" fill=\"#c9b88a\"/><path d=\"M980 250 Q1040 230 1090 260 Q1050 280 980 250Z\" fill=\"#c9b88a\"/></g><text x=\"590\" y=\"190\" font-size=\"30\" font-weight=\"bold\" fill=\"#f3efe6\">ELEPHANT I.</text><text x=\"900\" y=\"320\" font-size=\"30\" font-weight=\"bold\" fill=\"#f3efe6\">SOUTH GEORGIA</text><text x=\"640\" y=\"470\" font-size=\"40\" font-weight=\"bold\" fill=\"#9cc0d8\">WEDDELL SEA</text>"
+       },
+       {
+        "k": "raw",
+        "svg": "<path d=\"M700 560 Q680 470 640 420\" stroke=\"#b8322a\" stroke-width=\"7\" fill=\"none\" stroke-dasharray=\"18 12\"/>"
+       }
+      ],
+      "color": "#2f4a6a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Then, in spring, the ice starts to move. Huge plates grind against each other, and pile up into jagged ridges.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "ridge",
+        "x": 420,
+        "y": 620,
+        "s": 0.85,
+        "n": 6,
+        "grow": true,
+        "growDur": 3
+       },
+       {
+        "k": "ridge",
+        "x": 900,
+        "y": 630,
+        "s": 0.8,
+        "n": 5,
+        "grow": true,
+        "growAt": 1,
+        "growDur": 3
+       }
+      ],
+      "time": "grey",
+      "shakeAt": 1.5,
+      "focus": 640
+     }
+    },
+    {
+     "text": "The men can hear it, day and night. Groaning, booming, like a train crashing in the distance.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 640,
+        "y": 640,
+        "s": 1.1,
+        "face": "worry"
+       }
+      ],
+      "fx": [
+       "dark"
+      ],
+      "shakeAt": 1,
+      "bubble": {
+       "text": "BOOM",
+       "x": 900,
+       "y": 200,
+       "at": 1
+      },
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "OCT 27  ·  4 PM  ·  THE PRESSURE",
+   "yt_chapter": "Oct 27, 4 PM: The pressure",
+   "scenes": [
+    {
+     "text": "October twenty-seventh, 1915. It's a clear, sunny day, and bitterly cold. Minus twenty-two degrees Celsius.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "ship",
+        "x": 640,
+        "y": 470,
+        "s": 0.85,
+        "funnel": true,
+        "waterY": 504.0,
+        "broken": 1,
+        "tilt": 6
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "OCT 27, 1915",
+       "MORNING"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "For three days, the ice has been squeezing the ship. Her timbers crack like gunshots. Water pours in.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "ship",
+        "x": 640,
+        "y": 470,
+        "s": 0.85,
+        "funnel": true,
+        "waterY": 504.0,
+        "broken": 1,
+        "tilt": 8
+       },
+       {
+        "k": "ridge",
+        "x": 330,
+        "y": 575,
+        "s": 0.7,
+        "n": 4
+       },
+       {
+        "k": "ridge",
+        "x": 950,
+        "y": 575,
+        "s": 0.7,
+        "n": 4
+       }
+      ],
+      "time": "day",
+      "shakeAt": 0.6,
+      "bubble": {
+       "text": "CRACK!",
+       "x": 640,
+       "y": 120,
+       "at": 0.6
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Men work the pumps in shifts, day and night. But the water rises faster than they can pump.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 480,
+        "y": 640,
+        "s": 1,
+        "face": "stern",
+        "pose": "hold"
+       },
+       {
+        "k": "p",
+        "role": "mcnish",
+        "x": 780,
+        "y": 640,
+        "s": 1,
+        "face": "worry",
+        "pose": "hold"
+       },
+       {
+        "k": "raw",
+        "svg": "<rect y=\"640\" width=\"1280\" height=\"80\" fill=\"#2f5468\" opacity=\".8\"/>"
+       }
+      ],
+      "fx": [
+       "dark"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "The ship's carpenter, Harry McNish, builds a wall in the stern, to hold back the water. It doesn't hold.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "p",
+        "role": "mcnish",
+        "x": 640,
+        "y": 640,
+        "s": 1.1,
+        "face": "stern",
+        "pose": "hold"
+       }
+      ],
+      "fx": [
+       "dark"
+      ],
+      "bubble": {
+       "text": "HOLD!",
+       "x": 640,
+       "y": 200
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Four in the afternoon. The ice attacks again. The stern is lifted out of the ice. The rudder and sternpost are torn away.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "ship",
+        "x": 640,
+        "y": 470,
+        "s": 0.85,
+        "funnel": true,
+        "waterY": 504.0,
+        "broken": 1,
+        "tilt": -14,
+        "tiltDur": 2
+       },
+       {
+        "k": "ridge",
+        "x": 640,
+        "y": 580,
+        "s": 0.8,
+        "n": 10
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "OCT 27, 1915",
+       "4 PM"
+      ],
+      "shakeAt": 0.8,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Shackleton later wrote that the ice was simply annihilating the ship.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "shack",
+        "x": 640,
+        "y": 650,
+        "s": 1.15,
+        "face": "sad"
+       }
+      ],
+      "time": "dusk",
+      "focus": 640
+     }
+    },
+    {
+     "text": "So here's your choice. Stay with the ship, the only shelter for a thousand miles. Or step out onto the ice.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 640,
+        "y": 650,
+        "s": 1.05,
+        "face": "worry"
+       },
+       {
+        "k": "ship",
+        "x": 980,
+        "y": 470,
+        "s": 0.5,
+        "funnel": true,
+        "waterY": 490.0,
+        "broken": 1,
+        "tilt": -12
+       }
+      ],
+      "time": "dusk",
+      "bubble": {
+       "text": "STAY?",
+       "x": 360,
+       "y": 230
+      },
+      "bubble2": {
+       "text": "THE ICE?",
+       "x": 900,
+       "y": 200,
+       "at": "@step",
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "OCT 27  ·  5 PM  ·  ABANDON SHIP",
+   "yt_chapter": "Oct 27, 5 PM: Abandon ship",
+   "scenes": [
+    {
+     "text": "Five in the afternoon. Shackleton gives the order. All hands onto the ice.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "shack",
+        "x": 560,
+        "y": 650,
+        "s": 1.1,
+        "face": "stern",
+        "pose": "point"
+       }
+      ],
+      "time": "dusk",
+      "badge": [
+       "OCT 27, 1915",
+       "5 PM"
+      ],
+      "bubble": {
+       "text": "ALL OUT!",
+       "x": 560,
+       "y": 210
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "The fires are put out, so the boiler won't explode. The men lower boats, tents, food and dogs onto the floe.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "boat",
+        "x": 420,
+        "y": 630,
+        "s": 1
+       },
+       {
+        "k": "tent",
+        "x": 780,
+        "y": 640,
+        "s": 0.8
+       },
+       {
+        "k": "dog",
+        "x": 1040,
+        "y": 650,
+        "s": 0.6
+       }
+      ],
+      "time": "dusk",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Then comes the rule. Each man keeps only what he needs to survive, plus two pounds of personal things.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "shack",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "face": "stern"
+       }
+      ],
+      "time": "dusk",
+      "bubble": {
+       "text": "2 POUNDS.",
+       "x": 640,
+       "y": 210
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Letters. Photos. A diary. A pocket knife. What do you take?",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 640,
+        "y": 640,
+        "s": 1.1,
+        "face": "worry",
+        "pose": "hold"
+       }
+      ],
+      "color": "#3a4a5a",
+      "bubble": {
+       "text": "WHAT DO I KEEP?",
+       "x": 640,
+       "y": 210
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Shackleton shows the way. He takes out a handful of gold coins, and drops them in the snow.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "shack",
+        "x": 560,
+        "y": 650,
+        "s": 1.1,
+        "face": "calm"
+       },
+       {
+        "k": "coins",
+        "x": 820,
+        "y": 650,
+        "n": 6
+       }
+      ],
+      "time": "dusk",
+      "focus": 660
+     }
+    },
+    {
+     "text": "He tears a few pages out of a Bible the Queen gave him, and leaves the rest of the book behind.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "shack",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "face": "sad",
+        "pose": "hold"
+       }
+      ],
+      "time": "dusk",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "But one thing is allowed, even though it weighs much more than two pounds. Leonard Hussey's banjo.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "hussey",
+        "x": 520,
+        "y": 650,
+        "s": 1.05,
+        "face": "happy"
+       },
+       {
+        "k": "banjo",
+        "x": 820,
+        "y": 520,
+        "s": 0.9
+       }
+      ],
+      "time": "dusk",
+      "bubble": {
+       "text": "THE BANJO?",
+       "x": 520,
+       "y": 210
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "A banjo, on a sheet of floating ice? Shackleton insists. He says it's food for the mind. Remember that banjo.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "banjo",
+        "x": 640,
+        "y": 420,
+        "s": 1.4,
+        "r": -20
+       },
+       {
+        "k": "text",
+        "text": "FOOD FOR THE MIND",
+        "fs": 56,
+        "y": 640,
+        "at": "@food"
+       }
+      ],
+      "time": "dusk",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "OCT 27  ·  MIDNIGHT  ·  THE CRACK",
+   "yt_chapter": "Oct 27, midnight: The crack",
+   "scenes": [
+    {
+     "text": "Seven in the evening. The floe you've camped on starts to split. Everything must be dragged to a bigger one.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 440,
+        "y": 650,
+        "s": 1,
+        "face": "shock",
+        "pose": "hold"
+       },
+       {
+        "k": "p",
+        "role": "polar",
+        "x": 700,
+        "y": 650,
+        "s": 1,
+        "face": "worry",
+        "pose": "hold"
+       },
+       {
+        "k": "crack",
+        "y": 600,
+        "at": 0.5,
+        "w": 20
+       }
+      ],
+      "time": "dusk",
+      "badge": [
+       "OCT 27, 1915",
+       "7 PM"
+      ],
+      "focus": 600
+     }
+    },
+    {
+     "text": "By eight, the tents are up. Thin canvas, on bare ice. No floor. The temperature falls to minus twenty-seven.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "tent",
+        "x": 420,
+        "y": 640,
+        "s": 0.9
+       },
+       {
+        "k": "tent",
+        "x": 760,
+        "y": 640,
+        "s": 0.9,
+        "c": "#d8ccb0"
+       },
+       {
+        "k": "text",
+        "text": "-27°C",
+        "fs": 90,
+        "y": 200,
+        "c": "#fff",
+        "at": "@temperature"
+       }
+      ],
+      "time": "night",
+      "fx": [
+       "snow"
+      ],
+      "badge": [
+       "OCT 27, 1915",
+       "8 PM"
+      ],
+      "focus": 600
+     }
+    },
+    {
+     "text": "There aren't enough good sleeping bags. Men draw lots for the warm reindeer-fur ones.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 480,
+        "y": 650,
+        "s": 1,
+        "face": "worry"
+       },
+       {
+        "k": "p",
+        "role": "polar",
+        "x": 760,
+        "y": 650,
+        "s": 1,
+        "face": "happy",
+        "pose": "hold"
+       }
+      ],
+      "time": "night",
+      "fx": [
+       "snow"
+      ],
+      "focus": 620
+     }
+    },
+    {
+     "text": "Shackleton walks from tent to tent. He tells the men that if they keep working, and trust him, they will all get home.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "shack",
+        "x": 560,
+        "y": 650,
+        "s": 1.1,
+        "face": "stern",
+        "pose": "point"
+       },
+       {
+        "k": "tent",
+        "x": 860,
+        "y": 640,
+        "s": 0.9
+       }
+      ],
+      "time": "night",
+      "bubble": {
+       "text": "WE'LL ALL GET HOME",
+       "x": 560,
+       "y": 200
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Midnight. A crack opens right through the camp. The men scramble to move tents and stores in the dark.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "tent",
+        "x": 360,
+        "y": 640,
+        "s": 0.8
+       },
+       {
+        "k": "crack",
+        "y": 610,
+        "at": 0.3,
+        "w": 26
+       },
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 820,
+        "y": 650,
+        "s": 1,
+        "face": "shock",
+        "pose": "run"
+       }
+      ],
+      "time": "night",
+      "badge": [
+       "OCT 28, 1915",
+       "MIDNIGHT"
+      ],
+      "shakeAt": 0.3,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Out in the darkness, the ship's last electric light is still burning. Then, near dawn, it goes out.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "ship",
+        "x": 640,
+        "y": 470,
+        "s": 0.7,
+        "funnel": true,
+        "waterY": 498.0,
+        "broken": 2,
+        "tilt": -14,
+        "lights": true
+       }
+      ],
+      "time": "night",
+      "fx": [
+       "snow"
+      ],
+      "cam": "zoom",
+      "zoomAt": 0.5,
+      "cx": 640,
+      "cy": 430,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Twenty-four hours ago, you had a ship. Now you live on a sheet of drifting ice.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "face": "sad"
+       }
+      ],
+      "time": "dawn",
+      "fx": [
+       "snow"
+      ],
+      "badge": [
+       "OCT 28, 1915",
+       "DAWN"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "NOV 21  ·  SHE'S GOING",
+   "yt_chapter": "Nov 21: She's going",
+   "scenes": [
+    {
+     "text": "The men set up a new home on the ice. They call it Ocean Camp.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "tent",
+        "x": 320,
+        "y": 640,
+        "s": 0.8
+       },
+       {
+        "k": "tent",
+        "x": 560,
+        "y": 640,
+        "s": 0.85,
+        "c": "#d8ccb0"
+       },
+       {
+        "k": "tent",
+        "x": 800,
+        "y": 640,
+        "s": 0.8
+       },
+       {
+        "k": "dog",
+        "x": 1040,
+        "y": 650,
+        "s": 0.6
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "NOV 1915",
+       "OCEAN CAMP"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Frank Hurley goes back into the wreck, strips to the waist, and dives into icy water, to rescue his photographs on glass plates.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "p",
+        "role": "hurley",
+        "x": 640,
+        "y": 660,
+        "s": 1.1,
+        "face": "stern",
+        "pose": "hold"
+       },
+       {
+        "k": "raw",
+        "svg": "<rect y=\"560\" width=\"1280\" height=\"160\" fill=\"#2f5468\" opacity=\".8\"/>"
+       }
+      ],
+      "fx": [
+       "dark"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "He can't carry them all. With Shackleton, he picks about a hundred and twenty. The other four hundred or so are smashed, so he won't be tempted to go back.",
+     "v": {
+      "bg": "black",
+      "items": [
+       {
+        "k": "count",
+        "to": 120,
+        "at": 0.3,
+        "dur": 1.4,
+        "fs": 140,
+        "y": 330
+       },
+       {
+        "k": "text",
+        "text": "PLATES KEPT",
+        "fs": 60,
+        "y": 460,
+        "c": "#fff",
+        "at": "@picks"
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "November twenty-first, in the evening. Someone shouts. The Endurance is going down.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 480,
+        "y": 650,
+        "s": 1,
+        "face": "shock",
+        "pose": "point"
+       },
+       {
+        "k": "ship",
+        "x": 940,
+        "y": 470,
+        "s": 0.55,
+        "funnel": true,
+        "waterY": 492.0,
+        "broken": 2,
+        "tilt": -16
+       }
+      ],
+      "time": "dusk",
+      "badge": [
+       "NOV 21, 1915",
+       "EVENING"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Her stern rises. And in a few minutes, she slides under the ice. Shackleton says just three words. She's going, boys.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "ship",
+        "x": 640,
+        "y": 470,
+        "s": 0.8,
+        "funnel": true,
+        "waterY": 502.0,
+        "broken": 3,
+        "tilt": -20,
+        "sink": 1,
+        "sinkAt": 1.2,
+        "sinkDur": 5
+       }
+      ],
+      "time": "dusk",
+      "bubble": {
+       "text": "SHE'S GOING, BOYS.",
+       "x": 640,
+       "y": 160,
+       "at": "@three"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Now there's nothing on the horizon at all. Just ice, in every direction.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "face": "sad"
+       }
+      ],
+      "time": "dusk",
+      "cam": "out",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "THE STOWAWAY",
+   "yt_chapter": "The stowaway",
+   "scenes": [
+    {
+     "text": "Remember the stowaway? His name is Perce Blackborow. He's a young Welsh sailor, about twenty years old.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "blackb",
+        "x": 640,
+        "y": 640,
+        "s": 1.15,
+        "face": "worry"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "1914",
+       "BUENOS AIRES"
+      ],
+      "bubble": {
+       "text": "PERCE",
+       "x": 640,
+       "y": 210
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "He was turned down for the crew, so he hid in a locker. Three days out at sea, someone spotted his feet sticking out.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<rect x=\"520\" y=\"300\" width=\"240\" height=\"340\" fill=\"#6b4a2e\" stroke=\"#1a1a1a\" stroke-width=\"5\"/>"
+       },
+       {
+        "k": "p",
+        "role": "blackb",
+        "x": 640,
+        "y": 640,
+        "s": 0.95,
+        "face": "shock"
+       }
+      ],
+      "fx": [
+       "dark"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Shackleton roared at him. Then he warned him. On these trips, if food runs out, the stowaway gets eaten first.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "shack",
+        "x": 500,
+        "y": 640,
+        "s": 1.15,
+        "face": "stern",
+        "pose": "point"
+       },
+       {
+        "k": "p",
+        "role": "blackb",
+        "x": 800,
+        "y": 640,
+        "s": 1,
+        "face": "shock"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "YOU'RE FIRST!",
+       "x": 500,
+       "y": 200
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "It was a joke, mostly. Perce became the ship's steward. Now he's stranded on the ice with everybody else.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "blackb",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "face": "calm"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "His hardest days are still ahead. Keep an eye on him.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "blackb",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "face": "worry"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "cam": "in",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "APRIL 1916  ·  THE BOATS",
+   "yt_chapter": "April 1916: The boats",
+   "scenes": [
+    {
+     "text": "For five more months, the men camp on the drifting ice. Food runs low. They live on seal and penguin meat.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "seal",
+        "x": 420,
+        "y": 650
+       },
+       {
+        "k": "penguin",
+        "x": 760,
+        "y": 650
+       },
+       {
+        "k": "penguin",
+        "x": 880,
+        "y": 650,
+        "s": 0.8,
+        "flip": true
+       }
+      ],
+      "time": "grey",
+      "badge": [
+       "EARLY 1916",
+       "PATIENCE CAMP"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "April ninth, 1916. The floe under the camp breaks apart. It's time for the three lifeboats.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<path d=\"M-20 520 Q300 500 640 530 Q980 560 1300 520 L1300 600 Q980 640 640 610 Q300 580 -20 600Z\" fill=\"#1f3e5a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/>"
+       },
+       {
+        "k": "boat",
+        "x": 420,
+        "y": 560,
+        "s": 1.1
+       },
+       {
+        "k": "boat",
+        "x": 840,
+        "y": 575,
+        "s": 1
+       }
+      ],
+      "time": "grey",
+      "badge": [
+       "APR 9, 1916",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Do you stay on the ice, or get in the boats? There's no choice now. Twenty-eight men squeeze into three open boats.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "longboat",
+        "x": 640,
+        "y": 560,
+        "s": 1.2,
+        "n": 7,
+        "sail": false
+       }
+      ],
+      "storm": 1,
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "For seven days, they row and sail between the floes. The spray freezes on their clothes. Almost nobody sleeps.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "longboat",
+        "x": 400,
+        "y": 560,
+        "s": 0.8,
+        "n": 6,
+        "sail": false
+       },
+       {
+        "k": "longboat",
+        "x": 860,
+        "y": 580,
+        "s": 0.75,
+        "n": 6,
+        "sail": false
+       }
+      ],
+      "storm": 2,
+      "time": "night",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Some men are close to collapse. Perce Blackborow's feet freeze in the wet boat. He can't feel them anymore.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "p",
+        "role": "blackb",
+        "x": 640,
+        "y": 660,
+        "s": 1.1,
+        "face": "sad",
+        "shiver": 1
+       },
+       {
+        "k": "longboat",
+        "x": 640,
+        "y": 700,
+        "s": 1.4,
+        "n": 0,
+        "sail": false
+       }
+      ],
+      "storm": 2,
+      "time": "night",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "April fifteenth. They land on Elephant Island. It's the first solid ground they've stood on in four hundred and ninety-seven days.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "face": "happy",
+        "pose": "cheer"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "badge": [
+       "APR 15, 1916",
+       "ELEPHANT ISLAND"
+      ],
+      "bubble": {
+       "text": "LAND!",
+       "x": 640,
+       "y": 210
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "But Elephant Island is a rock at the edge of the map. No ship will ever come looking for you here.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-20 720 L-20 560 Q200 520 330 430 Q380 360 420 300 Q440 260 470 250 Q470 300 440 360 Q420 450 520 540 Q700 600 900 600 Q1100 590 1300 620 L1300 720Z\" fill=\"#f4f9fb\"/><circle cx=\"560\" cy=\"200\" r=\"14\" fill=\"#c9b88a\"/><path d=\"M980 250 Q1040 230 1090 260 Q1050 280 980 250Z\" fill=\"#c9b88a\"/></g><text x=\"590\" y=\"190\" font-size=\"30\" font-weight=\"bold\" fill=\"#f3efe6\">ELEPHANT I.</text><text x=\"900\" y=\"320\" font-size=\"30\" font-weight=\"bold\" fill=\"#f3efe6\">SOUTH GEORGIA</text><text x=\"640\" y=\"470\" font-size=\"40\" font-weight=\"bold\" fill=\"#9cc0d8\">WEDDELL SEA</text>"
+       },
+       {
+        "k": "raw",
+        "svg": "<circle cx=\"560\" cy=\"200\" r=\"30\" fill=\"none\" stroke=\"#e8c14a\" stroke-width=\"7\"/>"
+       }
+      ],
+      "color": "#2f4a6a",
+      "focus": 600
+     }
+    }
+   ]
+  },
+  {
+   "title": "APRIL 24  ·  THE JAMES CAIRD",
+   "yt_chapter": "April 24: The James Caird",
+   "scenes": [
+    {
+     "text": "So Shackleton decides something insane. He'll take one lifeboat, and sail for help.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "shack",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "face": "stern",
+        "pose": "point"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "badge": [
+       "APR 24, 1916",
+       "ELEPHANT ISLAND"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "The goal is South Georgia, the whaling island you left. Eight hundred miles away, across the stormiest ocean on Earth.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-20 720 L-20 560 Q200 520 330 430 Q380 360 420 300 Q440 260 470 250 Q470 300 440 360 Q420 450 520 540 Q700 600 900 600 Q1100 590 1300 620 L1300 720Z\" fill=\"#f4f9fb\"/><circle cx=\"560\" cy=\"200\" r=\"14\" fill=\"#c9b88a\"/><path d=\"M980 250 Q1040 230 1090 260 Q1050 280 980 250Z\" fill=\"#c9b88a\"/></g><text x=\"590\" y=\"190\" font-size=\"30\" font-weight=\"bold\" fill=\"#f3efe6\">ELEPHANT I.</text><text x=\"900\" y=\"320\" font-size=\"30\" font-weight=\"bold\" fill=\"#f3efe6\">SOUTH GEORGIA</text><text x=\"640\" y=\"470\" font-size=\"40\" font-weight=\"bold\" fill=\"#9cc0d8\">WEDDELL SEA</text>"
+       },
+       {
+        "k": "raw",
+        "svg": "<path d=\"M570 200 Q800 170 1000 250\" stroke=\"#e8c14a\" stroke-width=\"8\" fill=\"none\" stroke-dasharray=\"16 10\"/>"
+       },
+       {
+        "k": "text",
+        "text": "800 MILES",
+        "fs": 70,
+        "y": 360,
+        "c": "#e8c14a",
+        "at": "@Eight"
+       }
+      ],
+      "color": "#2f4a6a",
+      "focus": 780
+     }
+    },
+    {
+     "text": "The boat is the James Caird. Under seven meters long. McNish, the carpenter, builds a deck from wood and canvas.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "mcnish",
+        "x": 420,
+        "y": 650,
+        "s": 1,
+        "face": "stern",
+        "pose": "hold"
+       },
+       {
+        "k": "longboat",
+        "x": 850,
+        "y": 600,
+        "s": 0.85,
+        "n": 0,
+        "name": "JAMES CAIRD"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Here's your choice. Six men go in the boat. Twenty-two stay behind, under the cliffs, to wait.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 640,
+        "y": 650,
+        "s": 1.05,
+        "face": "worry"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "bubble": {
+       "text": "THE BOAT?",
+       "x": 360,
+       "y": 230
+      },
+      "bubble2": {
+       "text": "STAY?",
+       "x": 920,
+       "y": 230,
+       "at": "@stay",
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Shackleton picks his crew. The navigator Frank Worsley. Tom Crean. McNish. And sailors McCarthy and Vincent.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "worsley",
+        "x": 380,
+        "y": 650,
+        "s": 1,
+        "face": "stern"
+       },
+       {
+        "k": "p",
+        "role": "shack",
+        "x": 640,
+        "y": 650,
+        "s": 1.05,
+        "face": "stern"
+       },
+       {
+        "k": "p",
+        "role": "crean",
+        "x": 900,
+        "y": 650,
+        "s": 1,
+        "face": "calm"
+       }
+      ],
+      "time": "grey",
+      "focus": 640
+     }
+    },
+    {
+     "text": "For sixteen days, they're soaked, frozen and thrown around. Ice builds up on the boat, so heavy it could flip her. They crawl out and chip it off.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "longboat",
+        "x": 640,
+        "y": 560,
+        "s": 1.2,
+        "n": 6,
+        "name": "JAMES CAIRD"
+       }
+      ],
+      "storm": 3,
+      "time": "grey",
+      "fx": [
+       "snow",
+       "spray"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Worsley has to find a small island using a sextant and the sun. In sixteen days, he gets only a few clear sights of it.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "p",
+        "role": "worsley",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "face": "stern",
+        "pose": "point"
+       }
+      ],
+      "storm": 2,
+      "time": "grey",
+      "bubble": {
+       "text": "SUN!",
+       "x": 640,
+       "y": 200
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "One night, Shackleton sees a line of clear sky behind the boat. Then he realizes. It's not sky. It's the white crest of a gigantic wave.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "longboat",
+        "x": 640,
+        "y": 580,
+        "s": 0.9,
+        "n": 6
+       },
+       {
+        "k": "wave",
+        "dur": 2.4
+       }
+      ],
+      "storm": 3,
+      "time": "night",
+      "fx": [
+       "spray"
+      ],
+      "shakeAt": 2.2,
+      "focus": 640
+     }
+    },
+    {
+     "text": "The boat is buried in foam. They bail for their lives. And somehow, she stays afloat.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "longboat",
+        "x": 640,
+        "y": 570,
+        "s": 1.1,
+        "n": 6,
+        "name": "JAMES CAIRD"
+       }
+      ],
+      "storm": 3,
+      "time": "night",
+      "fx": [
+       "spray",
+       "rain"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "May tenth. Through the mist, they see the black cliffs of South Georgia. They've made it.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "longboat",
+        "x": 640,
+        "y": 600,
+        "s": 0.9,
+        "n": 6
+       }
+      ],
+      "mount": true,
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "badge": [
+       "MAY 10, 1916",
+       "SOUTH GEORGIA"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "MAY 20  ·  7 AM  ·  THE WHISTLE",
+   "yt_chapter": "May 20, 7 AM: The whistle",
+   "scenes": [
+    {
+     "text": "But they've landed on the wrong side of the island. The whaling stations are on the other coast, across mountains no one has ever crossed.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "shack",
+        "x": 520,
+        "y": 650,
+        "s": 1.05,
+        "face": "worry"
+       },
+       {
+        "k": "p",
+        "role": "worsley",
+        "x": 780,
+        "y": 650,
+        "s": 1,
+        "face": "worry"
+       }
+      ],
+      "mount": true,
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Shackleton, Worsley and Crean set off on foot. No tent. No sleeping bags. Screws from the boat stuck through their boots for grip.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "shack",
+        "x": 400,
+        "y": 640,
+        "s": 1,
+        "pose": "walk",
+        "face": "stern"
+       },
+       {
+        "k": "p",
+        "role": "worsley",
+        "x": 640,
+        "y": 640,
+        "s": 0.95,
+        "pose": "walk",
+        "face": "stern"
+       },
+       {
+        "k": "p",
+        "role": "crean",
+        "x": 880,
+        "y": 640,
+        "s": 0.95,
+        "pose": "walk",
+        "face": "stern"
+       }
+      ],
+      "mount": true,
+      "time": "day",
+      "fx": [
+       "snow"
+      ],
+      "badge": [
+       "MAY 19, 1916",
+       "3 AM"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "At one point, on a steep slope in the dark, they sit down in a line, hold on to each other, and slide down the mountain.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<path d=\"M-20 160 L1300 640 L1300 720 L-20 720Z\" fill=\"#f4f9fb\" stroke=\"#1a1a1a\" stroke-width=\"5\"/>"
+       },
+       {
+        "k": "p",
+        "role": "shack",
+        "x": 520,
+        "y": 420,
+        "s": 0.8,
+        "pose": "sit",
+        "face": "shock",
+        "dx": 300,
+        "dxDur": 3
+       },
+       {
+        "k": "p",
+        "role": "worsley",
+        "x": 420,
+        "y": 384,
+        "s": 0.8,
+        "pose": "sit",
+        "face": "shock",
+        "dx": 300,
+        "dxDur": 3
+       }
+      ],
+      "color": "#1c2a44",
+      "focus": 640
+     }
+    },
+    {
+     "text": "They walk for thirty-six hours. Then, at seven in the morning, they hear it. A steam whistle, calling the whalers to work.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "shack",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "face": "happy"
+       }
+      ],
+      "time": "dawn",
+      "badge": [
+       "MAY 20, 1916",
+       "7 AM"
+      ],
+      "bubble": {
+       "text": "WHISTLE!",
+       "x": 640,
+       "y": 210
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "That afternoon, three filthy, bearded men stagger into Stromness whaling station. Children run away from them.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"820\" y=\"470\" width=\"180\" height=\"90\" fill=\"#8a3a2a\"/><path d=\"M810 470 L910 420 L1010 470Z\" fill=\"#5a5a60\"/><rect x=\"1020\" y=\"490\" width=\"140\" height=\"70\" fill=\"#a0584a\"/><path d=\"M1012 490 L1090 450 L1168 490Z\" fill=\"#5a5a60\"/><rect x=\"960\" y=\"360\" width=\"26\" height=\"70\" fill=\"#3a3a3e\"/></g>"
+       },
+       {
+        "k": "p",
+        "role": "shack",
+        "x": 360,
+        "y": 650,
+        "s": 1,
+        "face": "calm",
+        "pose": "walk"
+       },
+       {
+        "k": "p",
+        "role": "worsley",
+        "x": 560,
+        "y": 650,
+        "s": 0.95,
+        "face": "calm",
+        "pose": "walk"
+       }
+      ],
+      "time": "day",
+      "fx": [
+       "snow"
+      ],
+      "focus": 600
+     }
+    },
+    {
+     "text": "The station manager has met Shackleton before. He doesn't recognize him. Then the man says, my name is Shackleton.",
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "p",
+        "role": "sorlle",
+        "x": 460,
+        "y": 640,
+        "s": 1.05,
+        "face": "shock"
+       },
+       {
+        "k": "p",
+        "role": "shack",
+        "x": 780,
+        "y": 640,
+        "s": 1.05,
+        "face": "calm"
+       }
+      ],
+      "wall": "#c8b08a",
+      "time": "day",
+      "bubble": {
+       "text": "I'M SHACKLETON.",
+       "x": 780,
+       "y": 200
+      },
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "ELEPHANT ISLAND  ·  WAITING",
+   "yt_chapter": "Elephant Island: Waiting",
+   "scenes": [
+    {
+     "text": "Back on Elephant Island, twenty-two men are waiting. Frank Wild is in charge.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "wild",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "face": "stern"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "badge": [
+       "WINTER 1916",
+       "ELEPHANT ISLAND"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "They turn the two remaining boats upside down, on low stone walls, and squeeze underneath. It's dark, smoky, and wet.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "snug",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "smoke": true
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "In June, inside that hut, the two doctors operate on Perce Blackborow's frozen foot. They remove his toes. He survives.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "p",
+        "role": "blackb",
+        "x": 500,
+        "y": 640,
+        "s": 1.05,
+        "face": "sad",
+        "pose": "sit"
+       },
+       {
+        "k": "p",
+        "role": "polar",
+        "x": 800,
+        "y": 640,
+        "s": 1,
+        "face": "stern",
+        "pose": "hold"
+       },
+       {
+        "k": "candle",
+        "x": 1000,
+        "y": 560
+       }
+      ],
+      "fx": [
+       "dark"
+      ],
+      "badge": [
+       "JUNE 15, 1916",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "They eat penguins, seals and limpets. And every Saturday night, there's a concert. Hussey plays the banjo.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "hussey",
+        "x": 560,
+        "y": 650,
+        "s": 1.05,
+        "face": "happy"
+       },
+       {
+        "k": "banjo",
+        "x": 740,
+        "y": 560,
+        "s": 0.7,
+        "r": -40
+       },
+       {
+        "k": "penguin",
+        "x": 980,
+        "y": 650
+       }
+      ],
+      "time": "night",
+      "fx": [
+       "snow"
+      ],
+      "badge": [
+       "WINTER 1916",
+       "CAPE WILD"
+      ],
+      "focus": 680
+     }
+    },
+    {
+     "text": "Every morning, Wild tells the men to pack their things. The Boss may come today.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "wild",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "face": "happy",
+        "pose": "point"
+       }
+      ],
+      "time": "dawn",
+      "bubble": {
+       "text": "THE BOSS MAY COME TODAY!",
+       "x": 640,
+       "y": 200
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Weeks pass. Then months. Shackleton tries three different ships. Each time, the ice turns them back.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "x": 640,
+        "y": 470,
+        "s": 0.7,
+        "waterY": 502.2,
+        "funnel": true
+       },
+       {
+        "k": "ridge",
+        "x": 640,
+        "y": 590,
+        "s": 0.7,
+        "n": 10
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "August thirtieth, 1916. A small Chilean navy tug, the Yelcho, appears through the mist.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "x": 640,
+        "y": 480,
+        "s": 0.7,
+        "waterY": 512.2,
+        "masts": 2,
+        "funnel": true,
+        "name": "YELCHO"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "badge": [
+       "AUG 30, 1916",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Shackleton shouts from the boat. Is everyone all right? And the answer comes back. All safe. All well.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "boat",
+        "x": 900,
+        "y": 620,
+        "s": 1
+       },
+       {
+        "k": "p",
+        "role": "wild",
+        "x": 480,
+        "y": 650,
+        "s": 1.1,
+        "face": "happy",
+        "pose": "wave"
+       }
+      ],
+      "time": "grey",
+      "bubble": {
+       "text": "ALL SAFE! ALL WELL!",
+       "x": 480,
+       "y": 200
+      },
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "2022  ·  FOUND",
+   "yt_chapter": "2022: Found",
+   "scenes": [
+    {
+     "text": "And the Endurance? For more than a hundred years, she lay somewhere under the ice of the Weddell Sea.",
+     "v": {
+      "bg": "underwater",
+      "items": [
+       {
+        "k": "text",
+        "text": "LOST",
+        "fs": 110,
+        "y": 300,
+        "at": 0.4
+       }
+      ],
+      "badge": [
+       "1915-2022",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "In March 2022, a search team aboard an icebreaker sent an underwater robot down, three thousand meters.",
+     "v": {
+      "bg": "underwater",
+      "items": [
+       {
+        "k": "rov",
+        "x": 640,
+        "y": 300,
+        "s": 0.9
+       }
+      ],
+      "badge": [
+       "MARCH 2022",
+       "WEDDELL SEA"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "There she was. Upright. Her name still across the stern. About four miles from the position Worsley wrote down in 1915.",
+     "v": {
+      "bg": "underwater",
+      "items": [
+       {
+        "k": "wreck",
+        "x": 640,
+        "y": 600,
+        "s": 1,
+        "name": "ENDURANCE",
+        "lightAt": 0
+       }
+      ],
+      "cam": "zoom",
+      "zoomAt": 1,
+      "cx": 640,
+      "cy": 520,
+      "focus": 640
+     }
+    },
+    {
+     "text": "The navigator got it almost exactly right, with a sextant, on drifting ice. Today the wreck is protected. Nobody may touch it.",
+     "v": {
+      "bg": "underwater",
+      "items": [
+       {
+        "k": "wreck",
+        "x": 640,
+        "y": 600,
+        "s": 0.9,
+        "name": "ENDURANCE"
+       },
+       {
+        "k": "text",
+        "text": "PROTECTED",
+        "fs": 70,
+        "y": 180,
+        "c": "#e8c14a",
+        "at": "@protected"
+       }
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "THE ANSWER",
+   "yt_chapter": "The answer",
+   "scenes": [
+    {
+     "text": "So, would you have survived?",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "face": "look"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "badge": [
+       "1915",
+       "WEDDELL SEA"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Twenty-eight men sailed into the Weddell Sea. Twenty-eight came home. Not one man died.",
+     "v": {
+      "bg": "black",
+      "items": [
+       {
+        "k": "count",
+        "to": 28,
+        "at": 0.4,
+        "dur": 1.4,
+        "fs": 170,
+        "y": 330
+       },
+       {
+        "k": "text",
+        "text": "ALL CAME HOME",
+        "fs": 64,
+        "y": 480,
+        "c": "#e8c14a",
+        "at": "@home"
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "On the other side of Antarctica, a second team was laying supplies for them. Three of those men died.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "polar",
+        "x": 640,
+        "y": 650,
+        "s": 1,
+        "face": "sad"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow",
+       "sepia"
+      ],
+      "badge": [
+       "1915-1917",
+       "ROSS SEA"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Remember the two pounds? The men who lived didn't save their treasures. They saved each other, and their spirits.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "text",
+        "text": "2 POUNDS",
+        "fs": 110,
+        "y": 330,
+        "at": 0.3
+       }
+      ],
+      "color": "#2f4a6a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "And Hussey's banjo made it all the way home. Today it's in a museum in London.",
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "banjo",
+        "x": 640,
+        "y": 440,
+        "s": 1.2,
+        "r": -15
+       }
+      ],
+      "wall": "#3a4a5a",
+      "time": "day",
+      "badge": [
+       "TODAY",
+       "LONDON"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "To survive, you'd have needed a strong body, a navigator who didn't miss, and a leader who refused to leave anyone behind.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "shack",
+        "x": 500,
+        "y": 650,
+        "s": 1.05,
+        "face": "stern"
+       },
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 780,
+        "y": 650,
+        "s": 1,
+        "face": "stern"
+       }
+      ],
+      "time": "dawn",
+      "badge": [
+       "1915",
+       "WEDDELL SEA"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Which choice would you have made? The boat, or the island? Tell me in the comments. And subscribe, for a new true story every day.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 640,
+        "y": 650,
+        "s": 1.05,
+        "face": "look"
+       }
+      ],
+      "time": "dusk",
+      "fx": [
+       "snow"
+      ],
+      "badge": [
+       "1916",
+       "ELEPHANT ISLAND"
+      ],
+      "bubble": {
+       "text": "THE BOAT?",
+       "x": 330,
+       "y": 230
+      },
+      "bubble2": {
+       "text": "THE ISLAND?",
+       "x": 960,
+       "y": 280,
+       "at": 2.0,
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    }
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "label": "2 POUNDS",
+   "footer": "Subscribe: a new true story every day",
+   "title": "Your Ship Is Being Crushed by Ice. You Can Keep 2 Pounds #Shorts",
+   "description": "October 27, 1915: the Antarctic ice is crushing Shackleton's ship Endurance. Each man may keep two pounds of belongings. What do you take? Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #POV #Shackleton #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "What do you take?",
+     "prompt": null,
+     "src": 34
+    },
+    {
+     "text": "October 1915. Your ship, the Endurance, is trapped in the Antarctic ice, and the ice is crushing it.",
+     "prompt": null,
+     "src": 28
+    },
+    {
+     "text": "Five in the afternoon. Shackleton orders everyone out, onto the ice.",
+     "prompt": null,
+     "src": 31
+    },
+    {
+     "text": "You can keep what you need to survive, plus two pounds of personal things. Less than a kilo.",
+     "prompt": null,
+     "src": 33
+    },
+    {
+     "text": "Shackleton drops his gold coins in the snow. But he lets one man keep a heavy banjo, as food for the mind.",
+     "prompt": null,
+     "src": 35,
+     "fx": 700
+    },
+    {
+     "text": "All twenty-eight men survived. So, before the ice takes your ship,",
+     "prompt": null,
+     "src": 93
+    }
+   ]
+  },
+  {
+   "label": "THE LINE",
+   "title": "Why Every Ship Has This Strange Circle Painted on Its Side #Shorts",
+   "footer": "Subscribe: a new true story every day",
+   "standalone": true,
+   "style": "cartoon",
+   "description": "The circle with a line through it on every cargo ship is the Plimsoll line, and it exists because of the 'coffin ships' of the 1870s. Newest full story: {LONG_URL}\n\nAnimated story based on historical accounts. Sources: Royal Museums Greenwich; Encyclopaedia Britannica; Wikipedia, \"Samuel Plimsoll\".\n\n#History #Ships #Sea #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "the Plimsoll line.",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-20\" y=\"80\" width=\"1320\" height=\"420\" fill=\"#1e1e22\"/><rect x=\"-20\" y=\"80\" width=\"1320\" height=\"40\" fill=\"#b8322a\"/></g><rect x=\"-20\" y=\"500\" width=\"1320\" height=\"240\" fill=\"#2f5468\"/><path d=\"M-20 500 Q160 490 320 500 T640 500 T960 500 T1280 500\" stroke=\"#9cc0d8\" stroke-width=\"6\" fill=\"none\"/>"
+       },
+       {
+        "k": "plimsoll",
+        "x": 560,
+        "y": 330,
+        "s": 1,
+        "at": 0.2
+       }
+      ],
+      "color": "#1e1e22",
+      "focus": 600
+     }
+    },
+    {
+     "text": "Almost every cargo ship has a circle with a line through it, painted on its side.",
+     "prompt": null,
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M170 430 L1110 430 L1060 560 L230 560Z\" fill=\"#1e1e22\"/><path d=\"M215 520 L1075 520 L1060 560 L230 560Z\" fill=\"#b8322a\"/><rect x=\"900\" y=\"330\" width=\"130\" height=\"100\" fill=\"#f3efe6\"/><rect x=\"940\" y=\"290\" width=\"50\" height=\"40\" fill=\"#f3efe6\"/><rect x=\"260\" y=\"394\" width=\"80\" height=\"36\" fill=\"#2f5d8c\"/><rect x=\"340\" y=\"394\" width=\"80\" height=\"36\" fill=\"#e0662a\"/><rect x=\"420\" y=\"394\" width=\"80\" height=\"36\" fill=\"#556b2f\"/><rect x=\"500\" y=\"394\" width=\"80\" height=\"36\" fill=\"#2f5d8c\"/><rect x=\"580\" y=\"394\" width=\"80\" height=\"36\" fill=\"#b8322a\"/><rect x=\"660\" y=\"394\" width=\"80\" height=\"36\" fill=\"#e0b021\"/><rect x=\"740\" y=\"394\" width=\"80\" height=\"36\" fill=\"#556b2f\"/><rect x=\"820\" y=\"394\" width=\"80\" height=\"36\" fill=\"#2f5d8c\"/><rect x=\"300\" y=\"358\" width=\"80\" height=\"36\" fill=\"#e0662a\"/><rect x=\"380\" y=\"358\" width=\"80\" height=\"36\" fill=\"#b8322a\"/><rect x=\"460\" y=\"358\" width=\"80\" height=\"36\" fill=\"#2f5d8c\"/><rect x=\"540\" y=\"358\" width=\"80\" height=\"36\" fill=\"#556b2f\"/><rect x=\"620\" y=\"358\" width=\"80\" height=\"36\" fill=\"#e0662a\"/><rect x=\"700\" y=\"358\" width=\"80\" height=\"36\" fill=\"#2f5d8c\"/><rect x=\"780\" y=\"358\" width=\"80\" height=\"36\" fill=\"#e0b021\"/></g><g stroke=\"#f3efe6\" stroke-width=\"4\" fill=\"none\"><circle cx=\"640\" cy=\"490\" r=\"18\"/><path d=\"M612 490 L668 490\"/></g>"
+       }
+      ],
+      "time": "day",
+      "cam": "zoom",
+      "zoomAt": 0.8,
+      "cx": 640,
+      "cy": 490,
+      "focus": 640
+     }
+    },
+    {
+     "text": "In the 1800s, sailors talked about coffin ships. Owners overloaded old ships, and insured them for more than they were worth.",
+     "prompt": null,
+     "v": {
+      "bg": "london",
+      "items": [
+       {
+        "k": "p",
+        "role": "owner76",
+        "x": 520,
+        "y": 640,
+        "s": 1.05,
+        "face": "happy"
+       },
+       {
+        "k": "paper",
+        "x": 760,
+        "y": 330,
+        "s": 0.8,
+        "title": "INSURED",
+        "sub": "£££",
+        "at": 0.6,
+        "fs": 40
+       }
+      ],
+      "time": "grey",
+      "focus": 640
+     }
+    },
+    {
+     "text": "If the ship sank, the owner got paid. Sailors who refused to board could go to prison.",
+     "prompt": null,
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 500,
+        "y": 640,
+        "s": 1,
+        "face": "shock"
+       },
+       {
+        "k": "text",
+        "text": "PRISON",
+        "fs": 90,
+        "y": 220,
+        "c": "#e8c14a",
+        "at": "@prison"
+       }
+      ],
+      "time": "grey",
+      "castle": false,
+      "focus": 560
+     }
+    },
+    {
+     "text": "So a politician, Samuel Plimsoll, shook his fist in Parliament, and called members villains.",
+     "prompt": null,
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "p",
+        "role": "plimsoll",
+        "x": 640,
+        "y": 640,
+        "s": 1.15,
+        "face": "stern",
+        "pose": "point"
+       }
+      ],
+      "wall": "#5a3a2a",
+      "time": "day",
+      "badge": [
+       "1875",
+       "LONDON"
+      ],
+      "bubble": {
+       "text": "VILLAINS!",
+       "x": 640,
+       "y": 190
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "In 1876, a new law forced British ships to carry a mark. Load her until the water touches it, and no deeper. It's called",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-20\" y=\"80\" width=\"1320\" height=\"420\" fill=\"#1e1e22\"/><rect x=\"-20\" y=\"80\" width=\"1320\" height=\"40\" fill=\"#b8322a\"/></g><rect x=\"-20\" y=\"500\" width=\"1320\" height=\"240\" fill=\"#2f5468\"/><path d=\"M-20 500 Q160 490 320 500 T640 500 T960 500 T1280 500\" stroke=\"#9cc0d8\" stroke-width=\"6\" fill=\"none\"/>"
+       },
+       {
+        "k": "plimsoll",
+        "x": 560,
+        "y": 330,
+        "s": 1,
+        "at": 0.3
+       }
+      ],
+      "color": "#1e1e22",
+      "badge": [
+       "1876",
+       null
+      ],
+      "focus": 600
+     }
+    }
+   ]
+  },
+  {
+   "label": "800 MILES",
+   "footer": "Subscribe: a new true story every day",
+   "title": "You Have a 7-Meter Boat and 800 Miles of the Worst Sea on Earth #Shorts",
+   "description": "April 1916: stranded on Elephant Island, Shackleton takes one small lifeboat across the Southern Ocean to get help. Would you get in? Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #POV #Shackleton #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "get in the boat?",
+     "prompt": null,
+     "src": 67
+    },
+    {
+     "text": "1916. Your ship has been crushed by Antarctic ice. Twenty-eight men are stranded on a rock called Elephant Island.",
+     "prompt": null,
+     "src": 62
+    },
+    {
+     "text": "No ship will ever look for you here. So Shackleton will take one lifeboat, eight hundred miles, to get help.",
+     "prompt": null,
+     "src": 64
+    },
+    {
+     "text": "The boat is under seven meters long. Ice builds up on it so fast it could flip.",
+     "prompt": null,
+     "src": 69
+    },
+    {
+     "text": "One night, a wave so huge Shackleton mistakes it for clear sky buries the boat.",
+     "prompt": null,
+     "src": 71
+    },
+    {
+     "text": "They made it, and every man was saved. But would you",
+     "prompt": null,
+     "src": 73
+    }
+   ]
+  },
+  {
+   "label": "THE BANJO",
+   "footer": "Subscribe: a new true story every day",
+   "title": "Shackleton Threw Away His Gold but Saved a Banjo #Shorts",
+   "description": "When the ice crushed the Endurance in 1915, each man could keep two pounds of belongings. Shackleton dropped his gold coins in the snow, but saved Leonard Hussey's banjo. Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #Shackleton #Antarctica #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "a banjo.",
+     "prompt": null,
+     "src": 38
+    },
+    {
+     "text": "1915. Shackleton's ship is crushed by the Antarctic ice. Twenty-eight men must live on the frozen sea.",
+     "prompt": null,
+     "src": 28
+    },
+    {
+     "text": "Each man can keep just two pounds of personal things. Shackleton drops his own gold coins in the snow.",
+     "prompt": null,
+     "src": 35,
+     "fx": 700
+    },
+    {
+     "text": "But he makes one exception, much heavier than two pounds. Leonard Hussey's banjo. He calls it food for the mind.",
+     "prompt": null,
+     "src": 37,
+     "fx": 670
+    },
+    {
+     "text": "For ten months, on the ice and on a frozen island, Hussey plays it on Saturday nights.",
+     "prompt": null,
+     "src": 83
+    },
+    {
+     "text": "Every man survived. And today, in a London museum, you can still see the thing Shackleton chose over gold:",
+     "prompt": null,
+     "src": 96
+    }
+   ]
+  },
+  {
+   "label": "THE STOWAWAY",
+   "footer": "Subscribe: a new true story every day",
+   "title": "The Stowaway Shackleton Said Would Be Eaten First #Shorts",
+   "description": "Perce Blackborow stowed away on Shackleton's Endurance in 1914. Then the ship was crushed by the Antarctic ice. Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #Shackleton #Endurance #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "eaten first.",
+     "prompt": null,
+     "src": 54,
+     "fx": 640
+    },
+    {
+     "text": "1914. A young Welsh sailor, Perce Blackborow, is turned down for Shackleton's Antarctic expedition. So he hides in a locker.",
+     "prompt": null,
+     "src": 53
+    },
+    {
+     "text": "He becomes the steward. Then the ice crushes the ship, and he's stranded with everyone else.",
+     "prompt": null,
+     "src": 55
+    },
+    {
+     "text": "In the open lifeboats, his feet freeze. On Elephant Island, the doctors remove his toes, inside a hut made of two upturned boats.",
+     "prompt": null,
+     "src": 82
+    },
+    {
+     "text": "He survived, and lived the rest of his life in Wales. Not bad, for the stowaway who was supposed to be",
+     "prompt": null,
+     "src": 55
+    }
+   ]
+  }
+ ]
+}
