@@ -169,3 +169,10 @@ AI line, 3 hashtags (#Shorts #TrueCrime #<Topic>).
   upload.js gcSchedule now does that option click after the day. After each run, open Conteúdo > Vídeos/Shorts and confirm **Programado** before switching back.
 - A full `navigate` reloads Studio and drops the pasted functions; use the Shorts/Vídeos tabs inside the page when you still need them.
 - Pinning the question comment ("Fixar no topo") opened its confirm dialog and was clicked on 2026-12-02, but the comment did not show as pinned after reload.
+- 2026-12-03 (MH370 run): render of 8:40 at 2 workers took ~20 min on a 2-CPU box; voice ~80 s/block, so run 2 extra voice workers on the
+  later block ranges in parallel (exec voice.py's `block()` for a range; voice.py then finds the cache). Maps: `episodes/2026-12-03-mh370/map_gen.mjs`
+  (d3-geo + world-atlas → static SVG paths in map.js, also a vertical 1080x1920 version for Shorts).
+  The long went to **Rascunho** because the next item was started by navigating the tab right after `done` while the "Ainda estamos verificando"
+  popup was up: after each upload, click Ok on that popup and wait for "Verificações concluídas", click Programar, see "Vídeo programado", THEN move on.
+  Uploading two items in parallel in two Studio tabs works (paste upload.js in each). Pinning the question comment worked (shows "Fixado por @thegetawaycase").
+  "Vídeo relacionado" opened its picker without the phone prompt, but it only lists public videos: a Short can't be linked to a still-scheduled long.

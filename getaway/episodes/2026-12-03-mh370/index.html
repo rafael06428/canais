@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+:root{--bg:#06131f;--ice:#e6f1f6;--or:#ff6b3d;--cy:#7fd6ff;--sub:#9dbccd;--red:#ff3b47;--panel:#0b1d2c;--line:#1b3447}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#000}
+#stage{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,#0b2233 0%,#06131f 55%,#030a11 100%);overflow:hidden;font-family:Inter,sans-serif;color:var(--ice)}
+.scene{position:absolute;inset:0;opacity:0;transform-origin:50% 50%;display:none}
+.abs{position:absolute}
+.anton{font-family:Anton,sans-serif;letter-spacing:1px;text-transform:uppercase}
+.mono{font-family:"DejaVu Sans Mono",monospace}
+.chip{font-family:"DejaVu Sans Mono",monospace;font-size:28px;letter-spacing:6px;color:var(--or);text-transform:uppercase;white-space:nowrap}
+.panel{background:linear-gradient(180deg,#0d2233,#091826);border:2px solid var(--line);border-radius:22px;box-shadow:0 30px 80px rgba(0,0,0,.55)}
+.sub{color:var(--sub)}
+.glow{text-shadow:0 0 30px rgba(255,107,61,.35)}
+#grid{position:absolute;inset:0;background-image:linear-gradient(rgba(127,214,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(127,214,255,.05) 1px,transparent 1px);background-size:80px 80px}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 50%,rgba(0,0,0,.7) 100%);pointer-events:none}
+#grain{position:absolute;left:-40px;top:-40px;width:2000px;height:1160px;opacity:.10;mix-blend-mode:overlay;pointer-events:none}
+#scan{position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 4px);pointer-events:none}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none;mix-blend-mode:overlay}
+#hud{position:absolute;inset:0;pointer-events:none}
+.hudL{left:70px;top:48px;font-family:Anton;font-size:30px;letter-spacing:2px}
+.hudR{right:70px;top:54px;font-family:"DejaVu Sans Mono";font-size:22px;letter-spacing:4px;color:var(--sub)}
+.row{position:absolute;height:110px;display:flex;align-items:center;gap:34px;white-space:nowrap}
+.box{width:62px;height:62px;border:4px solid var(--sub);border-radius:12px;position:relative;flex:none}
+.box .fill{position:absolute;inset:-4px;border-radius:12px;background:var(--or)}
+.box svg{position:absolute;inset:-4px}
+.rowtxt{font-family:Anton;font-size:64px;text-transform:uppercase;letter-spacing:1px}
+.big{font-family:Anton;font-size:170px;line-height:1;color:var(--or)}
+.stamp{position:absolute;border:8px solid var(--red);color:var(--red);font-family:Anton;font-size:84px;padding:6px 36px;letter-spacing:4px;border-radius:10px;text-transform:uppercase;white-space:nowrap;background:rgba(6,19,31,.55)}
+.paper{position:absolute;background:#e8e1cf;border-radius:10px;color:#1d1a16;font-family:"DejaVu Sans Mono",monospace;padding:44px 56px;box-shadow:0 40px 120px rgba(0,0,0,.7)}
+.paper .hdr{font-size:27px;letter-spacing:4px;border-bottom:3px solid #1d1a16;padding-bottom:16px;display:flex;justify-content:space-between}
+.paper .f{font-size:46px;margin-top:28px;white-space:pre}
+.paper .lbl{color:#6f675a;font-size:28px;letter-spacing:4px}
+.paper .stamp{background:transparent}
+.clock{padding:18px 40px;font-family:"DejaVu Sans Mono",monospace;font-size:96px;color:var(--or);font-weight:bold;letter-spacing:4px;min-width:420px;height:150px;white-space:nowrap}
+.tlab{font-family:Anton;font-size:52px;text-transform:uppercase;text-align:center;line-height:1.05}
+.tsm2{font-size:26px;letter-spacing:4px;color:var(--or);text-align:center}
+.ring{position:absolute;width:250px;height:250px}
+.ringnum{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:Anton;font-size:100px}
+.ringlab{position:absolute;left:-40px;right:-40px;top:270px;text-align:center;font-family:"DejaVu Sans Mono";font-size:28px;letter-spacing:5px;color:var(--sub)}
+.strike{position:absolute;left:-10px;right:-10px;top:50%;height:12px;background:var(--red);transform-origin:0 50%;transform:scaleX(0)}
+.quote{font-size:60px;line-height:1.3;font-style:italic;font-weight:500}
+.lbl26{font-family:"DejaVu Sans Mono";font-size:26px;letter-spacing:4px;color:var(--sub);white-space:nowrap}
+.city{font-family:"DejaVu Sans Mono";font-size:30px;letter-spacing:3px;fill:#e6f1f6}
+</style></head>
+<body>
+<div id="stage">
+  <div id="grid"></div>
+  <div id="scenes"></div>
+  <div id="hud"><div class="abs hudL" id="brand">THE GETAWAY <span style="color:var(--or)">CASE</span></div><div class="abs hudR" id="hudr">CASE FILE · MH370 · 2014–2026</div></div>
+  <canvas id="grain" width="640" height="360" style="display:none"></canvas>
+  <div id="scan"></div>
+  <div id="vig"></div>
+  <div id="flash"></div>
+</div>
+<script src="timing.js"></script>
+<script src="map.js"></script>
+<script>
+const T = window.TIMING;
+const B = T.blocks;
+const MISS = [];
+const W = (b, pre, n = 0) => { const ws = B[b].words; let k = 0; const P = pre.toLowerCase(); for (const w of ws) { if (w.w.toLowerCase().replace(/^[^a-z0-9$]+/, '').startsWith(P)) { if (k === n) return w.t; k++; } } if (!MISS.includes(b + ':' + pre)) { MISS.push(b + ':' + pre); console.error('MISS ' + b + ' ' + pre); } return B[b].start + B[b].dur * .5; };
+const S = B.map(b => b.start);
+const DUR = T.total + 1.2;
+window.DUR = DUR;
+const $ = id => document.getElementById(id);
+const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const p = (t, a, d) => cl((t - a) / d);
+const eo = x => 1 - Math.pow(1 - x, 3);
+const eb = x => { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+const rnd = s => { const x = Math.sin(s * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+function pop(el, t, a, d = .35, dy = 40) { if (typeof el === 'string') el = $(el); const k = p(t, a, d); el.style.opacity = k; el.style.transform = `translateY(${(1 - eo(k)) * dy}px) scale(${.92 + .08 * eb(k)})`; }
+function slideX(el, t, a, d = .4, dx = -80) { if (typeof el === 'string') el = $(el); const k = p(t, a, d); el.style.opacity = k; el.style.transform = `translateX(${(1 - eo(k)) * dx}px)`; }
+function stamp(el, t, a, rot = -8) { const k = p(t, a, .22); el.style.opacity = k; el.style.transform = `rotate(${rot}deg) scale(${2.2 - 1.2 * eo(k)})`; }
+function type(el, t, a, b, txt) { const n = Math.round(cl((t - a) / (b - a)) * txt.length); el.textContent = txt.slice(0, n); return n < txt.length && t >= a; }
+function rgb(el, amt) { if (typeof el === 'string') el = $(el); el.style.textShadow = amt > 0 ? `${-amt}px 0 rgba(255,42,109,.85), ${amt}px 0 rgba(42,244,255,.85)` : ''; }
+const fmt = n => '$' + Math.round(n).toLocaleString('en-US');
+const num = n => Math.round(n).toLocaleString('en-US');
+
+// ---- sound events collected from the helpers
+const SFX = {}; const sfx = (k, o) => { SFX[k] = o; }; window.SFX = SFX;
+function tk(id, t, a, red = false) { const r = $(id); slideX(r, t, a - .45, .35, -60); const k = p(t, a, .22); const f = r.querySelector('.fill'); f.style.opacity = k; f.style.transform = `scale(${.6 + .4 * eb(k)})`; r.querySelector('path').style.strokeDashoffset = (red ? 90 : 60) * (1 - p(t, a + .08, .25)); sfx(id, { t: a, fx: red ? 'thump' : 'tick', g: red ? .45 : 1 }); }
+function stp(id, t, a, rot = -8) { stamp($(id), t, a, rot); sfx(id, { t: a, fx: 'thump' }); }
+function ty(id, t, a, b, txt) { sfx(id, { t: a, fx: 'typing', d: Math.max(.2, b - a) }); return type($(id), t, a, b, txt); }
+function cnt(id, t, a, d, v0, v1, f = num) { $(id).textContent = f(v0 + (v1 - v0) * eo(p(t, a, d))); sfx(id, { t: a, fx: 'rattle', d }); }
+function glt(id, t, a, d = .3) { const el = $(id); const k = p(t, a, d); el.style.opacity = k; el.style.transform = `translateX(${(1 - eo(k)) * -70}px)`; rgb(el, k > 0 && k < 1 ? 10 * (1 - k) : (t - a < .6 && t > a ? 4 : 0)); }
+function dim(ids, t, a, to = .25) { const k = p(t, a, .4); ids.forEach(i => { const el = $(i); el.style.opacity = Math.min(+el.style.opacity || 1, 1 - (1 - to) * k); }); }
+
+// ---- HTML builders
+const P = (id, x, y, w, h, inner = '', ex = '') => `<div class="abs panel" id="${id}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;${ex}">${inner}</div>`;
+const TX = (id, x, y, fs, txt, ex = '') => `<div class="abs anton" id="${id}" style="left:${x}px;top:${y}px;font-size:${fs}px;line-height:1.05;white-space:nowrap;${ex}">${txt}</div>`;
+const MO = (id, x, y, fs, txt, ex = '') => `<div class="abs mono" id="${id}" style="left:${x}px;top:${y}px;font-size:${fs}px;letter-spacing:4px;white-space:nowrap;${ex}">${txt}</div>`;
+const CH = (id, x, y, txt, ex = '') => `<div class="abs chip" id="${id}" style="left:${x}px;top:${y}px;${ex}">${txt}</div>`;
+const ST = (id, x, y, txt, fs = 84, ex = '') => `<div class="stamp" id="${id}" style="left:${x}px;top:${y}px;font-size:${fs}px;${ex}">${txt}</div>`;
+const CLK = (id, x, y) => `<div class="abs panel clock" id="${id}" style="left:${x}px;top:${y}px"><span id="${id}t"></span></div>`;
+const ROW = (id, txt, x, y, red = false, fs = 64) => `<div class="row" id="${id}" style="left:${x}px;top:${y}px"><div class="box"><div class="fill" style="${red ? 'background:#ff3b47' : ''}"></div><svg width="70" height="70" viewBox="0 0 70 70"><path d="${red ? 'M22 22 L48 48 M48 22 L22 48' : 'M17 36 L30 49 L54 22'}" fill="none" stroke="#06131f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="${red ? 90 : 60}" stroke-dashoffset="${red ? 90 : 60}"/></svg></div><div class="rowtxt" style="font-size:${fs}px">${txt}</div></div>`;
+const TILE = (id, x, y, w, h, icon, label, sub = '') => P(id, x, y, w, h, `${icon}<div class="tlab">${label}</div>${sub ? `<div class="tsm2 mono">${sub}</div>` : ''}`, 'display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:20px');
+const DOC = (id, x, y, w, h, hl, hr, fields, ex = '') => `<div class="paper" id="${id}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;${ex}"><div class="hdr"><span>${hl}</span><span style="color:#8a7f6e">${hr}</span></div>${fields.map(([l, fid, pad]) => `<div class="f"><span class="lbl">${l}</span>${' '.repeat(pad || 3)}<span id="${fid}"></span></div>`).join('')}</div>`;
+const RING = (id, x, y, col, lab) => `<div class="ring" style="left:${x}px;top:${y}px" id="${id}"><svg width="250" height="250"><circle cx="125" cy="125" r="105" fill="none" stroke="#1b3447" stroke-width="16"/><circle id="${id}c" cx="125" cy="125" r="105" fill="none" stroke="${col}" stroke-width="16" stroke-linecap="round" stroke-dasharray="660" stroke-dashoffset="660" transform="rotate(-90 125 125)"/></svg><div class="ringnum" id="${id}n">0</div><div class="ringlab">${lab}</div></div>`;
+function ringSet(id, t, a, d, v, max) { const k = eo(p(t, a, d)); $(id + 'c').style.strokeDashoffset = 660 * (1 - k * Math.min(1, v / max) * .999); $(id + 'n').textContent = Math.round(v * k); sfx(id, { t: a, fx: 'rattle', d }); }
+
+// ---- icons (all drawn by code)
+const I = {
+  person: (w = 300, mark = '') => `<svg width="${w}" height="${w * 1.1}" viewBox="0 0 300 330"><circle cx="150" cy="105" r="70" fill="#132a3b" stroke="#9dbccd" stroke-width="6"/><path d="M30 330 Q30 200 150 200 Q270 200 270 330" fill="#132a3b" stroke="#9dbccd" stroke-width="6"/><path d="M135 200 L150 300 L165 200 Z" fill="#06131f"/>${mark ? `<text x="150" y="128" text-anchor="middle" font-family="Anton" font-size="70" fill="#ff6b3d">${mark}</text>` : ''}</svg>`,
+  tower: (h = 300) => `<svg width="${h * .62}" height="${h}" viewBox="0 0 186 300"><rect x="10" y="288" width="166" height="10" fill="#1b3447"/>${[0, 1, 2].map(i => `<rect x="${30 + i * 14}" y="${30 + i * 0}" width="${126 - i * 28}" height="${258}" rx="${40 - i * 8}" fill="#132a3b" stroke="#e6f1f6" stroke-width="4" transform="translate(0 ${i * 70}) scale(1 ${1 - i * .27})"/>`).join('')}${[...Array(10)].map((_, i) => `<line x1="40" y1="${60 + i * 22}" x2="146" y2="${60 + i * 22}" stroke="#7fd6ff" stroke-width="2" opacity=".35"/>`).join('')}</svg>`,
+  buoy: (w = 180) => `<svg width="${w}" height="${w}" viewBox="0 0 180 180"><circle cx="90" cy="90" r="62" fill="none" stroke="#e6f1f6" stroke-width="30"/>${[0, 1, 2, 3].map(i => `<path d="M90 28 A62 62 0 0 1 134 46" fill="none" stroke="#ff6b3d" stroke-width="30" transform="rotate(${i * 90 + 20} 90 90)"/>`).join('')}</svg>`,
+  screen: (w = 200) => `<svg width="${w}" height="${w * .8}" viewBox="0 0 200 160"><rect x="15" y="12" width="170" height="110" rx="10" fill="#132a3b" stroke="#e6f1f6" stroke-width="6"/><path d="M35 95 L70 70 L100 82 L135 45 L165 55" fill="none" stroke="#7fd6ff" stroke-width="7" stroke-linecap="round"/><rect x="85" y="122" width="30" height="18" fill="#9dbccd"/><rect x="55" y="140" width="90" height="10" rx="4" fill="#9dbccd"/></svg>`,
+  door: (w = 170) => `<svg width="${w}" height="${w * 1.2}" viewBox="0 0 170 204"><rect x="30" y="10" width="110" height="190" rx="6" fill="#132a3b" stroke="#e6f1f6" stroke-width="6"/><rect x="70" y="95" width="44" height="40" rx="6" fill="#ff6b3d"/><path d="M78 95 V80 Q92 62 106 80 V95" fill="none" stroke="#ff6b3d" stroke-width="7"/></svg>`,
+  paper: (w = 150, n = 4) => `<svg width="${w}" height="${w * 1.2}" viewBox="0 0 150 180"><rect x="15" y="10" width="120" height="160" rx="6" fill="#e8e1cf"/>${[...Array(n)].map((_, i) => `<line x1="32" y1="${45 + i * 28}" x2="${i % 2 ? 98 : 118}" y2="${45 + i * 28}" stroke="#6f675a" stroke-width="7"/>`).join('')}<rect x="32" y="22" width="50" height="9" fill="#ff6b3d"/></svg>`,
+  news: (w = 200) => `<svg width="${w}" height="${w * .8}" viewBox="0 0 200 160"><rect x="10" y="10" width="180" height="140" rx="6" fill="#e8e1cf"/><rect x="25" y="22" width="150" height="20" fill="#1d1a16"/><rect x="25" y="55" width="70" height="80" fill="#9a907c"/>${[0, 1, 2, 3, 4].map(i => `<line x1="108" y1="${60 + i * 17}" x2="175" y2="${60 + i * 17}" stroke="#6f675a" stroke-width="6"/>`).join('')}</svg>`,
+  bank: (w = 200) => `<svg width="${w}" height="${w * .85}" viewBox="0 0 200 170"><path d="M15 55 L100 12 L185 55 Z" fill="#132a3b" stroke="#e6f1f6" stroke-width="6"/>${[0, 1, 2, 3].map(i => `<rect x="${35 + i * 38}" y="65" width="18" height="70" fill="#9dbccd"/>`).join('')}<rect x="15" y="140" width="170" height="16" fill="#e6f1f6"/><text x="100" y="48" text-anchor="middle" font-family="Anton" font-size="30" fill="#ff6b3d">$</text></svg>`,
+  market: (w = 200) => `<svg width="${w}" height="${w * .7}" viewBox="0 0 200 140"><rect x="10" y="10" width="180" height="120" rx="10" fill="#132a3b" stroke="#9dbccd" stroke-width="5"/>${[0, 1, 2, 3, 4, 5].map(i => { const h = 20 + rnd(i + 3) * 60; return `<rect x="${28 + i * 27}" y="${110 - h}" width="16" height="${h}" fill="${i % 2 ? '#7fd6ff' : '#ff6b3d'}"/>`; }).join('')}</svg>`,
+  flag: (w = 50) => `<svg width="${w}" height="${w}" viewBox="0 0 50 50"><line x1="10" y1="4" x2="10" y2="48" stroke="#e6f1f6" stroke-width="4"/><path d="M12 6 L44 14 L12 24 Z" fill="#ff3b47"/></svg>`,
+  office: (w = 170) => `<svg width="${w}" height="${w}" viewBox="0 0 170 170"><rect x="40" y="70" width="90" height="80" fill="#132a3b" stroke="#e6f1f6" stroke-width="5"/><path d="M30 72 L85 35 L140 72" fill="none" stroke="#e6f1f6" stroke-width="5"/><rect x="74" y="110" width="22" height="40" fill="#ff6b3d"/><rect x="52" y="88" width="16" height="14" fill="#7fd6ff"/><rect x="102" y="88" width="16" height="14" fill="#7fd6ff"/></svg>`,
+  folder: (w = 110) => `<svg width="${w}" height="${w * .8}" viewBox="0 0 110 88"><path d="M5 18 H40 L48 8 H105 V82 H5 Z" fill="#132a3b" stroke="#9dbccd" stroke-width="4"/><rect x="18" y="34" width="60" height="6" fill="#ff6b3d"/><rect x="18" y="50" width="45" height="6" fill="#9dbccd"/></svg>`,
+  gavel: (w = 200) => `<svg width="${w}" height="${w * .8}" viewBox="0 0 200 160"><g transform="rotate(-30 100 70)"><rect x="55" y="30" width="90" height="40" rx="8" fill="#c98a4b" stroke="#e6f1f6" stroke-width="5"/><rect x="95" y="70" width="12" height="80" fill="#9dbccd"/></g><rect x="40" y="135" width="120" height="16" rx="4" fill="#e6f1f6"/></svg>`,
+  tank: (w = 180) => `<svg width="${w}" height="${w * 1.3}" viewBox="0 0 180 234"><rect x="20" y="10" width="140" height="210" rx="16" fill="#0d2233" stroke="#e6f1f6" stroke-width="6"/><rect id="TANKFILL" x="30" y="20" width="120" height="190" rx="10" fill="#7fd6ff" opacity=".8"/></svg>`,
+};
+const SRC = (id, txt, y = 990) => MO(id, 160, y, 26, txt, 'color:#9dbccd');
+const Q = (id, x, y, w, h, label) => P(id, x, y, w, h, `<div class="quote" id="${id}t" style="position:absolute;left:44px;top:40px;right:44px;font-size:56px"></div><div class="lbl26" style="position:absolute;left:44px;bottom:30px;color:#ff6b3d">${label}</div>`);
+const ARW = (id, x1, y1, x2, y2, col = '#9dbccd') => { const L = Math.hypot(x2 - x1, y2 - y1); return `<svg class="abs" style="left:0;top:0;overflow:visible" width="1920" height="1080"><line id="${id}" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${col}" stroke-width="8" stroke-linecap="round" stroke-dasharray="${L}" stroke-dashoffset="${L}" data-l="${L}"/></svg>`; };
+function draw(id, t, a, d = .4) { const el = $(id); el.style.strokeDashoffset = (+el.dataset.l) * (1 - eo(p(t, a, d))); }
+const B$ = v => '$' + v.toFixed(1) + 'B';
+// ---- scenes: one per narration block
+const SC = [];
+function scene(html, run) { SC.push({ html, run }); }
+const CEN = 'left:0;right:0;text-align:center';
+const RIM = '#e6f1f6', BLOOD = '#d9343f';
+Object.assign(I, {
+  drop: (w = 200) => `<svg width="${w}" height="${w * 1.3}" viewBox="0 0 200 260"><path d="M100 12 Q160 110 165 160 A65 65 0 0 1 35 160 Q40 110 100 12Z" fill="${BLOOD}" stroke="${RIM}" stroke-width="6"/><path d="M68 160 Q70 130 88 112" stroke="#ffb3a8" stroke-width="10" fill="none" stroke-linecap="round"/></svg>`,
+  finger: (w = 220) => `<svg width="${w}" height="${w}" viewBox="0 0 220 220"><rect x="70" y="60" width="80" height="160" rx="40" fill="#d9a27e" stroke="#7a5236" stroke-width="5"/><path d="M88 92 Q110 78 132 92" stroke="#7a5236" stroke-width="4" fill="none"/><path d="M110 20 Q126 44 126 54 A16 16 0 0 1 94 54 Q94 44 110 20Z" fill="${BLOOD}"/></svg>`,
+  needle: (w = 240) => `<svg width="${w}" height="${w * .5}" viewBox="0 0 240 120"><rect x="60" y="40" width="120" height="40" rx="6" fill="#132a3b" stroke="${RIM}" stroke-width="5"/><rect x="66" y="46" width="70" height="28" fill="${BLOOD}" opacity=".8"/><rect x="180" y="52" width="30" height="16" fill="${RIM}"/><line x1="210" y1="60" x2="238" y2="60" stroke="${RIM}" stroke-width="4"/><rect x="20" y="52" width="40" height="16" fill="#9dbccd"/><rect x="8" y="34" width="12" height="52" fill="#9dbccd"/></svg>`,
+  vials: (w = 220) => `<svg width="${w}" height="${w * .9}" viewBox="0 0 220 200">${[0, 1, 2, 3].map(i => `<rect x="${20 + i * 50}" y="30" width="34" height="150" rx="17" fill="#132a3b" stroke="${RIM}" stroke-width="4"/><rect x="${24 + i * 50}" y="80" width="26" height="96" rx="13" fill="${BLOOD}"/><rect x="${16 + i * 50}" y="18" width="42" height="22" rx="4" fill="${['#7fd6ff', '#ff6b3d', '#9dbccd', '#e6f1f6'][i]}"/>`).join('')}</svg>`,
+  device: (w = 360) => `<svg width="${w}" height="${w * .8}" viewBox="0 0 360 288"><rect x="20" y="20" width="320" height="250" rx="22" fill="#e6f1f6" stroke="#9dbccd" stroke-width="5"/><rect x="40" y="40" width="160" height="110" rx="10" fill="#06131f"/><path d="M55 120 L90 90 L120 105 L150 70 L185 80" stroke="#7fd6ff" stroke-width="6" fill="none"/><rect x="225" y="50" width="90" height="16" rx="8" fill="#1b3447"/><rect x="225" y="80" width="90" height="16" rx="8" fill="#1b3447"/><rect x="40" y="180" width="280" height="56" rx="10" fill="#c9d6de"/><rect x="150" y="196" width="60" height="24" rx="6" fill="#06131f"/><circle cx="300" cy="135" r="12" fill="#ff6b3d"/></svg>`,
+  tube: (h = 220) => `<svg width="${h * .45}" height="${h}" viewBox="0 0 99 220"><rect x="30" y="40" width="40" height="160" rx="20" fill="#132a3b" stroke="${RIM}" stroke-width="5"/><rect x="36" y="150" width="28" height="44" rx="12" fill="${BLOOD}"/><rect x="22" y="14" width="56" height="36" rx="8" fill="#ff6b3d"/></svg>`,
+  store: (w = 260) => `<svg width="${w}" height="${w * .8}" viewBox="0 0 260 208"><rect x="20" y="60" width="220" height="140" fill="#132a3b" stroke="${RIM}" stroke-width="5"/><path d="M10 60 L30 20 H230 L250 60 Z" fill="#ff6b3d"/>${[0, 1, 2, 3, 4].map(i => `<rect x="${30 + i * 40}" y="40" width="20" height="20" fill="#fff" opacity=".25"/>`).join('')}<rect x="40" y="90" width="80" height="60" fill="#7fd6ff" opacity=".5"/><rect x="150" y="100" width="60" height="100" fill="#1b3447" stroke="${RIM}" stroke-width="4"/><path d="M80 105 V135 M65 120 H95" stroke="#e6f1f6" stroke-width="8"/></svg>`,
+  heli: (w = 300) => `<svg width="${w}" height="${w * .55}" viewBox="0 0 300 165"><line x1="40" y1="22" x2="260" y2="22" stroke="${RIM}" stroke-width="8"/><rect x="146" y="22" width="10" height="24" fill="${RIM}"/><path d="M70 50 H190 Q240 50 240 95 Q240 125 200 125 H90 Q60 125 60 95 Z" fill="#4b5d3a" stroke="${RIM}" stroke-width="5"/><path d="M190 58 Q228 60 230 92 H190Z" fill="#7fd6ff" opacity=".6"/><rect x="0" y="78" width="70" height="12" fill="#4b5d3a"/><rect x="100" y="78" width="40" height="34" fill="#fff"/><path d="M120 82 V108 M107 95 H133" stroke="${BLOOD}" stroke-width="8"/><line x1="80" y1="145" x2="220" y2="145" stroke="${RIM}" stroke-width="6"/><line x1="110" y1="125" x2="105" y2="145" stroke="${RIM}" stroke-width="5"/><line x1="190" y1="125" x2="195" y2="145" stroke="${RIM}" stroke-width="5"/></svg>`,
+  analyzer: (w = 240) => `<svg width="${w}" height="${w * .85}" viewBox="0 0 240 204"><rect x="10" y="20" width="220" height="170" rx="10" fill="#c9d6de" stroke="#9dbccd" stroke-width="5"/><rect x="25" y="35" width="110" height="70" fill="#06131f"/><path d="M35 90 L60 70 L80 80 L105 55 L125 62" stroke="#7fd6ff" stroke-width="5" fill="none"/>${[0, 1, 2, 3, 4, 5].map(i => `<circle cx="${40 + i * 30}" cy="150" r="11" fill="#1b3447"/>`).join('')}<rect x="150" y="40" width="65" height="12" fill="#1b3447"/><rect x="150" y="64" width="65" height="12" fill="#1b3447"/></svg>`,
+  magazine: (w = 200, c = '#ff6b3d') => `<svg width="${w}" height="${w * 1.3}" viewBox="0 0 200 260"><rect x="10" y="10" width="180" height="240" rx="6" fill="#e8e1cf"/><rect x="24" y="24" width="152" height="34" fill="${c}"/><circle cx="100" cy="140" r="42" fill="#9a907c"/><path d="M40 250 Q40 190 100 190 Q160 190 160 250Z" fill="#1d1a16"/><rect x="24" y="68" width="90" height="10" fill="#6f675a"/></svg>`,
+  report: (w = 160) => `<svg width="${w}" height="${w * 1.25}" viewBox="0 0 160 200"><rect x="10" y="10" width="140" height="180" rx="6" fill="#e8e1cf"/><rect x="24" y="24" width="56" height="34" fill="none" stroke="#9a907c" stroke-width="4" stroke-dasharray="6 5"/>${[0, 1, 2, 3, 4].map(i => `<line x1="24" y1="${80 + i * 20}" x2="${i % 2 ? 110 : 136}" y2="${80 + i * 20}" stroke="#6f675a" stroke-width="6"/>`).join('')}</svg>`,
+  bars: (w = 220) => `<svg width="${w}" height="${w * .9}" viewBox="0 0 220 198"><rect x="10" y="10" width="200" height="178" rx="8" fill="#132a3b" stroke="${RIM}" stroke-width="5"/>${[0, 1, 2, 3, 4].map(i => `<rect x="${32 + i * 38}" y="10" width="12" height="178" fill="#9dbccd"/>`).join('')}</svg>`,
+  dollar: (w = 160) => `<svg width="${w}" height="${w}" viewBox="0 0 160 160"><circle cx="80" cy="80" r="70" fill="#132a3b" stroke="#ff6b3d" stroke-width="6"/><text x="80" y="112" text-anchor="middle" font-family="Anton" font-size="96" fill="#ff6b3d">$</text></svg>`,
+});
+const $M = v => '$' + (v / 1e6).toFixed(v < 1e7 ? 2 : 0) + 'M';
+const BIGN = (id, x, y, lab, col = '#ff6b3d', fs = 150, w = 760) => P(id, x, y, w, fs + 110, `<div class="lbl26" style="position:absolute;left:36px;top:24px">${lab}</div><div class="abs anton" id="${id}n" style="left:36px;top:62px;font-size:${fs}px;color:${col};line-height:1">0</div>`);
+
+// ---- MH370 icons and map builders (all drawn by code; map from Natural Earth via world-atlas)
+Object.assign(I, {
+  plane: (w = 260, rot = 0, col = '#e6f1f6') => `<svg width="${w}" height="${w}" viewBox="0 0 200 200"><g transform="rotate(${rot} 100 100)" fill="${col}"><path d="M100 10 Q108 10 108 30 L108 80 L185 120 L185 135 L108 112 L108 160 L130 175 L130 186 L100 178 L70 186 L70 175 L92 160 L92 112 L15 135 L15 120 L92 80 L92 30 Q92 10 100 10Z"/></g></svg>`,
+  sat: (w = 300) => `<svg width="${w}" height="${w * .7}" viewBox="0 0 300 210"><rect x="10" y="70" width="95" height="60" fill="#1b4a72" stroke="#7fd6ff" stroke-width="4"/>${[0, 1, 2].map(i => `<line x1="${10 + (i + 1) * 24}" y1="70" x2="${10 + (i + 1) * 24}" y2="130" stroke="#7fd6ff" stroke-width="2"/>`).join('')}<rect x="195" y="70" width="95" height="60" fill="#1b4a72" stroke="#7fd6ff" stroke-width="4"/>${[0, 1, 2].map(i => `<line x1="${195 + (i + 1) * 24}" y1="70" x2="${195 + (i + 1) * 24}" y2="130" stroke="#7fd6ff" stroke-width="2"/>`).join('')}<line x1="105" y1="100" x2="195" y2="100" stroke="#9dbccd" stroke-width="6"/><rect x="120" y="60" width="60" height="80" rx="8" fill="#e6f1f6"/><path d="M150 140 L150 165 M128 190 Q150 160 172 190" stroke="#ff6b3d" stroke-width="7" fill="none"/></svg>`,
+  radar: (w = 300, id = '') => `<svg width="${w}" height="${w}" viewBox="0 0 300 300"><circle cx="150" cy="150" r="140" fill="#04140d" stroke="#2f7a52" stroke-width="5"/><circle cx="150" cy="150" r="95" fill="none" stroke="#1f5a3c" stroke-width="3"/><circle cx="150" cy="150" r="50" fill="none" stroke="#1f5a3c" stroke-width="3"/><line x1="10" y1="150" x2="290" y2="150" stroke="#1f5a3c" stroke-width="3"/><line x1="150" y1="10" x2="150" y2="290" stroke="#1f5a3c" stroke-width="3"/><path id="${id}sw" d="M150 150 L150 10 A140 140 0 0 1 249 51 Z" fill="rgba(90,255,160,.25)"/><circle id="${id}bl" cx="205" cy="95" r="11" fill="#5aff9f"/></svg>`,
+  ship: (w = 300) => `<svg width="${w}" height="${w * .45}" viewBox="0 0 300 135"><path d="M10 70 H290 L262 120 H40 Z" fill="#e6f1f6" stroke="#9dbccd" stroke-width="4"/><rect x="90" y="35" width="110" height="35" fill="#ff6b3d"/><rect x="140" y="10" width="30" height="25" fill="#e6f1f6"/><rect x="215" y="45" width="40" height="25" fill="#9dbccd"/></svg>`,
+  auv: (w = 260) => `<svg width="${w}" height="${w * .35}" viewBox="0 0 260 91"><rect x="20" y="25" width="200" height="42" rx="21" fill="#ffcf3d" stroke="#e6f1f6" stroke-width="4"/><path d="M220 46 L250 20 L250 72 Z" fill="#9dbccd"/><circle cx="50" cy="46" r="8" fill="#06131f"/><rect x="90" y="18" width="40" height="10" fill="#9dbccd"/></svg>`,
+  flaperon: (w = 420) => `<svg width="${w}" height="${w * .42}" viewBox="0 0 420 176"><path d="M20 120 L60 40 L400 20 L400 80 L70 150 Z" fill="#cfd8dc" stroke="#e6f1f6" stroke-width="4"/><path d="M60 40 L70 150" stroke="#8a9aa3" stroke-width="5"/>${[...Array(26)].map((_, i) => `<circle cx="${90 + rnd(i) * 300}" cy="${50 + rnd(i + 40) * 70}" r="${3 + rnd(i + 9) * 6}" fill="#8f8a6a"/>`).join('')}<rect x="180" y="58" width="80" height="18" fill="#3b4b55"/></svg>`,
+  wave: (w = 220) => `<svg width="${w}" height="${w * .6}" viewBox="0 0 220 132"><path d="M10 66 Q32 10 55 66 T100 66 T145 66 T190 66 T210 66" stroke="#7fd6ff" stroke-width="8" fill="none"/></svg>`,
+  ruler: (w = 220) => `<svg width="${w}" height="${w * .6}" viewBox="0 0 220 132"><circle cx="40" cy="66" r="14" fill="#ff6b3d"/><circle cx="180" cy="66" r="14" fill="#7fd6ff"/><line x1="58" y1="66" x2="162" y2="66" stroke="#e6f1f6" stroke-width="6" stroke-dasharray="12 8"/></svg>`,
+  clockf: (w = 160) => `<svg width="${w}" height="${w}" viewBox="0 0 160 160"><circle cx="80" cy="80" r="66" fill="#132a3b" stroke="#e6f1f6" stroke-width="6"/><line x1="80" y1="80" x2="80" y2="36" stroke="#ff6b3d" stroke-width="8" stroke-linecap="round"/><line x1="80" y1="80" x2="112" y2="92" stroke="#e6f1f6" stroke-width="6" stroke-linecap="round"/></svg>`,
+  tower2: (w = 160) => `<svg width="${w}" height="${w * 1.1}" viewBox="0 0 160 176"><rect x="60" y="60" width="40" height="110" fill="#132a3b" stroke="#e6f1f6" stroke-width="5"/><path d="M30 60 H130 L115 20 H45 Z" fill="#7fd6ff" opacity=".6" stroke="#e6f1f6" stroke-width="5"/></svg>`,
+});
+const MW = window.MAP.W, MZ = window.MAP.Z;
+const SVG = (inner, ex = '') => `<svg class="abs" style="left:0;top:0;${ex}" width="1920" height="1080">${inner}</svg>`;
+const LANDW = `<path d="${MW.land}" fill="#10283b" stroke="#2f5674" stroke-width="2"/>`;
+const LANDZ = `<path d="${MZ.land}" fill="#10283b" stroke="#2f5674" stroke-width="2"/>`;
+const LINE = (id, d, col, sw = 8, dash = '') => `<path id="${id}" d="${d}" fill="none" stroke="${col}" stroke-width="${sw}" stroke-linecap="round" pathLength="1" stroke-dasharray="${dash || '1 1'}" stroke-dashoffset="${dash ? 0 : 1}"/>`;
+function drawP(id, t, a, d = .8) { $(id).style.strokeDashoffset = 1 - eo(p(t, a, d)); }
+const DOT = (id, pt, col = '#ff6b3d', r = 14) => `<circle id="${id}" cx="${pt[0]}" cy="${pt[1]}" r="${r}" fill="${col}" stroke="#06131f" stroke-width="4"/>`;
+const LBL = (id, x, y, txt, fs = 34, ex = '') => `<div class="abs mono" id="${id}" style="left:${x}px;top:${y}px;font-size:${fs}px;letter-spacing:3px;white-space:nowrap;padding:6px 14px;background:rgba(6,19,31,.8);border-radius:8px;${ex}">${txt}</div>`;
+function pulse(id, t, a, r0 = 14, r1 = 60) { const k = ((t - a) % 1.2) / 1.2; const el = $(id); if (t < a) { el.setAttribute('r', 0); return; } el.setAttribute('r', r0 + (r1 - r0) * k); el.style.opacity = 1 - k; }
+const LOG = (id, x, y, w, rows, title) => P(id, x, y, w, 120 + rows.length * 86, `<div class="lbl26" style="position:absolute;left:36px;top:26px;color:#ff6b3d">${title}</div>` + rows.map((r, i) => `<div class="abs mono" id="${id}r${i}" style="left:36px;top:${86 + i * 86}px;font-size:50px;letter-spacing:3px;white-space:nowrap">${r}</div>`).join(''));
+
+// 0 cold open
+scene(CLK('a0', 160, 170) + Q('a1', 160, 380, 980, 300, 'COCKPIT → KUALA LUMPUR CONTROL · MARCH 8, 2014') +
+  `<div class="abs" id="a2" style="left:1250px;top:170px">${I.radar(420, 'a2')}</div>` + ST('a3', 1290, 640, 'Gone from radar', 62) +
+  BIGN('a4', 160, 740, 'STILL FLYING AFTERWARD', '#ff6b3d', 130, 980),
+  (t, w, s) => {
+    pop('a0', t, s + .02, .3); ty('a0t', t, s + .05, w('nineteen') + .2, '01:19');
+    pop('a1', t, w('says') - .3, .35); ty('a1t', t, w('good') - .1, w('zero') + .3, '"Good night, Malaysian three seven zero."');
+    pop('a2', t, s + .2, .4); const sw = $('a2sw'); sw.setAttribute('transform', `rotate(${(t * 140) % 360} 150 150)`);
+    $('a2bl').style.opacity = t < w('vanishes') ? (0.5 + 0.5 * Math.sin(t * 8)) : 0;
+    stp('a3', t, w('vanishes') + .15, -6);
+    pop('a4', t, w('almost') - .3, .35); cnt('a4n', t, w('seven') - .1, .8, 0, 7, v => 'ALMOST ' + Math.round(v) + ' HOURS');
+  });
+// 1 239, never found
+scene(RING('b0', 220, 260, '#ff6b3d', 'PEOPLE ON BOARD') + ROW('b1', 'Largest search in aviation history', 640, 250, false, 60) +
+  ROW('b2', 'Main wreckage found', 640, 400, true, 60) + TX('b3', 640, 600, 120, 'What do the records say?') + CH('b4', 650, 790, '// And how do we know anything at all?'),
+  (t, w, s) => {
+    pop('b0', t, s + .05); ringSet('b0', t, s + .2, 1.2, 239, 239);
+    tk('b1', t, w('largest')); tk('b2', t, w('never'), true);
+    glt('b3', t, w('records') - .5); pop('b4', t, w('anything') - .3, .3, 20);
+  });
+// 2 title
+scene(CH('c0', 160, 170, '// This is the story of') + TX('c1', 150, 210, 170, 'Flight <span style="color:#ff6b3d">370</span>') +
+  TILE('c2', 160, 470, 380, 400, I.plane(170), 'Night flight') + TILE('c3', 580, 470, 380, 400, I.radar(170, 'c3'), 'A turn') +
+  TILE('c4', 1000, 470, 380, 400, I.sat(210), '7 handshakes') + TILE('c5', 1420, 470, 380, 400, I.flaperon(300), 'A wing on a beach'),
+  (t, w, s) => {
+    pop('c0', t, s + .05); glt('c1', t, w('malaysia') - .3);
+    pop('c2', t, w('routine') - .2, .35, 70); pop('c3', t, w('turn') - .2, .35, 70); pop('c4', t, w('seven') - .2, .35, 70); pop('c5', t, w('piece') - .2, .35, 70);
+    $('c3sw').setAttribute('transform', `rotate(${(t * 140) % 360} 150 150)`);
+  });
+// 3 flight plan
+scene(DOC('d0', 160, 160, 1100, 760, 'FLIGHT MH370 · BOEING 777-200ER', 'RECONSTRUCTION', [['DATE    ', 'd0a', 1], ['DEPARTS ', 'd0b', 1], ['TO      ', 'd0c', 1], ['DUE     ', 'd0d', 1], ['ON BOARD', 'd0e', 1]]) +
+  `<div class="abs" id="d1" style="left:1340px;top:240px">${I.plane(420, 30)}</div>` + ST('d2', 1330, 720, '239 aboard', 80),
+  (t, w, s) => {
+    const k = p(t, s, .5); $('d0').style.opacity = k; $('d0').style.transform = `rotate(-1.5deg) translateY(${(1 - eo(k)) * 120}px)`;
+    ty('d0a', t, w('march') - .1, w('2014') + .3, 'MARCH 8, 2014'); ty('d0b', t, w('twelve') - .1, w('morning') + .2, '00:42 · KUALA LUMPUR');
+    ty('d0c', t, w('beijing') - .2, w('beijing') + .5, 'BEIJING'); ty('d0d', t, w('six') - .1, w('hours') + .2, '06:30 (ABOUT 6 HOURS)');
+    ty('d0e', t, w('two') - .1, w('crew') + .2, '227 PASSENGERS + 12 CREW');
+    pop('d1', t, w('takes') - .2, .5, 0); $('d1').style.transform += ` translate(${eo(p(t, w('takes'), 3)) * 60}px,${-eo(p(t, w('takes'), 3)) * 40}px)`;
+    stp('d2', t, w('crew') + .1, -8);
+  });
+// 4 the crew
+scene(TILE('e0', 160, 180, 560, 600, I.person(250), 'Captain', '53 · 18,000+ FLYING HOURS') + TILE('e1', 760, 180, 560, 600, I.person(250), 'First officer', 'AGE 27') +
+  BIGN('e2', 1360, 180, 'ALTITUDE · FEET', '#7fd6ff', 110, 420) + ROW('e3', 'Calm', 1380, 500) + ROW('e4', 'Normal', 1380, 640),
+  (t, w, s) => {
+    pop('e0', t, w('captain') - .2, .35, 70); pop('e1', t, w('first') - .2, .35, 70);
+    pop('e2', t, w('climbs') - .3); cnt('e2n', t, w('climbs'), 1.4, 0, 35000);
+    tk('e3', t, w('calm')); tk('e4', t, w('normal'));
+  });
+// 5 the handover (zoom map)
+scene(SVG(LANDZ + LINE('f0', MZ.route1, '#e6f1f6', 8) + LINE('f1', MZ.planned, '#7fd6ff', 7, '14 14') + DOT('f2', MZ.pts.KL, '#e6f1f6') + DOT('f3', MZ.pts.IGARI)) +
+  LBL('f4', MZ.pts.KL[0] + 30, MZ.pts.KL[1] - 20, 'KUALA LUMPUR') + LBL('f5', MZ.pts.IGARI[0] + 30, MZ.pts.IGARI[1] + 10, '→ VIETNAM AIRSPACE') + CLK('f6', 160, 170) +
+  Q('f7', 160, 760, 1100, 250, 'LAST WORDS FROM THE COCKPIT'),
+  (t, w, s) => {
+    pop('f6', t, s + .02, .3); ty('f6t', t, s + .05, w('nineteen') + .2, '01:19'); drawP('f0', t, s + .1, 2.5); pop('f4', t, s + .2, .3, 10);
+    pop('f3', t, w('leave') - .2, .3, 0); pop('f5', t, w('vietnam') - .3, .3, 10); pop('f1', t, w('vietnam') - .3, .3, 0);
+    pop('f7', t, w('replies') - .3, .35); $('f7t').style.fontSize = '60px'; ty('f7t', t, w('good') - .1, w('zero') + .2, '"Good night, Malaysian three seven zero."');
+  });
+// 6 the corrected words
+scene(CH('g0', 160, 170, '// The detail most people get wrong') + P('g1', 160, 240, 1280, 170, `<div class="abs anton" style="left:40px;top:30px;font-size:96px;white-space:nowrap">"All right, good night"<div class="strike" id="g1s"></div></div>`) +
+  MO('g2', 1480, 300, 30, 'FIRST REPORTED', 'color:#9dbccd') + P('g3', 160, 470, 1600, 170, `<div class="abs anton" style="left:40px;top:30px;font-size:96px;color:#ff6b3d;white-space:nowrap">"Good night, Malaysian three seven zero"</div>`) +
+  ST('g4', 900, 700, 'Corrected · March 31, 2014', 64) + MO('g5', 160, 880, 34, 'VOICE: THE CAPTAIN\'S · PER INVESTIGATORS', 'color:#e6f1f6'),
+  (t, w, s) => {
+    pop('g0', t, s + .05); pop('g1', t, w('casual') - .2, .35); pop('g2', t, w('casual'), .3, 10);
+    const ts = w('corrected') - .1; $('g1s').style.transform = `scaleX(${eo(p(t, ts, .3))})`; sfx('g1s', { t: ts, fx: 'thump', g: .5 });
+    pop('g3', t, w('formal') - .3, .35); stp('g4', t, w('standard') + .1, -5); pop('g5', t, w('captain') - .4, .3, 10);
+  });
+// 7 IGARI: transponder off
+scene(SVG(LANDZ + `<path d="${MZ.route1}" fill="none" stroke="#e6f1f6" stroke-width="8"/>` + `<circle id="h0p" cx="${MZ.pts.IGARI[0]}" cy="${MZ.pts.IGARI[1]}" r="0" fill="none" stroke="#ff6b3d" stroke-width="5"/>` + DOT('h0', MZ.pts.IGARI)) +
+  `<div class="abs" id="h1" style="left:${MZ.pts.IGARI[0] - 60}px;top:${MZ.pts.IGARI[1] - 150}px">${I.plane(120, 20)}</div>` + LBL('h2', MZ.pts.IGARI[0] + 40, MZ.pts.IGARI[1] + 20, 'IGARI', 44) +
+  CLK('h3', 160, 170) + P('h4', 160, 700, 760, 250, `<div class="lbl26" style="position:absolute;left:36px;top:26px">TRANSPONDER</div><div class="abs anton" id="h4n" style="left:36px;top:70px;font-size:120px;color:#5aff9f">ON</div>`) + ST('h5', 1180, 830, 'Off the screens', 64),
+  (t, w, s) => {
+    pop('h3', t, s + .02, .3); ty('h3t', t, s + .05, w('twenty') + .2, '01:21'); pop('h0', t, w('navigation') - .2, .3, 0); pulse('h0p', t, w('navigation'));
+    pop('h2', t, w('igari') - .3, .3, 10); pop('h4', t, w('transponder') - .3, .35);
+    const off = w('silent'); $('h4n').textContent = t < off ? 'ON' : 'OFF'; $('h4n').style.color = t < off ? '#5aff9f' : '#ff3b47'; sfx('h4n', { t: off, fx: 'thump', g: .6 });
+    const d = w('disappears'); $('h1').style.opacity = t < s + .3 ? p(t, s, .3) : (t < d ? 1 : 1 - p(t, d, .5)); stp('h5', t, d + .3, -6);
+  });
+// 8 military radar track
+scene(SVG(LANDZ + `<path d="${MZ.route1}" fill="none" stroke="#e6f1f6" stroke-width="6" opacity=".35"/>` + LINE('i0', MZ.route2, '#ff6b3d', 9) + DOT('i1', MZ.pts.PEN, '#e6f1f6') + DOT('i2', MZ.pts.LAST, '#ff3b47') + `<circle id="i2p" cx="${MZ.pts.LAST[0]}" cy="${MZ.pts.LAST[1]}" r="0" fill="none" stroke="#ff3b47" stroke-width="5"/>`) +
+  CH('i3', 160, 170, '// Military radar · unidentified') + LBL('i4', MZ.pts.PEN[0] - 60, MZ.pts.PEN[1] + 40, 'PENANG') + LBL('i5', 950, 330, 'STRAIT OF MALACCA →', 30, 'color:#9dbccd') +
+  CLK('i6', 160, 760) + ST('i7', 640, 800, 'Out of range', 70),
+  (t, w, s) => {
+    pop('i3', t, s + .05); drawP('i0', t, w('turns') - .1, w('malacca') - w('turns') + .3);
+    pop('i1', t, w('penang') - .2, .3, 0); pop('i4', t, w('penang') - .2, .3, 10); pop('i5', t, w('strait') - .3, .3, 10);
+    pop('i6', t, w('two') - .3, .3); ty('i6t', t, w('two') - .1, w('twenty') + .3, '02:22'); pop('i2', t, w('northwest') - .2, .3, 0); pulse('i2p', t, w('northwest'));
+    stp('i7', t, w('range') - .1, -6);
+  });
+// 9 the report
+scene(DOC('j0', 160, 160, 1240, 780, 'MH370 SAFETY INVESTIGATION REPORT · 2018', 'SUMMARY', [['PAGES      ', 'j0a', 1], ['TURN BACK  ', 'j0b', 1], ['CONTROLS   ', 'j0c', 1], ['WHO / WHY  ', 'j0d', 1]]) +
+  ST('j1', 1100, 760, 'Not determined', 66) + `<div class="abs" id="j2" style="left:1460px;top:240px">${I.report(300)}</div>`,
+  (t, w, s) => {
+    const k = p(t, s, .5); $('j0').style.opacity = k; $('j0').style.transform = `rotate(-1deg) translateY(${(1 - eo(k)) * 120}px)`; pop('j2', t, s + .3, .4);
+    cnt('j0a', t, w('four') - .1, .9, 0, 495); ty('j0b', t, w('manually') - .2, w('autopilot') + .2, 'FLOWN MANUALLY');
+    ty('j0c', t, w('deliberately') - .4, w('route') + .2, 'LIKELY DELIBERATELY\n             MANIPULATED');
+    ty('j0d', t, w('who') - .1, w('why') + .3, '?'); stp('j1', t, w('say') - .1, -7);
+  });
+// 10 hours of silence
+scene(CH('k0', 160, 170, '// On the ground') + SVG(`<line x1="160" y1="560" x2="1760" y2="560" stroke="#2b4558" stroke-width="5"/><rect id="k1" x="250" y="420" width="0" height="140" fill="rgba(255,59,71,.22)" stroke="#ff3b47" stroke-width="4"/>`) +
+  MO('k2', 190, 590, 40, '01:21 · DARK', 'color:#e6f1f6') + MO('k3', 1480, 590, 40, '05:30', 'color:#ff6b3d') + TX('k4', 500, 450, 84, 'Over 4 hours', 'color:#e6f1f6') +
+  TILE('k5', 160, 700, 480, 300, I.tower2(120), 'Malaysia ATC') + TILE('k6', 680, 700, 480, 300, I.tower2(120), 'Vietnam ATC') + ST('k7', 1220, 790, 'Mistakes found', 70) + MO('k8', 1480, 650, 26, 'RESCUE STARTS', 'color:#9dbccd'),
+  (t, w, s) => {
+    pop('k0', t, s + .05); pop('k2', t, s + .2, .3, 10);
+    pop('k5', t, w('malaysia') - .3, .35, 60); pop('k6', t, w('vietnam') - .3, .35, 60); stp('k7', t, w('mistakes') + .2, -6);
+    const ta = w('five') - .1; const kk = eo(p(t, ta, .35)); $('k1').setAttribute('width', 1300 * kk); sfx('k1', { t: ta + .3, fx: 'thump' });
+    pop('k3', t, ta, .3, 10); pop('k8', t, ta, .3, 10); pop('k4', t, w('four') - .2, .3);
+  });
+// 11 never arrives, the wrong ocean
+scene(SVG(LANDW + `<circle id="l0" cx="1300" cy="300" r="0" fill="rgba(127,214,255,.15)" stroke="#7fd6ff" stroke-width="5"/>`, 'opacity:.9') +
+  CLK('l1', 160, 170) + MO('l2', 640, 220, 30, 'DUE IN BEIJING', 'color:#9dbccd') + ST('l3', 160, 380, 'Never arrives', 74) +
+  LBL('l4', 980, 130, 'FIRST SEARCH: SOUTH CHINA SEA', 30) + ST('l5', 1200, 520, 'Wrong ocean', 80),
+  (t, w, s) => {
+    pop('l1', t, s + .02, .3); ty('l1t', t, s + .05, w('thirty') + .2, '06:30'); pop('l2', t, w('beijing') - .2, .3, 10); stp('l3', t, w('never') + .1, -6);
+    const kc = eo(p(t, w('first') - .1, .6)); $('l0').setAttribute('r', 150 * kc); pop('l4', t, w('china') - .4, .3, 10);
+    stp('l5', t, w('wrong') - .05, -8);
+  });
+// 12 the satellite
+scene(`<div class="abs" id="m0" style="left:160px;top:200px">${I.sat(620)}</div>` + BIGN('m1', 160, 720, 'ABOVE THE INDIAN OCEAN', '#7fd6ff', 120, 820) +
+  ROW('m2', 'Phone calls', 1080, 240, true) + ROW('m3', 'Messages', 1080, 390, true) + ROW('m4', 'Handshakes', 1080, 600) + MO('m5', 1180, 720, 30, 'AUTOMATIC CONNECTION CHECKS', 'color:#9dbccd'),
+  (t, w, s) => {
+    pop('m0', t, s + .05, .5); $('m0').style.transform += ` translateY(${Math.sin(t * 1.5) * 10}px)`;
+    pop('m1', t, w('twenty') - .3); cnt('m1n', t, w('twenty'), 1.0, 0, 22000, v => num(v) + ' MILES UP');
+    tk('m2', t, w('calls'), true); tk('m3', t, w('messages'), true); tk('m4', t, w('handshakes')); pop('m5', t, w('automatic') - .2, .3, 10);
+  });
+// 13 the handshake log
+scene(LOG('n0', 160, 160, 1020, ['02:25  LOG-ON', '03:41  ANSWERED', '04:41  ANSWERED', '05:41  ANSWERED', '06:41  ANSWERED', '08:10  ANSWERED'], 'GROUND STATION LOG · RECONSTRUCTION · TIMES MALAYSIA') +
+  `<div class="abs" id="n1" style="left:1300px;top:240px">${I.sat(420)}</div>` + MO('n2', 1290, 600, 30, '3 MIN AFTER LAST RADAR', 'color:#ff6b3d') + SRC('n3', 'SOURCE: INMARSAT DATA AS PUBLISHED BY THE ATSB (2014)'),
+  (t, w, s) => {
+    pop('n0', t, s + .05, .4); pop('n1', t, s + .2, .4); pop('n3', t, s + .8, .3, 10);
+    const keys = [['two', 0], ['three', 1], ['four', 0], ['five', 0], ['six', 0], ['eight', 0]];
+    keys.forEach(([k, n], i) => { const a = w(k, n) - .15; slideX('n0r' + i, t, a, .3, -40); sfx('n0r' + i, { t: a + .1, fx: 'tick' }); });
+    pop('n2', t, w('minutes') - .3, .3, 10);
+  });
+// 14 two clues
+scene(CH('o0', 160, 170, '// Two clues in every handshake') + TILE('o1', 160, 260, 760, 520, I.ruler(320), 'Signal travel time', '= DISTANCE FROM THE SATELLITE') +
+  TILE('o2', 1000, 260, 760, 520, I.wave(320), 'Frequency shift', '= WHICH WAY IT WAS MOVING') + ST('o3', 640, 850, 'No position', 66) + MO('o4', 1180, 800, 28, '(DOPPLER EFFECT)', 'color:#9dbccd'),
+  (t, w, s) => {
+    pop('o0', t, s + .05); stp('o3', t, w('position') - .1, -4);
+    pop('o1', t, w('long') - .3, .35, 70); pop('o2', t, w('shift') - .3, .35, 70); pop('o4', t, w('doppler') - .3, .3, 10);
+  });
+// 15 the arcs on the map
+scene(SVG(LANDW + MW.arcs.map((a, i) => LINE('pA' + i, a, i === 6 ? '#ff6b3d' : '#7fd6ff', 5)).join('') + DOT('p1', MW.pts.SAT, '#7fd6ff', 16)) +
+  LBL('p2', MW.pts.SAT[0] - 120, MW.pts.SAT[1] + 30, 'SATELLITE BELOW HERE', 28) + CH('p3', 160, 170, '// One handshake = one arc') + MO('p4', 160, 1010, 24, 'ARCS SIMPLIFIED · NOT TO SCALE', 'color:#9dbccd') +
+  P('p5', 1380, 150, 480, 130, `<div class="abs anton" style="left:30px;top:20px;font-size:76px;color:#ff3b47;white-space:nowrap">North ✕</div>`) + P('p6', 1380, 620, 480, 130, `<div class="abs anton" style="left:30px;top:20px;font-size:76px;color:#5aff9f;white-space:nowrap">South ✓</div>`) +
+  MO('p7', 1390, 300, 26, 'RADAR-DENSE · NO SIGHTING', 'color:#e6f1f6'),
+  (t, w, s) => {
+    pop('p3', t, s + .05); pop('p1', t, s + .1, .3, 0); pop('p2', t, s + .3, .3, 10); pop('p4', t, s + .5, .3, 0);
+    for (let i = 0; i < 7; i++) drawP('pA' + i, t, w('arc') - .4 + i * .35, .6);
+    pop('p6', t, w('south') - .2, .3); pop('p5', t, w('northern') - .2, .3); pop('p7', t, w('radar') - .2, .3, 10);
+  });
+// 16 the seventh handshake
+scene(CLK('q0', 160, 170) + MO('q1', 640, 220, 30, '7TH HANDSHAKE · STARTED BY THE PLANE', 'color:#ff6b3d') +
+  TILE('q2', 160, 400, 520, 520, I.tank(200), 'Fuel', 'EXHAUSTED · INVESTIGATORS BELIEVE') + TILE('q3', 740, 400, 520, 520, I.sat(300), 'Restart on', 'BACKUP POWER') +
+  CLK('q4', 1320, 420) + ST('q5', 1330, 640, 'No answer', 84),
+  (t, w, s) => {
+    pop('q0', t, s + .02, .3); ty('q0t', t, s + .05, w('nineteen') + .2, '08:19'); pop('q1', t, w('itself') - .3, .3, 10);
+    pop('q2', t, w('fuel') - .5, .35, 70); const kf = p(t, w('fuel') - .2, 1.2); $('TANKFILL').setAttribute('height', 190 * (1 - kf)); $('TANKFILL').setAttribute('y', 20 + 190 * kf);
+    pop('q3', t, w('backup') - .4, .35, 70);
+    pop('q4', t, w('nine', 1) - .3, .3); ty('q4t', t, w('nine', 1) - .1, w('fifteen') + .3, '09:15'); stp('q5', t, w('answer') - .1, -6);
+  });
+// 17 the seventh arc
+scene(SVG(LANDW + MW.arcs.slice(0, 6).map(a => `<path d="${a}" fill="none" stroke="#7fd6ff" stroke-width="3" opacity=".25"/>`).join('') + LINE('r0', MW.arcs[6], '#ff6b3d', 8) + LINE('r1', MW.arc7seg, '#ff3b47', 22) + DOT('r2', MW.pts.PERTH, '#e6f1f6')) +
+  LBL('r3', MW.pts.PERTH[0] - 40, MW.pts.PERTH[1] + 30, 'PERTH') + CH('r4', 160, 170, '// The seventh arc') + P('r5', 160, 700, 720, 300, `<div class="lbl26" style="position:absolute;left:36px;top:26px">DEPTH</div><div class="abs anton" id="r5n" style="left:36px;top:70px;font-size:120px;color:#7fd6ff">0</div>`) +
+  LBL('r6', 1080, 960, '~2,000 KM WEST OF PERTH', 34, 'color:#ff6b3d'),
+  (t, w, s) => {
+    pop('r4', t, s + .05); drawP('r0', t, w('seventh') - .3, 1.2); drawP('r1', t, w('southern') - .2, .8);
+    pop('r2', t, w('perth') - .3, .3, 0); pop('r3', t, w('perth') - .3, .3, 10); pop('r6', t, w('two') - .3, .3, 10);
+    pop('r5', t, w('deep') - 1.2, .35); cnt('r5n', t, w('three') - .2, .9, 0, 3000, v => num(v) + '+ M');
+  });
+// 18 the false pings
+scene(SVG(`<rect x="0" y="380" width="1920" height="700" fill="rgba(10,40,70,.55)"/><path d="M0 380 Q240 350 480 380 T960 380 T1440 380 T1920 380" stroke="#7fd6ff" stroke-width="5" fill="none"/>` + [0, 1, 2].map(i => `<circle id="s0w${i}" cx="900" cy="900" r="0" fill="none" stroke="#5aff9f" stroke-width="5"/>`).join('')) +
+  `<div class="abs" id="s0a" style="left:760px;top:250px">${I.ship(340)}</div>` + `<div class="abs" id="s0b" style="left:780px;top:620px">${I.auv(300)}</div>` +
+  CH('s0c', 160, 170, '// April 2014') + TX('s0d', 150, 210, 100, 'Black box pings?') + ST('s0e', 1240, 700, 'Ruled out', 90),
+  (t, w, s) => {
+    pop('s0c', t, s + .05); glt('s0d', t, w('pulses') - .2); pop('s0a', t, s + .1, .4);
+    for (let i = 0; i < 3; i++) { const el = $('s0w' + i); const a = w('pulses') + i * .4; if (t < a || t > w('robot')) { el.setAttribute('r', 0); } else { const k = ((t - a) % 1.2) / 1.2; el.setAttribute('r', 40 + 300 * k); el.style.opacity = 1 - k; } }
+    const ar = w('robot') - .2; $('s0b').style.opacity = p(t, ar, .3); $('s0b').style.transform = `translateY(${eo(p(t, ar, 2.5)) * 200}px)`;
+    stp('s0e', t, w('ruled') - .1, -6);
+  });
+// 19 the official search
+scene(CH('t0', 160, 170, '// The underwater search · 2014–2017') + BIGN('t1', 160, 240, 'DAYS', '#e6f1f6', 140, 520) + BIGN('t2', 720, 240, 'COST · USD', '#ff6b3d', 140, 560) +
+  BIGN('t3', 160, 560, 'SCANNED IN HIGH DETAIL · KM²', '#7fd6ff', 150, 1120) + ST('t4', 1340, 620, 'Suspended', 90) + MO('t5', 1350, 820, 30, 'JANUARY 2017', 'color:#9dbccd') + SRC('t6', 'SOURCE: ATSB, THE OPERATIONAL SEARCH FOR MH370 (2017)'),
+  (t, w, s) => {
+    pop('t0', t, s + .05); pop('t6', t, s + .6, .3, 10);
+    pop('t1', t, w('lasts') - .2); cnt('t1n', t, w('one') - .1, .9, 0, 1046);
+    pop('t2', t, w('costs') - .2); cnt('t2n', t, w('costs'), 1.0, 0, 160, v => '$' + Math.round(v) + 'M');
+    pop('t3', t, w('twenty') - .7); cnt('t3n', t, w('twenty') - .5, 1.0, 0, 120000);
+    stp('t4', t, w('suspended') - .1, -6); pop('t5', t, w('suspended'), .3, 10);
+  });
+// 20 the flaperon
+scene(CH('u0', 160, 170, '// Reunion Island · July 29, 2015') + `<div class="abs" id="u1" style="left:160px;top:250px">${I.flaperon(860)}</div>` +
+  MO('u2', 180, 640, 34, 'FLAPERON · ABOUT 2 M · BARNACLES', 'color:#e6f1f6') +
+  DOC('u3', 1100, 220, 680, 560, 'PART CHECK', 'RECONSTRUCTION', [['FOUND  ', 'u3a', 1], ['PART   ', 'u3b', 1], ['SERIALS', 'u3c', 1]]) + ST('u4', 1160, 700, 'MH370', 90) +
+  SRC('u5', 'SOURCE: FRENCH PROSECUTOR VIA NPR (SEPT. 2015) · ILLUSTRATION'),
+  (t, w, s) => {
+    pop('u0', t, s + .05); pop('u1', t, w('wing') - .3, .45, 60); $('u1').style.transform += ` rotate(${Math.sin(t * .8) * 1.5}deg)`;
+    pop('u2', t, w('barnacles') - .5, .3, 10); pop('u5', t, s + .8, .3, 10);
+    const k = p(t, w('flaperon') - .3, .4); $('u3').style.opacity = k; $('u3').style.transform = `rotate(2deg) translateY(${(1 - eo(k)) * 80}px)`;
+    ty('u3a', t, w('workers') - .1, w('beach') + .2, 'BEACH CLEANERS'); ty('u3b', t, w('flaperon') - .1, w('flaperon') + .5, 'FLAPERON');
+    ty('u3c', t, w('serial') - .1, w('numbers') + .3, 'MATCHED'); stp('u4', t, w('flight') - .2, -8);
+  });
+// 21 more debris
+scene(SVG(LANDW + ['MOZ', 'MAU', 'TAN', 'SA', 'REU'].map(k => DOT('v' + k, MW.pts[k], '#ff6b3d', 16)).join('')) +
+  LBL('vl0', MW.pts.MOZ[0] - 120, MW.pts.MOZ[1] + 30, 'MOZAMBIQUE') + LBL('vl1', MW.pts.MAU[0] + 30, MW.pts.MAU[1] - 50, 'MAURITIUS') + LBL('vl2', MW.pts.TAN[0] - 260, MW.pts.TAN[1] - 10, 'TANZANIA') + LBL('vl3', MW.pts.SA[0] - 30, MW.pts.SA[1] + 30, 'SOUTH AFRICA') + LBL('vl4', MW.pts.REU[0] + 30, MW.pts.REU[1] + 10, 'REUNION') +
+  RING('v0', 1300, 200, '#9dbccd', 'EXAMINED') + RING('v1', 1620, 200, '#ff6b3d', 'CONFIRMED') + MO('v2', 1290, 600, 30, '+ OTHERS "HIGHLY LIKELY"', 'color:#e6f1f6') + MO('v3', 1290, 660, 26, 'AS OF 2018', 'color:#9dbccd'),
+  (t, w, s) => {
+    pop('vREU', t, s + .05, .3, 0); pop('vl4', t, s + .05, .3, 10);
+    [['MOZ', 'mozambique', 0], ['MAU', 'mauritius', 1], ['TAN', 'tanzania', 2], ['SA', 'africa', 3]].forEach(([k, wd, i]) => { pop('v' + k, t, w(wd) - .2, .3, 0); pop('vl' + i, t, w(wd) - .2, .3, 10); sfx('v' + k, { t: w(wd) - .2, fx: 'tick' }); });
+    pop('v0', t, w('twenty') - .3); ringSet('v0', t, w('twenty'), .8, 27, 30); pop('v1', t, w('three') - .3); ringSet('v1', t, w('three'), .6, 3, 30);
+    pop('v2', t, w('others') - .2, .3, 10); pop('v3', t, w('others'), .3, 10);
+  });
+// 22 drift back
+scene(SVG(LANDW + `<path d="${MW.arcs[6]}" fill="none" stroke="#ff6b3d" stroke-width="5" opacity=".7"/>` + ['REU', 'MOZ', 'TAN'].map((k, i) => { const [x, y] = MW.pts[k]; return LINE('wA' + i, `M${x} ${y} Q${(x + 1000) / 2} ${y - 260 + i * 80} 1000 ${880 + i * 25}`, '#7fd6ff', 5, ''); }).join('') +
+  `<ellipse id="wE" cx="1030" cy="910" rx="0" ry="0" fill="rgba(255,107,61,.25)" stroke="#ff6b3d" stroke-width="5"/>`) +
+  CH('w0', 160, 170, '// Running the currents backwards') + P('w1', 1240, 230, 600, 230, `<div class="abs anton" style="left:30px;top:30px;font-size:70px;line-height:1.1">An area,<br><span style="color:#ff6b3d">not a point</span></div>`) + ST('w2', 160, 260, 'Indian Ocean ✓', 64),
+  (t, w, s) => {
+    pop('w0', t, s + .05); stp('w2', t, w('ocean') - .1, -4);
+    for (let i = 0; i < 3; i++) drawP('wA' + i, t, w('backwards') - .6 + i * .25, 1.2);
+    const ke = eo(p(t, w('narrow') - .2, .6)); $('wE').setAttribute('rx', 150 * ke); $('wE').setAttribute('ry', 80 * ke);
+    pop('w1', t, w('area') - .3, .35);
+  });
+// 23 Ocean Infinity 2018
+scene(CH('x0', 160, 170, '// 2018 · Ocean Infinity') + TILE('x1', 160, 240, 620, 460, I.auv(420), 'No find, no fee') + BIGN('x2', 840, 240, 'SEARCHED IN ~3 MONTHS · KM²', '#7fd6ff', 140, 920) +
+  ROW('x3', 'Found', 860, 560, true, 90) + DOC('x4', 160, 760, 1100, 230, 'MALAYSIA · FINAL SAFETY REPORT', 'JULY 2018', []) ,
+  (t, w, s) => {
+    pop('x0', t, s + .05); pop('x1', t, w('company') - .2, .35, 70); pop('x2', t, w('robot') - .2); cnt('x2n', t, w('twelve') - .5, 1, 0, 112000);
+    tk('x3', t, w('nothing'), true); const k = p(t, w('publishes') - .3, .4); $('x4').style.opacity = k; $('x4').style.transform = `translateY(${(1 - eo(k)) * 80}px)`;
+  });
+// 24 what it concluded
+scene(CH('y0', 160, 160, '// What the 2018 report concluded') + ROW('y1', 'Cause determined', 160, 220, true, 58) + ROW('y2', 'Pilots: nothing unusual found', 160, 350, false, 58) +
+  ROW('y3', 'Third party: can\'t be excluded', 160, 480, false, 58) + Q('y4', 160, 640, 1600, 300, 'KOK SOO CHON · HEAD OF THE INVESTIGATION · 2018'),
+  (t, w, s) => {
+    pop('y0', t, s + .05); tk('y1', t, w('cause'), true); tk('y2', t, w('pilots')); tk('y3', t, w('exclude'));
+    pop('y4', t, w('lead') - .3, .35); ty('y4t', t, w('answer') - .1, w('found', 1) + .3, '"...can only be conclusive if the wreckage is found."');
+  });
+// 25 theories
+scene(CH('z0', 160, 170, '// The theories') + [['Deliberate act in the cockpit?', 260], ['Hijacking by someone else?', 420], ['Fire or failure?', 580]].map(([tx, y], i) => `<div class="claim abs" id="zc${i}" style="left:160px;top:${y}px;padding:18px 34px;border-radius:14px;background:#132a3b;border:3px solid #ff6b3d;font-family:Anton;font-size:64px;text-transform:uppercase;white-space:nowrap">${tx}</div>`).join('') +
+  ST('z1', 1180, 360, 'None proven', 100) + BIGN('z2', 160, 760, 'SOCIAL MEDIA CLAIMS DISMISSED', '#ff6b3d', 110, 900),
+  (t, w, s) => {
+    pop('z0', t, s + .05); [['deliberate'], ['hijacking'], ['fire']].forEach(([k], i) => slideX('zc' + i, t, w(k) - .3, .35, -60));
+    stp('z1', t, w('proven') - .1, -8); pop('z2', t, w('report') - .3); cnt('z2n', t, w('sixty') - .2, .8, 0, 60, v => Math.round(v) + '+');
+  });
+// 26 2025 deal
+scene(CH('aa0', 160, 170, '// 2025 · a new deal') + BIGN('aa1', 160, 240, 'PAID ONLY IF THE WRECKAGE IS FOUND', '#ff6b3d', 160, 1100) +
+  BIGN('aa2', 160, 560, 'TARGET ZONE · KM²', '#7fd6ff', 140, 760) + ST('aa3', 1000, 640, 'Weather · April 2025', 70) + `<div class="abs" id="aa4" style="left:1340px;top:260px">${I.ship(440)}</div>`,
+  (t, w, s) => {
+    pop('aa0', t, s + .05); pop('aa4', t, s + .2, .4); pop('aa1', t, w('seventy') - .5); cnt('aa1n', t, w('seventy') - .2, 1, 0, 70000000, fmt);
+    pop('aa2', t, w('fifteen') - .4); cnt('aa2n', t, w('fifteen') - .2, .9, 0, 15000); stp('aa3', t, w('april') - .2, -6);
+  });
+// 27 2025-2027 timeline
+scene(CH('ab0', 160, 170, '// The latest search') + SVG(`<line x1="160" y1="430" x2="1760" y2="430" stroke="#2b4558" stroke-width="5"/>`) +
+  [['DEC 30, 2025', 'Ships return', 200], ['JAN 2026', 'No significant find', 620], ['JUNE 2026', 'Extended to June 2027', 1040], ['NOV–APR', 'Calmer seas', 1460]].map(([d, l, x], i) => `<div class="abs" id="abm${i}" style="left:${x}px;top:330px;width:380px"><div class="mono" style="font-size:30px;color:#ff6b3d;letter-spacing:3px">${d}</div><div style="width:26px;height:26px;border-radius:50%;background:#ff6b3d;margin:30px 0 30px 0"></div><div class="anton" style="font-size:52px;line-height:1.05;text-transform:uppercase">${l}</div></div>`).join('') +
+  P('ab1', 160, 780, 1600, 180, `<div class="lbl26" style="position:absolute;left:36px;top:24px">ZONE SWEPT BY LATE JANUARY 2026 · KM²</div><div class="abs" style="left:36px;top:80px;width:1100px;height:56px;border-radius:28px;background:#1b3447"><div id="ab1b" style="height:56px;border-radius:28px;background:#7fd6ff;width:0"></div></div><div class="abs anton" id="ab1n" style="left:1170px;top:70px;font-size:64px;color:#7fd6ff;white-space:nowrap">0</div>`),
+  (t, w, s) => {
+    pop('ab0', t, s + .05); [['return'], ['january'], ['june'], ['calmer']].forEach(([k], i) => { pop('abm' + i, t, w(k) - .3, .35); sfx('abm' + i, { t: w(k) - .3, fx: 'tick' }); });
+    pop('ab1', t, w('seven') - .4); const k = eo(p(t, w('seven') - .2, 1)); $('ab1b').style.width = (1100 * 7236 / 15000 * k) + 'px'; $('ab1n').textContent = num(7236 * k) + ' / 15,000'; sfx('ab1n', { t: w('seven') - .2, fx: 'rattle', d: 1 });
+  });
+// 28 known vs unknown
+scene(CH('ac0', 160, 160, '// What is actually known') + ROW('ac1', 'When it left radar', 160, 220) + ROW('ac2', 'Roughly when the fuel ran out', 160, 350) + ROW('ac3', 'The line it came down on', 160, 480) +
+  CH('ac4', 160, 640, '// What is not') + ROW('ac5', 'Where on that line', 160, 700, true) + ROW('ac6', 'What happened in the cockpit', 160, 830, true),
+  (t, w, s) => {
+    pop('ac0', t, s + .05); tk('ac1', t, w('radar')); tk('ac2', t, w('fuel')); tk('ac3', t, w('line'));
+    pop('ac4', t, w('not') - .3, .3); tk('ac5', t, w('where'), true); tk('ac6', t, w('cockpit'), true);
+  });
+// 29 the end line
+scene(TX('ad0', 0, 200, 110, 'It left 7 handshakes', CEN) + TX('ad1', 0, 360, 110, 'It told us almost everything', CEN + ';color:#9dbccd') + TX('ad2', 0, 540, 90, 'Except', CEN) + TX('ad3', 0, 660, 220, 'Where it is', CEN + ';color:#ff6b3d'),
+  (t, w, s) => {
+    ['ad0', 'ad1', 'ad2', 'ad3'].forEach(i => $(i).style.left = '0px');
+    pop('ad0', t, w('handshakes') - .6, .35); pop('ad1', t, w('told') - .3, .35, 20); dim(['ad0'], t, w('told'), .35); pop('ad2', t, w('except') - .2, .3, 20);
+    const ts = w('where') - .1; const k = p(t, ts, .3); $('ad3').style.opacity = k; $('ad3').style.transform = `scale(${1.25 - .25 * eo(k)})`; rgb('ad3', t > ts && t < ts + .35 ? 14 * (1 - (t - ts) / .35) : 0);
+    $('ad3').classList.add('glow'); sfx('ad3', { t: ts, fx: 'thump' }); dim(['ad1'], t, ts, .45);
+  });
+// 30 CTA
+scene(TX('ae0', 0, 230, 130, 'The handshakes?', CEN) + TX('ae1', 0, 420, 130, 'Or the wing on the beach?', CEN + ';color:#ff6b3d') +
+  CH('ae2', 0, 660, 'Tell me in the comments ↓', CEN + ';font-size:40px') + MO('ae3', 0, 780, 34, 'SOURCES ARE IN THE DESCRIPTION', CEN + ';color:#9dbccd'),
+  (t, w, s) => {
+    pop('ae0', t, w('handshakes') - .4, .35); pop('ae1', t, w('wing') - .5, .35, 20); pop('ae2', t, w('comments') - .4, .35, 20); pop('ae3', t, w('sources') - .3, .35, 20);
+    ['ae0', 'ae1', 'ae2', 'ae3'].forEach(i => $(i).style.left = '0px');
+    const fo = p(t, DUR - .6, .6); $('stage').style.opacity = 1 - fo;
+  });
+
+// ---- build DOM
+if (SC.length !== B.length) console.error('SCENES ' + SC.length + ' vs BLOCKS ' + B.length);
+const host = $('scenes');
+SC.forEach((sc, i) => { const d = document.createElement('div'); d.className = 'scene'; d.id = 's' + i; d.innerHTML = sc.html; host.appendChild(d); sc.el = d; });
+const SCT = SC.map((_, i) => i === 0 ? 0 : S[i]).concat([DUR]);
+
+const gc = $('grain'), gx = gc.getContext('2d'); const gimg = gx.createImageData(640, 360);
+function grain(f) { let s = f * 9301 + 49297; const d = gimg.data; for (let i = 0; i < d.length; i += 4) { s = (s * 1103515245 + 12345) & 0x7fffffff; const v = s >> 23; d[i] = d[i + 1] = d[i + 2] = v; d[i + 3] = 255; } gx.putImageData(gimg, 0, 0); }
+
+function render(t) {
+  const f = Math.round(t * 30);
+  let gl = 0;
+  $('flash').style.opacity = 0; $('scenes').style.transform = '';
+  for (let i = 0; i < SC.length; i++) {
+    const a = SCT[i], b = SCT[i + 1];
+    const vis = t >= a - 0.001 && t < b;
+    const el = SC[i].el;
+    el.style.display = vis ? 'block' : 'none';
+    if (!vis) continue;
+    const k = (t - a) / (b - a);
+    const sinceCut = t - a;
+    let jx = 0; if (i > 0 && sinceCut < .22) { gl = 1 - sinceCut / .22; jx = (rnd(f) - .5) * 60 * gl; }
+    el.style.opacity = i === 0 ? p(t, 0, .3) : 1;
+    el.style.transform = `translateX(${jx}px) scale(${1 + k * .035})`;
+    const bi = i; SC[i].run(t, (pre, n = 0) => W(bi, pre, n), S[i]);
+  }
+  if (gl > 0) $('flash').style.opacity = Math.max(+$('flash').style.opacity, gl * .5);
+  $('stage').style.filter = gl > 0 ? `hue-rotate(${(rnd(f + 3) - .5) * 40 * gl}deg)` : 'none';
+  grain(f % 12);
+  $('grain').style.transform = `translate(${rnd(f) * 40}px,${rnd(f + 1) * 40}px)`;
+  $('hud').style.opacity = p(t, .3, .4);
+}
+window.seek = t => render(t);
+window.collectSFX = () => { for (let i = 0; i < SC.length; i++) { render(S[i] + B[i].dur * .5); } const ev = Object.values(SFX); for (let i = 1; i < SC.length; i++) { ev.push({ t: S[i], fx: 'whoosh' }, { t: S[i], fx: 'glitch' }); } return ev.sort((a, b) => a.t - b.t); };
+render(0);
+</script>
+</body></html>

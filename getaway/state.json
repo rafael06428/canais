@@ -1,5 +1,5 @@
 {
- "last_long": "2026-12-02",
+ "last_long": "2026-12-03",
  "keep_media": [],
  "videos": [
   {
@@ -193,6 +193,46 @@
    "title": "Theranos Voided 2 Years of Results. How Many Patients Acted on Them? #Shorts",
    "url": "https://youtube.com/shorts/h_Zd6CgASZQ",
    "publish_at": "2026-12-03 12:00"
+  },
+  {
+   "date": "2026-12-03",
+   "slug": "mh370",
+   "kind": "long",
+   "title": "MH370 Vanished From Radar, Then Flew For 7 More Hours",
+   "url": "https://youtu.be/3DscbSrgCw8",
+   "publish_at": "2026-12-03 15:00"
+  },
+  {
+   "date": "2026-12-03",
+   "slug": "mh370",
+   "kind": "short-native",
+   "title": "MH370 Didn't Vanish Without a Trace. It Kept Pinging a Satellite #Shorts",
+   "url": "https://youtube.com/shorts/paCYzjZE7KA",
+   "publish_at": "2026-12-03 18:00"
+  },
+  {
+   "date": "2026-12-03",
+   "slug": "mh370",
+   "kind": "cut",
+   "title": "MH370's Last Words Were Reported Wrong for 3 Weeks #Shorts",
+   "url": "https://youtube.com/shorts/m7GXB15Ncw0",
+   "publish_at": "2026-12-03 21:00"
+  },
+  {
+   "date": "2026-12-04",
+   "slug": "mh370",
+   "kind": "short-native",
+   "title": "5 MH370 Facts That Sound Made Up #Shorts",
+   "url": "https://youtube.com/shorts/lX3SKHfckqI",
+   "publish_at": "2026-12-04 09:00"
+  },
+  {
+   "date": "2026-12-04",
+   "slug": "mh370",
+   "kind": "short-native",
+   "title": "POV: You Find a Piece of MH370 on a Beach in 2015 #Shorts",
+   "url": "https://youtube.com/shorts/Je1eZW6Loqw",
+   "publish_at": "2026-12-04 12:00"
   }
  ]
 }
