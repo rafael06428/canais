@@ -407,5 +407,59 @@
    }
   ],
   "pending": []
+ },
+ {
+  "date": "2026-12-03",
+  "slug": "mary-celeste-1872",
+  "title": "24 Hours on the Mary Celeste, 1872: Would You Have Survived?",
+  "long_url": "https://youtu.be/_BS5vXYIBdc",
+  "copied_formula": "Why Every Revolving Door Has a Normal Door Next to It (1,041 views) -> Why Every Pilot Says Mayday Three Times; Found With a Homemade Tube (722) / Found in Tsunami Debris (714) -> Found on a Remote Island: A Lighthouse With No Keepers; Your Ticket Decided (582) -> A Broken Pump Decided If You Survived the Mary Celeste",
+  "shorts": [
+   {
+    "title": "You Have 1 Lifeboat for 10 People and Your Ship Isn't Sinking",
+    "url": "https://youtube.com/shorts/D1CH8Pa9vrs",
+    "kind": "cut",
+    "style": "cartoon",
+    "publish_at": "2026-12-03 14:00"
+   },
+   {
+    "title": "Why Every Pilot Says Mayday Three Times",
+    "url": "https://youtube.com/shorts/rmH4wgTDrBY",
+    "kind": "standalone",
+    "story": "Mayday distress call, Croydon 1923",
+    "style": "ai",
+    "publish_at": "2026-12-03 17:30"
+   },
+   {
+    "title": "A Broken Pump Decided If You Survived the Mary Celeste",
+    "url": "https://youtube.com/shorts/Ogm5FCba9Jg",
+    "kind": "cut",
+    "style": "cartoon",
+    "publish_at": "2026-12-03 21:00"
+   },
+   {
+    "title": "Found on a Remote Island: A Lighthouse With No Keepers",
+    "url": "https://youtube.com/shorts/redoZY7IT2E",
+    "kind": "standalone",
+    "story": "Flannan Isles lighthouse keepers, 1900",
+    "style": "cartoon",
+    "publish_at": "2026-12-04 00:30"
+   },
+   {
+    "title": "You Find a Ship With Food for 6 Months and Nobody Aboard",
+    "url": "https://youtube.com/shorts/aDBpUs8TIqg",
+    "kind": "cut",
+    "style": "cartoon",
+    "publish_at": "2026-12-04 04:00"
+   },
+   {
+    "title": "The Sherlock Holmes Writer Who Invented a Ghost Ship Survivor",
+    "url": "https://youtube.com/shorts/zaU63lnDMIs",
+    "kind": "cut",
+    "style": "cartoon",
+    "publish_at": "2026-12-04 07:30"
+   }
+  ],
+  "pending": []
  }
 ]

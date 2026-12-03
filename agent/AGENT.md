@@ -279,6 +279,16 @@ In the **built-in browser** (`mcp__remote-devices__Claude_Browser__*`), tab on `
   `runJob(i, 'YYYY-MM-DD HH:MM')` → screenshot at `need-screenshot` → `__shot=true` → `finishShort()` took ~2 min per Short.
 - AI-style Short: the first voice came out at 42 s; trimmed to 73 words with rate +10% → 29.5 s. Keep AI Shorts under ~75 words.
 
+**Notes from 2026-12-03 (Mary Celeste 1872, everything worked end to end in ~1.5 h):**
+- `agent/upload_helpers.js` now holds `loadUp(url)`, `runJob('long'|i, 'YYYY-MM-DD HH:MM')` and `finishShort()`: paste upload.js, then the
+  helpers, then `await loadUp('<raw upload.json>')`. Each Short: real-click Criar (703,23) → Enviar vídeos (650,58) → `runJob(i, when)` →
+  screenshot at `need-screenshot` → `__shot = true` → wait for `__res` → `finishShort()` (≈1 min per Short; the long also used finishShort for "Ainda estamos verificando").
+- Voice for 90 scenes took ~12 min; meanwhile a fake voice.json (0.36 s/word) + data.js in a scratch dir gave all contact sheets and Short
+  frames before the real voice was done. Long + Shorts rendering together (2 CPUs) ≈ 50 min.
+- New pieces were not needed: 1872 brigantine = ship `masts: 2`; Flannan lighthouse = `lighthouse` item on a raw rock island; Briggs = role `johnsen`
+  with `look` hair/coat; the "you" for 1870s = `tar76`. In a scene with `fx: ["dark"]` big text and barrels are hard to see: don't use dark with text.
+- Ship `name` text sits where the caption is in the 9:16 crop: don't start a Short block on a zoomed ship with a name.
+
 The thumbnail upload is skipped automatically until the channel is phone-verified. Once it is verified, the custom thumbnail goes up with the long video.
 
 ### 5. Wrap up

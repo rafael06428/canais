@@ -1,0 +1,43 @@
+{
+ "slug": "mayday-ai",
+ "title": "Why Every Pilot Says Mayday Three Times",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "chapters": [],
+ "shorts": [
+  {
+   "label": "MAYDAY",
+   "title": "Why Every Pilot Says Mayday Three Times #Shorts",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+10%",
+   "standalone": true,
+   "style": "ai",
+   "description": "Mayday has nothing to do with the month of May. In 1923 a radio officer at London's Croydon Airport needed a distress call that could be heard over a crackling voice radio. Newest full story: {LONG_URL}\n\nAI-generated visuals and AI narration, based on historical accounts (Gloucestershire Echo, 2 February 1923, via Word Histories; Wikipedia, \"Mayday\"; 1927 International Radiotelegraph Convention).\n\n#History #Aviation #Mayday #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "come and help me.",
+     "prompt": "vertical 9:16 cinematic photo-realistic close-up, dramatic light, film grain, no text, no letters. a 1920s pilot in a leather flying helmet and goggles shouting into a radio microphone inside a small open cockpit, storm clouds behind, rain drops"
+    },
+    {
+     "text": "Mayday, mayday, mayday. Every pilot knows it. But it has nothing to do with the month of May.",
+     "prompt": "vertical 9:16 cinematic photo-realistic photo, film grain, no text, no letters. the cockpit of a modern airliner at night seen from behind two pilots, glowing instrument panels, dark sky through the windows, one pilot pressing a radio button"
+    },
+    {
+     "text": "1923. London's Croydon Airport. Radio officer Frederick Mockford needs a distress word anyone can hear over a crackling radio.",
+     "prompt": "vertical 9:16 cinematic photo-realistic photo, 1920s, sepia tones, film grain, no text, no letters. a man in a 1920s suit and headphones sitting at a large old wooden radio set with dials and valves, in a small airfield control room, a biplane visible through the window"
+    },
+    {
+     "text": "SOS fails by voice. The S gets lost in the noise.",
+     "prompt": "vertical 9:16 cinematic photo-realistic close-up, 1920s, film grain, no text, no letters. an old black telephone-style radio handset and a brass morse code key on a wooden desk, warm lamp light, dust in the air"
+    },
+    {
+     "text": "Many flights go to Paris. So he picks French: m'aider.",
+     "prompt": "vertical 9:16 cinematic photo-realistic photo, 1920s, film grain, no text, no letters. a 1920s biplane passenger airliner flying over green English fields and white cliffs toward the sea, bright daylight, seen from below"
+    },
+    {
+     "text": "In 1927, the world made it official. Say it three times, and everyone listening knows it means",
+     "prompt": null
+    }
+   ]
+  }
+ ]
+}
