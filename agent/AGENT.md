@@ -289,6 +289,19 @@ In the **built-in browser** (`mcp__remote-devices__Claude_Browser__*`), tab on `
   with `look` hair/coat; the "you" for 1870s = `tar76`. In a scene with `fx: ["dark"]` big text and barrels are hard to see: don't use dark with text.
 - Ship `name` text sits where the caption is in the 9:16 crop: don't start a Short block on a zoomed ship with a name.
 
+**Notes from 2026-12-04 (Bounty 1789, everything worked end to end in ~2.5 h):**
+- No new engine pieces: Bligh/Christian = role `byron` with `look` (Christian `hat: None`; Bligh in nightshirt `coat: "#f3efe6"`); Tahitians =
+  `kaw`/`kawwoman` with `look: {"fur": 0, ...}`; "you" standing in an open boat = people first, then `longboat` with `n: 0, sail: false,
+  s: 2.4, y: 580` (the hull hides their legs). Breadfruit pots, coconut-shell scales, bullet, chronometer, Pitcairn, Pandora's Box, map:
+  raw SVG helpers in `episodes/2026-12-04-bounty-1789.build.py` (reuse them). Burning ship = `ship` + 3 `campfire` items (s 1.2-1.6) on its deck + fx embers/glow.
+- Fake-voice preview (`/tmp/claude-0/fake.py` idea: 0.36 s/word, writes voice.json + cartoon/data.js with SHORTV) caught all crop problems
+  while the real voice ran. In 9:16, `count` with `post` text (e.g. "19 MEN" at fs 86+) and wide items (scales, maps) get cut: give such
+  Short blocks their own `"v"`.
+- Shorts 4-6 ended as **Rascunho** although `ytUpload` returned a link (`finishShort` said "no dialog"): always check the Shorts list.
+  Fix: Editar rascunho → next ×3 → `gcSchedule(d, when)`; on the first one the time didn't stick (model showed 00:00): real triple-click on
+  the time field (≈266,389), type, Enter, click outside, check the `ytcp-visibility-scheduler` model, then `finishShort()` ("Vídeo programado").
+- After a navigation (subtitles, comment) re-paste upload.js + helpers; the related-video batch (edit → scrollIntoView → (680,330) → (115,200) → save) worked for all 6.
+
 The thumbnail upload is skipped automatically until the channel is phone-verified. Once it is verified, the custom thumbnail goes up with the long video.
 
 ### 5. Wrap up

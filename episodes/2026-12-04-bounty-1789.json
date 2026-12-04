@@ -1,0 +1,3386 @@
+{
+ "slug": "bounty-1789",
+ "title": "24 Hours on the Bounty, 1789",
+ "title_yt": "24 Hours on the Bounty, 1789: Would You Have Survived?",
+ "description": "April 28, 1789, just before sunrise. You're a sailor on HMS Bounty when Fletcher Christian takes the ship. Captain Bligh is going over the side into a 7-meter boat, and you have about a minute to choose: paradise on Tahiti with the mutineers, or 3,600 nautical miles of open ocean with the captain nobody trusts. Hour by hour, what would you have done, and would you have survived?\n\n{CHAPTERS}\n\nSources: William Bligh, A Narrative of the Mutiny on Board His Majesty's Ship Bounty (1790); Royal Museums Greenwich (Bligh's bullet, coconut cup and horn beaker; Bounty chronometer K2); Pitcairn Islands Study Center, Pacific Union College; Queensland Museum (HMS Pandora); National Geographic (Luis Marden, 1957); Mayhew Folger's 1808 report to the Admiralty. Where accounts disagree, the narration says so.\n\nAnimated story based on historical accounts. Narration is AI-generated.\n\n#History #POV #Bounty #MutinyOnTheBounty",
+ "tags": [
+  "mutiny on the bounty",
+  "hms bounty",
+  "captain bligh",
+  "fletcher christian",
+  "pitcairn island",
+  "1789",
+  "tahiti",
+  "bligh open boat voyage",
+  "shipwreck",
+  "would you survive",
+  "history",
+  "pov history",
+  "animated history",
+  "true story",
+  "sea survival"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "thumb_text": "MUTINY!\nPICK A SIDE",
+ "thumb_scene": 30,
+ "thumb_t": 1.0,
+ "thumb_dx": 300,
+ "title_card": {
+  "after_scene": 4,
+  "lines": [
+   "24 HOURS ON THE BOUNTY",
+   "WOULD YOU HAVE SURVIVED?"
+  ]
+ },
+ "style": "cartoon",
+ "chapters": [
+  {
+   "title": "",
+   "yt_chapter": "Intro",
+   "scenes": [
+    {
+     "text": "Twenty-four hours from now, you'll be woken up by shouting, and by the sound of muskets on the deck above your head.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 640,
+        "y": 640,
+        "s": 1.15,
+        "face": "shock"
+       }
+      ],
+      "time": "night",
+      "fx": [
+       "dark"
+      ],
+      "badge": [
+       "APR 28, 1789",
+       "SOUTH PACIFIC"
+      ],
+      "bubble": {
+       "text": "WHAT'S THAT?",
+       "x": 640,
+       "y": 170,
+       "at": 2.0
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "By sunrise, you'll have to choose a side in the most famous mutiny in history. And you'll have about one minute to decide.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "byron",
+        "x": 380,
+        "y": 640,
+        "s": 1,
+        "look": {
+         "hair": "#3a2a1c",
+         "coat": "#f3efe6",
+         "hat": null,
+         "cuffs": "#f3efe6"
+        },
+        "face": "shock"
+       },
+       {
+        "k": "p",
+        "role": "byron",
+        "x": 860,
+        "y": 640,
+        "s": 1,
+        "look": {
+         "hat": null,
+         "hair": "#2a2018",
+         "coat": "#2f5d6f",
+         "cuffs": "#f3efe6"
+        },
+        "face": "stern",
+        "pose": "point",
+        "flip": true
+       },
+       {
+        "k": "text",
+        "text": "1 MINUTE",
+        "fs": 96,
+        "y": 180,
+        "c": "#e8c14a",
+        "at": "@minute"
+       }
+      ],
+      "time": "dawn",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Remember one small thing: a lead pistol bullet. One day, it will decide how much you're allowed to eat.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,360) scale(1.6)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><circle r=\"70\" fill=\"#7d8088\"/><circle cx=\"-22\" cy=\"-24\" r=\"20\" fill=\"#b9bcc4\" stroke=\"none\"/><path d=\"M-50 30 Q0 60 50 30\" stroke=\"#5a5d64\" stroke-width=\"6\" fill=\"none\"/></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "REMEMBER THE BULLET",
+        "fs": 50,
+        "y": 600,
+        "c": "#fff",
+        "at": "@Remember"
+       }
+      ],
+      "color": "#2a2f3a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Hour by hour, you'll face the choices the men of the Bounty faced. And by the end, you'll know whether you would have survived.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "x": 640,
+        "y": 470,
+        "s": 0.95,
+        "waterY": 513.7,
+        "sails": "set"
+       }
+      ],
+      "time": "dusk",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "DEC 1787  ·  ENGLAND",
+   "yt_chapter": "Dec 1787: England",
+   "scenes": [
+    {
+     "text": "December 1787. You're an ordinary sailor on His Majesty's Armed Vessel Bounty, about to leave England for the far side of the world.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "ship",
+        "x": 640,
+        "y": 500,
+        "s": 0.8,
+        "waterY": 536.8,
+        "sails": "set",
+        "name": "BOUNTY"
+       }
+      ],
+      "castle": false,
+      "time": "grey",
+      "badge": [
+       "DEC 23, 1787",
+       "ENGLAND"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "She's a small ship, only about ninety feet long. Forty-six men will live and work on her for well over a year.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "p",
+        "role": "tar41",
+        "x": 330,
+        "y": 640,
+        "s": 0.9,
+        "face": "calm"
+       },
+       {
+        "k": "p",
+        "role": "you",
+        "x": 640,
+        "y": 640,
+        "s": 0.9,
+        "face": "calm"
+       },
+       {
+        "k": "p",
+        "role": "sailor",
+        "x": 940,
+        "y": 640,
+        "s": 0.9,
+        "face": "calm"
+       },
+       {
+        "k": "count",
+        "to": 46,
+        "at": 0.3,
+        "dur": 1.6,
+        "fs": 130,
+        "y": 230,
+        "post": " MEN"
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Her mission is strange. Sail to Tahiti, dig up hundreds of breadfruit plants, and carry them alive to the Caribbean.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,330) scale(1.5)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><circle r=\"90\" fill=\"#a8c84a\"/><circle cx=\"-40\" cy=\"-30\" r=\"6\" fill=\"#7a9a2a\" stroke=\"none\"/><circle cx=\"0\" cy=\"-50\" r=\"6\" fill=\"#7a9a2a\" stroke=\"none\"/><circle cx=\"40\" cy=\"-20\" r=\"6\" fill=\"#7a9a2a\" stroke=\"none\"/><circle cx=\"-30\" cy=\"20\" r=\"6\" fill=\"#7a9a2a\" stroke=\"none\"/><circle cx=\"20\" cy=\"30\" r=\"6\" fill=\"#7a9a2a\" stroke=\"none\"/><circle cx=\"50\" cy=\"40\" r=\"6\" fill=\"#7a9a2a\" stroke=\"none\"/><circle cx=\"-60\" cy=\"50\" r=\"6\" fill=\"#7a9a2a\" stroke=\"none\"/><circle cx=\"0\" cy=\"0\" r=\"6\" fill=\"#7a9a2a\" stroke=\"none\"/><path d=\"M0 -90 L10 -130\" stroke-width=\"8\"/></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "BREADFRUIT",
+        "fs": 72,
+        "y": 590,
+        "c": "#fff",
+        "at": "@breadfruit"
+       }
+      ],
+      "color": "#3d6a4a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "The British plan to grow them on plantations there, as cheap food for enslaved workers.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(240,600)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-40 -60 L40 -60 L30 0 L-30 0Z\" fill=\"#a0583a\"/><path d=\"M0 -60 L0 -150\" stroke=\"#4a6a2a\" stroke-width=\"8\"/><path d=\"M0 -120 Q-70 -150 -60 -190 Q-10 -170 0 -120Z M0 -130 Q70 -170 60 -210 Q10 -180 0 -130Z M0 -150 Q-30 -220 10 -240 Q20 -200 0 -150Z\" fill=\"#5f9a3a\"/><circle cx=\"-22\" cy=\"-100\" r=\"18\" fill=\"#a8c84a\"/></g><g transform=\"translate(400,600)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-40 -60 L40 -60 L30 0 L-30 0Z\" fill=\"#a0583a\"/><path d=\"M0 -60 L0 -150\" stroke=\"#4a6a2a\" stroke-width=\"8\"/><path d=\"M0 -120 Q-70 -150 -60 -190 Q-10 -170 0 -120Z M0 -130 Q70 -170 60 -210 Q10 -180 0 -130Z M0 -150 Q-30 -220 10 -240 Q20 -200 0 -150Z\" fill=\"#5f9a3a\"/><circle cx=\"18\" cy=\"-100\" r=\"18\" fill=\"#a8c84a\"/></g><g transform=\"translate(560,600)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-40 -60 L40 -60 L30 0 L-30 0Z\" fill=\"#a0583a\"/><path d=\"M0 -60 L0 -150\" stroke=\"#4a6a2a\" stroke-width=\"8\"/><path d=\"M0 -120 Q-70 -150 -60 -190 Q-10 -170 0 -120Z M0 -130 Q70 -170 60 -210 Q10 -180 0 -130Z M0 -150 Q-30 -220 10 -240 Q20 -200 0 -150Z\" fill=\"#5f9a3a\"/><circle cx=\"-22\" cy=\"-100\" r=\"18\" fill=\"#a8c84a\"/></g><g transform=\"translate(720,600)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-40 -60 L40 -60 L30 0 L-30 0Z\" fill=\"#a0583a\"/><path d=\"M0 -60 L0 -150\" stroke=\"#4a6a2a\" stroke-width=\"8\"/><path d=\"M0 -120 Q-70 -150 -60 -190 Q-10 -170 0 -120Z M0 -130 Q70 -170 60 -210 Q10 -180 0 -130Z M0 -150 Q-30 -220 10 -240 Q20 -200 0 -150Z\" fill=\"#5f9a3a\"/><circle cx=\"18\" cy=\"-100\" r=\"18\" fill=\"#a8c84a\"/></g><g transform=\"translate(880,600)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-40 -60 L40 -60 L30 0 L-30 0Z\" fill=\"#a0583a\"/><path d=\"M0 -60 L0 -150\" stroke=\"#4a6a2a\" stroke-width=\"8\"/><path d=\"M0 -120 Q-70 -150 -60 -190 Q-10 -170 0 -120Z M0 -130 Q70 -170 60 -210 Q10 -180 0 -130Z M0 -150 Q-30 -220 10 -240 Q20 -200 0 -150Z\" fill=\"#5f9a3a\"/><circle cx=\"-22\" cy=\"-100\" r=\"18\" fill=\"#a8c84a\"/></g><g transform=\"translate(1040,600)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-40 -60 L40 -60 L30 0 L-30 0Z\" fill=\"#a0583a\"/><path d=\"M0 -60 L0 -150\" stroke=\"#4a6a2a\" stroke-width=\"8\"/><path d=\"M0 -120 Q-70 -150 -60 -190 Q-10 -170 0 -120Z M0 -130 Q70 -170 60 -210 Q10 -180 0 -130Z M0 -150 Q-30 -220 10 -240 Q20 -200 0 -150Z\" fill=\"#5f9a3a\"/><circle cx=\"18\" cy=\"-100\" r=\"18\" fill=\"#a8c84a\"/></g>"
+       }
+      ],
+      "color": "#6a8a5a",
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Your commander is Lieutenant William Bligh, thirty-three years old. As a young man, he sailed with Captain James Cook.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "byron",
+        "x": 640,
+        "y": 640,
+        "s": 1.15,
+        "look": {
+         "hair": "#3a2a1c",
+         "coat": "#1d2f4f"
+        },
+        "face": "stern"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "LT. BLIGH",
+       "x": 640,
+       "y": 180
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "He's a brilliant navigator. But he has a sharp tongue, he's the only commissioned officer on board, and there are no marines to protect him.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "byron",
+        "x": 420,
+        "y": 640,
+        "s": 1.05,
+        "look": {
+         "hair": "#3a2a1c",
+         "coat": "#1d2f4f"
+        },
+        "face": "stern",
+        "pose": "point"
+       },
+       {
+        "k": "p",
+        "role": "you",
+        "x": 860,
+        "y": 640,
+        "s": 1,
+        "face": "worry",
+        "flip": true
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "His friend Fletcher Christian, twenty-three, is the master's mate. The men like him. During the voyage, Bligh promotes him.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "byron",
+        "x": 640,
+        "y": 640,
+        "s": 1.15,
+        "look": {
+         "hat": null,
+         "hair": "#2a2018",
+         "coat": "#2f5d6f",
+         "cuffs": "#f3efe6"
+        },
+        "face": "happy"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "FLETCHER CHRISTIAN",
+       "x": 640,
+       "y": 180
+      },
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "MARCH 1788  ·  CAPE HORN",
+   "yt_chapter": "Mar 1788: Cape Horn",
+   "scenes": [
+    {
+     "text": "First, Bligh tries to sail around Cape Horn, at the bottom of South America.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<rect width=\"1280\" height=\"720\" fill=\"#2f6f8f\"/><g stroke=\"#1a1a1a\" stroke-width=\"5\" fill=\"#c9b88a\"><path d=\"M560 80 L700 90 L720 200 L640 260 L700 420 L640 520 L590 400 L540 260Z\"/><path d=\"M180 140 L360 150 L380 280 L320 360 L330 520 L280 640 L240 520 L210 380 L160 260Z\"/><path d=\"M980 470 Q1060 430 1140 470 Q1160 540 1060 560 Q990 540 980 470Z\"/></g><text x=\"560\" y=\"60\" font-size=\"30\" font-weight=\"bold\" fill=\"#f3efe6\">ENGLAND</text><text x=\"210\" y=\"690\" font-size=\"30\" font-weight=\"bold\" fill=\"#f3efe6\">CAPE HORN</text><text x=\"1110\" y=\"400\" font-size=\"30\" font-weight=\"bold\" fill=\"#f3efe6\">TAHITI</text><path d=\"M600 110 Q420 300 290 620\" stroke=\"#e8c14a\" stroke-width=\"8\" fill=\"none\" stroke-dasharray=\"18 12\"/><path d=\"M270 650 l40 -30 M270 650 l-10 -40\" stroke=\"#b8322a\" stroke-width=\"12\"/>"
+       }
+      ],
+      "badge": [
+       "MARCH 1788",
+       "CAPE HORN"
+      ],
+      "focus": 380
+     }
+    },
+    {
+     "text": "For about a month, the wind and the waves throw you back. There's ice on the ropes, and water pours in below.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "x": 640,
+        "y": 470,
+        "s": 0.9,
+        "waterY": 511.4,
+        "sails": "furled",
+        "tilt": -6
+       }
+      ],
+      "time": "grey",
+      "storm": 3,
+      "fx": [
+       "snow",
+       "spray"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Finally, Bligh gives up and turns the ship around. You'll go the long way, east, across half the world.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<rect width=\"1280\" height=\"720\" fill=\"#2f6f8f\"/><g stroke=\"#1a1a1a\" stroke-width=\"5\" fill=\"#c9b88a\"><path d=\"M560 80 L700 90 L720 200 L640 260 L700 420 L640 520 L590 400 L540 260Z\"/><path d=\"M180 140 L360 150 L380 280 L320 360 L330 520 L280 640 L240 520 L210 380 L160 260Z\"/><path d=\"M980 470 Q1060 430 1140 470 Q1160 540 1060 560 Q990 540 980 470Z\"/></g><text x=\"560\" y=\"60\" font-size=\"30\" font-weight=\"bold\" fill=\"#f3efe6\">ENGLAND</text><text x=\"210\" y=\"690\" font-size=\"30\" font-weight=\"bold\" fill=\"#f3efe6\">CAPE HORN</text><text x=\"1110\" y=\"400\" font-size=\"30\" font-weight=\"bold\" fill=\"#f3efe6\">TAHITI</text><path d=\"M600 110 Q700 450 680 560 Q900 640 1060 500 Q1100 450 1140 430\" stroke=\"#b8322a\" stroke-width=\"8\" fill=\"none\" stroke-dasharray=\"18 12\"/>"
+       }
+      ],
+      "focus": 820
+     }
+    },
+    {
+     "text": "When you finally reach Tahiti, it's late October 1788, ten months after leaving home.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<path d=\"M700 432 Q860 300 1000 330 Q1120 290 1300 380 L1300 432Z\" fill=\"#4e8a4a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/>"
+       },
+       {
+        "k": "ship",
+        "x": 420,
+        "y": 480,
+        "s": 0.75,
+        "waterY": 514.5,
+        "sails": "set",
+        "dx": 120,
+        "dxDur": 8
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "OCT 26, 1788",
+       "TAHITI"
+      ],
+      "focus": 560
+     }
+    }
+   ]
+  },
+  {
+   "title": "OCT 1788  ·  TAHITI",
+   "yt_chapter": "Oct 1788: Tahiti",
+   "scenes": [
+    {
+     "text": "After ten months at sea, Tahiti feels like paradise. Warm water, fresh fruit, and people who welcome you.",
+     "v": {
+      "bg": "sands",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(160,640) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M0 0 Q20 -150 -10 -300\" stroke=\"#7a5a3a\" stroke-width=\"18\" fill=\"none\"/><path d=\"M-10 -300 q-90 -30 -144.0 40\" stroke=\"#4e8a4a\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-10 -300 q-50 -60 -80.0 10\" stroke=\"#4e8a4a\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-10 -300 q40 -60 64.0 10\" stroke=\"#4e8a4a\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-10 -300 q90 -30 144.0 40\" stroke=\"#4e8a4a\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-10 -300 q0 -80 0.0 -10\" stroke=\"#4e8a4a\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(1120,650) scale(0.9)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M0 0 Q20 -150 -10 -300\" stroke=\"#7a5a3a\" stroke-width=\"18\" fill=\"none\"/><path d=\"M-10 -300 q-90 -30 -144.0 40\" stroke=\"#4e8a4a\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-10 -300 q-50 -60 -80.0 10\" stroke=\"#4e8a4a\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-10 -300 q40 -60 64.0 10\" stroke=\"#4e8a4a\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-10 -300 q90 -30 144.0 40\" stroke=\"#4e8a4a\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-10 -300 q0 -80 0.0 -10\" stroke=\"#4e8a4a\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "you",
+        "x": 520,
+        "y": 640,
+        "s": 1,
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "kaw",
+        "x": 760,
+        "y": 640,
+        "s": 1,
+        "look": {
+         "fur": 0,
+         "coat": "#d9c49a"
+        },
+        "face": "happy",
+        "flip": true,
+        "pose": "wave"
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "The breadfruit plants aren't ready to travel yet. So you'll stay here for five months.",
+     "v": {
+      "bg": "sands",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(160,640) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M0 0 Q20 -150 -10 -300\" stroke=\"#7a5a3a\" stroke-width=\"18\" fill=\"none\"/><path d=\"M-10 -300 q-90 -30 -144.0 40\" stroke=\"#4e8a4a\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-10 -300 q-50 -60 -80.0 10\" stroke=\"#4e8a4a\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-10 -300 q40 -60 64.0 10\" stroke=\"#4e8a4a\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-10 -300 q90 -30 144.0 40\" stroke=\"#4e8a4a\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-10 -300 q0 -80 0.0 -10\" stroke=\"#4e8a4a\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(470,640)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-40 -60 L40 -60 L30 0 L-30 0Z\" fill=\"#a0583a\"/><path d=\"M0 -60 L0 -150\" stroke=\"#4a6a2a\" stroke-width=\"8\"/><path d=\"M0 -120 Q-70 -150 -60 -190 Q-10 -170 0 -120Z M0 -130 Q70 -170 60 -210 Q10 -180 0 -130Z M0 -150 Q-30 -220 10 -240 Q20 -200 0 -150Z\" fill=\"#5f9a3a\"/><circle cx=\"-22\" cy=\"-100\" r=\"18\" fill=\"#a8c84a\"/></g><g transform=\"translate(620,640)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-40 -60 L40 -60 L30 0 L-30 0Z\" fill=\"#a0583a\"/><path d=\"M0 -60 L0 -150\" stroke=\"#4a6a2a\" stroke-width=\"8\"/><path d=\"M0 -120 Q-70 -150 -60 -190 Q-10 -170 0 -120Z M0 -130 Q70 -170 60 -210 Q10 -180 0 -130Z M0 -150 Q-30 -220 10 -240 Q20 -200 0 -150Z\" fill=\"#5f9a3a\"/><circle cx=\"18\" cy=\"-100\" r=\"18\" fill=\"#a8c84a\"/></g><g transform=\"translate(770,640)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-40 -60 L40 -60 L30 0 L-30 0Z\" fill=\"#a0583a\"/><path d=\"M0 -60 L0 -150\" stroke=\"#4a6a2a\" stroke-width=\"8\"/><path d=\"M0 -120 Q-70 -150 -60 -190 Q-10 -170 0 -120Z M0 -130 Q70 -170 60 -210 Q10 -180 0 -130Z M0 -150 Q-30 -220 10 -240 Q20 -200 0 -150Z\" fill=\"#5f9a3a\"/><circle cx=\"-22\" cy=\"-100\" r=\"18\" fill=\"#a8c84a\"/></g><g transform=\"translate(920,640)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-40 -60 L40 -60 L30 0 L-30 0Z\" fill=\"#a0583a\"/><path d=\"M0 -60 L0 -150\" stroke=\"#4a6a2a\" stroke-width=\"8\"/><path d=\"M0 -120 Q-70 -150 -60 -190 Q-10 -170 0 -120Z M0 -130 Q70 -170 60 -210 Q10 -180 0 -130Z M0 -150 Q-30 -220 10 -240 Q20 -200 0 -150Z\" fill=\"#5f9a3a\"/><circle cx=\"18\" cy=\"-100\" r=\"18\" fill=\"#a8c84a\"/></g>"
+       },
+       {
+        "k": "text",
+        "text": "5 MONTHS",
+        "fs": 96,
+        "y": 200,
+        "c": "#fff",
+        "at": "@five"
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Many sailors get tattoos. Many fall in love. Fletcher Christian is often seen with a young Tahitian woman, Mauatua.",
+     "v": {
+      "bg": "sands",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(1100,650) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M0 0 Q20 -150 -10 -300\" stroke=\"#7a5a3a\" stroke-width=\"18\" fill=\"none\"/><path d=\"M-10 -300 q-90 -30 -144.0 40\" stroke=\"#4e8a4a\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-10 -300 q-50 -60 -80.0 10\" stroke=\"#4e8a4a\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-10 -300 q40 -60 64.0 10\" stroke=\"#4e8a4a\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-10 -300 q90 -30 144.0 40\" stroke=\"#4e8a4a\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-10 -300 q0 -80 0.0 -10\" stroke=\"#4e8a4a\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "byron",
+        "x": 520,
+        "y": 640,
+        "s": 1.05,
+        "look": {
+         "hat": null,
+         "hair": "#2a2018",
+         "coat": "#2f5d6f",
+         "cuffs": "#f3efe6"
+        },
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "kawwoman",
+        "x": 740,
+        "y": 640,
+        "s": 1,
+        "look": {
+         "fur": 0,
+         "dress": "#c85a3a"
+        },
+        "face": "happy",
+        "flip": true
+       }
+      ],
+      "time": "dusk",
+      "focus": 640
+     }
+    },
+    {
+     "text": "The crew pots one thousand and fifteen breadfruit plants. Bligh's own great cabin becomes a greenhouse.",
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(170,640)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-40 -60 L40 -60 L30 0 L-30 0Z\" fill=\"#a0583a\"/><path d=\"M0 -60 L0 -150\" stroke=\"#4a6a2a\" stroke-width=\"8\"/><path d=\"M0 -120 Q-70 -150 -60 -190 Q-10 -170 0 -120Z M0 -130 Q70 -170 60 -210 Q10 -180 0 -130Z M0 -150 Q-30 -220 10 -240 Q20 -200 0 -150Z\" fill=\"#5f9a3a\"/><circle cx=\"-22\" cy=\"-100\" r=\"18\" fill=\"#a8c84a\"/></g><g transform=\"translate(327,640)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-40 -60 L40 -60 L30 0 L-30 0Z\" fill=\"#a0583a\"/><path d=\"M0 -60 L0 -150\" stroke=\"#4a6a2a\" stroke-width=\"8\"/><path d=\"M0 -120 Q-70 -150 -60 -190 Q-10 -170 0 -120Z M0 -130 Q70 -170 60 -210 Q10 -180 0 -130Z M0 -150 Q-30 -220 10 -240 Q20 -200 0 -150Z\" fill=\"#5f9a3a\"/><circle cx=\"18\" cy=\"-100\" r=\"18\" fill=\"#a8c84a\"/></g><g transform=\"translate(484,640)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-40 -60 L40 -60 L30 0 L-30 0Z\" fill=\"#a0583a\"/><path d=\"M0 -60 L0 -150\" stroke=\"#4a6a2a\" stroke-width=\"8\"/><path d=\"M0 -120 Q-70 -150 -60 -190 Q-10 -170 0 -120Z M0 -130 Q70 -170 60 -210 Q10 -180 0 -130Z M0 -150 Q-30 -220 10 -240 Q20 -200 0 -150Z\" fill=\"#5f9a3a\"/><circle cx=\"-22\" cy=\"-100\" r=\"18\" fill=\"#a8c84a\"/></g><g transform=\"translate(641,640)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-40 -60 L40 -60 L30 0 L-30 0Z\" fill=\"#a0583a\"/><path d=\"M0 -60 L0 -150\" stroke=\"#4a6a2a\" stroke-width=\"8\"/><path d=\"M0 -120 Q-70 -150 -60 -190 Q-10 -170 0 -120Z M0 -130 Q70 -170 60 -210 Q10 -180 0 -130Z M0 -150 Q-30 -220 10 -240 Q20 -200 0 -150Z\" fill=\"#5f9a3a\"/><circle cx=\"18\" cy=\"-100\" r=\"18\" fill=\"#a8c84a\"/></g><g transform=\"translate(798,640)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-40 -60 L40 -60 L30 0 L-30 0Z\" fill=\"#a0583a\"/><path d=\"M0 -60 L0 -150\" stroke=\"#4a6a2a\" stroke-width=\"8\"/><path d=\"M0 -120 Q-70 -150 -60 -190 Q-10 -170 0 -120Z M0 -130 Q70 -170 60 -210 Q10 -180 0 -130Z M0 -150 Q-30 -220 10 -240 Q20 -200 0 -150Z\" fill=\"#5f9a3a\"/><circle cx=\"-22\" cy=\"-100\" r=\"18\" fill=\"#a8c84a\"/></g><g transform=\"translate(955,640)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-40 -60 L40 -60 L30 0 L-30 0Z\" fill=\"#a0583a\"/><path d=\"M0 -60 L0 -150\" stroke=\"#4a6a2a\" stroke-width=\"8\"/><path d=\"M0 -120 Q-70 -150 -60 -190 Q-10 -170 0 -120Z M0 -130 Q70 -170 60 -210 Q10 -180 0 -130Z M0 -150 Q-30 -220 10 -240 Q20 -200 0 -150Z\" fill=\"#5f9a3a\"/><circle cx=\"18\" cy=\"-100\" r=\"18\" fill=\"#a8c84a\"/></g><g transform=\"translate(1112,640)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-40 -60 L40 -60 L30 0 L-30 0Z\" fill=\"#a0583a\"/><path d=\"M0 -60 L0 -150\" stroke=\"#4a6a2a\" stroke-width=\"8\"/><path d=\"M0 -120 Q-70 -150 -60 -190 Q-10 -170 0 -120Z M0 -130 Q70 -170 60 -210 Q10 -180 0 -130Z M0 -150 Q-30 -220 10 -240 Q20 -200 0 -150Z\" fill=\"#5f9a3a\"/><circle cx=\"-22\" cy=\"-100\" r=\"18\" fill=\"#a8c84a\"/></g>"
+       },
+       {
+        "k": "count",
+        "to": 1015,
+        "at": 0.3,
+        "dur": 2,
+        "fs": 120,
+        "y": 170
+       }
+      ],
+      "wall": "#8a6a4a",
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "But Bligh's temper is getting worse. He shouts at his officers and insults them in front of the men.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "byron",
+        "x": 420,
+        "y": 640,
+        "s": 1.05,
+        "look": {
+         "hair": "#3a2a1c",
+         "coat": "#1d2f4f"
+        },
+        "face": "shock",
+        "pose": "point"
+       },
+       {
+        "k": "p",
+        "role": "byron",
+        "x": 800,
+        "y": 640,
+        "s": 1,
+        "look": {
+         "hat": null,
+         "hair": "#2a2018",
+         "coat": "#2f5d6f",
+         "cuffs": "#f3efe6"
+        },
+        "face": "sad",
+        "flip": true
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "YOU SCOUNDREL!",
+       "x": 360,
+       "y": 170,
+       "at": 0.8
+      },
+      "focus": 600
+     }
+    },
+    {
+     "text": "Three men try to desert. They're caught, brought back, and flogged.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "tar41",
+        "x": 400,
+        "y": 640,
+        "s": 1,
+        "face": "sad"
+       },
+       {
+        "k": "p",
+        "role": "bulkeley",
+        "x": 640,
+        "y": 640,
+        "s": 1,
+        "face": "sad"
+       },
+       {
+        "k": "p",
+        "role": "sailor",
+        "x": 880,
+        "y": 640,
+        "s": 1,
+        "face": "sad"
+       }
+      ],
+      "time": "grey",
+      "focus": 640
+     }
+    },
+    {
+     "text": "On April fourth, 1789, the Bounty finally sails. Some of the men watch the island disappear and don't say a word.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 640,
+        "y": 640,
+        "s": 1.1,
+        "face": "sad"
+       },
+       {
+        "k": "raw",
+        "svg": "<path d=\"M900 440 Q1000 380 1100 400 Q1200 380 1300 440Z\" fill=\"#4e8a4a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/>"
+       }
+      ],
+      "time": "dusk",
+      "badge": [
+       "APR 4, 1789",
+       "LEAVING TAHITI"
+      ],
+      "focus": 700
+     }
+    }
+   ]
+  },
+  {
+   "title": "APRIL 27  ·  THE COCONUTS",
+   "yt_chapter": "Apr 27: The coconuts",
+   "scenes": [
+    {
+     "text": "Three weeks later, near the island of Tofua, Bligh walks past his pile of coconuts on deck and decides some are missing.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(360,630) scale(1.1)\"><circle cx=\"-80\" cy=\"0\" r=\"34\" fill=\"#6b4a2a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"-10\" cy=\"0\" r=\"34\" fill=\"#6b4a2a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"60\" cy=\"0\" r=\"34\" fill=\"#6b4a2a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"-45\" cy=\"-50\" r=\"34\" fill=\"#6b4a2a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"25\" cy=\"-50\" r=\"34\" fill=\"#6b4a2a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"-10\" cy=\"-98\" r=\"34\" fill=\"#6b4a2a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/></g>"
+       },
+       {
+        "k": "p",
+        "role": "byron",
+        "x": 760,
+        "y": 640,
+        "s": 1.05,
+        "look": {
+         "hair": "#3a2a1c",
+         "coat": "#1d2f4f"
+        },
+        "face": "stern",
+        "flip": true
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "APR 27, 1789",
+       "NEAR TOFUA"
+      ],
+      "bubble": {
+       "text": "WHERE ARE THEY?",
+       "x": 760,
+       "y": 170,
+       "at": "@missing"
+      },
+      "focus": 560
+     }
+    },
+    {
+     "text": "He calls his officers thieves. And he accuses Fletcher Christian directly, in front of everyone.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "byron",
+        "x": 420,
+        "y": 640,
+        "s": 1.1,
+        "look": {
+         "hair": "#3a2a1c",
+         "coat": "#1d2f4f"
+        },
+        "face": "shock",
+        "pose": "point"
+       },
+       {
+        "k": "p",
+        "role": "byron",
+        "x": 820,
+        "y": 640,
+        "s": 1.05,
+        "look": {
+         "hat": null,
+         "hair": "#2a2018",
+         "coat": "#2f5d6f",
+         "cuffs": "#f3efe6"
+        },
+        "face": "shock",
+        "flip": true
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "THIEF!",
+       "x": 400,
+       "y": 170,
+       "at": "@thieves"
+      },
+      "focus": 620
+     }
+    },
+    {
+     "text": "Then he cuts everyone's ration of yams until the coconuts are found.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "p",
+        "role": "tar41",
+        "x": 420,
+        "y": 640,
+        "s": 1,
+        "face": "sad"
+       },
+       {
+        "k": "p",
+        "role": "you",
+        "x": 700,
+        "y": 640,
+        "s": 1,
+        "face": "worry"
+       },
+       {
+        "k": "text",
+        "text": "RATIONS CUT",
+        "fs": 72,
+        "y": 200,
+        "c": "#e8c14a",
+        "at": "@cuts"
+       }
+      ],
+      "focus": 560
+     }
+    },
+    {
+     "text": "Christian is humiliated. That night, people see him crying. He starts building a small raft from planks, to escape on his own.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "byron",
+        "x": 520,
+        "y": 640,
+        "s": 1.05,
+        "look": {
+         "hat": null,
+         "hair": "#2a2018",
+         "coat": "#2f5d6f",
+         "cuffs": "#f3efe6"
+        },
+        "face": "sad"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(860,620) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"-150\" y=\"-20\" width=\"56\" height=\"30\" fill=\"#a0784a\"/><rect x=\"-90\" y=\"-20\" width=\"56\" height=\"30\" fill=\"#a0784a\"/><rect x=\"-30\" y=\"-20\" width=\"56\" height=\"30\" fill=\"#a0784a\"/><rect x=\"30\" y=\"-20\" width=\"56\" height=\"30\" fill=\"#a0784a\"/><rect x=\"90\" y=\"-20\" width=\"56\" height=\"30\" fill=\"#a0784a\"/><rect x=\"-160\" y=\"-34\" width=\"320\" height=\"14\" fill=\"#7a5a3a\"/></g></g>"
+       }
+      ],
+      "time": "night",
+      "fx": [
+       "dark"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Here's your first choice. You've heard the whispers below deck. Do you warn the captain? Or do you keep your head down?",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 640,
+        "y": 640,
+        "s": 1.1,
+        "face": "look"
+       }
+      ],
+      "time": "night",
+      "bubble": {
+       "text": "WARN HIM?",
+       "x": 340,
+       "y": 220
+      },
+      "bubble2": {
+       "text": "STAY QUIET?",
+       "x": 940,
+       "y": 220,
+       "at": 2.2,
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Christian never uses his raft. Some say a friend tells him that night that the men are ready for anything.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "byron",
+        "x": 540,
+        "y": 640,
+        "s": 1.05,
+        "look": {
+         "hat": null,
+         "hair": "#2a2018",
+         "coat": "#2f5d6f",
+         "cuffs": "#f3efe6"
+        },
+        "face": "look"
+       },
+       {
+        "k": "p",
+        "role": "bulkeley",
+        "x": 780,
+        "y": 640,
+        "s": 1,
+        "face": "stern",
+        "flip": true
+       }
+      ],
+      "time": "night",
+      "fx": [
+       "dark"
+      ],
+      "bubble": {
+       "text": "THE MEN ARE READY",
+       "x": 780,
+       "y": 170,
+       "at": "@ready",
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "APRIL 28  ·  DAWN  ·  MUTINY",
+   "yt_chapter": "Apr 28, dawn: Mutiny",
+   "scenes": [
+    {
+     "text": "April twenty-eighth, 1789, just before sunrise. You wake up to boots on the ladder and men shouting.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 640,
+        "y": 640,
+        "s": 1.1,
+        "face": "shock"
+       }
+      ],
+      "time": "dawn",
+      "badge": [
+       "APR 28, 1789",
+       "DAWN"
+      ],
+      "fx": [
+       "shake"
+      ],
+      "shakeAt": 1.0,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Christian and a group of sailors have taken muskets from the arms chest. They burst into Bligh's cabin.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(330,640) scale(1.1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-130\" y=\"-90\" width=\"260\" height=\"90\" fill=\"#5a3418\"/><path d=\"M-130 -60 L130 -60\" stroke=\"#3a2210\"/><path d=\"M-90 -90 L-70 -230\" stroke=\"#3a2a1a\" stroke-width=\"9\"/><path d=\"M-70 -230 L-66 -260\" stroke=\"#c8c8d0\" stroke-width=\"4\"/><path d=\"M-45 -90 L-25 -230\" stroke=\"#3a2a1a\" stroke-width=\"9\"/><path d=\"M-25 -230 L-21 -260\" stroke=\"#c8c8d0\" stroke-width=\"4\"/><path d=\"M0 -90 L20 -230\" stroke=\"#3a2a1a\" stroke-width=\"9\"/><path d=\"M20 -230 L24 -260\" stroke=\"#c8c8d0\" stroke-width=\"4\"/><path d=\"M45 -90 L65 -230\" stroke=\"#3a2a1a\" stroke-width=\"9\"/><path d=\"M65 -230 L69 -260\" stroke=\"#c8c8d0\" stroke-width=\"4\"/><path d=\"M90 -90 L110 -230\" stroke=\"#3a2a1a\" stroke-width=\"9\"/><path d=\"M110 -230 L114 -260\" stroke=\"#c8c8d0\" stroke-width=\"4\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "byron",
+        "x": 640,
+        "y": 640,
+        "s": 1.05,
+        "look": {
+         "hat": null,
+         "hair": "#2a2018",
+         "coat": "#2f5d6f",
+         "cuffs": "#f3efe6"
+        },
+        "face": "stern",
+        "pose": "point"
+       },
+       {
+        "k": "p",
+        "role": "tar41",
+        "x": 900,
+        "y": 640,
+        "s": 1,
+        "face": "stern"
+       }
+      ],
+      "time": "dawn",
+      "focus": 640
+     }
+    },
+    {
+     "text": "They drag him up on deck in his nightshirt, with his hands tied behind his back.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "byron",
+        "x": 520,
+        "y": 640,
+        "s": 1.1,
+        "look": {
+         "hair": "#3a2a1c",
+         "coat": "#f3efe6",
+         "hat": null,
+         "cuffs": "#f3efe6"
+        },
+        "face": "shock",
+        "lean": -6
+       },
+       {
+        "k": "p",
+        "role": "tar41",
+        "x": 800,
+        "y": 640,
+        "s": 1,
+        "face": "stern",
+        "flip": true
+       }
+      ],
+      "time": "dawn",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Bligh shouts for help. Christian, a cutlass in his hand, tells him to be quiet.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "byron",
+        "x": 420,
+        "y": 640,
+        "s": 1.05,
+        "look": {
+         "hair": "#3a2a1c",
+         "coat": "#f3efe6",
+         "hat": null,
+         "cuffs": "#f3efe6"
+        },
+        "face": "shock"
+       },
+       {
+        "k": "p",
+        "role": "byron",
+        "x": 800,
+        "y": 640,
+        "s": 1.05,
+        "look": {
+         "hat": null,
+         "hair": "#2a2018",
+         "coat": "#2f5d6f",
+         "cuffs": "#f3efe6"
+        },
+        "face": "stern",
+        "pose": "point",
+        "flip": true
+       }
+      ],
+      "time": "dawn",
+      "bubble": {
+       "text": "HELP!",
+       "x": 420,
+       "y": 170,
+       "at": 0.3
+      },
+      "bubble2": {
+       "text": "QUIET!",
+       "x": 800,
+       "y": 170,
+       "at": "@Christian",
+       "tail": "right"
+      },
+      "focus": 600
+     }
+    },
+    {
+     "text": "Bligh asks him why. And Christian answers: I am in hell. I am in hell.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "byron",
+        "x": 640,
+        "y": 640,
+        "s": 1.2,
+        "look": {
+         "hat": null,
+         "hair": "#2a2018",
+         "coat": "#2f5d6f",
+         "cuffs": "#f3efe6"
+        },
+        "face": "sad"
+       }
+      ],
+      "time": "dawn",
+      "bubble": {
+       "text": "I AM IN HELL",
+       "x": 640,
+       "y": 160,
+       "at": "@hell"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "All around you, men are cheering. Huzzah for Otaheite! That's what they called Tahiti.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "tar41",
+        "x": 360,
+        "y": 640,
+        "s": 1,
+        "face": "happy",
+        "pose": "cheer"
+       },
+       {
+        "k": "p",
+        "role": "sailor",
+        "x": 640,
+        "y": 640,
+        "s": 1,
+        "face": "happy",
+        "pose": "cheer"
+       },
+       {
+        "k": "p",
+        "role": "bulkeley",
+        "x": 920,
+        "y": 640,
+        "s": 1,
+        "face": "happy",
+        "pose": "cheer"
+       }
+      ],
+      "time": "dawn",
+      "bubble": {
+       "text": "HUZZAH!",
+       "x": 640,
+       "y": 170,
+       "at": 0.4
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Here's your choice, and you have about a minute. Join the mutineers and sail back to paradise? Or go with Bligh?",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 640,
+        "y": 640,
+        "s": 1.15,
+        "face": "look"
+       }
+      ],
+      "time": "dawn",
+      "bubble": {
+       "text": "PARADISE?",
+       "x": 330,
+       "y": 220
+      },
+      "bubble2": {
+       "text": "BLIGH?",
+       "x": 960,
+       "y": 220,
+       "at": "@Bligh",
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Because the mutineers are lowering the ship's launch, a boat about seven meters long. That's where Bligh is going.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "x": 380,
+        "y": 470,
+        "s": 0.8,
+        "waterY": 506.8
+       },
+       {
+        "k": "longboat",
+        "x": 860,
+        "y": 590,
+        "s": 0.9,
+        "n": 3,
+        "sail": false
+       },
+       {
+        "k": "text",
+        "text": "7 METERS",
+        "fs": 80,
+        "y": 170,
+        "c": "#fff",
+        "at": "@seven"
+       }
+      ],
+      "time": "dawn",
+      "focus": 760
+     }
+    },
+    {
+     "text": "Eighteen men climb in with him. The boat sits so low that the sea is just a hand's width below the edge.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "longboat",
+        "x": 640,
+        "y": 590,
+        "s": 1.25,
+        "n": 8,
+        "sail": false
+       },
+       {
+        "k": "count",
+        "to": 19,
+        "at": 0.3,
+        "dur": 1.2,
+        "fs": 86,
+        "y": 180,
+        "post": " MEN"
+       }
+      ],
+      "time": "dawn",
+      "storm": 1,
+      "focus": 640
+     }
+    },
+    {
+     "text": "More men want to go, but there's no room. Bligh calls up to them: Never fear, lads. I'll do you justice if I reach England.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "bulkeley",
+        "x": 460,
+        "y": 640,
+        "s": 1,
+        "face": "sad"
+       },
+       {
+        "k": "p",
+        "role": "sailor",
+        "x": 760,
+        "y": 640,
+        "s": 1,
+        "face": "sad"
+       }
+      ],
+      "time": "dawn",
+      "bubble": {
+       "text": "NEVER FEAR, LADS",
+       "x": 640,
+       "y": 170,
+       "at": "@Never"
+      },
+      "focus": 620
+     }
+    },
+    {
+     "text": "They're given some bread, a little water, rum and wine, a compass, and a quadrant. No charts. And no muskets.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "barrel",
+        "x": 330,
+        "y": 600,
+        "s": 1.6
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,420) scale(1.4)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><circle r=\"100\" fill=\"#6b4226\"/><circle r=\"80\" fill=\"#f6f1e4\"/><path d=\"M0 -70 L16 0 L0 70 L-16 0Z\" fill=\"#b8322a\"/><path d=\"M0 70 L16 0 L-16 0Z\" fill=\"#1d2f4f\"/><circle r=\"8\" fill=\"#d9b44a\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(960,600) scale(1.7)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-50 -120 L50 -120 L36 0 L-36 0Z\" fill=\"#c9a66b\"/><path d=\"M-46 -90 L46 -90\" stroke=\"#8a6a44\"/></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "NO CHARTS",
+        "fs": 80,
+        "y": 170,
+        "c": "#e8c14a",
+        "at": "@charts"
+       }
+      ],
+      "color": "#3a4a5a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Then they cut the rope. The Bounty sails away, and from her deck you hear it again: Huzzah for Otaheite!",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "x": 380,
+        "y": 470,
+        "s": 0.8,
+        "waterY": 506.8,
+        "sails": "set",
+        "dx": -260,
+        "dxDur": 6
+       },
+       {
+        "k": "longboat",
+        "x": 880,
+        "y": 590,
+        "s": 1,
+        "n": 8,
+        "sail": false
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "HUZZAH!",
+       "x": 330,
+       "y": 150,
+       "at": "@Huzzah"
+      },
+      "focus": 800
+     }
+    }
+   ]
+  },
+  {
+   "title": "MAY 2  ·  TOFUA",
+   "yt_chapter": "May 2: Tofua",
+   "scenes": [
+    {
+     "text": "Let's say you chose the boat. Nineteen men, in the middle of the Pacific Ocean, with food for about five days.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "longboat",
+        "x": 640,
+        "y": 580,
+        "s": 1.2,
+        "n": 8,
+        "sail": true
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "APR 28, 1789",
+       "THE LAUNCH"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Bligh steers for Tofua, a volcanic island about thirty miles away, to look for water and fruit.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<path d=\"M760 405 L930 200 Q960 180 990 200 L1180 405Z\" fill=\"#5a5048\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M940 200 q-20 -40 10 -70 q30 -30 0 -70\" stroke=\"#9a9aa0\" stroke-width=\"16\" fill=\"none\" opacity=\".7\"/>"
+       },
+       {
+        "k": "longboat",
+        "x": 480,
+        "y": 590,
+        "s": 0.9,
+        "n": 8,
+        "sail": true,
+        "dx": 120,
+        "dxDur": 8
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "MAY 1789",
+       "TOFUA"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "On the beach, islanders come to trade. At first it's friendly. Then the crowd grows, and the mood changes.",
+     "v": {
+      "bg": "sands",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<path d=\"M760 405 L930 200 Q960 180 990 200 L1180 405Z\" fill=\"#5a5048\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M940 200 q-20 -40 10 -70 q30 -30 0 -70\" stroke=\"#9a9aa0\" stroke-width=\"16\" fill=\"none\" opacity=\".7\"/>"
+       },
+       {
+        "k": "p",
+        "role": "byron",
+        "x": 420,
+        "y": 640,
+        "s": 1,
+        "look": {
+         "hair": "#3a2a1c",
+         "coat": "#1d2f4f"
+        },
+        "face": "worry"
+       },
+       {
+        "k": "p",
+        "role": "kaw",
+        "x": 720,
+        "y": 640,
+        "s": 1,
+        "look": {
+         "fur": 0,
+         "coat": "#d9c49a"
+        },
+        "face": "stern",
+        "flip": true
+       },
+       {
+        "k": "p",
+        "role": "kaw",
+        "x": 900,
+        "y": 640,
+        "s": 1,
+        "look": {
+         "fur": 0,
+         "coat": "#c8a070",
+         "hair": "#2a2018"
+        },
+        "face": "stern",
+        "flip": true
+       }
+      ],
+      "time": "dusk",
+      "focus": 640
+     }
+    },
+    {
+     "text": "On May second, as you push off, stones start flying. Quartermaster John Norton runs back to free the boat's rope.",
+     "v": {
+      "bg": "sands",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<path d=\"M760 405 L930 200 Q960 180 990 200 L1180 405Z\" fill=\"#5a5048\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M940 200 q-20 -40 10 -70 q30 -30 0 -70\" stroke=\"#9a9aa0\" stroke-width=\"16\" fill=\"none\" opacity=\".7\"/>"
+       },
+       {
+        "k": "p",
+        "role": "cummins",
+        "x": 640,
+        "y": 640,
+        "s": 1.05,
+        "face": "shock",
+        "pose": "run",
+        "dx": -200,
+        "dxDur": 3
+       }
+      ],
+      "time": "dusk",
+      "badge": [
+       "MAY 2, 1789",
+       "TOFUA"
+      ],
+      "focus": 560
+     }
+    },
+    {
+     "text": "He doesn't make it back. The rest of you row for your lives.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<path d=\"M760 405 L930 200 Q960 180 990 200 L1180 405Z\" fill=\"#5a5048\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M940 200 q-20 -40 10 -70 q30 -30 0 -70\" stroke=\"#9a9aa0\" stroke-width=\"16\" fill=\"none\" opacity=\".7\"/>"
+       },
+       {
+        "k": "longboat",
+        "x": 640,
+        "y": 590,
+        "s": 1.1,
+        "n": 8,
+        "sail": false,
+        "dx": -200,
+        "dxDur": 5
+       }
+      ],
+      "time": "dusk",
+      "fx": [
+       "dark"
+      ],
+      "focus": 560
+     }
+    },
+    {
+     "text": "Now Bligh makes a frightening decision. No more islands. You'll sail all the way to Timor, a Dutch port more than three thousand miles away.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<rect width=\"1280\" height=\"720\" fill=\"#2f6f8f\"/><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-20 300 Q60 240 150 270 Q260 250 300 330 Q330 420 260 470 Q160 520 60 480 L-20 470Z\" fill=\"#c9b88a\"/><path d=\"M80 120 L220 110 L260 160 L120 180Z\" fill=\"#c9b88a\"/><circle cx=\"520\" cy=\"300\" r=\"12\" fill=\"#c9b88a\"/><circle cx=\"600\" cy=\"340\" r=\"12\" fill=\"#c9b88a\"/><circle cx=\"1060\" cy=\"360\" r=\"14\" fill=\"#c9b88a\"/><circle cx=\"1200\" cy=\"460\" r=\"8\" fill=\"#c9b88a\"/></g><text x=\"60\" y=\"400\" font-size=\"34\" font-weight=\"bold\" fill=\"#2a2018\">AUSTRALIA</text><text x=\"90\" y=\"100\" font-size=\"28\" font-weight=\"bold\" fill=\"#f3efe6\">TIMOR</text><text x=\"470\" y=\"270\" font-size=\"28\" font-weight=\"bold\" fill=\"#f3efe6\">FIJI</text><text x=\"560\" y=\"390\" font-size=\"28\" font-weight=\"bold\" fill=\"#f3efe6\">TOFUA</text><text x=\"980\" y=\"330\" font-size=\"28\" font-weight=\"bold\" fill=\"#f3efe6\">TAHITI</text><text x=\"1080\" y=\"510\" font-size=\"26\" font-weight=\"bold\" fill=\"#f3efe6\">PITCAIRN</text><text x=\"700\" y=\"620\" font-size=\"44\" font-weight=\"bold\" fill=\"#9cc0d8\">PACIFIC OCEAN</text><path d=\"M600 350 Q480 260 380 300 Q300 330 270 280 Q240 170 170 150\" stroke=\"#e8c14a\" stroke-width=\"8\" fill=\"none\" stroke-dasharray=\"18 12\"/>"
+       }
+      ],
+      "focus": 420
+     }
+    },
+    {
+     "text": "Here's your choice. Do you trust him? He's the man who called everyone thieves. He's also the only one who can get you there.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 640,
+        "y": 640,
+        "s": 1.15,
+        "face": "worry"
+       },
+       {
+        "k": "longboat",
+        "x": 640,
+        "y": 580,
+        "s": 2.4,
+        "n": 0,
+        "sail": false
+       }
+      ],
+      "time": "day",
+      "storm": 1,
+      "bubble": {
+       "text": "TRUST HIM?",
+       "x": 640,
+       "y": 170
+      },
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "MAY 1789  ·  THE BULLET",
+   "yt_chapter": "May: The bullet",
+   "scenes": [
+    {
+     "text": "So Bligh makes a scale out of two coconut shells. And for a weight, he uses a single lead pistol bullet.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,520) scale(1.2)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M0 -230 L0 -170\" /><rect x=\"-230\" y=\"-176\" width=\"460\" height=\"14\" fill=\"#7a4e2d\"/><path d=\"M-200 -162 L-250 -40 M-200 -162 L-150 -40 M200 -162 L150 -20 M200 -162 L250 -20\" stroke-width=\"3\"/><path d=\"M-270 -40 Q-200 40 -130 -40Z\" fill=\"#6b4226\"/><path d=\"M130 -20 Q200 60 270 -20Z\" fill=\"#6b4226\"/><circle cx=\"-200\" cy=\"-48\" r=\"22\" fill=\"#7d8088\"/><circle cx=\"-206\" cy=\"-54\" r=\"6\" fill=\"#b9bcc4\" stroke=\"none\"/><rect x=\"170\" y=\"-52\" width=\"60\" height=\"30\" rx=\"8\" fill=\"#d9b884\"/></g></g>"
+       }
+      ],
+      "color": "#3a4a5a",
+      "badge": [
+       "MAY 1789",
+       "AT SEA"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Your bread ration is exactly what that bullet weighs. One twenty-fifth of a pound. A few mouthfuls.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,330) scale(1.2)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><circle r=\"70\" fill=\"#7d8088\"/><circle cx=\"-22\" cy=\"-24\" r=\"20\" fill=\"#b9bcc4\" stroke=\"none\"/><path d=\"M-50 30 Q0 60 50 30\" stroke=\"#5a5d64\" stroke-width=\"6\" fill=\"none\"/></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "1/25 POUND",
+        "fs": 90,
+        "y": 590,
+        "c": "#e8c14a",
+        "at": "@twenty"
+       }
+      ],
+      "color": "#2a2f3a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "With it, a small cup of water. A few times a day. That's all.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,520) scale(1.6)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-50 -120 L50 -120 L36 0 L-36 0Z\" fill=\"#c9a66b\"/><path d=\"M-46 -90 L46 -90\" stroke=\"#8a6a44\"/></g></g>"
+       }
+      ],
+      "color": "#3a4a5a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "When someone catches a seabird, one man turns his back. Another points at a piece and asks: who shall have this?",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "longboat",
+        "x": 640,
+        "y": 600,
+        "s": 1.2,
+        "n": 8,
+        "sail": true
+       },
+       {
+        "k": "pigeon",
+        "x": 900,
+        "y": 200,
+        "c": "#f3efe6",
+        "hc": "#f3efe6",
+        "wc": "#d8d8d8"
+       },
+       {
+        "k": "text",
+        "text": "WHO SHALL HAVE THIS?",
+        "fs": 52,
+        "y": 140,
+        "c": "#fff",
+        "at": "@who"
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "It rains for days. You're soaked and freezing, even in the tropics, bailing water out of the boat day and night.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 520,
+        "y": 640,
+        "s": 1.05,
+        "face": "worry",
+        "pose": "bucket",
+        "shiver": true
+       },
+       {
+        "k": "p",
+        "role": "tar41",
+        "x": 800,
+        "y": 640,
+        "s": 1,
+        "face": "sad",
+        "pose": "bucket",
+        "flip": true
+       },
+       {
+        "k": "longboat",
+        "x": 660,
+        "y": 580,
+        "s": 2.4,
+        "n": 0,
+        "sail": false
+       }
+      ],
+      "time": "grey",
+      "storm": 2,
+      "fx": [
+       "rain"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Near Fiji, two big canoes come after you. You row as hard as you can, and finally, they turn back.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "longboat",
+        "x": 860,
+        "y": 590,
+        "s": 1,
+        "n": 8,
+        "sail": false,
+        "dx": 160,
+        "dxDur": 6
+       },
+       {
+        "k": "canoe",
+        "x": 280,
+        "y": 600,
+        "s": 0.9,
+        "fire": false,
+        "dx": 60,
+        "dxDur": 6
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "MAY 1789",
+       "FIJI"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Bligh writes in his notebook every day. He's charting islands no European has ever mapped.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "paper",
+        "title": "BLIGH'S LOG",
+        "sub": "MAY 1789",
+        "rot": -3
+       }
+      ],
+      "color": "#3a4a5a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "After four weeks, you reach the Great Barrier Reef, off Australia. Inside the reef, the water is calm at last.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "rocks",
+        "x": 640,
+        "y": 520,
+        "n": 6
+       },
+       {
+        "k": "longboat",
+        "x": 640,
+        "y": 610,
+        "s": 1,
+        "n": 8,
+        "sail": true
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "MAY 28, 1789",
+       "GREAT BARRIER REEF"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "You land on a small island and eat oysters off the rocks. Bligh names it Restoration Island.",
+     "v": {
+      "bg": "sands",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 520,
+        "y": 640,
+        "s": 1.05,
+        "face": "happy",
+        "pose": "kneel"
+       },
+       {
+        "k": "shells",
+        "x": 760,
+        "y": 640,
+        "n": 6
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "OYSTERS!",
+       "x": 520,
+       "y": 200,
+       "at": "@oysters"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "But tempers snap. The carpenter argues with Bligh, and Bligh grabs a cutlass and dares him to fight.",
+     "v": {
+      "bg": "sands",
+      "items": [
+       {
+        "k": "p",
+        "role": "byron",
+        "x": 420,
+        "y": 640,
+        "s": 1.05,
+        "look": {
+         "hair": "#3a2a1c",
+         "coat": "#1d2f4f"
+        },
+        "face": "shock",
+        "pose": "point"
+       },
+       {
+        "k": "p",
+        "role": "mcnish",
+        "x": 800,
+        "y": 640,
+        "s": 1,
+        "look": {
+         "hair": "#5a4030"
+        },
+        "face": "stern",
+        "flip": true
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "DEFEND YOURSELF!",
+       "x": 400,
+       "y": 170,
+       "at": "@cutlass"
+      },
+      "focus": 600
+     }
+    },
+    {
+     "text": "And there's still more than a thousand miles of open sea to go.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "longboat",
+        "x": 640,
+        "y": 590,
+        "s": 0.9,
+        "n": 8,
+        "sail": true
+       }
+      ],
+      "time": "dusk",
+      "storm": 1,
+      "focus": 640
+     }
+    },
+    {
+     "text": "June fourteenth, 1789. You see a fort, and a town. It's Coupang, on the island of Timor.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<path d=\"M640 432 Q800 300 1000 300 Q1160 290 1300 380 L1300 432Z\" fill=\"#4e8a4a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"760\" y=\"300\" width=\"300\" height=\"110\" fill=\"#efe6d2\"/><rect x=\"740\" y=\"270\" width=\"60\" height=\"140\" fill=\"#e6dcc4\"/><rect x=\"1020\" y=\"270\" width=\"60\" height=\"140\" fill=\"#e6dcc4\"/><path d=\"M900 300 L900 200\" stroke-width=\"4\"/><rect x=\"900\" y=\"200\" width=\"70\" height=\"16\" fill=\"#b8322a\" stroke-width=\"2\"/><rect x=\"900\" y=\"216\" width=\"70\" height=\"16\" fill=\"#f3efe6\" stroke-width=\"2\"/><rect x=\"900\" y=\"232\" width=\"70\" height=\"16\" fill=\"#2f5d9c\" stroke-width=\"2\"/></g>"
+       },
+       {
+        "k": "longboat",
+        "x": 420,
+        "y": 590,
+        "s": 0.9,
+        "n": 8,
+        "sail": true,
+        "dx": 100,
+        "dxDur": 8
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "JUN 14, 1789",
+       "TIMOR"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Forty-seven days after the mutiny, and about three thousand six hundred nautical miles. Every man who left Tofua is still alive.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "count",
+        "to": 3618,
+        "at": 0.3,
+        "dur": 2.2,
+        "fs": 140,
+        "y": 320
+       },
+       {
+        "k": "text",
+        "text": "NAUTICAL MILES",
+        "fs": 56,
+        "y": 460,
+        "c": "#fff",
+        "at": 1.2
+       }
+      ],
+      "color": "#2f6f8f",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Some of you can barely stand. The people in the town stare at you as if you were ghosts.",
+     "v": {
+      "bg": "sands",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 520,
+        "y": 640,
+        "s": 1.05,
+        "face": "sad",
+        "lean": 8
+       },
+       {
+        "k": "p",
+        "role": "byron",
+        "x": 780,
+        "y": 640,
+        "s": 1,
+        "look": {
+         "hair": "#3a2a1c",
+         "coat": "#1d2f4f"
+        },
+        "face": "sad",
+        "lean": -6
+       },
+       {
+        "k": "raw",
+        "svg": "<g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"760\" y=\"300\" width=\"300\" height=\"110\" fill=\"#efe6d2\"/><rect x=\"740\" y=\"270\" width=\"60\" height=\"140\" fill=\"#e6dcc4\"/><rect x=\"1020\" y=\"270\" width=\"60\" height=\"140\" fill=\"#e6dcc4\"/><path d=\"M900 300 L900 200\" stroke-width=\"4\"/><rect x=\"900\" y=\"200\" width=\"70\" height=\"16\" fill=\"#b8322a\" stroke-width=\"2\"/><rect x=\"900\" y=\"216\" width=\"70\" height=\"16\" fill=\"#f3efe6\" stroke-width=\"2\"/><rect x=\"900\" y=\"232\" width=\"70\" height=\"16\" fill=\"#2f5d9c\" stroke-width=\"2\"/></g>"
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "MEANWHILE  ·  FLETCHER CHRISTIAN",
+   "yt_chapter": "Meanwhile: Fletcher Christian",
+   "scenes": [
+    {
+     "text": "Meanwhile, Fletcher Christian has a ship, twenty-four other men, and a problem. The Royal Navy will come looking.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "byron",
+        "x": 640,
+        "y": 640,
+        "s": 1.15,
+        "look": {
+         "hat": null,
+         "hair": "#2a2018",
+         "coat": "#2f5d6f",
+         "cuffs": "#f3efe6"
+        },
+        "face": "worry"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "1789",
+       "THE BOUNTY"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "He tries to settle on another island, Tubuai. It goes badly, and after a few months he gives up.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<path d=\"M500 432 Q640 360 780 432Z\" fill=\"#4e8a4a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/>"
+       },
+       {
+        "k": "ship",
+        "x": 900,
+        "y": 480,
+        "s": 0.7,
+        "waterY": 512.2,
+        "sails": "set"
+       }
+      ],
+      "time": "grey",
+      "badge": [
+       "1789",
+       "TUBUAI"
+      ],
+      "focus": 760
+     }
+    },
+    {
+     "text": "Back on Tahiti, sixteen men decide to stay. Christian knows Tahiti is the first place the navy will look.",
+     "v": {
+      "bg": "sands",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(160,640) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M0 0 Q20 -150 -10 -300\" stroke=\"#7a5a3a\" stroke-width=\"18\" fill=\"none\"/><path d=\"M-10 -300 q-90 -30 -144.0 40\" stroke=\"#4e8a4a\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-10 -300 q-50 -60 -80.0 10\" stroke=\"#4e8a4a\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-10 -300 q40 -60 64.0 10\" stroke=\"#4e8a4a\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-10 -300 q90 -30 144.0 40\" stroke=\"#4e8a4a\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-10 -300 q0 -80 0.0 -10\" stroke=\"#4e8a4a\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "tar41",
+        "x": 420,
+        "y": 640,
+        "s": 1,
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "sailor",
+        "x": 640,
+        "y": 640,
+        "s": 1,
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "byron",
+        "x": 920,
+        "y": 640,
+        "s": 1.05,
+        "look": {
+         "hat": null,
+         "hair": "#2a2018",
+         "coat": "#2f5d6f",
+         "cuffs": "#f3efe6"
+        },
+        "face": "worry",
+        "flip": true
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "SEP 1789",
+       "TAHITI"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "So he sails off with eight other mutineers, six Tahitian men, and about a dozen women, Mauatua among them.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "byron",
+        "x": 380,
+        "y": 640,
+        "s": 1,
+        "look": {
+         "hat": null,
+         "hair": "#2a2018",
+         "coat": "#2f5d6f",
+         "cuffs": "#f3efe6"
+        },
+        "face": "stern"
+       },
+       {
+        "k": "p",
+        "role": "kawwoman",
+        "x": 600,
+        "y": 640,
+        "s": 0.95,
+        "look": {
+         "fur": 0,
+         "dress": "#c85a3a"
+        },
+        "face": "worry"
+       },
+       {
+        "k": "p",
+        "role": "kaw",
+        "x": 820,
+        "y": 640,
+        "s": 1,
+        "look": {
+         "fur": 0,
+         "coat": "#d9c49a"
+        },
+        "face": "worry"
+       },
+       {
+        "k": "p",
+        "role": "kawwoman",
+        "x": 1020,
+        "y": 640,
+        "s": 0.95,
+        "look": {
+         "fur": 0,
+         "dress": "#d9c49a"
+        },
+        "face": "sad"
+       }
+      ],
+      "time": "dusk",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Historians think some of the Tahitians were taken against their will.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "kawwoman",
+        "x": 560,
+        "y": 640,
+        "s": 1.05,
+        "look": {
+         "fur": 0,
+         "dress": "#d9c49a"
+        },
+        "face": "sad"
+       },
+       {
+        "k": "p",
+        "role": "kaw",
+        "x": 780,
+        "y": 640,
+        "s": 1,
+        "look": {
+         "fur": 0,
+         "coat": "#c8a070",
+         "hair": "#2a2018"
+        },
+        "face": "sad"
+       }
+      ],
+      "time": "dusk",
+      "fx": [
+       "dark"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "For months they search the ocean. Then Christian finds a tiny island that's marked in the wrong place on the charts: Pitcairn.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<rect width=\"1280\" height=\"720\" fill=\"#2f6f8f\"/><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-20 300 Q60 240 150 270 Q260 250 300 330 Q330 420 260 470 Q160 520 60 480 L-20 470Z\" fill=\"#c9b88a\"/><path d=\"M80 120 L220 110 L260 160 L120 180Z\" fill=\"#c9b88a\"/><circle cx=\"520\" cy=\"300\" r=\"12\" fill=\"#c9b88a\"/><circle cx=\"600\" cy=\"340\" r=\"12\" fill=\"#c9b88a\"/><circle cx=\"1060\" cy=\"360\" r=\"14\" fill=\"#c9b88a\"/><circle cx=\"1200\" cy=\"460\" r=\"8\" fill=\"#c9b88a\"/></g><text x=\"60\" y=\"400\" font-size=\"34\" font-weight=\"bold\" fill=\"#2a2018\">AUSTRALIA</text><text x=\"90\" y=\"100\" font-size=\"28\" font-weight=\"bold\" fill=\"#f3efe6\">TIMOR</text><text x=\"470\" y=\"270\" font-size=\"28\" font-weight=\"bold\" fill=\"#f3efe6\">FIJI</text><text x=\"560\" y=\"390\" font-size=\"28\" font-weight=\"bold\" fill=\"#f3efe6\">TOFUA</text><text x=\"980\" y=\"330\" font-size=\"28\" font-weight=\"bold\" fill=\"#f3efe6\">TAHITI</text><text x=\"1080\" y=\"510\" font-size=\"26\" font-weight=\"bold\" fill=\"#f3efe6\">PITCAIRN</text><text x=\"700\" y=\"620\" font-size=\"44\" font-weight=\"bold\" fill=\"#9cc0d8\">PACIFIC OCEAN</text><path d=\"M1060 360 Q900 420 860 480 Q1000 540 1200 460\" stroke=\"#b8322a\" stroke-width=\"8\" fill=\"none\" stroke-dasharray=\"18 12\"/>"
+       }
+      ],
+      "badge": [
+       "JAN 15, 1790",
+       "PITCAIRN"
+      ],
+      "focus": 1000
+     }
+    },
+    {
+     "text": "Steep cliffs, no harbor, and nobody living there. A perfect place to hide.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<path d=\"M280 445 L340 260 Q420 190 520 220 Q600 160 700 200 Q820 170 900 250 L980 445Z\" fill=\"#4e7a3e\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M300 445 L350 330 Q500 300 640 320 Q800 300 960 445Z\" fill=\"#7a6a58\" stroke=\"#1a1a1a\" stroke-width=\"4\"/>"
+       },
+       {
+        "k": "ship",
+        "x": 1080,
+        "y": 490,
+        "s": 0.5,
+        "waterY": 513.0,
+        "sails": "set"
+       }
+      ],
+      "time": "day",
+      "storm": 1,
+      "focus": 640
+     }
+    },
+    {
+     "text": "They unload everything they can. And on January twenty-third, 1790, the Bounty is set on fire in the bay.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<path d=\"M280 445 L340 260 Q420 190 520 220 Q600 160 700 200 Q820 170 900 250 L980 445Z\" fill=\"#4e7a3e\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M300 445 L350 330 Q500 300 640 320 Q800 300 960 445Z\" fill=\"#7a6a58\" stroke=\"#1a1a1a\" stroke-width=\"4\"/>"
+       },
+       {
+        "k": "ship",
+        "x": 760,
+        "y": 480,
+        "s": 0.8,
+        "waterY": 516.8
+       },
+       {
+        "k": "campfire",
+        "x": 670,
+        "y": 440,
+        "s": 1.3
+       },
+       {
+        "k": "campfire",
+        "x": 800,
+        "y": 430,
+        "s": 1.6
+       },
+       {
+        "k": "campfire",
+        "x": 910,
+        "y": 445,
+        "s": 1.2
+       }
+      ],
+      "time": "dusk",
+      "fx": [
+       "embers",
+       "glow"
+      ],
+      "badge": [
+       "JAN 23, 1790",
+       "PITCAIRN"
+      ],
+      "focus": 760
+     }
+    },
+    {
+     "text": "Now there's no way to leave. And no ship's masts for anyone to spot from the sea.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<path d=\"M280 445 L340 260 Q420 190 520 220 Q600 160 700 200 Q820 170 900 250 L980 445Z\" fill=\"#4e7a3e\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M300 445 L350 330 Q500 300 640 320 Q800 300 960 445Z\" fill=\"#7a6a58\" stroke=\"#1a1a1a\" stroke-width=\"4\"/>"
+       },
+       {
+        "k": "ship",
+        "x": 760,
+        "y": 480,
+        "s": 0.8,
+        "waterY": 516.8,
+        "sink": 1,
+        "sinkAt": 0.5,
+        "sinkDur": 4
+       },
+       {
+        "k": "text",
+        "text": "NO WAY BACK",
+        "fs": 80,
+        "y": 170,
+        "c": "#fff",
+        "at": 1.5
+       }
+      ],
+      "time": "night",
+      "fx": [
+       "embers"
+      ],
+      "focus": 760
+     }
+    }
+   ]
+  },
+  {
+   "title": "1791  ·  PANDORA",
+   "yt_chapter": "1791: Pandora",
+   "scenes": [
+    {
+     "text": "Back on Tahiti, the men who stayed are living with Tahitian families. Some of them have children.",
+     "v": {
+      "bg": "sands",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(1120,650) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M0 0 Q20 -150 -10 -300\" stroke=\"#7a5a3a\" stroke-width=\"18\" fill=\"none\"/><path d=\"M-10 -300 q-90 -30 -144.0 40\" stroke=\"#4e8a4a\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-10 -300 q-50 -60 -80.0 10\" stroke=\"#4e8a4a\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-10 -300 q40 -60 64.0 10\" stroke=\"#4e8a4a\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-10 -300 q90 -30 144.0 40\" stroke=\"#4e8a4a\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-10 -300 q0 -80 0.0 -10\" stroke=\"#4e8a4a\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "tar41",
+        "x": 420,
+        "y": 640,
+        "s": 1,
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "kawwoman",
+        "x": 640,
+        "y": 640,
+        "s": 0.95,
+        "look": {
+         "fur": 0,
+         "dress": "#d9c49a"
+        },
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "child28",
+        "x": 820,
+        "y": 640,
+        "s": 0.62,
+        "look": {
+         "dress": "#d9c49a",
+         "bonnet": null,
+         "hair": "#1f1a14"
+        }
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "1790",
+       "TAHITI"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "But Bligh made it home to England. And in March 1791, a warship sails into the bay: HMS Pandora.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<path d=\"M-20 432 Q200 300 420 360 L520 432Z\" fill=\"#4e8a4a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/>"
+       },
+       {
+        "k": "ship",
+        "x": 760,
+        "y": 470,
+        "s": 0.9,
+        "waterY": 511.4,
+        "sails": "set",
+        "name": "PANDORA"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "MAR 1791",
+       "TAHITI"
+      ],
+      "focus": 760
+     }
+    },
+    {
+     "text": "The fourteen men still alive on Tahiti are caught and locked in a small cell built on deck. The crew calls it Pandora's Box.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"380\" y=\"330\" width=\"520\" height=\"290\" fill=\"#7a4e2d\"/><rect x=\"560\" y=\"380\" width=\"160\" height=\"80\" fill=\"#1a1a1a\"/><path d=\"M580 380 L580 460\" stroke=\"#9a9a9a\" stroke-width=\"6\"/><path d=\"M610 380 L610 460\" stroke=\"#9a9a9a\" stroke-width=\"6\"/><path d=\"M640 380 L640 460\" stroke=\"#9a9a9a\" stroke-width=\"6\"/><path d=\"M670 380 L670 460\" stroke=\"#9a9a9a\" stroke-width=\"6\"/><path d=\"M700 380 L700 460\" stroke=\"#9a9a9a\" stroke-width=\"6\"/><path d=\"M380 400 L900 400 M380 520 L900 520\" stroke=\"#5a3418\" stroke-width=\"4\"/></g>"
+       },
+       {
+        "k": "p",
+        "role": "officer",
+        "x": 1060,
+        "y": 640,
+        "s": 1,
+        "face": "stern",
+        "flip": true
+       },
+       {
+        "k": "text",
+        "text": "PANDORA'S BOX",
+        "fs": 60,
+        "y": 200,
+        "c": "#fff",
+        "at": "@Box"
+       }
+      ],
+      "time": "day",
+      "focus": 760
+     }
+    },
+    {
+     "text": "In August, Pandora hits the Great Barrier Reef and sinks. Four of the prisoners, still in chains, don't get out.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "rocks",
+        "x": 300,
+        "y": 640,
+        "n": 3
+       },
+       {
+        "k": "ship",
+        "x": 700,
+        "y": 470,
+        "s": 0.85,
+        "waterY": 509.1,
+        "tilt": 14,
+        "tiltAt": 0.5,
+        "tiltDur": 2,
+        "sink": 1,
+        "sinkAt": 2,
+        "sinkDur": 4,
+        "name": "PANDORA"
+       }
+      ],
+      "time": "night",
+      "storm": 2,
+      "badge": [
+       "AUG 1791",
+       "GREAT BARRIER REEF"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Back in England, ten of them face a court-martial. Three are hanged. The others go free.",
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "p",
+        "role": "officer",
+        "x": 400,
+        "y": 640,
+        "s": 1,
+        "face": "stern"
+       },
+       {
+        "k": "p",
+        "role": "admiral",
+        "x": 640,
+        "y": 640,
+        "s": 1.05,
+        "face": "stern"
+       },
+       {
+        "k": "p",
+        "role": "baynes",
+        "x": 880,
+        "y": 640,
+        "s": 1,
+        "face": "stern"
+       }
+      ],
+      "wall": "#6a5a4a",
+      "time": "day",
+      "badge": [
+       "1792",
+       "PORTSMOUTH"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "1808  ·  THE ISLAND",
+   "yt_chapter": "1808: The island",
+   "scenes": [
+    {
+     "text": "And then, for eighteen years, nobody knows what happened to Fletcher Christian.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "count",
+        "to": 18,
+        "at": 0.3,
+        "dur": 1.4,
+        "fs": 150,
+        "y": 330,
+        "post": " YEARS"
+       }
+      ],
+      "color": "#2a2f3a",
+      "badge": [
+       "1790 – 1808",
+       "PITCAIRN"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "February 1808. An American seal-hunting ship, the Topaz, stops at Pitcairn. Her crew think the island is empty.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<path d=\"M280 445 L340 260 Q420 190 520 220 Q600 160 700 200 Q820 170 900 250 L980 445Z\" fill=\"#4e7a3e\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M300 445 L350 330 Q500 300 640 320 Q800 300 960 445Z\" fill=\"#7a6a58\" stroke=\"#1a1a1a\" stroke-width=\"4\"/>"
+       },
+       {
+        "k": "ship",
+        "x": 1060,
+        "y": 490,
+        "s": 0.55,
+        "waterY": 515.3,
+        "sails": "set",
+        "flip": true
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "FEB 1808",
+       "PITCAIRN"
+      ],
+      "focus": 760
+     }
+    },
+    {
+     "text": "Then a canoe paddles out to meet them. And the young men in it speak English.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<path d=\"M280 445 L340 260 Q420 190 520 220 Q600 160 700 200 Q820 170 900 250 L980 445Z\" fill=\"#4e7a3e\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M300 445 L350 330 Q500 300 640 320 Q800 300 960 445Z\" fill=\"#7a6a58\" stroke=\"#1a1a1a\" stroke-width=\"4\"/>"
+       },
+       {
+        "k": "canoe",
+        "x": 560,
+        "y": 600,
+        "s": 0.9,
+        "fire": false,
+        "dx": 120,
+        "dxDur": 6
+       },
+       {
+        "k": "p",
+        "role": "kaw",
+        "x": 520,
+        "y": 600,
+        "s": 0.55,
+        "look": {
+         "fur": 0,
+         "coat": "#d9c49a"
+        },
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "kaw",
+        "x": 620,
+        "y": 600,
+        "s": 0.55,
+        "look": {
+         "fur": 0,
+         "coat": "#c8a070",
+         "hair": "#2a2018"
+        },
+        "face": "happy"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "HELLO!",
+       "x": 580,
+       "y": 300,
+       "at": "@English"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Captain Mayhew Folger goes ashore. He finds women, children, and only one man from the Bounty: John Adams.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "owner76",
+        "x": 420,
+        "y": 640,
+        "s": 1.05,
+        "look": {
+         "coat": "#2a3440"
+        },
+        "face": "shock"
+       },
+       {
+        "k": "p",
+        "role": "mcnish",
+        "x": 760,
+        "y": 640,
+        "s": 1.05,
+        "look": {
+         "hair": "#d8d0c0",
+         "coat": "#8a6a44",
+         "cap": null
+        },
+        "face": "calm",
+        "flip": true
+       },
+       {
+        "k": "p",
+        "role": "child28",
+        "x": 960,
+        "y": 640,
+        "s": 0.62,
+        "look": {
+         "dress": "#d9c49a",
+         "bonnet": null,
+         "hair": "#1f1a14"
+        }
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "JOHN ADAMS",
+       "x": 760,
+       "y": 170,
+       "at": "@Adams"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "All the others are dead. Within a few years of landing, most of them died violently, Fletcher Christian among them.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "mcnish",
+        "x": 640,
+        "y": 640,
+        "s": 1.15,
+        "look": {
+         "hair": "#d8d0c0",
+         "coat": "#8a6a44",
+         "cap": null
+        },
+        "face": "sad"
+       }
+      ],
+      "time": "dusk",
+      "fx": [
+       "dark"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Adams gives Folger two things from the Bounty: her compass, and her ship's clock, a marine chronometer.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(400,380) scale(1.1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><circle r=\"100\" fill=\"#6b4226\"/><circle r=\"80\" fill=\"#f6f1e4\"/><path d=\"M0 -70 L16 0 L0 70 L-16 0Z\" fill=\"#b8322a\"/><path d=\"M0 70 L16 0 L-16 0Z\" fill=\"#1d2f4f\"/><circle r=\"8\" fill=\"#d9b44a\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(860,380) scale(1.1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-120\" y=\"-120\" width=\"240\" height=\"240\" fill=\"#7a4e2d\"/><circle r=\"90\" fill=\"#d9b44a\"/><circle r=\"72\" fill=\"#f6f1e4\"/><path d=\"M60 0 L70 0\" stroke-width=\"4\"/><path d=\"M52 30 L61 35\" stroke-width=\"4\"/><path d=\"M30 52 L35 61\" stroke-width=\"4\"/><path d=\"M-0 60 L-0 70\" stroke-width=\"4\"/><path d=\"M-30 52 L-35 61\" stroke-width=\"4\"/><path d=\"M-52 30 L-61 35\" stroke-width=\"4\"/><path d=\"M-60 -0 L-70 -0\" stroke-width=\"4\"/><path d=\"M-52 -30 L-61 -35\" stroke-width=\"4\"/><path d=\"M-30 -52 L-35 -61\" stroke-width=\"4\"/><path d=\"M0 -60 L0 -70\" stroke-width=\"4\"/><path d=\"M30 -52 L35 -61\" stroke-width=\"4\"/><path d=\"M52 -30 L61 -35\" stroke-width=\"4\"/><path d=\"M0 0 L0 -50 M0 0 L34 14\" stroke-width=\"7\"/></g></g>"
+       }
+      ],
+      "color": "#3a4a5a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Adams became the leader of the little community and lived until 1829. His descendants, and Christian's, still live on Pitcairn today.",
+     "v": {
+      "bg": "island",
+      "items": [
+       {
+        "k": "p",
+        "role": "mcnish",
+        "x": 400,
+        "y": 640,
+        "s": 1,
+        "look": {
+         "hair": "#d8d0c0",
+         "coat": "#8a6a44",
+         "cap": null
+        },
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "kawwoman",
+        "x": 620,
+        "y": 640,
+        "s": 0.95,
+        "look": {
+         "fur": 0,
+         "dress": "#d9c49a"
+        },
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "child28",
+        "x": 800,
+        "y": 640,
+        "s": 0.62,
+        "look": {
+         "dress": "#d9c49a",
+         "bonnet": null,
+         "hair": "#1f1a14"
+        }
+       },
+       {
+        "k": "p",
+        "role": "child28",
+        "x": 920,
+        "y": 640,
+        "s": 0.55,
+        "look": {
+         "dress": "#d9c49a",
+         "bonnet": null,
+         "hair": "#1f1a14"
+        }
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "1957  ·  HOW WE KNOW",
+   "yt_chapter": "1957: How we know",
+   "scenes": [
+    {
+     "text": "In 1957, a National Geographic diver, Luis Marden, searched Bounty Bay and found what was left of the ship.",
+     "v": {
+      "bg": "underwater",
+      "items": [
+       {
+        "k": "p",
+        "role": "diver",
+        "x": 640,
+        "y": 640,
+        "s": 1.05
+       }
+      ],
+      "badge": [
+       "1957",
+       "BOUNTY BAY"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Nails, fittings, and an anchor. The Bounty's rudder had already been pulled up in 1933. Today it's in the Fiji Museum.",
+     "v": {
+      "bg": "underwater",
+      "items": [
+       {
+        "k": "p",
+        "role": "diver",
+        "x": 420,
+        "y": 640,
+        "s": 0.95
+       },
+       {
+        "k": "raw",
+        "svg": "<g stroke=\"#1a1a1a\" stroke-width=\"6\"><path d=\"M820 300 L820 620 M720 400 L920 400\" stroke-width=\"18\"/><path d=\"M700 560 Q820 660 940 560\" stroke-width=\"18\" fill=\"none\"/></g>"
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "And in a museum in Greenwich, London, there's a small lead bullet, with words engraved on it.",
+     "v": {
+      "bg": "museum",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,380) scale(1.1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><circle r=\"70\" fill=\"#7d8088\"/><circle cx=\"-22\" cy=\"-24\" r=\"20\" fill=\"#b9bcc4\" stroke=\"none\"/><path d=\"M-50 30 Q0 60 50 30\" stroke=\"#5a5d64\" stroke-width=\"6\" fill=\"none\"/></g></g>"
+       }
+      ],
+      "badge": [
+       "TODAY",
+       "GREENWICH"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "This bullet, one twenty-fifth of a pound, was the allowance of bread which supported eighteen men for forty-eight days.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "paper",
+        "title": "1/25 OF A POUND",
+        "sub": "18 MEN · 48 DAYS",
+        "rot": 2
+       }
+      ],
+      "color": "#2a2f3a",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "THE ANSWER",
+   "yt_chapter": "Would you have survived?",
+   "scenes": [
+    {
+     "text": "So, would you have survived? Of the nineteen men in the boat, twelve made it back to England. Others died of fever on the way home.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "count",
+        "to": 12,
+        "at": 0.3,
+        "dur": 1.2,
+        "fs": 150,
+        "y": 320,
+        "post": " / 19"
+       },
+       {
+        "k": "text",
+        "text": "THE BOAT",
+        "fs": 60,
+        "y": 470,
+        "c": "#fff",
+        "at": 0.6
+       }
+      ],
+      "color": "#2f6f8f",
+      "badge": [
+       "1789 – 1808",
+       "WHO SURVIVED"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Of the sixteen who stayed on Tahiti, only seven walked free. Two died on the island, four drowned, and three were hanged.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "count",
+        "to": 7,
+        "at": 0.3,
+        "dur": 1.2,
+        "fs": 150,
+        "y": 320,
+        "post": " / 16"
+       },
+       {
+        "k": "text",
+        "text": "TAHITI",
+        "fs": 60,
+        "y": 470,
+        "c": "#fff",
+        "at": 0.6
+       }
+      ],
+      "color": "#3d6a4a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "And of the nine who went to Pitcairn, only one was still alive eighteen years later.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "count",
+        "to": 1,
+        "at": 0.3,
+        "dur": 0.8,
+        "fs": 150,
+        "y": 320,
+        "post": " / 9"
+       },
+       {
+        "k": "text",
+        "text": "PITCAIRN",
+        "fs": 60,
+        "y": 470,
+        "c": "#fff",
+        "at": 0.6
+       }
+      ],
+      "color": "#6a3a3a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "The boat that looked like a death sentence was your best chance. The man you didn't trust got you home.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "longboat",
+        "x": 640,
+        "y": 590,
+        "s": 1.2,
+        "n": 8,
+        "sail": true
+       }
+      ],
+      "time": "dawn",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Historians still argue about Bligh. Many point out he flogged fewer men than most captains of his time. But his words cut deep.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "byron",
+        "x": 640,
+        "y": 640,
+        "s": 1.15,
+        "look": {
+         "hair": "#3a2a1c",
+         "coat": "#1d2f4f"
+        },
+        "face": "stern"
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "He went back for the breadfruit, and this time he delivered it to the Caribbean. He ended his career as a vice admiral.",
+     "v": {
+      "bg": "sands",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(160,640) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M0 0 Q20 -150 -10 -300\" stroke=\"#7a5a3a\" stroke-width=\"18\" fill=\"none\"/><path d=\"M-10 -300 q-90 -30 -144.0 40\" stroke=\"#4e8a4a\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-10 -300 q-50 -60 -80.0 10\" stroke=\"#4e8a4a\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-10 -300 q40 -60 64.0 10\" stroke=\"#4e8a4a\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-10 -300 q90 -30 144.0 40\" stroke=\"#4e8a4a\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-10 -300 q0 -80 0.0 -10\" stroke=\"#4e8a4a\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "byron",
+        "x": 640,
+        "y": 640,
+        "s": 1.05,
+        "look": {
+         "hair": "#3a2a1c",
+         "coat": "#1d2f4f"
+        },
+        "face": "happy"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(860,640)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-40 -60 L40 -60 L30 0 L-30 0Z\" fill=\"#a0583a\"/><path d=\"M0 -60 L0 -150\" stroke=\"#4a6a2a\" stroke-width=\"8\"/><path d=\"M0 -120 Q-70 -150 -60 -190 Q-10 -170 0 -120Z M0 -130 Q70 -170 60 -210 Q10 -180 0 -130Z M0 -150 Q-30 -220 10 -240 Q20 -200 0 -150Z\" fill=\"#5f9a3a\"/><circle cx=\"-22\" cy=\"-100\" r=\"18\" fill=\"#a8c84a\"/></g><g transform=\"translate(1010,640)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-40 -60 L40 -60 L30 0 L-30 0Z\" fill=\"#a0583a\"/><path d=\"M0 -60 L0 -150\" stroke=\"#4a6a2a\" stroke-width=\"8\"/><path d=\"M0 -120 Q-70 -150 -60 -190 Q-10 -170 0 -120Z M0 -130 Q70 -170 60 -210 Q10 -180 0 -130Z M0 -150 Q-30 -220 10 -240 Q20 -200 0 -150Z\" fill=\"#5f9a3a\"/><circle cx=\"18\" cy=\"-100\" r=\"18\" fill=\"#a8c84a\"/></g>"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "1793",
+       "THE CARIBBEAN"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Which choice would you have made? Paradise with Christian, or the boat with Bligh? Tell me in the comments. And subscribe, for a new true story every day.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 640,
+        "y": 640,
+        "s": 1.1,
+        "face": "look"
+       }
+      ],
+      "time": "dusk",
+      "badge": [
+       "APR 28, 1789",
+       "YOUR CHOICE"
+      ],
+      "bubble": {
+       "text": "PARADISE?",
+       "x": 330,
+       "y": 220
+      },
+      "bubble2": {
+       "text": "THE BOAT?",
+       "x": 960,
+       "y": 220,
+       "at": 2.0,
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    }
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "label": "1 MINUTE",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+10%",
+   "title": "You Have 1 Minute to Choose a Side in the Bounty Mutiny #Shorts",
+   "description": "April 28, 1789: Fletcher Christian takes the Bounty. Captain Bligh is going over the side in a 7-meter boat. Which side are you on? Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #POV #Bounty #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "or do you get in the boat?",
+     "prompt": null,
+     "src": 35,
+     "fx": 840
+    },
+    {
+     "text": "April 1789. You wake up on HMS Bounty, in the middle of the Pacific. Men with muskets are running on deck.",
+     "prompt": null,
+     "src": 29
+    },
+    {
+     "text": "They've tied up Captain Bligh in his nightshirt. The leader is his own friend, Fletcher Christian.",
+     "prompt": null,
+     "src": 30,
+     "fx": 580
+    },
+    {
+     "text": "The mutineers are going back to Tahiti. Warm beaches, fruit, freedom.",
+     "prompt": null,
+     "src": 33
+    },
+    {
+     "text": "Bligh is going into a small open boat, with food for five days, thousands of miles from any safe port.",
+     "prompt": null,
+     "src": 40
+    },
+    {
+     "text": "You have about one minute. Do you stay on the ship and sail back to paradise,",
+     "prompt": null,
+     "src": 34
+    }
+   ]
+  },
+  {
+   "label": "THE GOAT",
+   "title": "Found by a Shepherd Chasing a Goat: 2,000-Year-Old Scrolls #Shorts",
+   "footer": "Subscribe: a new true story every day",
+   "standalone": true,
+   "style": "cartoon",
+   "rate": "+10%",
+   "description": "1947: a young Bedouin shepherd looking for a stray goat near the Dead Sea threw a stone into a cave. That's how the Dead Sea Scrolls were found. Newest full story: {LONG_URL}\n\nAnimated story based on historical accounts. Sources: Israel Antiquities Authority, Leon Levy Dead Sea Scrolls Digital Library; Biblical Archaeology Society.\n\n#History #Archaeology #DeadSeaScrolls #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "the sound of breaking pottery.",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<rect width=\"1280\" height=\"720\" fill=\"#e7c990\"/><path d=\"M-20 720 L-20 120 Q200 60 420 140 Q640 90 860 150 Q1080 100 1300 160 L1300 720Z\" fill=\"#c99a62\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M-20 420 Q300 380 640 420 Q960 460 1300 420\" stroke=\"#a87a4a\" stroke-width=\"6\" fill=\"none\"/><ellipse cx=\"760\" cy=\"300\" rx=\"54\" ry=\"36\" fill=\"#2a1a10\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M-20 600 L1300 600 L1300 720 L-20 720Z\" fill=\"#d9b884\" stroke=\"#1a1a1a\" stroke-width=\"5\"/>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(760,300) scale(1.2)\"><circle r=\"18\" fill=\"#9a8a74\" stroke=\"#1a1a1a\" stroke-width=\"4\"/></g>"
+       }
+      ],
+      "focus": 760
+     }
+    },
+    {
+     "text": "1947, near the Dead Sea. A young Bedouin shepherd is looking for a goat that wandered off.",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<rect width=\"1280\" height=\"720\" fill=\"#f0d9a8\"/><path d=\"M-20 430 L1300 430 L1300 720 L-20 720Z\" fill=\"#d9b884\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M-20 430 Q300 330 600 400 Q900 300 1300 380 L1300 440 L-20 440Z\" fill=\"#c99a62\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M900 440 L1300 440 L1300 480 L860 480Z\" fill=\"#6aa0b8\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><text x=\"1040\" y=\"472\" font-size=\"22\" font-weight=\"bold\" fill=\"#f3efe6\">DEAD SEA</text>"
+       },
+       {
+        "k": "p",
+        "role": "inuk",
+        "x": 540,
+        "y": 640,
+        "s": 1.0,
+        "look": {
+         "coat": "#7a5a3a",
+         "hatc": "#f3efe6"
+        },
+        "face": "worry"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(700,640) scale(0.85)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-40 -50 L-40 0 M-20 -50 L-20 0 M30 -50 L30 0 M45 -50 L45 0\" stroke-width=\"7\"/><ellipse cx=\"0\" cy=\"-64\" rx=\"58\" ry=\"26\" fill=\"#3a2a22\"/><circle cx=\"62\" cy=\"-96\" r=\"22\" fill=\"#3a2a22\"/><path d=\"M56 -116 q-10 -26 -30 -26 M70 -116 q0 -26 -14 -34\" stroke-width=\"5\" fill=\"none\"/><path d=\"M76 -80 L80 -64\" stroke-width=\"5\"/><path d=\"M-58 -70 q-14 -10 -8 -22\" fill=\"none\"/></g></g>"
+       }
+      ],
+      "badge": [
+       "1947",
+       "QUMRAN"
+      ],
+      "focus": 620
+     }
+    },
+    {
+     "text": "He spots a small hole high in the cliff. Too high to climb, so he throws a stone inside.",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<rect width=\"1280\" height=\"720\" fill=\"#e7c990\"/><path d=\"M-20 720 L-20 120 Q200 60 420 140 Q640 90 860 150 Q1080 100 1300 160 L1300 720Z\" fill=\"#c99a62\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M-20 420 Q300 380 640 420 Q960 460 1300 420\" stroke=\"#a87a4a\" stroke-width=\"6\" fill=\"none\"/><ellipse cx=\"760\" cy=\"300\" rx=\"54\" ry=\"36\" fill=\"#2a1a10\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M-20 600 L1300 600 L1300 720 L-20 720Z\" fill=\"#d9b884\" stroke=\"#1a1a1a\" stroke-width=\"5\"/>"
+       },
+       {
+        "k": "p",
+        "role": "inuk",
+        "x": 560,
+        "y": 640,
+        "s": 1,
+        "look": {
+         "coat": "#7a5a3a",
+         "hatc": "#f3efe6"
+        },
+        "face": "look",
+        "pose": "point"
+       }
+      ],
+      "focus": 660
+     }
+    },
+    {
+     "text": "Later, he and his cousins squeeze in. Tall clay jars. Inside, old rolls wrapped in cloth.",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<rect width=\"1280\" height=\"720\" fill=\"#3a2a20\"/><path d=\"M-20 720 L-20 0 L1300 0 L1300 720Z\" fill=\"#4a3628\"/><path d=\"M-20 640 Q640 600 1300 640 L1300 720 L-20 720Z\" fill=\"#6a5038\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><circle cx=\"640\" cy=\"60\" r=\"260\" fill=\"#f0d9a8\" opacity=\".12\"/>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(420,640) scale(1.1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-50 -10 Q-70 -120 -40 -200 L40 -200 Q70 -120 50 -10Z\" fill=\"#c88a5a\"/><rect x=\"-46\" y=\"-226\" width=\"92\" height=\"28\" rx=\"10\" fill=\"#a86a3a\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,640) scale(1.2)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-50 -10 Q-70 -120 -40 -200 L40 -200 Q70 -120 50 -10Z\" fill=\"#c88a5a\"/><rect x=\"-46\" y=\"-226\" width=\"92\" height=\"28\" rx=\"10\" fill=\"#a86a3a\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(860,640) scale(1.05)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-50 -10 Q-70 -120 -40 -200 L40 -200 Q70 -120 50 -10Z\" fill=\"#c88a5a\"/><rect x=\"-46\" y=\"-226\" width=\"92\" height=\"28\" rx=\"10\" fill=\"#a86a3a\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "inuk",
+        "x": 1080,
+        "y": 640,
+        "s": 0.9,
+        "look": {
+         "coat": "#5a6a4a",
+         "hatc": "#e8d8b8"
+        },
+        "face": "shock",
+        "flip": true
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "One is the whole Book of Isaiah, about a thousand years older than any copy known before.",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,330) scale(1.2)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-300\" y=\"-120\" width=\"600\" height=\"240\" fill=\"#e8d5a8\"/><rect x=\"-340\" y=\"-140\" width=\"50\" height=\"280\" rx=\"20\" fill=\"#b08a5a\"/><rect x=\"290\" y=\"-140\" width=\"50\" height=\"280\" rx=\"20\" fill=\"#b08a5a\"/><path d=\"M-260 -90 L-110 -90\" stroke=\"#5a4030\" stroke-width=\"5\" stroke-dasharray=\"14 8\"/><path d=\"M-260 -64 L-110 -64\" stroke=\"#5a4030\" stroke-width=\"5\" stroke-dasharray=\"14 8\"/><path d=\"M-260 -38 L-110 -38\" stroke=\"#5a4030\" stroke-width=\"5\" stroke-dasharray=\"14 8\"/><path d=\"M-260 -12 L-110 -12\" stroke=\"#5a4030\" stroke-width=\"5\" stroke-dasharray=\"14 8\"/><path d=\"M-260 14 L-110 14\" stroke=\"#5a4030\" stroke-width=\"5\" stroke-dasharray=\"14 8\"/><path d=\"M-260 40 L-110 40\" stroke=\"#5a4030\" stroke-width=\"5\" stroke-dasharray=\"14 8\"/><path d=\"M-260 66 L-110 66\" stroke=\"#5a4030\" stroke-width=\"5\" stroke-dasharray=\"14 8\"/><path d=\"M-80 -90 L70 -90\" stroke=\"#5a4030\" stroke-width=\"5\" stroke-dasharray=\"14 8\"/><path d=\"M-80 -64 L70 -64\" stroke=\"#5a4030\" stroke-width=\"5\" stroke-dasharray=\"14 8\"/><path d=\"M-80 -38 L70 -38\" stroke=\"#5a4030\" stroke-width=\"5\" stroke-dasharray=\"14 8\"/><path d=\"M-80 -12 L70 -12\" stroke=\"#5a4030\" stroke-width=\"5\" stroke-dasharray=\"14 8\"/><path d=\"M-80 14 L70 14\" stroke=\"#5a4030\" stroke-width=\"5\" stroke-dasharray=\"14 8\"/><path d=\"M-80 40 L70 40\" stroke=\"#5a4030\" stroke-width=\"5\" stroke-dasharray=\"14 8\"/><path d=\"M-80 66 L70 66\" stroke=\"#5a4030\" stroke-width=\"5\" stroke-dasharray=\"14 8\"/><path d=\"M100 -90 L250 -90\" stroke=\"#5a4030\" stroke-width=\"5\" stroke-dasharray=\"14 8\"/><path d=\"M100 -64 L250 -64\" stroke=\"#5a4030\" stroke-width=\"5\" stroke-dasharray=\"14 8\"/><path d=\"M100 -38 L250 -38\" stroke=\"#5a4030\" stroke-width=\"5\" stroke-dasharray=\"14 8\"/><path d=\"M100 -12 L250 -12\" stroke=\"#5a4030\" stroke-width=\"5\" stroke-dasharray=\"14 8\"/><path d=\"M100 14 L250 14\" stroke=\"#5a4030\" stroke-width=\"5\" stroke-dasharray=\"14 8\"/><path d=\"M100 40 L250 40\" stroke=\"#5a4030\" stroke-width=\"5\" stroke-dasharray=\"14 8\"/><path d=\"M100 66 L250 66\" stroke=\"#5a4030\" stroke-width=\"5\" stroke-dasharray=\"14 8\"/></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "1,000 YEARS OLDER",
+        "fs": 56,
+        "y": 590,
+        "c": "#e8c14a",
+        "at": "@thousand"
+       }
+      ],
+      "color": "#3a2a20",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Eleven caves, hundreds of scrolls: the Dead Sea Scrolls. All because, after that stone went in, he heard",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<rect width=\"1280\" height=\"720\" fill=\"#e7c990\"/><path d=\"M-20 720 L-20 120 Q200 60 420 140 Q640 90 860 150 Q1080 100 1300 160 L1300 720Z\" fill=\"#c99a62\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M-20 420 Q300 380 640 420 Q960 460 1300 420\" stroke=\"#a87a4a\" stroke-width=\"6\" fill=\"none\"/><ellipse cx=\"760\" cy=\"300\" rx=\"54\" ry=\"36\" fill=\"#2a1a10\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M-20 600 L1300 600 L1300 720 L-20 720Z\" fill=\"#d9b884\" stroke=\"#1a1a1a\" stroke-width=\"5\"/>"
+       },
+       {
+        "k": "p",
+        "role": "inuk",
+        "x": 560,
+        "y": 640,
+        "s": 1,
+        "look": {
+         "coat": "#7a5a3a",
+         "hatc": "#f3efe6"
+        },
+        "face": "shock"
+       }
+      ],
+      "focus": 660
+     }
+    }
+   ]
+  },
+  {
+   "label": "THE BULLET",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+10%",
+   "title": "This Bullet Fed 18 Men for 48 Days #Shorts",
+   "description": "After the mutiny on the Bounty in 1789, Captain Bligh weighed every bread ration in his open boat against one pistol bullet. Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #Bounty #Survival #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "a single pistol bullet.",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,300) scale(1.3)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><circle r=\"70\" fill=\"#7d8088\"/><circle cx=\"-22\" cy=\"-24\" r=\"20\" fill=\"#b9bcc4\" stroke=\"none\"/><path d=\"M-50 30 Q0 60 50 30\" stroke=\"#5a5d64\" stroke-width=\"6\" fill=\"none\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,430) scale(1.2)\"><path d=\"M-130 0 Q0 120 130 0Z\" fill=\"#6b4226\" stroke=\"#1a1a1a\" stroke-width=\"5\"/></g>"
+       }
+      ],
+      "color": "#3a4a5a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "1789. After the mutiny on the Bounty, Captain Bligh and eighteen men are adrift in a small boat in the Pacific.",
+     "prompt": null,
+     "src": 40
+    },
+    {
+     "text": "The nearest safe port is three thousand six hundred miles away. The food won't last.",
+     "prompt": null,
+     "src": 45
+    },
+    {
+     "text": "So every man's bread is weighed, a few times a day. One twenty-fifth of a pound each.",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,560) scale(0.7)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M0 -230 L0 -170\" /><rect x=\"-230\" y=\"-176\" width=\"460\" height=\"14\" fill=\"#7a4e2d\"/><path d=\"M-200 -162 L-250 -40 M-200 -162 L-150 -40 M200 -162 L150 -20 M200 -162 L250 -20\" stroke-width=\"3\"/><path d=\"M-270 -40 Q-200 40 -130 -40Z\" fill=\"#6b4226\"/><path d=\"M130 -20 Q200 60 270 -20Z\" fill=\"#6b4226\"/><circle cx=\"-200\" cy=\"-48\" r=\"22\" fill=\"#7d8088\"/><circle cx=\"-206\" cy=\"-54\" r=\"6\" fill=\"#b9bcc4\" stroke=\"none\"/><rect x=\"170\" y=\"-52\" width=\"60\" height=\"30\" rx=\"8\" fill=\"#d9b884\"/></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "1/25 LB",
+        "fs": 70,
+        "y": 220,
+        "c": "#e8c14a",
+        "at": "@twenty"
+       }
+      ],
+      "color": "#3a4a5a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "They reach Timor after forty-seven days. Nobody in that boat starves.",
+     "prompt": null,
+     "src": 58
+    },
+    {
+     "text": "That bullet is now in a museum in London. Every bite they ate for seven weeks was weighed against",
+     "prompt": null,
+     "src": 84
+    }
+   ]
+  },
+  {
+   "label": "TAHITI",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+10%",
+   "title": "You Hid on Tahiti After the Bounty Mutiny. Then a Warship Came #Shorts",
+   "description": "After the Bounty mutiny, 16 men stayed on Tahiti. Two years later, HMS Pandora sailed in. Would you have stayed? Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #POV #Bounty #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "a warship sailed in.",
+     "prompt": null,
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<path d=\"M-20 432 Q200 300 420 360 L520 432Z\" fill=\"#4e8a4a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/>"
+       },
+       {
+        "k": "ship",
+        "x": 640,
+        "y": 480,
+        "s": 0.55,
+        "waterY": 505.3,
+        "sails": "set",
+        "name": "PANDORA"
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "1789. After the mutiny on the Bounty, you decide to stay on Tahiti. No captain. Warm sea. A new family.",
+     "prompt": null,
+     "src": 70
+    },
+    {
+     "text": "Fletcher Christian warns you: this is the first place the Royal Navy will look. Then he sails off to hide.",
+     "prompt": null,
+     "src": 63
+    },
+    {
+     "text": "You and thirteen others are locked in a cell on deck. The crew calls it Pandora's Box.",
+     "prompt": null,
+     "src": 72
+    },
+    {
+     "text": "The ship hits a reef. Four prisoners drown in their chains. Three more are hanged in England.",
+     "prompt": null,
+     "src": 73
+    },
+    {
+     "text": "Christian was right. You had two good years in paradise. And then, one morning,",
+     "prompt": null,
+     "src": 15
+    }
+   ]
+  },
+  {
+   "label": "1 LEFT",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+10%",
+   "title": "Found After 18 Years: An Island With 1 Mutineer Left #Shorts",
+   "description": "In 1808 an American ship stopped at Pitcairn Island and solved the mystery of the Bounty mutineers. Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #Bounty #Mystery #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "only one was left.",
+     "prompt": null,
+     "src": 78,
+     "fx": 760
+    },
+    {
+     "text": "1790. Fletcher Christian and the Bounty mutineers vanish. The Royal Navy can't find them anywhere.",
+     "prompt": null,
+     "src": 66
+    },
+    {
+     "text": "Eighteen years later, an American ship stops at a tiny island its crew think is empty. Pitcairn.",
+     "prompt": null,
+     "src": 76
+    },
+    {
+     "text": "A canoe paddles out. The young men in it speak English.",
+     "prompt": null,
+     "src": 77
+    },
+    {
+     "text": "Ashore: women, children, and the Bounty's compass and clock. Her burned wreck lies in the bay.",
+     "prompt": null,
+     "src": 80,
+     "fx": 860
+    },
+    {
+     "text": "Of the nine mutineers who landed there, eighteen years before,",
+     "prompt": null,
+     "src": 79
+    }
+   ]
+  }
+ ]
+}

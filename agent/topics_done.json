@@ -461,5 +461,59 @@
    }
   ],
   "pending": []
+ },
+ {
+  "date": "2026-12-04",
+  "slug": "bounty-1789",
+  "title": "24 Hours on the Bounty, 1789: Would You Have Survived?",
+  "long_url": "https://youtu.be/CwC1Tm1UXos",
+  "copied_formula": "Found With a Homemade Tube (722) / Found by Sponge Divers -> Found by a Shepherd Chasing a Goat; You Have 30 Hours on a Ship Carrying 10 Tons of Gold (680) -> You Have 1 Minute to Choose a Side in the Bounty Mutiny; animal pattern (whale 864) -> The Killer Whale That Woke Up the Whalers",
+  "shorts": [
+   {
+    "title": "You Have 1 Minute to Choose a Side in the Bounty Mutiny",
+    "url": "https://youtube.com/shorts/M6AkQDfkTH0",
+    "kind": "cut",
+    "style": "cartoon",
+    "publish_at": "2026-12-04 14:00"
+   },
+   {
+    "title": "Found by a Shepherd Chasing a Goat: 2,000-Year-Old Scrolls",
+    "url": "https://youtube.com/shorts/txt1xYwkpzI",
+    "kind": "standalone",
+    "story": "Dead Sea Scrolls discovery, Qumran 1947",
+    "style": "cartoon",
+    "publish_at": "2026-12-04 17:30"
+   },
+   {
+    "title": "This Bullet Fed 18 Men for 48 Days",
+    "url": "https://youtube.com/shorts/csKWrVVVpPU",
+    "kind": "cut",
+    "style": "cartoon",
+    "publish_at": "2026-12-04 21:00"
+   },
+   {
+    "title": "The Killer Whale That Woke Up the Whalers",
+    "url": "https://youtube.com/shorts/14wFXiU7e4g",
+    "kind": "standalone",
+    "story": "Old Tom the orca, Eden NSW (died 1930)",
+    "style": "ai",
+    "publish_at": "2026-12-05 00:30"
+   },
+   {
+    "title": "You Hid on Tahiti After the Bounty Mutiny. Then a Warship Came",
+    "url": "https://youtube.com/shorts/2pnNtAKPCJ8",
+    "kind": "cut",
+    "style": "cartoon",
+    "publish_at": "2026-12-05 04:00"
+   },
+   {
+    "title": "Found After 18 Years: An Island With 1 Mutineer Left",
+    "url": "https://youtube.com/shorts/vnm5tIi1Wng",
+    "kind": "cut",
+    "style": "cartoon",
+    "publish_at": "2026-12-05 07:30"
+   }
+  ],
+  "pending": []
  }
 ]

@@ -1,0 +1,31 @@
+{
+ "slug": "old-tom-ai",
+ "title": "The Killer Whale That Woke Up the Whalers",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "chapters": [],
+ "shorts": [
+  {
+   "label": "OLD TOM",
+   "title": "The Killer Whale That Woke Up the Whalers #Shorts",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+10%",
+   "standalone": true,
+   "style": "ai",
+   "description": "In Eden, Australia, a killer whale called Old Tom slapped his tail outside the whaling station to call the whalers out. Aboriginal Thaua whalers worked with these orcas long before. Newest full story: {LONG_URL}\n\nAI-generated visuals and AI narration, based on historical accounts (Eden Killer Whale Museum; The Conversation, 2023 genetic study of Old Tom; Wikipedia, \"Old Tom (orca)\").\n\n#History #Orca #Australia #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {"text": "slapped his tail on the water.",
+     "prompt": "vertical 9:16 cinematic photo-realistic photo, night, film grain, no text, no letters. a black and white killer whale tail rising out of dark calm water and slapping down with a big white splash, a small wooden jetty with one oil lantern in the background, moonlight"},
+    {"text": "Old Tom, a killer whale in Eden, Australia, a century ago.",
+     "prompt": "vertical 9:16 cinematic photo-realistic photo, film grain, no text, no letters. a large killer whale surfacing in a calm blue bay with green wooded hills behind, early morning light, mist on the water"},
+    {"text": "His pod trapped big whales in the bay, and the whalers rowed out to finish the hunt.",
+     "prompt": "vertical 9:16 cinematic photo-realistic photo, 1900s, sepia tones, film grain, no text, no letters. six rugged bearded men in a small white wooden rowboat rowing hard across choppy sea, black dorsal fins of killer whales cutting the water beside them"},
+    {"text": "Their deal: the Law of the Tongue. Orcas got the tongue. Men kept the rest.",
+     "prompt": "vertical 9:16 cinematic photo-realistic photo, 1900s, sepia tones, film grain, no text, no letters. an old wooden whaling station on a quiet beach, huts and a tall wooden lookout post, rowboats pulled up on the sand, killer whale fins in the bay"},
+    {"text": "Tom even towed the boats by their ropes, until his teeth wore down.",
+     "prompt": "vertical 9:16 cinematic photo-realistic photo, film grain, no text, no letters. a killer whale holding a thick rope in its mouth at the water surface, pulling a small wooden rowboat, rugged bearded men in the boat watching amazed, spray"},
+    {"text": "His skeleton is still in Eden's museum. Whenever a whale was trapped, he swam to the whalers and",
+     "prompt": null}
+   ]
+  }
+ ]
+}
