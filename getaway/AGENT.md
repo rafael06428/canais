@@ -176,3 +176,9 @@ AI line, 3 hashtags (#Shorts #TrueCrime #<Topic>).
   popup was up: after each upload, click Ok on that popup and wait for "Verificações concluídas", click Programar, see "Vídeo programado", THEN move on.
   Uploading two items in parallel in two Studio tabs works (paste upload.js in each). Pinning the question comment worked (shows "Fixado por @thegetawaycase").
   "Vídeo relacionado" opened its picker without the phone prompt, but it only lists public videos: a Short can't be linked to a still-scheduled long.
+- 2026-12-04 (Fyre Festival run): render of 8:02 + 3 native Shorts rendering at the same time took ~28 min on 2 CPUs. Uploads: after the first item,
+  a closed dialog could not be reopened from the page (Criar menu didn't open, "no file input"): navigate to the ?d=ud URL again for every item.
+  What worked best: a short helper that does details + Avançar 3x + opens the calendar and stops ("cal") -> screenshot -> pick day, then the 15-min time
+  option -> wait for "Verificações concluídas" and done-button enabled -> click Programar -> "Vídeo programado". The long's first try with the full
+  gcUpload clicked done during checks; the "Ainda estamos verificando" popup came up, Ok + waiting finished it as Programado. upload.json kept in localStorage('gcU').
+  Question comment on the MH370 long posted and pinned (Fixar no topo -> confirm).

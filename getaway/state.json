@@ -1,5 +1,5 @@
 {
- "last_long": "2026-12-03",
+ "last_long": "2026-12-04",
  "keep_media": [],
  "videos": [
   {
@@ -233,6 +233,46 @@
    "title": "POV: You Find a Piece of MH370 on a Beach in 2015 #Shorts",
    "url": "https://youtube.com/shorts/Je1eZW6Loqw",
    "publish_at": "2026-12-04 12:00"
+  },
+  {
+   "date": "2026-12-04",
+   "slug": "fyre-festival",
+   "kind": "long",
+   "title": "Fyre Festival's Paperwork Showed 2,500 Bookings. The Real Number: 60",
+   "url": "https://youtu.be/GGPYvhrAFJA",
+   "publish_at": "2026-12-04 15:00"
+  },
+  {
+   "date": "2026-12-04",
+   "slug": "fyre-festival",
+   "kind": "short-native",
+   "title": "Fyre Festival Wasn't Ruined by the Sandwich. It Was the Paperwork #Shorts",
+   "url": "https://youtube.com/shorts/WaOdKyqUgpo",
+   "publish_at": "2026-12-04 18:00"
+  },
+  {
+   "date": "2026-12-04",
+   "slug": "fyre-festival",
+   "kind": "cut",
+   "title": "Out on Bail, the Fyre Festival Founder Sold Met Gala Tickets That Didn't Exist #Shorts",
+   "url": "https://youtube.com/shorts/laov-8zRrR4",
+   "publish_at": "2026-12-04 21:00"
+  },
+  {
+   "date": "2026-12-05",
+   "slug": "fyre-festival",
+   "kind": "short-native",
+   "title": "5 Fyre Festival Facts That Sound Made Up #Shorts",
+   "url": "https://youtube.com/shorts/GW2a9b0XezM",
+   "publish_at": "2026-12-05 09:00"
+  },
+  {
+   "date": "2026-12-05",
+   "slug": "fyre-festival",
+   "kind": "short-native",
+   "title": "Would You Have Spotted the Fyre Festival Red Flags? #Shorts",
+   "url": "https://youtube.com/shorts/rpzCPmHCzLk",
+   "publish_at": "2026-12-05 12:00"
   }
  ]
 }
