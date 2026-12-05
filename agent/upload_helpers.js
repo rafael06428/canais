@@ -21,6 +21,8 @@ window.finishShort = () => {
     for (let i = 0; i < 200; i++) {
       const txt = document.body.innerText;
       if (/Vídeo programado|Vídeo publicado/.test(txt)) { await s(1000); document.querySelector('ytcp-video-share-dialog #close-button')?.click(); window.__fin = 'done'; return; }
+      const sp = document.querySelector('ytcp-uploads-still-processing-dialog');   // 'Processando vídeo ... ficará público em <date>' = scheduled OK
+      if (sp && sp.offsetParent && /ficará público|will be public/i.test(sp.innerText)) { sp.querySelector('#close-button, ytcp-button')?.click(); window.__fin = 'done (processing dialog)'; return; }
       const ok = [...document.querySelectorAll('ytcp-button, tp-yt-paper-button, button')].find(b => /^\s*ok\s*$/i.test(b.innerText) && b.offsetParent);
       if (/Ainda estamos verificando/.test(txt) && ok) { ok.click(); await s(1500); continue; }
       const d = document.querySelector('ytcp-uploads-dialog');

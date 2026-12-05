@@ -302,6 +302,27 @@ In the **built-in browser** (`mcp__remote-devices__Claude_Browser__*`), tab on `
   the time field (≈266,389), type, Enter, click outside, check the `ytcp-visibility-scheduler` model, then `finishShort()` ("Vídeo programado").
 - After a navigation (subtitles, comment) re-paste upload.js + helpers; the related-video batch (edit → scrollIntoView → (680,330) → (115,200) → save) worked for all 6.
 
+**Notes from 2026-12-05 (Flight 19 1945, first aviation episode, everything worked end to end in ~3.5 h):**
+- New 1945 aviation pieces (engine.js): item `plane` (TBM Avenger side view, nose right: `num`, `c`, `flip`, `dx`/`dy`/`dxDur`, `bank`,
+  `gear` (on the ground), `lights`, `sink`/`sinkAt`/`sinkDur` = ditching with splash; `mariner: true` = PBM flying boat; `liner: true` =
+  4-engine airliner with `name`), `compass` (`dead: true` spins, `a` = angle), `fuel` gauge (`from`/`to` 0-1, `at`, `dur`, red blink < .2),
+  `radioset`; backgrounds `cockpit` (view through the canopy + instrument panel, `isles: [[x, w], ...]`, `tilt`), `airfield` (hangar `label`,
+  tower, palms, runway), `radio` (ops room with radio racks and a Florida chart), `andes` (snowy peaks + glacier); hat `flight` (leather
+  helmet + goggles), `phones` (headset), `zip` (flight suit); roles you45, flyer45, taylor, marine45, khaki45, radio45, radio45b, mom45,
+  airman47, climber. A "you" in the cockpit facing camera: `P(role, 640, 720, 1.7)` on bg `cockpit`. Formation helper `FORM()` and the
+  Florida/Bahamas `MAP()` are in `episodes/2026-12-05-flight-19-1945.build.py`.
+- At dusk, `skyBg` already draws a sun at about (1000, horizon-40): never add a second raw sun; planes flying "west toward the sun" face right.
+- The bridge to the owner's computer dropped once in the middle of the long upload: the browser pane closed and the upload was lost (no draft).
+  Just navigate again, re-paste upload.js + helpers and start the job again.
+- `finishShort()` waited forever when YouTube showed the "Processando vídeo ... ficará público em <date>" dialog instead of "Vídeo programado":
+  that dialog means the schedule worked. upload_helpers.js now handles it. A leftover "Vídeo programado" share dialog blocks the Criar menu:
+  close it before the next Short. The last Short again ended as Rascunho although ytUpload returned a link: Editar rascunho (find) → next ×3 →
+  screenshot → `gcSchedule(d, when)` → click `#done-button` until "Vídeo programado"; always check the Shorts list.
+- Subtitles: the Idiomas page has one `#captions-file-loader` per language row. Override `HTMLInputElement.prototype.click` to save the input
+  it is called on (`window.__pickedEl = this`), then real-click Enviar manualmente → Continuar (≈ 493, 355) and set the file on `__pickedEl`
+  ("Legendas em Inglês enviadas"). Setting the first loader in the DOM did nothing. Then Editar legendas → Publicar twice → toast "Legendas em Inglês publicadas".
+- Last day of the style test (11-29 to 12-05). Shorts render alongside the long (2 CPUs) took ~55 min total.
+
 The thumbnail upload is skipped automatically until the channel is phone-verified. Once it is verified, the custom thumbnail goes up with the long video.
 
 ### 5. Wrap up

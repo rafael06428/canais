@@ -515,5 +515,59 @@
    }
   ],
   "pending": []
+ },
+ {
+  "date": "2026-12-05",
+  "slug": "flight-19-1945",
+  "title": "24 Hours on Flight 19, 1945: Would You Have Survived?",
+  "long_url": "https://youtu.be/SMNIpJcRNPw",
+  "copied_formula": "Why Every Revolving Door Has a Normal Door Next to It (1,041) -> Why Every Plane's Black Box Is Actually Orange; Found With a Homemade Tube (722) -> Found Melting Out of a Glacier: A Plane Lost for 51 Years",
+  "shorts": [
+   {
+    "title": "You Can Skip One Training Flight. Everyone on It Vanishes",
+    "url": "https://youtube.com/shorts/TGzglkXfjPY",
+    "kind": "cut",
+    "style": "cartoon",
+    "publish_at": "2026-12-05 14:00"
+   },
+   {
+    "title": "Why Every Plane's Black Box Is Actually Orange",
+    "url": "https://youtube.com/shorts/yFetvRaE6YU",
+    "kind": "standalone",
+    "story": "David Warren and the flight recorder (Miss Hobart 1934, Australia first to require it 1967)",
+    "style": "ai",
+    "publish_at": "2026-12-05 17:30"
+   },
+   {
+    "title": "You Have 1 Hour of Fuel and Your Leader Says Fly East",
+    "url": "https://youtube.com/shorts/NEPb-GB3k7s",
+    "kind": "cut",
+    "style": "cartoon",
+    "publish_at": "2026-12-05 21:00"
+   },
+   {
+    "title": "Found Melting Out of a Glacier: A Plane Lost for 51 Years",
+    "url": "https://youtube.com/shorts/dmw4ImXszE4",
+    "kind": "standalone",
+    "story": "Star Dust airliner, Andes 1947, STENDEC, wreck found 1998",
+    "style": "cartoon",
+    "publish_at": "2026-12-06 00:30"
+   },
+   {
+    "title": "2 Broken Compasses Made 5 Navy Bombers Vanish",
+    "url": "https://youtube.com/shorts/rxxbMGuPQSc",
+    "kind": "cut",
+    "style": "cartoon",
+    "publish_at": "2026-12-06 04:00"
+   },
+   {
+    "title": "The Rescue Plane That Vanished Looking for Flight 19",
+    "url": "https://youtube.com/shorts/q9NPhxlR400",
+    "kind": "cut",
+    "style": "cartoon",
+    "publish_at": "2026-12-06 07:30"
+   }
+  ],
+  "pending": []
  }
 ]
