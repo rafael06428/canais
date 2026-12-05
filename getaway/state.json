@@ -1,5 +1,5 @@
 {
- "last_long": "2026-12-04",
+ "last_long": "2026-12-05",
  "keep_media": [],
  "videos": [
   {
@@ -273,6 +273,46 @@
    "title": "Would You Have Spotted the Fyre Festival Red Flags? #Shorts",
    "url": "https://youtube.com/shorts/rpzCPmHCzLk",
    "publish_at": "2026-12-05 12:00"
+  },
+  {
+   "date": "2026-12-05",
+   "slug": "anna-delvey",
+   "kind": "long",
+   "title": "Fake Heiress Anna Delvey Took $275,000. Netflix Paid Her $320,000",
+   "url": "https://youtu.be/ls_I4OCaOG8",
+   "publish_at": "2026-12-05 15:00"
+  },
+  {
+   "date": "2026-12-05",
+   "slug": "anna-delvey",
+   "kind": "short-native",
+   "title": "Anna Delvey's $62,000 Villa Bill? The Jury Said Not Guilty #Shorts",
+   "url": "https://youtube.com/shorts/3zJFgbYPgxk",
+   "publish_at": "2026-12-05 18:00"
+  },
+  {
+   "date": "2026-12-05",
+   "slug": "anna-delvey",
+   "kind": "cut",
+   "title": "\"I'm Waiting for My Aunt From Germany\": Anna Delvey to Police #Shorts",
+   "url": "https://youtube.com/shorts/a-lVfl5kxDg",
+   "publish_at": "2026-12-05 21:00"
+  },
+  {
+   "date": "2026-12-06",
+   "slug": "anna-delvey",
+   "kind": "short-native",
+   "title": "5 Anna Delvey Facts That Sound Made Up #Shorts",
+   "url": "https://youtube.com/shorts/CSd1ZGNBq8w",
+   "publish_at": "2026-12-06 09:00"
+  },
+  {
+   "date": "2026-12-06",
+   "slug": "anna-delvey",
+   "kind": "short-native",
+   "title": "POV: You're Vetting Anna Delvey's $22 Million Loan #Shorts",
+   "url": "https://youtube.com/shorts/g-rM93rq0xs",
+   "publish_at": "2026-12-06 12:00"
   }
  ]
 }

@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+:root{--bg:#06131f;--ice:#e6f1f6;--or:#ff6b3d;--cy:#7fd6ff;--sub:#9dbccd;--red:#ff3b47;--panel:#0b1d2c;--line:#1b3447}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#000}
+#stage{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,#0b2233 0%,#06131f 55%,#030a11 100%);overflow:hidden;font-family:Inter,sans-serif;color:var(--ice)}
+.scene{position:absolute;inset:0;opacity:0;transform-origin:50% 50%;display:none}
+.abs{position:absolute}
+.anton{font-family:Anton,sans-serif;letter-spacing:1px;text-transform:uppercase}
+.mono{font-family:"DejaVu Sans Mono",monospace}
+.chip{font-family:"DejaVu Sans Mono",monospace;font-size:28px;letter-spacing:6px;color:var(--or);text-transform:uppercase;white-space:nowrap}
+.panel{background:linear-gradient(180deg,#0d2233,#091826);border:2px solid var(--line);border-radius:22px;box-shadow:0 30px 80px rgba(0,0,0,.55)}
+.sub{color:var(--sub)}
+.glow{text-shadow:0 0 30px rgba(255,107,61,.35)}
+#grid{position:absolute;inset:0;background-image:linear-gradient(rgba(127,214,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(127,214,255,.05) 1px,transparent 1px);background-size:80px 80px}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 50%,rgba(0,0,0,.7) 100%);pointer-events:none}
+#grain{position:absolute;left:-40px;top:-40px;width:2000px;height:1160px;opacity:.10;mix-blend-mode:overlay;pointer-events:none}
+#scan{position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 4px);pointer-events:none}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none;mix-blend-mode:overlay}
+#hud{position:absolute;inset:0;pointer-events:none}
+.hudL{left:70px;top:48px;font-family:Anton;font-size:30px;letter-spacing:2px}
+.hudR{right:70px;top:54px;font-family:"DejaVu Sans Mono";font-size:22px;letter-spacing:4px;color:var(--sub)}
+.row{position:absolute;height:110px;display:flex;align-items:center;gap:34px;white-space:nowrap}
+.box{width:62px;height:62px;border:4px solid var(--sub);border-radius:12px;position:relative;flex:none}
+.box .fill{position:absolute;inset:-4px;border-radius:12px;background:var(--or)}
+.box svg{position:absolute;inset:-4px}
+.rowtxt{font-family:Anton;font-size:64px;text-transform:uppercase;letter-spacing:1px}
+.big{font-family:Anton;font-size:170px;line-height:1;color:var(--or)}
+.stamp{position:absolute;border:8px solid var(--red);color:var(--red);font-family:Anton;font-size:84px;padding:6px 36px;letter-spacing:4px;border-radius:10px;text-transform:uppercase;white-space:nowrap;background:rgba(6,19,31,.55)}
+.paper{position:absolute;background:#e8e1cf;border-radius:10px;color:#1d1a16;font-family:"DejaVu Sans Mono",monospace;padding:44px 56px;box-shadow:0 40px 120px rgba(0,0,0,.7)}
+.paper .hdr{font-size:27px;letter-spacing:4px;border-bottom:3px solid #1d1a16;padding-bottom:16px;display:flex;justify-content:space-between}
+.paper .f{font-size:46px;margin-top:28px;white-space:pre}
+.paper .lbl{color:#6f675a;font-size:28px;letter-spacing:4px}
+.paper .stamp{background:transparent}
+.clock{padding:18px 40px;font-family:"DejaVu Sans Mono",monospace;font-size:96px;color:var(--or);font-weight:bold;letter-spacing:4px;min-width:420px;height:150px;white-space:nowrap}
+.tlab{font-family:Anton;font-size:52px;text-transform:uppercase;text-align:center;line-height:1.05}
+.tsm2{font-size:26px;letter-spacing:4px;color:var(--or);text-align:center}
+.ring{position:absolute;width:250px;height:250px}
+.ringnum{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:Anton;font-size:100px}
+.ringlab{position:absolute;left:-40px;right:-40px;top:270px;text-align:center;font-family:"DejaVu Sans Mono";font-size:28px;letter-spacing:5px;color:var(--sub)}
+.strike{position:absolute;left:-10px;right:-10px;top:50%;height:12px;background:var(--red);transform-origin:0 50%;transform:scaleX(0)}
+.quote{font-size:60px;line-height:1.3;font-style:italic;font-weight:500}
+.lbl26{font-family:"DejaVu Sans Mono";font-size:26px;letter-spacing:4px;color:var(--sub);white-space:nowrap}
+.city{font-family:"DejaVu Sans Mono";font-size:30px;letter-spacing:3px;fill:#e6f1f6}
+</style></head>
+<body>
+<div id="stage">
+  <div id="grid"></div>
+  <div id="scenes"></div>
+  <div id="hud"><div class="abs hudL" id="brand">THE GETAWAY <span style="color:var(--or)">CASE</span></div><div class="abs hudR" id="hudr">CASE FILE · ANNA DELVEY · 2017</div></div>
+  <canvas id="grain" width="640" height="360" style="display:none"></canvas>
+  <div id="scan"></div>
+  <div id="vig"></div>
+  <div id="flash"></div>
+</div>
+<script src="timing.js"></script>
+<script>
+const T = window.TIMING;
+const B = T.blocks;
+const MISS = [];
+const W = (b, pre, n = 0) => { const ws = B[b].words; let k = 0; const P = pre.toLowerCase(); for (const w of ws) { if (w.w.toLowerCase().replace(/^[^a-z0-9$]+/, '').startsWith(P)) { if (k === n) return w.t; k++; } } if (!MISS.includes(b + ':' + pre)) { MISS.push(b + ':' + pre); console.error('MISS ' + b + ' ' + pre); } return B[b].start + B[b].dur * .5; };
+const S = B.map(b => b.start);
+const DUR = T.total + 1.2;
+window.DUR = DUR;
+const $ = id => document.getElementById(id);
+const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const p = (t, a, d) => cl((t - a) / d);
+const eo = x => 1 - Math.pow(1 - x, 3);
+const eb = x => { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+const rnd = s => { const x = Math.sin(s * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+function pop(el, t, a, d = .35, dy = 40) { if (typeof el === 'string') el = $(el); const k = p(t, a, d); el.style.opacity = k; el.style.transform = `translateY(${(1 - eo(k)) * dy}px) scale(${.92 + .08 * eb(k)})`; }
+function slideX(el, t, a, d = .4, dx = -80) { if (typeof el === 'string') el = $(el); const k = p(t, a, d); el.style.opacity = k; el.style.transform = `translateX(${(1 - eo(k)) * dx}px)`; }
+function stamp(el, t, a, rot = -8) { const k = p(t, a, .22); el.style.opacity = k; el.style.transform = `rotate(${rot}deg) scale(${2.2 - 1.2 * eo(k)})`; }
+function type(el, t, a, b, txt) { const n = Math.round(cl((t - a) / (b - a)) * txt.length); el.textContent = txt.slice(0, n); return n < txt.length && t >= a; }
+function rgb(el, amt) { if (typeof el === 'string') el = $(el); el.style.textShadow = amt > 0 ? `${-amt}px 0 rgba(255,42,109,.85), ${amt}px 0 rgba(42,244,255,.85)` : ''; }
+const fmt = n => '$' + Math.round(n).toLocaleString('en-US');
+const num = n => Math.round(n).toLocaleString('en-US');
+
+// ---- sound events collected from the helpers
+const SFX = {}; const sfx = (k, o) => { SFX[k] = o; }; window.SFX = SFX;
+function tk(id, t, a, red = false) { const r = $(id); slideX(r, t, a - .45, .35, -60); const k = p(t, a, .22); const f = r.querySelector('.fill'); f.style.opacity = k; f.style.transform = `scale(${.6 + .4 * eb(k)})`; r.querySelector('path').style.strokeDashoffset = (red ? 90 : 60) * (1 - p(t, a + .08, .25)); sfx(id, { t: a, fx: red ? 'thump' : 'tick', g: red ? .45 : 1 }); }
+function stp(id, t, a, rot = -8) { stamp($(id), t, a, rot); sfx(id, { t: a, fx: 'thump' }); }
+function ty(id, t, a, b, txt) { sfx(id, { t: a, fx: 'typing', d: Math.max(.2, b - a) }); return type($(id), t, a, b, txt); }
+function cnt(id, t, a, d, v0, v1, f = num) { $(id).textContent = f(v0 + (v1 - v0) * eo(p(t, a, d))); sfx(id, { t: a, fx: 'rattle', d }); }
+function glt(id, t, a, d = .3) { const el = $(id); const k = p(t, a, d); el.style.opacity = k; el.style.transform = `translateX(${(1 - eo(k)) * -70}px)`; rgb(el, k > 0 && k < 1 ? 10 * (1 - k) : (t - a < .6 && t > a ? 4 : 0)); }
+function dim(ids, t, a, to = .25) { const k = p(t, a, .4); ids.forEach(i => { const el = $(i); el.style.opacity = Math.min(+el.style.opacity || 1, 1 - (1 - to) * k); }); }
+
+// ---- HTML builders
+const P = (id, x, y, w, h, inner = '', ex = '') => `<div class="abs panel" id="${id}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;${ex}">${inner}</div>`;
+const TX = (id, x, y, fs, txt, ex = '') => `<div class="abs anton" id="${id}" style="left:${x}px;top:${y}px;font-size:${fs}px;line-height:1.05;white-space:nowrap;${ex}">${txt}</div>`;
+const MO = (id, x, y, fs, txt, ex = '') => `<div class="abs mono" id="${id}" style="left:${x}px;top:${y}px;font-size:${fs}px;letter-spacing:4px;white-space:nowrap;${ex}">${txt}</div>`;
+const CH = (id, x, y, txt, ex = '') => `<div class="abs chip" id="${id}" style="left:${x}px;top:${y}px;${ex}">${txt}</div>`;
+const ST = (id, x, y, txt, fs = 84, ex = '') => `<div class="stamp" id="${id}" style="left:${x}px;top:${y}px;font-size:${fs}px;${ex}">${txt}</div>`;
+const CLK = (id, x, y) => `<div class="abs panel clock" id="${id}" style="left:${x}px;top:${y}px"><span id="${id}t"></span></div>`;
+const ROW = (id, txt, x, y, red = false, fs = 64) => `<div class="row" id="${id}" style="left:${x}px;top:${y}px"><div class="box"><div class="fill" style="${red ? 'background:#ff3b47' : ''}"></div><svg width="70" height="70" viewBox="0 0 70 70"><path d="${red ? 'M22 22 L48 48 M48 22 L22 48' : 'M17 36 L30 49 L54 22'}" fill="none" stroke="#06131f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="${red ? 90 : 60}" stroke-dashoffset="${red ? 90 : 60}"/></svg></div><div class="rowtxt" style="font-size:${fs}px">${txt}</div></div>`;
+const TILE = (id, x, y, w, h, icon, label, sub = '') => P(id, x, y, w, h, `${icon}<div class="tlab">${label}</div>${sub ? `<div class="tsm2 mono">${sub}</div>` : ''}`, 'display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:20px');
+const DOC = (id, x, y, w, h, hl, hr, fields, ex = '') => `<div class="paper" id="${id}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;${ex}"><div class="hdr"><span>${hl}</span><span style="color:#8a7f6e">${hr}</span></div>${fields.map(([l, fid, pad]) => `<div class="f"><span class="lbl">${l}</span>${' '.repeat(pad || 3)}<span id="${fid}"></span></div>`).join('')}</div>`;
+const RING = (id, x, y, col, lab) => `<div class="ring" style="left:${x}px;top:${y}px" id="${id}"><svg width="250" height="250"><circle cx="125" cy="125" r="105" fill="none" stroke="#1b3447" stroke-width="16"/><circle id="${id}c" cx="125" cy="125" r="105" fill="none" stroke="${col}" stroke-width="16" stroke-linecap="round" stroke-dasharray="660" stroke-dashoffset="660" transform="rotate(-90 125 125)"/></svg><div class="ringnum" id="${id}n">0</div><div class="ringlab">${lab}</div></div>`;
+function ringSet(id, t, a, d, v, max) { const k = eo(p(t, a, d)); $(id + 'c').style.strokeDashoffset = 660 * (1 - k * Math.min(1, v / max) * .999); $(id + 'n').textContent = Math.round(v * k); sfx(id, { t: a, fx: 'rattle', d }); }
+
+// ---- icons (all drawn by code)
+const I = {
+  person: (w = 300, mark = '') => `<svg width="${w}" height="${w * 1.1}" viewBox="0 0 300 330"><circle cx="150" cy="105" r="70" fill="#132a3b" stroke="#9dbccd" stroke-width="6"/><path d="M30 330 Q30 200 150 200 Q270 200 270 330" fill="#132a3b" stroke="#9dbccd" stroke-width="6"/><path d="M135 200 L150 300 L165 200 Z" fill="#06131f"/>${mark ? `<text x="150" y="128" text-anchor="middle" font-family="Anton" font-size="70" fill="#ff6b3d">${mark}</text>` : ''}</svg>`,
+  tower: (h = 300) => `<svg width="${h * .62}" height="${h}" viewBox="0 0 186 300"><rect x="10" y="288" width="166" height="10" fill="#1b3447"/>${[0, 1, 2].map(i => `<rect x="${30 + i * 14}" y="${30 + i * 0}" width="${126 - i * 28}" height="${258}" rx="${40 - i * 8}" fill="#132a3b" stroke="#e6f1f6" stroke-width="4" transform="translate(0 ${i * 70}) scale(1 ${1 - i * .27})"/>`).join('')}${[...Array(10)].map((_, i) => `<line x1="40" y1="${60 + i * 22}" x2="146" y2="${60 + i * 22}" stroke="#7fd6ff" stroke-width="2" opacity=".35"/>`).join('')}</svg>`,
+  buoy: (w = 180) => `<svg width="${w}" height="${w}" viewBox="0 0 180 180"><circle cx="90" cy="90" r="62" fill="none" stroke="#e6f1f6" stroke-width="30"/>${[0, 1, 2, 3].map(i => `<path d="M90 28 A62 62 0 0 1 134 46" fill="none" stroke="#ff6b3d" stroke-width="30" transform="rotate(${i * 90 + 20} 90 90)"/>`).join('')}</svg>`,
+  screen: (w = 200) => `<svg width="${w}" height="${w * .8}" viewBox="0 0 200 160"><rect x="15" y="12" width="170" height="110" rx="10" fill="#132a3b" stroke="#e6f1f6" stroke-width="6"/><path d="M35 95 L70 70 L100 82 L135 45 L165 55" fill="none" stroke="#7fd6ff" stroke-width="7" stroke-linecap="round"/><rect x="85" y="122" width="30" height="18" fill="#9dbccd"/><rect x="55" y="140" width="90" height="10" rx="4" fill="#9dbccd"/></svg>`,
+  door: (w = 170) => `<svg width="${w}" height="${w * 1.2}" viewBox="0 0 170 204"><rect x="30" y="10" width="110" height="190" rx="6" fill="#132a3b" stroke="#e6f1f6" stroke-width="6"/><rect x="70" y="95" width="44" height="40" rx="6" fill="#ff6b3d"/><path d="M78 95 V80 Q92 62 106 80 V95" fill="none" stroke="#ff6b3d" stroke-width="7"/></svg>`,
+  paper: (w = 150, n = 4) => `<svg width="${w}" height="${w * 1.2}" viewBox="0 0 150 180"><rect x="15" y="10" width="120" height="160" rx="6" fill="#e8e1cf"/>${[...Array(n)].map((_, i) => `<line x1="32" y1="${45 + i * 28}" x2="${i % 2 ? 98 : 118}" y2="${45 + i * 28}" stroke="#6f675a" stroke-width="7"/>`).join('')}<rect x="32" y="22" width="50" height="9" fill="#ff6b3d"/></svg>`,
+  news: (w = 200) => `<svg width="${w}" height="${w * .8}" viewBox="0 0 200 160"><rect x="10" y="10" width="180" height="140" rx="6" fill="#e8e1cf"/><rect x="25" y="22" width="150" height="20" fill="#1d1a16"/><rect x="25" y="55" width="70" height="80" fill="#9a907c"/>${[0, 1, 2, 3, 4].map(i => `<line x1="108" y1="${60 + i * 17}" x2="175" y2="${60 + i * 17}" stroke="#6f675a" stroke-width="6"/>`).join('')}</svg>`,
+  bank: (w = 200) => `<svg width="${w}" height="${w * .85}" viewBox="0 0 200 170"><path d="M15 55 L100 12 L185 55 Z" fill="#132a3b" stroke="#e6f1f6" stroke-width="6"/>${[0, 1, 2, 3].map(i => `<rect x="${35 + i * 38}" y="65" width="18" height="70" fill="#9dbccd"/>`).join('')}<rect x="15" y="140" width="170" height="16" fill="#e6f1f6"/><text x="100" y="48" text-anchor="middle" font-family="Anton" font-size="30" fill="#ff6b3d">$</text></svg>`,
+  market: (w = 200) => `<svg width="${w}" height="${w * .7}" viewBox="0 0 200 140"><rect x="10" y="10" width="180" height="120" rx="10" fill="#132a3b" stroke="#9dbccd" stroke-width="5"/>${[0, 1, 2, 3, 4, 5].map(i => { const h = 20 + rnd(i + 3) * 60; return `<rect x="${28 + i * 27}" y="${110 - h}" width="16" height="${h}" fill="${i % 2 ? '#7fd6ff' : '#ff6b3d'}"/>`; }).join('')}</svg>`,
+  flag: (w = 50) => `<svg width="${w}" height="${w}" viewBox="0 0 50 50"><line x1="10" y1="4" x2="10" y2="48" stroke="#e6f1f6" stroke-width="4"/><path d="M12 6 L44 14 L12 24 Z" fill="#ff3b47"/></svg>`,
+  office: (w = 170) => `<svg width="${w}" height="${w}" viewBox="0 0 170 170"><rect x="40" y="70" width="90" height="80" fill="#132a3b" stroke="#e6f1f6" stroke-width="5"/><path d="M30 72 L85 35 L140 72" fill="none" stroke="#e6f1f6" stroke-width="5"/><rect x="74" y="110" width="22" height="40" fill="#ff6b3d"/><rect x="52" y="88" width="16" height="14" fill="#7fd6ff"/><rect x="102" y="88" width="16" height="14" fill="#7fd6ff"/></svg>`,
+  folder: (w = 110) => `<svg width="${w}" height="${w * .8}" viewBox="0 0 110 88"><path d="M5 18 H40 L48 8 H105 V82 H5 Z" fill="#132a3b" stroke="#9dbccd" stroke-width="4"/><rect x="18" y="34" width="60" height="6" fill="#ff6b3d"/><rect x="18" y="50" width="45" height="6" fill="#9dbccd"/></svg>`,
+  gavel: (w = 200) => `<svg width="${w}" height="${w * .8}" viewBox="0 0 200 160"><g transform="rotate(-30 100 70)"><rect x="55" y="30" width="90" height="40" rx="8" fill="#c98a4b" stroke="#e6f1f6" stroke-width="5"/><rect x="95" y="70" width="12" height="80" fill="#9dbccd"/></g><rect x="40" y="135" width="120" height="16" rx="4" fill="#e6f1f6"/></svg>`,
+  tank: (w = 180) => `<svg width="${w}" height="${w * 1.3}" viewBox="0 0 180 234"><rect x="20" y="10" width="140" height="210" rx="16" fill="#0d2233" stroke="#e6f1f6" stroke-width="6"/><rect id="TANKFILL" x="30" y="20" width="120" height="190" rx="10" fill="#7fd6ff" opacity=".8"/></svg>`,
+};
+const SRC = (id, txt, y = 990) => MO(id, 160, y, 26, txt, 'color:#9dbccd');
+const Q = (id, x, y, w, h, label) => P(id, x, y, w, h, `<div class="quote" id="${id}t" style="position:absolute;left:44px;top:40px;right:44px;font-size:56px"></div><div class="lbl26" style="position:absolute;left:44px;bottom:30px;color:#ff6b3d">${label}</div>`);
+const ARW = (id, x1, y1, x2, y2, col = '#9dbccd') => { const L = Math.hypot(x2 - x1, y2 - y1); return `<svg class="abs" style="left:0;top:0;overflow:visible" width="1920" height="1080"><line id="${id}" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${col}" stroke-width="8" stroke-linecap="round" stroke-dasharray="${L}" stroke-dashoffset="${L}" data-l="${L}"/></svg>`; };
+function draw(id, t, a, d = .4) { const el = $(id); el.style.strokeDashoffset = (+el.dataset.l) * (1 - eo(p(t, a, d))); }
+const B$ = v => '$' + v.toFixed(1) + 'B';
+// ---- scenes: one per narration block
+const SC = [];
+function scene(html, run) { SC.push({ html, run }); }
+const CEN = 'left:0;right:0;text-align:center';
+const RIM = '#e6f1f6', BLOOD = '#d9343f';
+Object.assign(I, {
+  drop: (w = 200) => `<svg width="${w}" height="${w * 1.3}" viewBox="0 0 200 260"><path d="M100 12 Q160 110 165 160 A65 65 0 0 1 35 160 Q40 110 100 12Z" fill="${BLOOD}" stroke="${RIM}" stroke-width="6"/><path d="M68 160 Q70 130 88 112" stroke="#ffb3a8" stroke-width="10" fill="none" stroke-linecap="round"/></svg>`,
+  finger: (w = 220) => `<svg width="${w}" height="${w}" viewBox="0 0 220 220"><rect x="70" y="60" width="80" height="160" rx="40" fill="#d9a27e" stroke="#7a5236" stroke-width="5"/><path d="M88 92 Q110 78 132 92" stroke="#7a5236" stroke-width="4" fill="none"/><path d="M110 20 Q126 44 126 54 A16 16 0 0 1 94 54 Q94 44 110 20Z" fill="${BLOOD}"/></svg>`,
+  needle: (w = 240) => `<svg width="${w}" height="${w * .5}" viewBox="0 0 240 120"><rect x="60" y="40" width="120" height="40" rx="6" fill="#132a3b" stroke="${RIM}" stroke-width="5"/><rect x="66" y="46" width="70" height="28" fill="${BLOOD}" opacity=".8"/><rect x="180" y="52" width="30" height="16" fill="${RIM}"/><line x1="210" y1="60" x2="238" y2="60" stroke="${RIM}" stroke-width="4"/><rect x="20" y="52" width="40" height="16" fill="#9dbccd"/><rect x="8" y="34" width="12" height="52" fill="#9dbccd"/></svg>`,
+  vials: (w = 220) => `<svg width="${w}" height="${w * .9}" viewBox="0 0 220 200">${[0, 1, 2, 3].map(i => `<rect x="${20 + i * 50}" y="30" width="34" height="150" rx="17" fill="#132a3b" stroke="${RIM}" stroke-width="4"/><rect x="${24 + i * 50}" y="80" width="26" height="96" rx="13" fill="${BLOOD}"/><rect x="${16 + i * 50}" y="18" width="42" height="22" rx="4" fill="${['#7fd6ff', '#ff6b3d', '#9dbccd', '#e6f1f6'][i]}"/>`).join('')}</svg>`,
+  device: (w = 360) => `<svg width="${w}" height="${w * .8}" viewBox="0 0 360 288"><rect x="20" y="20" width="320" height="250" rx="22" fill="#e6f1f6" stroke="#9dbccd" stroke-width="5"/><rect x="40" y="40" width="160" height="110" rx="10" fill="#06131f"/><path d="M55 120 L90 90 L120 105 L150 70 L185 80" stroke="#7fd6ff" stroke-width="6" fill="none"/><rect x="225" y="50" width="90" height="16" rx="8" fill="#1b3447"/><rect x="225" y="80" width="90" height="16" rx="8" fill="#1b3447"/><rect x="40" y="180" width="280" height="56" rx="10" fill="#c9d6de"/><rect x="150" y="196" width="60" height="24" rx="6" fill="#06131f"/><circle cx="300" cy="135" r="12" fill="#ff6b3d"/></svg>`,
+  tube: (h = 220) => `<svg width="${h * .45}" height="${h}" viewBox="0 0 99 220"><rect x="30" y="40" width="40" height="160" rx="20" fill="#132a3b" stroke="${RIM}" stroke-width="5"/><rect x="36" y="150" width="28" height="44" rx="12" fill="${BLOOD}"/><rect x="22" y="14" width="56" height="36" rx="8" fill="#ff6b3d"/></svg>`,
+  store: (w = 260) => `<svg width="${w}" height="${w * .8}" viewBox="0 0 260 208"><rect x="20" y="60" width="220" height="140" fill="#132a3b" stroke="${RIM}" stroke-width="5"/><path d="M10 60 L30 20 H230 L250 60 Z" fill="#ff6b3d"/>${[0, 1, 2, 3, 4].map(i => `<rect x="${30 + i * 40}" y="40" width="20" height="20" fill="#fff" opacity=".25"/>`).join('')}<rect x="40" y="90" width="80" height="60" fill="#7fd6ff" opacity=".5"/><rect x="150" y="100" width="60" height="100" fill="#1b3447" stroke="${RIM}" stroke-width="4"/><path d="M80 105 V135 M65 120 H95" stroke="#e6f1f6" stroke-width="8"/></svg>`,
+  heli: (w = 300) => `<svg width="${w}" height="${w * .55}" viewBox="0 0 300 165"><line x1="40" y1="22" x2="260" y2="22" stroke="${RIM}" stroke-width="8"/><rect x="146" y="22" width="10" height="24" fill="${RIM}"/><path d="M70 50 H190 Q240 50 240 95 Q240 125 200 125 H90 Q60 125 60 95 Z" fill="#4b5d3a" stroke="${RIM}" stroke-width="5"/><path d="M190 58 Q228 60 230 92 H190Z" fill="#7fd6ff" opacity=".6"/><rect x="0" y="78" width="70" height="12" fill="#4b5d3a"/><rect x="100" y="78" width="40" height="34" fill="#fff"/><path d="M120 82 V108 M107 95 H133" stroke="${BLOOD}" stroke-width="8"/><line x1="80" y1="145" x2="220" y2="145" stroke="${RIM}" stroke-width="6"/><line x1="110" y1="125" x2="105" y2="145" stroke="${RIM}" stroke-width="5"/><line x1="190" y1="125" x2="195" y2="145" stroke="${RIM}" stroke-width="5"/></svg>`,
+  analyzer: (w = 240) => `<svg width="${w}" height="${w * .85}" viewBox="0 0 240 204"><rect x="10" y="20" width="220" height="170" rx="10" fill="#c9d6de" stroke="#9dbccd" stroke-width="5"/><rect x="25" y="35" width="110" height="70" fill="#06131f"/><path d="M35 90 L60 70 L80 80 L105 55 L125 62" stroke="#7fd6ff" stroke-width="5" fill="none"/>${[0, 1, 2, 3, 4, 5].map(i => `<circle cx="${40 + i * 30}" cy="150" r="11" fill="#1b3447"/>`).join('')}<rect x="150" y="40" width="65" height="12" fill="#1b3447"/><rect x="150" y="64" width="65" height="12" fill="#1b3447"/></svg>`,
+  magazine: (w = 200, c = '#ff6b3d') => `<svg width="${w}" height="${w * 1.3}" viewBox="0 0 200 260"><rect x="10" y="10" width="180" height="240" rx="6" fill="#e8e1cf"/><rect x="24" y="24" width="152" height="34" fill="${c}"/><circle cx="100" cy="140" r="42" fill="#9a907c"/><path d="M40 250 Q40 190 100 190 Q160 190 160 250Z" fill="#1d1a16"/><rect x="24" y="68" width="90" height="10" fill="#6f675a"/></svg>`,
+  report: (w = 160) => `<svg width="${w}" height="${w * 1.25}" viewBox="0 0 160 200"><rect x="10" y="10" width="140" height="180" rx="6" fill="#e8e1cf"/><rect x="24" y="24" width="56" height="34" fill="none" stroke="#9a907c" stroke-width="4" stroke-dasharray="6 5"/>${[0, 1, 2, 3, 4].map(i => `<line x1="24" y1="${80 + i * 20}" x2="${i % 2 ? 110 : 136}" y2="${80 + i * 20}" stroke="#6f675a" stroke-width="6"/>`).join('')}</svg>`,
+  bars: (w = 220) => `<svg width="${w}" height="${w * .9}" viewBox="0 0 220 198"><rect x="10" y="10" width="200" height="178" rx="8" fill="#132a3b" stroke="${RIM}" stroke-width="5"/>${[0, 1, 2, 3, 4].map(i => `<rect x="${32 + i * 38}" y="10" width="12" height="178" fill="#9dbccd"/>`).join('')}</svg>`,
+  dollar: (w = 160) => `<svg width="${w}" height="${w}" viewBox="0 0 160 160"><circle cx="80" cy="80" r="70" fill="#132a3b" stroke="#ff6b3d" stroke-width="6"/><text x="80" y="112" text-anchor="middle" font-family="Anton" font-size="96" fill="#ff6b3d">$</text></svg>`,
+});
+const $M = v => '$' + (v / 1e6).toFixed(v < 1e7 ? 2 : 0) + 'M';
+const BIGN = (id, x, y, lab, col = '#ff6b3d', fs = 150, w = 760) => P(id, x, y, w, fs + 110, `<div class="lbl26" style="position:absolute;left:36px;top:24px">${lab}</div><div class="abs anton" id="${id}n" style="left:36px;top:62px;font-size:${fs}px;color:${col};line-height:1">0</div>`);
+
+// ---- MH370 icons and map builders (all drawn by code; map from Natural Earth via world-atlas)
+Object.assign(I, {
+  plane: (w = 260, rot = 0, col = '#e6f1f6') => `<svg width="${w}" height="${w}" viewBox="0 0 200 200"><g transform="rotate(${rot} 100 100)" fill="${col}"><path d="M100 10 Q108 10 108 30 L108 80 L185 120 L185 135 L108 112 L108 160 L130 175 L130 186 L100 178 L70 186 L70 175 L92 160 L92 112 L15 135 L15 120 L92 80 L92 30 Q92 10 100 10Z"/></g></svg>`,
+  sat: (w = 300) => `<svg width="${w}" height="${w * .7}" viewBox="0 0 300 210"><rect x="10" y="70" width="95" height="60" fill="#1b4a72" stroke="#7fd6ff" stroke-width="4"/>${[0, 1, 2].map(i => `<line x1="${10 + (i + 1) * 24}" y1="70" x2="${10 + (i + 1) * 24}" y2="130" stroke="#7fd6ff" stroke-width="2"/>`).join('')}<rect x="195" y="70" width="95" height="60" fill="#1b4a72" stroke="#7fd6ff" stroke-width="4"/>${[0, 1, 2].map(i => `<line x1="${195 + (i + 1) * 24}" y1="70" x2="${195 + (i + 1) * 24}" y2="130" stroke="#7fd6ff" stroke-width="2"/>`).join('')}<line x1="105" y1="100" x2="195" y2="100" stroke="#9dbccd" stroke-width="6"/><rect x="120" y="60" width="60" height="80" rx="8" fill="#e6f1f6"/><path d="M150 140 L150 165 M128 190 Q150 160 172 190" stroke="#ff6b3d" stroke-width="7" fill="none"/></svg>`,
+  radar: (w = 300, id = '') => `<svg width="${w}" height="${w}" viewBox="0 0 300 300"><circle cx="150" cy="150" r="140" fill="#04140d" stroke="#2f7a52" stroke-width="5"/><circle cx="150" cy="150" r="95" fill="none" stroke="#1f5a3c" stroke-width="3"/><circle cx="150" cy="150" r="50" fill="none" stroke="#1f5a3c" stroke-width="3"/><line x1="10" y1="150" x2="290" y2="150" stroke="#1f5a3c" stroke-width="3"/><line x1="150" y1="10" x2="150" y2="290" stroke="#1f5a3c" stroke-width="3"/><path id="${id}sw" d="M150 150 L150 10 A140 140 0 0 1 249 51 Z" fill="rgba(90,255,160,.25)"/><circle id="${id}bl" cx="205" cy="95" r="11" fill="#5aff9f"/></svg>`,
+  ship: (w = 300) => `<svg width="${w}" height="${w * .45}" viewBox="0 0 300 135"><path d="M10 70 H290 L262 120 H40 Z" fill="#e6f1f6" stroke="#9dbccd" stroke-width="4"/><rect x="90" y="35" width="110" height="35" fill="#ff6b3d"/><rect x="140" y="10" width="30" height="25" fill="#e6f1f6"/><rect x="215" y="45" width="40" height="25" fill="#9dbccd"/></svg>`,
+  auv: (w = 260) => `<svg width="${w}" height="${w * .35}" viewBox="0 0 260 91"><rect x="20" y="25" width="200" height="42" rx="21" fill="#ffcf3d" stroke="#e6f1f6" stroke-width="4"/><path d="M220 46 L250 20 L250 72 Z" fill="#9dbccd"/><circle cx="50" cy="46" r="8" fill="#06131f"/><rect x="90" y="18" width="40" height="10" fill="#9dbccd"/></svg>`,
+  flaperon: (w = 420) => `<svg width="${w}" height="${w * .42}" viewBox="0 0 420 176"><path d="M20 120 L60 40 L400 20 L400 80 L70 150 Z" fill="#cfd8dc" stroke="#e6f1f6" stroke-width="4"/><path d="M60 40 L70 150" stroke="#8a9aa3" stroke-width="5"/>${[...Array(26)].map((_, i) => `<circle cx="${90 + rnd(i) * 300}" cy="${50 + rnd(i + 40) * 70}" r="${3 + rnd(i + 9) * 6}" fill="#8f8a6a"/>`).join('')}<rect x="180" y="58" width="80" height="18" fill="#3b4b55"/></svg>`,
+  wave: (w = 220) => `<svg width="${w}" height="${w * .6}" viewBox="0 0 220 132"><path d="M10 66 Q32 10 55 66 T100 66 T145 66 T190 66 T210 66" stroke="#7fd6ff" stroke-width="8" fill="none"/></svg>`,
+  ruler: (w = 220) => `<svg width="${w}" height="${w * .6}" viewBox="0 0 220 132"><circle cx="40" cy="66" r="14" fill="#ff6b3d"/><circle cx="180" cy="66" r="14" fill="#7fd6ff"/><line x1="58" y1="66" x2="162" y2="66" stroke="#e6f1f6" stroke-width="6" stroke-dasharray="12 8"/></svg>`,
+  clockf: (w = 160) => `<svg width="${w}" height="${w}" viewBox="0 0 160 160"><circle cx="80" cy="80" r="66" fill="#132a3b" stroke="#e6f1f6" stroke-width="6"/><line x1="80" y1="80" x2="80" y2="36" stroke="#ff6b3d" stroke-width="8" stroke-linecap="round"/><line x1="80" y1="80" x2="112" y2="92" stroke="#e6f1f6" stroke-width="6" stroke-linecap="round"/></svg>`,
+  tower2: (w = 160) => `<svg width="${w}" height="${w * 1.1}" viewBox="0 0 160 176"><rect x="60" y="60" width="40" height="110" fill="#132a3b" stroke="#e6f1f6" stroke-width="5"/><path d="M30 60 H130 L115 20 H45 Z" fill="#7fd6ff" opacity=".6" stroke="#e6f1f6" stroke-width="5"/></svg>`,
+});
+const SVG = (inner, ex = '') => `<svg class="abs" style="left:0;top:0;${ex}" width="1920" height="1080">${inner}</svg>`;
+const LINE = (id, d, col, sw = 8, dash = '') => `<path id="${id}" d="${d}" fill="none" stroke="${col}" stroke-width="${sw}" stroke-linecap="round" pathLength="1" stroke-dasharray="${dash || '1 1'}" stroke-dashoffset="${dash ? 0 : 1}"/>`;
+function drawP(id, t, a, d = .8) { $(id).style.strokeDashoffset = 1 - eo(p(t, a, d)); }
+const DOT = (id, pt, col = '#ff6b3d', r = 14) => `<circle id="${id}" cx="${pt[0]}" cy="${pt[1]}" r="${r}" fill="${col}" stroke="#06131f" stroke-width="4"/>`;
+const LBL = (id, x, y, txt, fs = 34, ex = '') => `<div class="abs mono" id="${id}" style="left:${x}px;top:${y}px;font-size:${fs}px;letter-spacing:3px;white-space:nowrap;padding:6px 14px;background:rgba(6,19,31,.8);border-radius:8px;${ex}">${txt}</div>`;
+function pulse(id, t, a, r0 = 14, r1 = 60) { const k = ((t - a) % 1.2) / 1.2; const el = $(id); if (t < a) { el.setAttribute('r', 0); return; } el.setAttribute('r', r0 + (r1 - r0) * k); el.style.opacity = 1 - k; }
+const LOG = (id, x, y, w, rows, title) => P(id, x, y, w, 120 + rows.length * 86, `<div class="lbl26" style="position:absolute;left:36px;top:26px;color:#ff6b3d">${title}</div>` + rows.map((r, i) => `<div class="abs mono" id="${id}r${i}" style="left:36px;top:${86 + i * 86}px;font-size:50px;letter-spacing:3px;white-space:nowrap">${r}</div>`).join(''));
+
+// ---- Fyre icons (all drawn by code)
+Object.assign(I, {
+  tent: (w = 220) => `<svg width="${w}" height="${w * .8}" viewBox="0 0 200 160"><path d="M100 18 L184 142 H16 Z" fill="#e6f1f6" stroke="#9dbccd" stroke-width="5"/><path d="M100 18 V142" stroke="#9dbccd" stroke-width="4"/><path d="M100 78 L78 142 H122 Z" fill="#132a3b"/></svg>`,
+  foam: (w = 260) => `<svg width="${w}" height="${w * .83}" viewBox="0 0 240 200"><path d="M20 100 L42 22 H198 L220 100" fill="#e9e5db" stroke="#9dbccd" stroke-width="5"/><path d="M20 100 H220 L205 182 H35 Z" fill="#f4f1ea" stroke="#9dbccd" stroke-width="5"/><rect x="50" y="108" width="74" height="56" rx="10" fill="#e3c27f" stroke="#a9843f" stroke-width="4"/><rect x="62" y="116" width="74" height="56" rx="10" fill="#efd39a" stroke="#a9843f" stroke-width="4"/><rect x="70" y="128" width="58" height="16" fill="#ffcf3d"/><circle cx="172" cy="142" r="24" fill="#6abf5a"/><circle cx="162" cy="134" r="10" fill="#8fd67e"/></svg>`,
+  phone: (w = 160, inner = '<rect x="24" y="60" width="112" height="112" fill="#ff6b3d"/>') => `<svg width="${w}" height="${w * 1.75}" viewBox="0 0 160 280"><rect x="10" y="10" width="140" height="260" rx="22" fill="#0d2233" stroke="#e6f1f6" stroke-width="6"/>${inner}<circle cx="34" cy="38" r="9" fill="#9dbccd"/><rect x="50" y="33" width="60" height="10" rx="5" fill="#9dbccd"/><rect x="24" y="188" width="84" height="10" rx="5" fill="#9dbccd"/><rect x="24" y="208" width="60" height="10" rx="5" fill="#2b4558"/></svg>`,
+  palm: (w = 260) => `<svg width="${w}" height="${w * .75}" viewBox="0 0 240 180"><ellipse cx="120" cy="150" rx="100" ry="22" fill="#e9d8a6"/><path d="M120 150 Q126 100 112 60" stroke="#8a6a3a" stroke-width="10" fill="none"/><path d="M112 60 Q80 40 50 62 M112 60 Q140 30 176 46 M112 60 Q102 26 122 10 M112 60 Q150 60 168 86 M112 60 Q80 70 64 96" stroke="#5fbf7a" stroke-width="12" fill="none" stroke-linecap="round"/><path d="M0 166 Q60 156 120 168 T240 166" stroke="#7fd6ff" stroke-width="6" fill="none"/></svg>`,
+  lot: (w = 260) => `<svg width="${w}" height="${w * .62}" viewBox="0 0 240 150"><rect x="8" y="30" width="224" height="112" rx="6" fill="#55595c" stroke="#9dbccd" stroke-width="4"/>${[...Array(60)].map((_, i) => `<circle cx="${18 + rnd(i) * 204}" cy="${40 + rnd(i + 99) * 94}" r="${2 + rnd(i + 7) * 4}" fill="${i % 3 ? '#8a8f93' : '#b9bdc0'}"/>`).join('')}</svg>`,
+  yacht: (w = 260) => `<svg width="${w}" height="${w * .55}" viewBox="0 0 240 140"><path d="M10 88 H230 L200 122 H42 Z" fill="#e6f1f6"/><path d="M60 88 L80 58 H180 L202 88 Z" fill="#cfd8dc"/><rect x="95" y="64" width="72" height="14" fill="#06131f"/><path d="M0 132 Q60 120 120 132 T240 132" stroke="#7fd6ff" stroke-width="6" fill="none"/></svg>`,
+  villa: (w = 240) => `<svg width="${w}" height="${w * .7}" viewBox="0 0 240 168"><rect x="30" y="70" width="180" height="90" fill="#e6f1f6"/><path d="M15 75 L120 20 L225 75 Z" fill="#ff6b3d"/><rect x="60" y="95" width="40" height="40" fill="#7fd6ff"/><rect x="140" y="95" width="40" height="65" fill="#132a3b"/></svg>`,
+  ticket: (w = 300, label = '') => `<svg width="${w}" height="${w * .5}" viewBox="0 0 260 130"><path d="M10 10 H250 V50 A15 15 0 0 0 250 80 V120 H10 V80 A15 15 0 0 0 10 50 Z" fill="#132a3b" stroke="#ff6b3d" stroke-width="5"/><line x1="196" y1="16" x2="196" y2="114" stroke="#ff6b3d" stroke-width="4" stroke-dasharray="8 6"/><text x="104" y="80" text-anchor="middle" font-family="Anton" font-size="${Math.min(40, Math.floor(300 / Math.max(1, label.length)))}" fill="#e6f1f6">${label}</text></svg>`,
+  mail: (w = 200) => `<svg width="${w}" height="${w * .7}" viewBox="0 0 200 140"><rect x="10" y="10" width="180" height="120" rx="10" fill="#e6f1f6"/><path d="M12 16 L100 80 L188 16" fill="none" stroke="#9dbccd" stroke-width="6"/></svg>`,
+  mic: (w = 200) => `<svg width="${w}" height="${w}" viewBox="0 0 200 200"><rect x="78" y="20" width="44" height="80" rx="22" fill="#132a3b" stroke="#e6f1f6" stroke-width="6"/><path d="M55 80 Q55 130 100 130 Q145 130 145 80" fill="none" stroke="#e6f1f6" stroke-width="6"/><line x1="100" y1="130" x2="100" y2="170" stroke="#e6f1f6" stroke-width="6"/><rect x="40" y="170" width="120" height="12" rx="4" fill="#ff6b3d"/></svg>`,
+  box: (w = 280) => `<svg width="${w}" height="${w * .55}" viewBox="0 0 260 143"><rect x="8" y="16" width="244" height="118" fill="#b5502f" stroke="#e6f1f6" stroke-width="5"/>${[...Array(11)].map((_, i) => `<line x1="${28 + i * 21}" y1="22" x2="${28 + i * 21}" y2="128" stroke="#7e3720" stroke-width="7"/>`).join('')}</svg>`,
+  lock: (w = 150) => `<svg width="${w}" height="${w * 1.15}" viewBox="0 0 160 184"><rect x="25" y="82" width="110" height="92" rx="12" fill="#132a3b" stroke="#e6f1f6" stroke-width="6"/><path d="M50 82 V50 Q50 14 85 14 Q116 14 120 44" fill="none" stroke="#e6f1f6" stroke-width="10"/><circle cx="80" cy="122" r="12" fill="#ff6b3d"/></svg>`,
+  card: (w = 260) => `<svg width="${w}" height="${w * .65}" viewBox="0 0 260 170"><rect x="10" y="10" width="240" height="150" rx="16" fill="#151515" stroke="#9dbccd" stroke-width="4"/><rect x="34" y="52" width="46" height="34" rx="6" fill="#c9a94b"/><rect x="34" y="114" width="150" height="10" rx="5" fill="#9dbccd"/><rect x="34" y="134" width="90" height="8" rx="4" fill="#2b4558"/></svg>`,
+  rain: (w = 300) => `<svg width="${w}" height="${w * .6}" viewBox="0 0 300 180"><path d="M60 80 Q60 30 110 34 Q130 0 175 16 Q230 10 236 60 Q270 66 262 96 H58 Q30 92 60 80 Z" fill="#9dbccd"/>${[...Array(9)].map((_, i) => `<line x1="${70 + i * 22}" y1="${112 + (i % 3) * 8}" x2="${60 + i * 22}" y2="${150 + (i % 3) * 8}" stroke="#7fd6ff" stroke-width="5" stroke-linecap="round"/>`).join('')}</svg>`,
+  qmark: (w = 200) => `<svg width="${w}" height="${w}" viewBox="0 0 200 200"><circle cx="100" cy="100" r="88" fill="#132a3b" stroke="#ff6b3d" stroke-width="8"/><text x="100" y="140" text-anchor="middle" font-family="Anton" font-size="120" fill="#ff6b3d">?</text></svg>`,
+  film: (w = 240, label = '') => `<svg width="${w}" height="${w * .7}" viewBox="0 0 240 168"><rect x="10" y="10" width="220" height="148" rx="12" fill="#132a3b" stroke="#e6f1f6" stroke-width="5"/><polygon points="100,52 100,116 152,84" fill="#ff6b3d"/></svg>`,
+  people: (w = 260) => `<svg width="${w}" height="${w * .6}" viewBox="0 0 260 156">${[0, 1, 2].map(i => `<circle cx="${50 + i * 80}" cy="50" r="28" fill="#132a3b" stroke="#9dbccd" stroke-width="5"/><path d="M${10 + i * 80} 150 Q${10 + i * 80} 92 ${50 + i * 80} 92 Q${90 + i * 80} 92 ${90 + i * 80} 150" fill="#132a3b" stroke="#9dbccd" stroke-width="5"/>`).join('')}</svg>`,
+});
+const PH = (id, x, y, w = 150) => `<div class="abs" id="${id}" style="left:${x}px;top:${y}px">${I.phone(w)}</div>`;
+const ICO = (id, x, y, svg) => `<div class="abs" id="${id}" style="left:${x}px;top:${y}px">${svg}</div>`;
+const BAR = (id, x, y, w, h, col) => `<div class="abs" id="${id}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;background:${col};transform-origin:50% 100%;border-radius:8px 8px 0 0"></div>`;
+function grow(id, t, a, d = .6) { const k = eo(p(t, a, d)); $(id).style.transform = `scaleY(${k})`; $(id).style.opacity = k > 0 ? 1 : 0; sfx(id, { t: a, fx: 'rattle', d }); }
+function strike(id, t, a) { const el = $(id); el.style.transform = `scaleX(${eo(p(t, a, .25))})`; sfx(id, { t: a, fx: 'thump', g: .5 }); }
+
+// ---- Anna Delvey icons (all drawn by code)
+Object.assign(I, {
+  landmark: (w = 400) => `<svg width="${w}" height="${w * 1.3}" viewBox="0 0 400 520"><path d="M30 120 L200 20 L370 120 Z" fill="#132a3b" stroke="#e6f1f6" stroke-width="6"/><rect x="40" y="120" width="320" height="390" fill="#132a3b" stroke="#e6f1f6" stroke-width="6"/>${[0, 1, 2, 3, 4, 5].map(r => [0, 1, 2, 3, 4].map(c => `<rect class="lmw" x="${62 + c * 60}" y="${450 - r * 62}" width="36" height="40" rx="${r === 5 ? 18 : 3}" fill="${r === 0 && c === 2 ? '#ff6b3d' : '#7fd6ff'}" opacity=".85"/>`).join('')).join('')}<rect x="20" y="505" width="360" height="12" fill="#1b3447"/></svg>`,
+  hanger: (w = 240) => `<svg width="${w}" height="${w * .8}" viewBox="0 0 240 192"><path d="M120 30 Q120 8 140 12 Q156 18 148 34 Q140 44 120 56 L20 150 H220 Z" fill="none" stroke="#e6f1f6" stroke-width="8" stroke-linejoin="round"/><path d="M40 150 L60 186 H180 L200 150" fill="#ff6b3d" opacity=".85"/></svg>`,
+  monitor: (w = 200) => `<svg width="${w}" height="${w * .7}" viewBox="0 0 200 140"><rect x="20" y="40" width="160" height="60" rx="30" fill="#132a3b" stroke="#e6f1f6" stroke-width="6"/><rect x="74" y="28" width="52" height="84" rx="12" fill="#0d2233" stroke="#9dbccd" stroke-width="5"/><circle cx="100" cy="70" r="9" fill="#ff3b47"/></svg>`,
+});
+const PL = (id, x, y, w, h, lab, val, col = '#e6f1f6', fs = 120) => P(id, x, y, w, h, `<div class="lbl26" style="position:absolute;left:36px;top:24px">${lab}</div><div class="abs anton" id="${id}n" style="left:36px;top:62px;font-size:${fs}px;color:${col};line-height:1">${val}</div><div class="strike" id="${id}x" style="left:26px;right:auto;width:${Math.round(val.length * fs * .48)}px;top:${62 + fs * .55}px"></div>`);
+
+// 0 cold open
+scene(CH('a0', 160, 170, '// New York · 2017') + TILE('a1', 160, 240, 420, 600, I.person(230), 'Anna Delvey', '"GERMAN HEIRESS"') +
+  ROW('a2', 'Boutique hotels', 640, 240, false, 60) + ROW('a3', 'Designer clothes', 640, 370, false, 60) + ROW('a4', 'German heiress?', 640, 500, false, 60) +
+  BIGN('a5', 640, 650, 'TRUST FUND · CLAIMED', '#ff6b3d', 150, 1100) + ST('a6', 1000, 925, 'Does not exist', 70),
+  (t, w, s) => {
+    pop('a0', t, s + .03); pop('a1', t, w('woman') - .3, .4, 70);
+    tk('a2', t, w('boutique')); tk('a3', t, w('designer')); tk('a4', t, w('heiress'));
+    pop('a5', t, w('sixty') - .3, .3); cnt('a5n', t, w('sixty'), .9, 0, 60000000, v => '€' + num(v));
+    stp('a6', t, w('exists') - .2, -7); if (t > w('exists')) dim(['a5'], t, w('exists'), .5);
+  });
+// 1 the number + the story
+scene(BIGN('b0', 160, 190, 'TAKEN · PROSECUTORS SAID ABOUT', '#ff6b3d', 150, 900) +
+  TILE('b1', 160, 520, 360, 300, I.bank(150), 'Banks') + TILE('b2', 560, 520, 360, 300, I.villa(170), 'Hotels') +
+  TILE('b3', 960, 520, 360, 300, I.plane(130, 90), 'A private jet') + TILE('b4', 1360, 520, 360, 300, I.people(190), 'Friends') +
+  TX('b5', 160, 870, 100, 'Her best sale: <span style="color:#ff6b3d">the story</span>'),
+  (t, w, s) => {
+    pop('b0', t, s + .03, .3); cnt('b0n', t, w('two') - .1, 1.2, 0, 275000, fmt);
+    pop('b1', t, w('banks') - .2, .35, 70); pop('b2', t, w('hotels') - .2, .35, 70); pop('b3', t, w('jet') - .3, .35, 70); pop('b4', t, w('friends') - .2, .35, 70);
+    if (t > w('valuable')) dim(['b1', 'b2', 'b3', 'b4'], t, w('valuable'), .35);
+    glt('b5', t, w('story') - .4); sfx('b5', { t: w('story') - .4, fx: 'thump', g: .6 });
+  });
+// 2 title
+scene(CH('c0', 160, 170, '// This is the case of') + TX('c1', 150, 210, 170, 'Anna <span style="color:#ff6b3d">Delvey</span>') +
+  TILE('c2', 160, 480, 520, 420, I.person(190), 'The fake heiress') + TILE('c3', 720, 480, 520, 420, `<div class="anton" style="font-size:120px;line-height:1;color:#ff6b3d">$22M</div>`, 'The loan she almost got') +
+  TILE('c4', 1280, 480, 480, 420, `<div class="anton" style="font-size:120px;line-height:1">$ = <span style="color:#ff3b47">?</span></div>`, 'The strange math'),
+  (t, w, s) => {
+    pop('c0', t, s + .03); glt('c1', t, w('anna') - .3);
+    pop('c2', t, w('fake') - .2, .35, 70); pop('c3', t, w('loan') - .4, .35, 70); pop('c4', t, w('strange') - .2, .35, 70);
+  });
+// 3 real name
+scene(DOC('d0', 160, 170, 980, 620, 'IDENTITY · THE REAL ONE', 'RECONSTRUCTION', [['NAME   ', 'd0a', 1], ['BORN   ', 'd0b', 1], ['RAISED ', 'd0c', 1], ['FATHER ', 'd0d', 1]]) +
+  ROW('d1', 'Oil fortune', 1220, 260, true, 64) + ROW('d2', 'Diplomats', 1220, 410, true, 64) + ROW('d3', 'Trust fund', 1220, 560, true, 64) +
+  SRC('d4', 'FATHER: INTERVIEW WITH NEW YORK MAGAZINE, AS REPORTED BY AP (2019)', 850),
+  (t, w, s) => {
+    pop('d0', t, s + .03, .4, 60);
+    ty('d0a', t, w('anna') - .1, w('sorokin') + .4, 'ANNA SOROKIN'); ty('d0b', t, w('born'), w('russia') + .3, 'RUSSIA'); ty('d0c', t, w('raised'), w('germany') + .3, 'GERMANY');
+    ty('d0d', t, w('truck') - .3, w('driver') + .4, 'EX-TRUCK DRIVER');
+    tk('d1', t, w('oil'), true); tk('d2', t, w('diplomats'), true); tk('d3', t, w('trust'), true); pop('d4', t, w('magazine') - .2, .3, 10);
+  });
+// 4 the new name
+scene(TX('e0', 160, 200, 140, 'Anna Sorokin<div class="strike" id="e0s"></div>', 'color:#9dbccd') + TX('e1', 160, 370, 150, 'Anna <span style="color:#ff6b3d">Delvey</span>') +
+  TILE('e2', 160, 600, 400, 330, I.hanger(170), 'Dresses the part') + TILE('e3', 600, 600, 400, 330, I.door(110), 'The right places') + TILE('e4', 1040, 600, 400, 330, I.bank(140), 'Money overseas') +
+  CH('e5', 1500, 600, '// Her father?') + LBL('e6', 1500, 660, 'DIPLOMAT?', 50) + LBL('e7', 1500, 760, 'OIL BARON?', 50) + MO('e8', 1500, 860, 26, 'PROSECUTORS: SHE SAID BOTH', 'color:#9dbccd'),
+  (t, w, s) => {
+    pop('e0', t, s + .03); strike('e0s', t, w('name') - .3); glt('e1', t, w('delvey') - .3);
+    pop('e2', t, w('dresses') - .2, .35, 70); pop('e3', t, w('restaurants') - .4, .35, 70); pop('e4', t, w('overseas') - .4, .35, 70);
+    pop('e5', t, w('prosecutors') - .2, .3); pop('e6', t, w('diplomat') - .2, .3, 20); pop('e7', t, w('baron') - .4, .3, 20); pop('e8', t, w('baron'), .3, 10);
+  });
+// 5 why it worked
+scene(LOG('f0', 160, 190, 1000, ['NOBODY CAN CHECK FAST', 'MONEY: ALWAYS ABROAD', 'WIRE: ALWAYS COMING'], 'WHY THE STORY WORKED') +
+  ICO('f1', 1300, 180, I.clockf(260)) + LBL('f2', 1200, 470, 'WIRE TRANSFER · PENDING', 34) +
+  TX('f3', 160, 650, 120, 'Strange?<div class="strike" id="f3s"></div>', 'color:#9dbccd') + TX('f4', 160, 790, 150, 'She looks <span style="color:#ff6b3d">normal</span>'),
+  (t, w, s) => {
+    pop('f0', t, s + .03, .3); ['check', 'abroad', 'coming'].forEach((k, i) => { slideX('f0r' + i, t, w(k) - .3, .3, -40); sfx('f0r' + i, { t: w(k) - .3, fx: 'tick' }); });
+    pop('f1', t, w('wire') - .3, .35); const hand = $('f1').querySelector('line:nth-of-type(2)'); if (hand) hand.setAttribute('transform', `rotate(${(t - s) * 90} 80 80)`);
+    pop('f2', t, w('coming') - .2, .3, 20); $('f2').style.color = Math.floor(t * 2) % 2 ? '#ff6b3d' : '#e6f1f6';
+    pop('f3', t, w('strange') - .3, .3); strike('f3s', t, w('normal') - .1);
+    glt('f4', t, w('normal') - .5); sfx('f4', { t: w('normal') - .5, fx: 'thump', g: .5 });
+  });
+// 6 the foundation
+scene(CH('g0', 160, 170, '// The plan') + TX('g1', 150, 210, 110, 'The Anna Delvey <span style="color:#ff6b3d">Foundation</span>') +
+  ROW('g2', 'Arts center', 160, 400) + ROW('g3', 'Members club', 160, 530) + ROW('g4', 'Modeled on Soho House', 160, 660, false, 56) +
+  RING('g5', 920, 420, '#ff6b3d', 'STORIES') + ICO('g6', 1330, 330, I.landmark(400)) + LBL('g7', 1250, 880, '281 PARK AVENUE SOUTH', 40),
+  (t, w, s) => {
+    pop('g0', t, s + .03); glt('g1', t, w('foundation') - .5);
+    tk('g2', t, w('arts')); tk('g3', t, w('members')); tk('g4', t, w('soho'));
+    pop('g6', t, w('six') - .4, .4, 80); const ws = [...$('g6').querySelectorAll('.lmw')]; ws.forEach((r, i) => { r.style.opacity = p(t, w('six') + Math.floor(i / 5) * .12, .15) * .85; });
+    pop('g5', t, w('six') - .3, .3); ringSet('g5', t, w('six'), .8, 6, 6);
+    pop('g7', t, w('eighty') - .4, .3, 20); sfx('g7', { t: w('eighty') - .4, fx: 'tick' });
+  });
+// 7 no problem
+scene(PL('h0', 160, 190, 900, 250, "ARCHITECT'S ESTIMATE · TESTIMONY", '$30M–$40M', '#ff6b3d', 130) +
+  Q('h1', 160, 500, 900, 300, 'HER ANSWER, HE TESTIFIED') +
+  DOC('h2', 1100, 190, 680, 470, 'LEASE · PARK AVE S.', 'RECON.', [['TENANT ', 'h2a', 1], ['STATUS ', 'h2b', 1], ['CLAIM  ', 'h2c', 1]]) +
+  ST('h3', 1160, 720, 'No funding yet', 70),
+  (t, w, s) => {
+    pop('h0', t, s + .03, .35); sfx('h0', { t: s + .03, fx: 'thump', g: .5 });
+    pop('h1', t, w('answer') - .3, .3); ty('h1t', t, w('no') - .05, w('problem') + .3, '"No problem."');
+    pop('h2', t, w('lease') - .4, .4, 60); ty('h2a', t, w('lease'), w('lease') + .6, 'A. DELVEY'); ty('h2b', t, w('owners') - .3, w('owners') + .4, 'NEGOTIATED');
+    ty('h2c', t, w('friends'), w('hers') + .2, '"IT\'S MINE"'); stp('h3', t, w('hers') + .3, -6);
+  });
+// 8 the loan
+scene(CH('i0', 160, 170, '// November 2016') + BIGN('i1', 160, 230, 'LOAN REQUEST', '#ff6b3d', 150, 900) +
+  DOC('i2', 1120, 180, 660, 400, 'LETTER OF CREDIT', 'CLAIMED', [['FROM   ', 'i2a', 1], ['BACKS  ', 'i2b', 1]]) +
+  TILE('i3', 160, 580, 560, 360, `<div style="display:flex;gap:6px">${I.paper(110)}${I.paper(110, 5)}${I.paper(110)}</div>`, 'Bank statements') + ST('i4', 260, 760, 'Bogus', 110) +
+  SRC('i5', "\"BOGUS\": THE PROSECUTION'S WORD AT TRIAL (AP, MARCH 2019)", 960),
+  (t, w, s) => {
+    pop('i0', t, s + .03); pop('i1', t, w('twenty') - .3, .3); cnt('i1n', t, w('twenty'), 1, 0, 22000000, fmt);
+    pop('i2', t, w('letter') - .3, .4, 60); ty('i2a', t, w('swiss') - .2, w('bank', 0) + .3, 'A SWISS BANK'); ty('i2b', t, w('swiss') + .3, w('swiss') + 1.1, '$22,000,000');
+    pop('i3', t, w('statements') - .4, .35, 70); stp('i4', t, w('bogus') - .1, -9); pop('i5', t, w('bogus'), .3, 10);
+  });
+// 9 the first bank
+scene(TILE('j0', 160, 190, 440, 520, I.bank(220), 'Bank #1', 'LOAN REVIEW') + ST('j1', 190, 560, 'Declined', 80) +
+  ARW('j2', 640, 450, 740, 450) + BIGN('j3', 780, 190, 'BUT IT GIVES HER · CREDIT LINE', '#ff6b3d', 150, 980) +
+  P('j4', 780, 540, 980, 300, `<div class="lbl26" style="position:absolute;left:40px;top:28px;color:#ff6b3d">INCOMING WIRE · RECONSTRUCTION</div><div class="abs anton" id="j4t" style="left:40px;top:100px;font-size:100px;white-space:nowrap"></div>`) +
+  MO('j5', 160, 760, 30, 'COULD NOT TRACE HER WEALTH', 'color:#9dbccd'),
+  (t, w, s) => {
+    pop('j0', t, s + .03, .35, 70); stp('j1', t, w('no') - .1, -8); pop('j5', t, w('wealth') - .4, .3, 10);
+    draw('j2', t, w('surprising') - .2); pop('j3', t, w('gives') - .2, .3); cnt('j3n', t, w('one') - .1, .9, 0, 100000, fmt);
+    pop('j4', t, w('wire') - .3, .3, 40);
+    const tn = w('never'); if (t < tn) { ty('j4t', t, w('wire'), w('wire') + .6, 'PENDING...'); $('j4t').style.color = '#e6f1f6'; } else { $('j4t').textContent = 'NEVER ARRIVES'; $('j4t').style.color = '#ff3b47'; rgb('j4t', t < tn + .3 ? 10 : 0); sfx('j4t', { t: tn, fx: 'thump' }); }
+  });
+// 10 Fortress
+scene(TILE('k0', 160, 190, 420, 430, I.office(180), 'A top law firm', 'THE REFERRAL') + ARW('k1', 600, 400, 680, 400) +
+  TILE('k2', 700, 190, 420, 430, I.bank(190), 'Fortress', 'INVESTMENT GROUP') +
+  P('k3', 1160, 190, 600, 430, `<div class="lbl26" style="position:absolute;left:36px;top:26px;color:#ff6b3d">LAWYER'S EMAIL · TRIAL EVIDENCE</div><div class="abs" style="left:36px;top:80px">${I.mail(110)}</div><div class="abs mono" id="k3t" style="left:36px;top:180px;right:30px;font-size:46px;line-height:1.3"></div>`) +
+  BIGN('k4', 160, 670, 'JANUARY 2017 · GOOD-FAITH DEPOSIT ASKED', '#ff6b3d', 140, 1100) + LBL('k5', 1300, 720, 'AT TRIAL:', 34, 'color:#9dbccd') + TX('k6', 1300, 790, 84, '"An easy loan"', 'color:#7fd6ff'),
+  (t, w, s) => {
+    pop('k0', t, s + .03, .35, 70); draw('k1', t, w('refers') - .1); pop('k2', t, w('fortress') - .3, .35, 70);
+    pop('k3', t, w('emails') - .3, .35); ty('k3t', t, w('assets') - .1, w('us') + .3, 'assets "located outside the US"');
+    pop('k4', t, w('january') - .3, .3); pop('k5', t, w('testified') - .2, .3, 20); glt('k6', t, w('easy') - .2); cnt('k4n', t, w('one') - .1, .9, 0, 100000, fmt);
+  });
+// 11 loan for a loan
+scene(TILE('l0', 160, 220, 440, 440, I.bank(200), 'Bank #1', '$100K CREDIT LINE') + ARW('l1', 620, 440, 720, 440, '#ff6b3d') +
+  TILE('l2', 740, 220, 440, 440, I.person(200), 'Anna') + ARW('l3', 1200, 440, 1300, 440, '#ff6b3d') +
+  TILE('l4', 1320, 220, 440, 440, I.bank(200), 'Fortress', 'THE DEPOSIT') + ST('l5', 1500, 650, 'Paid', 70) +
+  TX('l6', 160, 810, 110, 'A loan to qualify for <span style="color:#ff6b3d">a loan</span>'),
+  (t, w, s) => {
+    pop('l4', t, s + .03, .35); stp('l5', t, w('pays') - .1, -8);
+    pop('l0', t, w('bank') - .3, .35, 70); draw('l1', t, w('credit') - .2); pop('l2', t, w('credit'), .35, 70); draw('l3', t, w('credit') + .4);
+    glt('l6', t, w('one') - .2); sfx('l6', { t: w('one') - .2, fx: 'thump', g: .6 });
+  });
+// 12 background checks
+scene(CH('m0', 160, 170, '// Fortress checks her out') + ROW('m1', 'Background firm #1', 160, 220) + ROW('m2', 'Background firm #2', 160, 350) + ROW('m3', 'Concerns', 160, 480, true) +
+  P('m4', 1000, 190, 760, 420, `<div class="lbl26" style="position:absolute;left:40px;top:28px;color:#ff6b3d">MEETING REQUEST</div><div class="abs anton" style="left:40px;top:80px;font-size:70px">Her banker</div><div class="abs anton" style="left:40px;top:165px;font-size:70px;color:#7fd6ff">Switzerland</div><div class="abs anton" id="m4n" style="left:40px;top:260px;font-size:100px;color:#ff6b3d">Confirm €60M</div>`) +
+  ST('m5', 1180, 650, 'She backs out', 76) + TX('m6', 160, 700, 170, 'Deal: <span style="color:#ff3b47">dead</span>'),
+  (t, w, s) => {
+    pop('m0', t, s + .03); tk('m1', t, w('two') - .1); tk('m2', t, w('firms')); tk('m3', t, w('concerns'), true);
+    pop('m4', t, w('meet') - .3, .4, 60); stp('m5', t, w('backs') - .1, -7);
+    glt('m6', t, w('dead') - .4); sfx('m6', { t: w('dead') - .4, fx: 'thump' }); if (t > w('dead')) $('stage').style.filter = 'none';
+  });
+// 13 the 55,000
+scene(BIGN('n0', 160, 190, 'OF THE $100,000 · BACK WITH HER', '#ff6b3d', 150, 900) + MO('n1', 160, 470, 26, 'ABOUT · ACCORDING TO PROSECUTORS', 'color:#9dbccd') +
+  P('n2', 1120, 190, 640, 560, `<div class="lbl26" style="position:absolute;left:40px;top:28px">BALANCE · ABOUT ONE MONTH</div><div class="abs anton" id="n2n" style="left:40px;top:90px;font-size:130px">$55,000</div><div class="abs" style="left:40px;top:280px;width:560px;height:40px;background:#1b3447;border-radius:20px"><div id="n2b" style="width:100%;height:100%;background:#ff6b3d;border-radius:20px"></div></div><div class="abs mono" id="n2d" style="left:40px;top:360px;font-size:44px;letter-spacing:3px"></div>`) +
+  ST('n3', 180, 620, 'Personal expenses', 80),
+  (t, w, s) => {
+    pop('n0', t, s + .03, .3); cnt('n0n', t, w('fifty') - .1, .9, 0, 55000, fmt); pop('n1', t, w('prosecutors') - .3, .3, 10);
+    pop('n2', t, w('month') - .5, .35); const a = w('spent') - .2, k = eo(p(t, a, 2.6)); $('n2n').textContent = fmt(55000 * (1 - k)); $('n2b').style.width = (100 * (1 - k)) + '%'; sfx('n2n', { t: a, fx: 'rattle', d: 2.6 });
+    $('n2d').textContent = 'DAY ' + Math.max(1, Math.round(30 * k)) + ' / 30'; $('n2n').style.color = k > .95 ? '#ff3b47' : '#e6f1f6';
+    stp('n3', t, w('personal') - .1, -6);
+  });
+// 14 legal fees
+scene(TILE('o0', 160, 190, 360, 320, I.gavel(170), 'Law firm 1') + TILE('o1', 560, 190, 360, 320, I.gavel(170), 'Law firm 2') + TILE('o2', 960, 190, 360, 320, I.gavel(170), 'Law firm 3') +
+  BIGN('o3', 160, 580, 'UNPAID LEGAL FEES · REPORTED, ABOUT', '#ff3b47', 150, 960) +
+  TX('o4', 1180, 600, 80, 'On paper: <span style="color:#7fd6ff">millions</span>') + TX('o5', 1180, 760, 80, 'Reality: <span style="color:#ff3b47">no time</span>'),
+  (t, w, s) => {
+    pop('o0', t, w('three') - .2, .35, 70); pop('o1', t, w('three') + .1, .35, 70); pop('o2', t, w('three') + .4, .35, 70);
+    pop('o3', t, w('unpaid') - .3, .3); cnt('o3n', t, w('two') - .1, 1, 0, 250000, fmt);
+    glt('o4', t, w('paper') - .3); glt('o5', t, w('reality') - .2); sfx('o5', { t: w('reality') - .2, fx: 'thump', g: .5 });
+  });
+// 15 the jet
+scene(CH('p0', 160, 170, '// May 2017 · a charter app') + PH('p1', 1640, 150, 120) +
+  SVG(`<path d="M1520 560 Q980 160 420 560" fill="none" stroke="#2b4558" stroke-width="6" stroke-dasharray="16 14"/>` + LINE('p2', 'M1520 560 Q980 160 420 560', '#ff6b3d', 8) + DOT('p3', [1520, 560]) + DOT('p4', [420, 560], '#7fd6ff')) +
+  LBL('p5', 1340, 590, 'NEW JERSEY', 40) + LBL('p6', 260, 590, 'OMAHA, NEBRASKA', 40) + ICO('p7', 0, 0, I.plane(120, 0)) + LBL('p8', 830, 270, '+ RETURN FLIGHT', 32) +
+  BIGN('p9', 560, 680, 'THE BILL', '#ff6b3d', 140, 800) + SRC('p10', 'REPORTED PURPOSE: BERKSHIRE HATHAWAY ANNUAL SHAREHOLDERS MEETING', 990),
+  (t, w, s) => {
+    pop('p0', t, s + .03); pop('p1', t, w('app') - .3, .3, 40); pop('p5', t, w('jersey') - .3, .3, 20);
+    const a = w('jersey'), d = w('omaha') + .9 - a; drawP('p2', t, a, d); pop('p6', t, w('omaha') - .2, .3, 20);
+    const k = eo(p(t, a, d)), q = (u, A, Bq, C) => (1 - u) * (1 - u) * A + 2 * (1 - u) * u * Bq + u * u * C;
+    const x = q(k, 1520, 980, 420), y = q(k, 560, 160, 560), dx = q(Math.min(1, k + .01), 1520, 980, 420) - x, dy = q(Math.min(1, k + .01), 560, 160, 560) - y;
+    const pl = $('p7'); pl.style.left = (x - 60) + 'px'; pl.style.top = (y - 60) + 'px'; pl.style.opacity = t > a - .2 ? 1 : 0; pl.style.transform = `rotate(${Math.atan2(dy, dx) * 180 / Math.PI + 90}deg)`; sfx('p7', { t: a, fx: 'whoosh' });
+    pop('p8', t, w('back') - .2, .3, 20); pop('p9', t, w('bill') - .3, .3); cnt('p9n', t, w('thirty') - .1, 1.2, 0, 35390, fmt); pop('p10', t, w('berkshire') - .3, .3, 10);
+  });
+// 16 the excuses
+scene(CH('q0', 160, 170, '// The charter company') + ROW('q1', 'Usually: pay first', 160, 220, false, 60) + ROW('q2', 'The boss vouched for her', 160, 350, false, 60) + ROW('q3', 'Payment', 160, 480, true, 60) +
+  LOG('q4', 1060, 190, 700, ['RE: INVOICE', 'RE: RE: INVOICE', 'LOCKED OUT OF GMAIL'], 'HER EMAILS · RECONSTRUCTION') +
+  ST('q5', 180, 700, 'August 2017: authorities', 76),
+  (t, w, s) => {
+    pop('q0', t, s + .03); tk('q1', t, w('first')); tk('q2', t, w('vouched')); tk('q3', t, w('never'), true);
+    pop('q4', t, w('emails') - .3, .35); ['emails', 'pile', 'locked'].forEach((k, i) => { slideX('q4r' + i, t, w(k) - .1, .3, -40); sfx('q4r' + i, { t: w(k) - .1, fx: 'tick' }); });
+    $('q4r2').style.color = '#ff6b3d'; stp('q5', t, w('august') - .1, -5);
+  });
+// 17 Marrakesh
+scene(CH('r0', 160, 170, '// May 2017 · Marrakesh') + TILE('r1', 160, 240, 500, 460, I.villa(300), 'Private villa', 'LUXURY HOTEL') +
+  ROW('r2', 'All expenses paid', 720, 240, false, 60) + BIGN('r3', 720, 400, 'PER NIGHT · ABOUT', '#ff6b3d', 150, 680) +
+  TILE('r4', 1440, 240, 340, 640, I.magazine(170), 'Rachel<br>Williams', 'PHOTO EDITOR<br>VANITY FAIR') + MO('r5', 720, 720, 30, 'A TRIP FOR FOUR', 'color:#9dbccd'),
+  (t, w, s) => {
+    pop('r0', t, s + .03); tk('r2', t, w('all') - .1); pop('r5', t, w('friends') - .2, .3, 10);
+    pop('r1', t, w('villa') - .3, .35, 70); pop('r3', t, w('seven') - .3, .3); cnt('r3n', t, w('seven') - .1, .8, 0, 7000, fmt);
+    pop('r4', t, w('rachel') - .3, .4, 70);
+  });
+// 18 declined
+scene(ICO('u0', 160, 220, I.card(420)) + ST('u1', 200, 340, 'Declined', 90) + MO('u2', 160, 520, 28, 'AS WILLIAMS TESTIFIED', 'color:#9dbccd') +
+  BIGN('u3', 700, 190, "CHARGED TO WILLIAMS'S OWN CARDS · ABOUT", '#ff3b47', 150, 1060) +
+  Q('u4', 700, 530, 1060, 300, 'RACHEL WILLIAMS · VANITY FAIR, THEN A BOOK') + ICO('u5', 160, 620, I.magazine(220)),
+  (t, w, s) => {
+    pop('u0', t, s + .03, .35); stp('u1', t, w('declined') - .1, -10); pop('u2', t, w('testified') - .2, .3, 10);
+    pop('u3', t, w('ends') - .3, .3); cnt('u3n', t, w('sixty') - .1, 1, 0, 62000, fmt);
+    pop('u5', t, w('wrote') - .2, .35, 60); pop('u4', t, w('vanity') - .3, .3); ty('u4t', t, w('magic') - .6, w('trick') + .3, '"It was a magic trick."');
+  });
+// 19 the aunt
+scene(CH('v0', 160, 170, '// July 2017 · a Manhattan hotel') + ST('v1', 1100, 790, 'Large bill', 70) +
+  Q('v2', 160, 260, 1600, 470, 'HER WORDS TO A POLICE OFFICER · COURT DOCUMENTS, AS REPORTED BY AP') +
+  ICO('v3', 1560, 760, I.paper(150)),
+  (t, w, s) => {
+    pop('v0', t, s + .03); stp('v1', t, w('bill') - .1, -6); pop('v2', t, w('police') - .3, .35);
+    ty('v2t', t, w('money') - .7, w('pay') + .3, '"I have no money and no credit cards. I\'m waiting for my aunt from Germany. She\'s going to pay."');
+    $('v2t').style.fontSize = '66px'; pop('v3', t, w('aunt') - .2, .35, 60);
+  });
+// 20 arrest + plea
+scene(ROW('w0', 'The aunt pays', 160, 180, true, 64) + TX('w1', 160, 330, 120, 'October 2017') + ST('w2', 900, 340, 'Arrested', 90) +
+  TILE('w3', 160, 540, 460, 400, I.bars(200), 'Rikers Island', 'HELD WITHOUT BAIL') +
+  DOC('w4', 680, 540, 1080, 400, 'PLEA OFFER', 'AS REPORTED', [['OFFER  ', 'w4a', 1], ['ANSWER ', 'w4b', 1]]) + ST('w5', 1380, 760, 'Rejected', 80) + MO('w6', 680, 970, 30, 'ABOUT 17 MONTHS AT RIKERS BEFORE TRIAL', 'color:#ff6b3d'),
+  (t, w, s) => {
+    tk('w0', t, w('aunt'), true); pop('w1', t, w('october') - .3, .3); stp('w2', t, w('arrested') - .1, -8);
+    pop('w3', t, w('rikers') - .3, .35, 70); pop('w4', t, w('plea') - .3, .35, 60);
+    ty('w4a', t, w('little') - .2, w('year') + .3, 'AS LITTLE AS 1 YEAR'); ty('w4b', t, w('turns') - .2, w('turns') + .3, 'NO'); stp('w5', t, w('down') - .05, -7); pop('w6', t, w('half') - .3, .3, 10);
+  });
+// 21 the trial
+scene(CH('x0', 160, 170, '// March 2019 · the trial') + TILE('x1', 160, 240, 440, 480, I.hanger(220), 'Outfits', 'BY A HIRED STYLIST') +
+  ROW('x2', 'Defense: no intent', 680, 240, false, 60) + Q('x3', 680, 400, 1100, 360, 'HER LAWYER · OPENING STATEMENT') + TX('x4', 680, 810, 90, 'Tabloids: <span style="color:#ff6b3d">the Soho Grifter</span>'),
+  (t, w, s) => {
+    pop('x0', t, s + .03); pop('x1', t, w('outfits') - .3, .35, 70); tk('x2', t, w('never'));
+    pop('x3', t, w('summary') - .3, .3); ty('x3t', t, w('anna') - .1, w('make') + .3, '"Anna had to fake it until she could make it."'); glt('x4', t, w('soho') - .4); sfx('x4', { t: w('soho') - .4, fx: 'thump', g: .5 });
+  });
+// 22 verdict
+scene(CH('y0', 160, 170, '// April 25, 2019 · the verdict') + RING('y1', 160, 260, '#ff3b47', 'GUILTY · COUNTS') +
+  ROW('y2', '3 × Grand larceny', 540, 230, false, 58) + ROW('y3', '4 × Theft of services', 540, 360, false, 58) + ROW('y4', '1 × Attempted grand larceny', 540, 490, false, 58) +
+  RING('y5', 1500, 260, '#7fd6ff', 'ACQUITTED · COUNTS') + TX('y6', 160, 720, 130, 'But not <span style="color:#7fd6ff">everything</span>') + MO('y7', 160, 650, 30, 'MANHATTAN D.A.: "REAL WHITE-COLLAR FELONIES"', 'color:#ff6b3d'),
+  (t, w, s) => {
+    pop('y0', t, s + .03); pop('y1', t, w('guilty') - .3, .3); ringSet('y1', t, w('eight') - .1, .8, 8, 10);
+    tk('y2', t, w('three')); tk('y3', t, w('four')); tk('y4', t, w('one'));
+    pop('y7', t, w('district') - .3, .3, 10); if (t > w('acquitted') - .3) dim(['y7'], t, w('acquitted') - .3, .3); pop('y5', t, w('acquitted') - .3, .3); ringSet('y5', t, w('acquitted'), .6, 2, 10); glt('y6', t, w('acquitted') - .2);
+  });
+// 23 not guilty: the villa
+scene(P('z0', 160, 190, 780, 290, `<div class="lbl26" style="position:absolute;left:36px;top:26px;color:#7fd6ff">ACQUITTED · COUNT 1</div><div class="abs anton" style="left:36px;top:90px;font-size:64px;line-height:1.1">2nd attempted larceny<br>· the big loan</div>`) +
+  P('z1', 980, 190, 780, 290, `<div class="lbl26" style="position:absolute;left:36px;top:26px;color:#7fd6ff">ACQUITTED · COUNT 2</div><div class="abs anton" style="left:36px;top:90px;font-size:80px;line-height:1.1">The Morocco trip</div><div class="abs mono" style="left:36px;top:200px;font-size:32px;color:#9dbccd">RACHEL WILLIAMS'S CHARGE</div>`) +
+  BIGN('z2', 160, 560, 'THE VILLA BILL', '#e6f1f6', 150, 760) + ST('z3', 1000, 600, 'Not a crime', 100) + MO('z4', 1000, 800, 30, '...IN THE EYES OF THAT JURY', 'color:#9dbccd'),
+  (t, w, s) => {
+    pop('z0', t, s + .03, .35, 60); pop('z1', t, w('morocco') - .3, .35, 60);
+    pop('z2', t, w('sixty') - .3, .3); cnt('z2n', t, w('sixty') - .1, .9, 0, 62000, fmt);
+    stp('z3', t, w('crime') - .1, -7); pop('z4', t, w('eyes') - .2, .3, 10);
+  });
+// 24 sentence
+scene(TILE('ab0', 160, 190, 460, 470, I.gavel(220), 'Judge Diane Kiesel', 'MAY 9, 2019') +
+  P('ab1', 680, 190, 1080, 270, `<div class="lbl26" style="position:absolute;left:36px;top:24px">SENTENCE · STATE PRISON</div><div class="abs anton" id="ab1t" style="left:36px;top:66px;font-size:150px;color:#ff6b3d;line-height:1"></div>`) +
+  Q('ab2', 680, 490, 1080, 270, 'THE JUDGE') + MO('ab4', 160, 690, 26, 'PROSECUTORS: "NOT A CENT"', 'color:#ff6b3d') + Q('ab3', 160, 790, 1600, 190, 'ANNA SOROKIN · TO THE COURT'),
+  (t, w, s) => {
+    pop('ab0', t, s + .03, .35, 70); pop('ab1', t, w('sentences') - .3, .3); ty('ab1t', t, w('four') - .1, w('twelve') + .2, '4–12 YEARS'); sfx('ab1', { t: w('twelve') + .2, fx: 'thump' });
+    pop('ab2', t, w('stunned') - .4, .3); ty('ab2t', t, w('stunned') - .1, w('deception') + .3, '"stunned by the depth of the defendant\'s deception"');
+    pop('ab4', t, w('cent') - .4, .3, 10); pop('ab3', t, w('apologize') - .6, .3); ty('ab3t', t, w('apologize') - .3, w('made') + .3, '"I apologize for the mistakes I made."');
+    $('ab2t').style.fontSize = '50px'; $('ab3t').style.fontSize = '54px';
+  });
+// 25 the strange math
+scene(CH('ac0', 160, 170, '// The strange math') +
+  BAR('ac1', 300, 380, 240, 520, '#9dbccd') + BAR('ac2', 700, 280, 240, 620, '#ff6b3d') + `<div class="abs" style="left:220px;top:900px;width:840px;height:6px;background:#2b4558"></div>` +
+  TX('ac3', 260, 300, 70, '$0') + TX('ac4', 660, 200, 70, '$0', 'color:#ff6b3d') +
+  MO('ac5', 230, 925, 26, 'TAKEN · PROSECUTORS', 'color:#9dbccd') + MO('ac6', 640, 925, 26, 'NETFLIX DEAL · REPORTED', 'color:#ff6b3d') +
+  TILE('ac7', 1200, 200, 560, 440, I.film(220), 'Her life story', 'RIGHTS SOLD FROM PRISON') + ST('ac8', 1180, 720, 'More than she took', 64) + TX('ac9', 1200, 860, 80, '+ about <span style="color:#ff6b3d">$45,000</span>'),
+  (t, w, s) => {
+    pop('ac0', t, s + .03); pop('ac7', t, w('netflix') - .3, .35, 70);
+    const a2 = w('three') - .1; grow('ac2', t, a2, 1); pop('ac4', t, a2, .2, 10); $('ac4').textContent = fmt(320000 * eo(p(t, a2, 1))); pop('ac6', t, a2, .3, 10);
+    const a1 = w('two') - .1; grow('ac1', t, a1, 1); pop('ac3', t, a1, .2, 10); $('ac3').textContent = fmt(275000 * eo(p(t, a1, 1))); pop('ac5', t, a1, .3, 10);
+    stp('ac8', t, w('more') - .1, -6); glt('ac9', t, w('forty') - .3);
+  });
+// 26 parole
+scene(DOC('ad0', 160, 170, 1000, 330, 'NEW YORK LAW · CRIME-STORY MONEY', 'SUMMARY', [['RULE  ', 'ad0a', 1]]) +
+  ROW('ad1', 'Restitution', 160, 560) + ROW('ad2', 'Fines', 160, 690) + ROW('ad3', 'Legal fees', 160, 820) + MO('ad4', 640, 600, 26, 'WHERE MUCH OF IT WENT · REPORTED', 'color:#9dbccd') +
+  TX('ad5', 1240, 200, 120, 'Early 2021') + RING('ad6', 1360, 380, '#7fd6ff', 'YEARS BEHIND BARS') + ST('ad7', 1240, 760, 'Paroled', 96),
+  (t, w, s) => {
+    pop('ad0', t, s + .03, .35, 60); ty('ad0a', t, w('held') - .3, w('victims') + .3, 'CAN BE HELD FOR VICTIMS');
+    tk('ad1', t, w('restitution')); tk('ad2', t, w('fines')); tk('ad3', t, w('legal')); pop('ad4', t, w('reports') - .2, .3, 10);
+    pop('ad5', t, w('early') - .3, .3); pop('ad6', t, w('nearly') - .3, .3); ringSet('ad6', t, w('nearly'), .8, 4, 4); $('ad6n').textContent = t > w('nearly') + .8 ? '~4' : $('ad6n').textContent;
+    stp('ad7', t, w('parole') - .1, -7);
+  });
+// 27 ICE
+scene(CH('ae0', 160, 170, '// March 2021') + TX('ae1', 160, 210, 120, 'Six weeks later') +
+  DOC('ae2', 160, 400, 900, 430, 'IMMIGRATION CASE', 'AS REPORTED', [['REASON ', 'ae2a', 1], ['ENTRY  ', 'ae2c', 1], ['HELD   ', 'ae2b', 1]]) +
+  RING('ae3', 1300, 200, '#ff3b47', 'MONTHS DETAINED') +
+  P('ae4', 1120, 600, 660, 330, `<div class="lbl26" style="position:absolute;left:36px;top:26px;color:#ff6b3d">OCTOBER 2022 · HOUSE ARREST</div><div class="abs anton" id="ae4a" style="left:36px;top:90px;font-size:80px">$10,000 bond</div><div class="abs" id="ae4b" style="left:36px;top:200px;display:flex;align-items:center;gap:20px">${I.monitor(120)}<span class="anton" style="font-size:64px">Ankle monitor</span></div>`),
+  (t, w, s) => {
+    pop('ae0', t, s + .03); glt('ae1', t, s + .05); pop('ae2', t, w('immigration') - .3, .35, 60);
+    ty('ae2a', t, w('overstayed') - .3, w('visa') + .3, 'VISA OVERSTAY'); ty('ae2c', t, w('tourist') - .3, w('expired') + .2, 'TOURIST VISA, 2017'); ty('ae2b', t, w('seventeen') - .1, w('months') + .3, '~17 MONTHS');
+    pop('ae3', t, w('seventeen') - .3, .3); ringSet('ae3', t, w('seventeen'), .9, 17, 17);
+    pop('ae4', t, w('october') - .3, .35, 50); pop('ae4a', t, w('ten') - .2, .3, 20); pop('ae4b', t, w('ankle') - .2, .3, 20);
+  });
+// 28 timeline to now
+scene(CH('af0', 160, 170, '// Since then') +
+  SVG(`<line x1="200" y1="600" x2="1720" y2="600" stroke="#2b4558" stroke-width="6"/>` + LINE('af1', 'M200 600 H1720', '#ff6b3d', 6) + DOT('af2', [380, 600]) + DOT('af3', [960, 600]) + DOT('af4', [1540, 600], '#ff3b47') + `<circle id="af5" cx="1540" cy="600" r="0" fill="none" stroke="#ff3b47" stroke-width="5"/>`) +
+  ICO('af6', 280, 300, I.screen(200)) + TX('af7', 200, 660, 64, 'The series', '') + MO('af8', 200, 750, 34, '2022', 'color:#9dbccd') +
+  ICO('af9', 860, 300, I.monitor(200)) + TX('af10', 760, 660, 64, 'A TV dance show') + MO('af11', 760, 750, 34, '2024 · MONITOR ON', 'color:#9dbccd') +
+  ICO('af12', 1440, 280, I.qmark(200)) + TX('af13', 1320, 660, 64, 'Deportation fight', 'color:#ff3b47') + MO('af14', 1320, 750, 34, 'MID-2026 · NOT OVER', 'color:#9dbccd') +
+  LBL('af15', 1320, 830, 'STILL IN NEW YORK', 40),
+  (t, w, s) => {
+    pop('af0', t, s + .03); drawP('af1', t, s + .1, B[28].dur * .8);
+    pop('af6', t, w('series') - .3, .35, 50); pop('af7', t, w('series') - .2, .3, 20); pop('af8', t, w('series'), .3, 10);
+    pop('af9', t, w('dance') - 1.2, .35, 50); pop('af10', t, w('dance') - .3, .3, 20); pop('af11', t, w('ankle') - .2, .3, 10);
+    pop('af12', t, w('deportation') - .4, .35, 50); pop('af13', t, w('deportation') - .3, .3, 20); pop('af14', t, w('over') - .2, .3, 10); pulse('af5', t, w('over'));
+    pop('af15', t, w('still', 1) - .2, .3, 20);
+  });
+// 29 the math, summed up
+scene(PL('ag0', 410, 160, 1100, 240, 'TRIED FOR · NEVER GOT IT', '$22,000,000', '#9dbccd', 120) +
+  PL('ag1', 410, 430, 1100, 240, 'TAKEN · BANKS, JET, HOTELS (PROSECUTORS)', '$275,000', '#e6f1f6', 120) +
+  PL('ag2', 410, 700, 1100, 240, 'THE CHARACTER · NETFLIX DEAL (REPORTED)', '$320,000', '#ff6b3d', 120) + ST('ag3', 1120, 760, 'More', 90),
+  (t, w, s) => {
+    pop('ag0', t, w('tried') - .3, .35); strike('ag0x', t, w('never'));
+    pop('ag1', t, w('banks') - .3, .35); pop('ag2', t, w('fake') - .3, .35); stp('ag3', t, w('more') - .1, -8);
+    $('ag2').style.boxShadow = t > w('sold') ? `0 0 ${50 + 20 * Math.sin(t * 4)}px rgba(255,107,61,.5)` : '';
+  });
+// 30 ending
+scene(TX('ah0', 0, 220, 120, 'Her lie was worth more', CEN) + TX('ah1', 0, 380, 200, 'as a story', CEN + ';color:#ff6b3d') + TX('ah2', 0, 640, 100, 'than as a scam', CEN + ';color:#9dbccd') +
+  MO('ah3', 0, 800, 40, 'THE LOAN PAID WITH A LOAN · OR THE VILLA THAT WASN\'T A CRIME?', CEN) + MO('ah4', 0, 880, 34, 'TELL ME IN THE COMMENTS · SOURCES IN THE DESCRIPTION', CEN + ';color:#ff6b3d'),
+  (t, w, s) => {
+    pop('ah0', t, s + .03, .35);
+    const ts = w('story') - .15; const k = p(t, ts, .3); $('ah1').style.opacity = k; $('ah1').style.transform = `scale(${1.25 - .25 * eo(k)})`;
+    rgb('ah1', t > ts && t < ts + .35 ? 14 * (1 - (t - ts) / .35) : 0); if (t > ts && t < ts + .2) $('flash').style.opacity = .35; sfx('ah1', { t: ts, fx: 'thump' });
+    pop('ah2', t, w('scam') - .3, .3, 20);
+    pop('ah3', t, w('which') - .2, .35, 20); pop('ah4', t, w('comments') - .3, .35, 20);
+    if (t > w('which') - .3) dim(['ah0', 'ah2'], t, w('which') - .3, .35);
+    const fo = p(t, DUR - .6, .6); $('stage').style.opacity = 1 - fo;
+  });
+
+// ---- build DOM
+if (SC.length !== B.length) console.error('SCENES ' + SC.length + ' vs BLOCKS ' + B.length);
+const host = $('scenes');
+SC.forEach((sc, i) => { const d = document.createElement('div'); d.className = 'scene'; d.id = 's' + i; d.innerHTML = sc.html; host.appendChild(d); sc.el = d; });
+const SCT = SC.map((_, i) => i === 0 ? 0 : S[i]).concat([DUR]);
+
+const gc = $('grain'), gx = gc.getContext('2d'); const gimg = gx.createImageData(640, 360);
+function grain(f) { let s = f * 9301 + 49297; const d = gimg.data; for (let i = 0; i < d.length; i += 4) { s = (s * 1103515245 + 12345) & 0x7fffffff; const v = s >> 23; d[i] = d[i + 1] = d[i + 2] = v; d[i + 3] = 255; } gx.putImageData(gimg, 0, 0); }
+
+function render(t) {
+  const f = Math.round(t * 30);
+  let gl = 0;
+  $('flash').style.opacity = 0; $('scenes').style.transform = '';
+  for (let i = 0; i < SC.length; i++) {
+    const a = SCT[i], b = SCT[i + 1];
+    const vis = t >= a - 0.001 && t < b;
+    const el = SC[i].el;
+    el.style.display = vis ? 'block' : 'none';
+    if (!vis) continue;
+    const k = (t - a) / (b - a);
+    const sinceCut = t - a;
+    let jx = 0; if (i > 0 && sinceCut < .22) { gl = 1 - sinceCut / .22; jx = (rnd(f) - .5) * 60 * gl; }
+    el.style.opacity = i === 0 ? p(t, 0, .3) : 1;
+    el.style.transform = `translateX(${jx}px) scale(${1 + k * .035})`;
+    const bi = i; SC[i].run(t, (pre, n = 0) => W(bi, pre, n), S[i]);
+  }
+  if (gl > 0) $('flash').style.opacity = Math.max(+$('flash').style.opacity, gl * .5);
+  $('stage').style.filter = gl > 0 ? `hue-rotate(${(rnd(f + 3) - .5) * 40 * gl}deg)` : 'none';
+  grain(f % 12);
+  $('grain').style.transform = `translate(${rnd(f) * 40}px,${rnd(f + 1) * 40}px)`;
+  $('hud').style.opacity = p(t, .3, .4);
+}
+window.seek = t => render(t);
+window.collectSFX = () => { for (let i = 0; i < SC.length; i++) { render(S[i] + B[i].dur * .5); } const ev = Object.values(SFX); for (let i = 1; i < SC.length; i++) { ev.push({ t: S[i], fx: 'whoosh' }, { t: S[i], fx: 'glitch' }); } return ev.sort((a, b) => a.t - b.t); };
+render(0);
+</script>
+</body></html>

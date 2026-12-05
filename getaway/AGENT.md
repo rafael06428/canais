@@ -182,3 +182,11 @@ AI line, 3 hashtags (#Shorts #TrueCrime #<Topic>).
   option -> wait for "Verificações concluídas" and done-button enabled -> click Programar -> "Vídeo programado". The long's first try with the full
   gcUpload clicked done during checks; the "Ainda estamos verificando" popup came up, Ok + waiting finished it as Programado. upload.json kept in localStorage('gcU').
   Question comment on the MH370 long posted and pinned (Fixar no topo -> confirm).
+- 2026-12-05 (Anna Delvey run): all 5 uploads scheduled on the first try with a two-call split: `gcPrep(job)` (= gcUpload up to Avançar 3x,
+  then expands the scheduler and opens the calendar, state 'cal') -> screenshot -> `gcFinish(when)` (gcSchedule + wait for done enabled + bytes + click
+  Programar + Ok on "Ainda estamos verificando" + re-click Programar after "Verificações concluídas"). Success text can be "Vídeo programado" OR
+  "Processando vídeo · Seu vídeo ficará público em ..." (the long showed the second). Code: `episodes/2026-12-05-anna-delvey/gc_paste.js`.
+  Navigate to ?d=ud and paste it again for every item (CSP blocks eval, so it can't be reloaded from localStorage; upload.json is kept in localStorage('gcU')).
+  Long scenes now live in a separate file (`scenes_long.js`) spliced into the Fyre page's head/tail; native Shorts reuse `shorts/shortcommon.js`.
+  Render 8:02 at 2 workers took ~38 min on 2 CPUs (+3 Shorts ~10 min); voice in 4 parallel workers (`vw.py a b`) took ~8 min.
+  The Fyre long had 0 views after 18 h (impressions are low): question comment posted and pinned on it.
