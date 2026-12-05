@@ -1,0 +1,2929 @@
+{
+ "slug": "flight-19-1945",
+ "title": "24 Hours on Flight 19, 1945",
+ "title_yt": "24 Hours on Flight 19, 1945: Would You Have Survived?",
+ "description": "December 5, 1945, Fort Lauderdale. You're a 19-year-old radioman on a routine Navy training flight: five TBM Avengers, fourteen men, three hours over the sea. Then the leader's compasses fail, he's sure he's over the Florida Keys, and the sun starts to set. Hour by hour, through the real radio calls, would you have followed your leader, and would you have survived the flight that started the Bermuda Triangle legend?\n\n{CHAPTERS}\n\nSources: Naval History and Heritage Command, H-Gram 057-4 (Flight 19 and Training 49); National Archives, Prologue blog (the official record of Flight 19); Smithsonian Magazine (2025); HistoryNet; History.com; NAS Jacksonville Board of Investigation report (1946); NOAA on the Bermuda Triangle. Where accounts disagree on exact times, the narration says \"about\".\n\nAnimated story based on historical accounts. Narration is AI-generated.\n\n#History #POV #Flight19 #BermudaTriangle",
+ "tags": [
+  "flight 19",
+  "bermuda triangle",
+  "1945",
+  "tbm avenger",
+  "navy history",
+  "lost squadron",
+  "training 49",
+  "pbm mariner",
+  "fort lauderdale",
+  "would you survive",
+  "history",
+  "pov history",
+  "animated history",
+  "true story",
+  "aviation mystery"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "thumb_text": "LOST OVER\nTHE SEA",
+ "thumb_scene": 62,
+ "thumb_t": 2.0,
+ "thumb_dx": 260,
+ "title_card": {
+  "after_scene": 4,
+  "lines": [
+   "24 HOURS ON FLIGHT 19",
+   "WOULD YOU HAVE SURVIVED?"
+  ]
+ },
+ "style": "cartoon",
+ "chapters": [
+  {
+   "title": "",
+   "yt_chapter": "Intro",
+   "scenes": [
+    {
+     "text": "Five hours from now, a tired voice on your radio will say: all planes, close up tight. And then the radio will go quiet.",
+     "v": {
+      "bg": "cockpit",
+      "items": [],
+      "time": "night",
+      "storm": 2,
+      "fx": [
+       "rain"
+      ],
+      "badge": [
+       "DEC 5, 1945",
+       "OFF FLORIDA"
+      ],
+      "bubble": {
+       "text": "CLOSE UP TIGHT",
+       "x": 640,
+       "y": 170,
+       "at": "@close"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Today, you'll be one of fourteen young men in five Navy bombers. By tomorrow, your flight will be the most famous training flight ever flown.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "plane",
+        "x": 640.0,
+        "y": 250.0,
+        "s": 0.4
+       },
+       {
+        "k": "plane",
+        "x": 473.3333333333333,
+        "y": 305.55555555555554,
+        "s": 0.4
+       },
+       {
+        "k": "plane",
+        "x": 806.6666666666667,
+        "y": 301.11111111111114,
+        "s": 0.4
+       },
+       {
+        "k": "plane",
+        "x": 306.66666666666663,
+        "y": 361.1111111111111,
+        "s": 0.4
+       },
+       {
+        "k": "plane",
+        "x": 973.3333333333334,
+        "y": 356.6666666666667,
+        "s": 0.4
+       }
+      ],
+      "time": "day",
+      "horizon": 470,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Remember one thing: the sun. Late this afternoon, it will be the only compass you can trust.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,300) scale(1.1)\"><g><circle r=\"150\" fill=\"#ffd27a\" opacity=\".35\"/><circle r=\"95\" fill=\"#ffd24a\" stroke=\"#1a1a1a\" stroke-width=\"6\"/><path d=\"M120 0 L170 0\" stroke=\"#ffd24a\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M84 84 L120 120\" stroke=\"#ffd24a\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M0 119 L0 169\" stroke=\"#ffd24a\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M-84 84 L-120 120\" stroke=\"#ffd24a\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M-119 0 L-169 0\" stroke=\"#ffd24a\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M-85 -84 L-120 -119\" stroke=\"#ffd24a\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M0 -119 L0 -169\" stroke=\"#ffd24a\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M84 -85 L119 -120\" stroke=\"#ffd24a\" stroke-width=\"14\" stroke-linecap=\"round\"/></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "REMEMBER THE SUN",
+        "fs": 52,
+        "y": 600,
+        "c": "#fff",
+        "at": "@Remember"
+       }
+      ],
+      "color": "#2a2f3a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Hour by hour, you'll face the choices the men of Flight 19 faced. And by the end, you'll know whether you would have survived.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "plane",
+        "x": 640.0,
+        "y": 260.0,
+        "s": 0.34
+       },
+       {
+        "k": "plane",
+        "x": 498.3333333333333,
+        "y": 307.22222222222223,
+        "s": 0.34
+       },
+       {
+        "k": "plane",
+        "x": 781.6666666666667,
+        "y": 303.44444444444446,
+        "s": 0.34
+       },
+       {
+        "k": "plane",
+        "x": 356.66666666666663,
+        "y": 354.44444444444446,
+        "s": 0.34
+       },
+       {
+        "k": "plane",
+        "x": 923.3333333333334,
+        "y": 350.6666666666667,
+        "s": 0.34
+       }
+      ],
+      "time": "dusk",
+      "horizon": 480,
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "1:15 PM  ·  THE BRIEFING",
+   "yt_chapter": "1:15 PM: The briefing",
+   "scenes": [
+    {
+     "text": "December fifth, 1945. Naval Air Station Fort Lauderdale, Florida. The war ended three months ago, but the training never stops.",
+     "v": {
+      "bg": "airfield",
+      "items": [
+       {
+        "k": "plane",
+        "x": 840,
+        "y": 545,
+        "s": 0.55,
+        "gear": true,
+        "num": "FT-28"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "DEC 5, 1945",
+       "1:15 PM"
+      ],
+      "focus": 700
+     }
+    },
+    {
+     "text": "You're nineteen, a radioman and gunner. Your seat is inside a TBM Avenger, the biggest single-engine bomber of the war.",
+     "v": {
+      "bg": "airfield",
+      "items": [
+       {
+        "k": "plane",
+        "x": 820,
+        "y": 540,
+        "s": 0.85,
+        "gear": true,
+        "num": "FT-36"
+       },
+       {
+        "k": "p",
+        "role": "you45",
+        "x": 300,
+        "y": 640,
+        "s": 1.05,
+        "face": "happy"
+       }
+      ],
+      "time": "day",
+      "focus": 520
+     }
+    },
+    {
+     "text": "This afternoon's job has a dull name: Navigation Problem Number One. It's a triangle, drawn over the open sea.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<rect width=\"1280\" height=\"720\" fill=\"#2f6f8f\"/><g stroke=\"#1a1a1a\" stroke-width=\"5\" fill=\"#c9b88a\"><path d=\"M-20 -20 L330 -20 Q350 120 340 260 Q345 380 330 470 Q300 540 250 520 Q170 430 140 330 Q100 200 -20 160Z\"/><path d=\"M240 560 Q200 600 150 625 Q100 645 40 650\" fill=\"none\" stroke-width=\"9\" stroke-dasharray=\"14 10\"/><path d=\"M500 290 Q580 270 660 280 Q600 305 500 305Z\"/><path d=\"M680 250 Q720 290 712 380 Q690 330 680 250Z\"/><ellipse cx=\"440\" cy=\"470\" rx=\"10\" ry=\"16\"/><path d=\"M560 500 Q620 480 650 540 Q640 620 580 610 Q550 560 560 500Z\"/><ellipse cx=\"700\" cy=\"500\" rx=\"18\" ry=\"9\"/></g><text x=\"120\" y=\"300\" font-size=\"34\" font-weight=\"bold\" fill=\"#2a2018\">FLORIDA</text><text x=\"60\" y=\"690\" font-size=\"26\" font-weight=\"bold\" fill=\"#f3efe6\">FLORIDA KEYS</text><text x=\"770\" y=\"420\" font-size=\"32\" font-weight=\"bold\" fill=\"#f3efe6\">BAHAMAS</text><text x=\"900\" y=\"300\" font-size=\"40\" font-weight=\"bold\" fill=\"#9cc0d8\">ATLANTIC</text><circle cx=\"330\" cy=\"420\" r=\"12\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><text x=\"200\" y=\"408\" font-size=\"22\" font-weight=\"bold\" fill=\"#2a2018\">FT. LAUDERDALE</text><path d=\"M340 420 L480 430\" stroke=\"#e8c14a\" stroke-width=\"9\" fill=\"none\" stroke-dasharray=\"20 12\"/><circle cx=\"480\" cy=\"430\" r=\"14\" fill=\"#f3efe6\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><text x=\"430\" y=\"400\" font-size=\"20\" font-weight=\"bold\" fill=\"#f3efe6\">HENS AND CHICKENS</text><path d=\"M480 430 L660 430\" stroke=\"#e8c14a\" stroke-width=\"9\" fill=\"none\" stroke-dasharray=\"20 12\"/><path d=\"M660 430 L660 235\" stroke=\"#e8c14a\" stroke-width=\"9\" fill=\"none\" stroke-dasharray=\"20 12\"/><path d=\"M660 235 L345 410\" stroke=\"#e8c14a\" stroke-width=\"9\" fill=\"none\" stroke-dasharray=\"20 12\"/>"
+       }
+      ],
+      "focus": 500
+     }
+    },
+    {
+     "text": "Fly east to a reef called Hens and Chickens Shoals. Drop practice bombs. Then keep going east, out over the Bahamas.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<rect width=\"1280\" height=\"720\" fill=\"#2f6f8f\"/><g stroke=\"#1a1a1a\" stroke-width=\"5\" fill=\"#c9b88a\"><path d=\"M-20 -20 L330 -20 Q350 120 340 260 Q345 380 330 470 Q300 540 250 520 Q170 430 140 330 Q100 200 -20 160Z\"/><path d=\"M240 560 Q200 600 150 625 Q100 645 40 650\" fill=\"none\" stroke-width=\"9\" stroke-dasharray=\"14 10\"/><path d=\"M500 290 Q580 270 660 280 Q600 305 500 305Z\"/><path d=\"M680 250 Q720 290 712 380 Q690 330 680 250Z\"/><ellipse cx=\"440\" cy=\"470\" rx=\"10\" ry=\"16\"/><path d=\"M560 500 Q620 480 650 540 Q640 620 580 610 Q550 560 560 500Z\"/><ellipse cx=\"700\" cy=\"500\" rx=\"18\" ry=\"9\"/></g><text x=\"120\" y=\"300\" font-size=\"34\" font-weight=\"bold\" fill=\"#2a2018\">FLORIDA</text><text x=\"60\" y=\"690\" font-size=\"26\" font-weight=\"bold\" fill=\"#f3efe6\">FLORIDA KEYS</text><text x=\"770\" y=\"420\" font-size=\"32\" font-weight=\"bold\" fill=\"#f3efe6\">BAHAMAS</text><text x=\"900\" y=\"300\" font-size=\"40\" font-weight=\"bold\" fill=\"#9cc0d8\">ATLANTIC</text><circle cx=\"330\" cy=\"420\" r=\"12\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><text x=\"200\" y=\"408\" font-size=\"22\" font-weight=\"bold\" fill=\"#2a2018\">FT. LAUDERDALE</text><path d=\"M340 420 L480 430\" stroke=\"#e8c14a\" stroke-width=\"9\" fill=\"none\" stroke-dasharray=\"20 12\"/><circle cx=\"480\" cy=\"430\" r=\"14\" fill=\"#f3efe6\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><text x=\"430\" y=\"400\" font-size=\"20\" font-weight=\"bold\" fill=\"#f3efe6\">HENS AND CHICKENS</text><path d=\"M480 430 L660 430\" stroke=\"#e8c14a\" stroke-width=\"9\" fill=\"none\" stroke-dasharray=\"20 12\"/>"
+       }
+      ],
+      "focus": 540
+     }
+    },
+    {
+     "text": "Turn north, over Grand Bahama Island. Then one last leg, about a hundred and twenty miles, straight home.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<rect width=\"1280\" height=\"720\" fill=\"#2f6f8f\"/><g stroke=\"#1a1a1a\" stroke-width=\"5\" fill=\"#c9b88a\"><path d=\"M-20 -20 L330 -20 Q350 120 340 260 Q345 380 330 470 Q300 540 250 520 Q170 430 140 330 Q100 200 -20 160Z\"/><path d=\"M240 560 Q200 600 150 625 Q100 645 40 650\" fill=\"none\" stroke-width=\"9\" stroke-dasharray=\"14 10\"/><path d=\"M500 290 Q580 270 660 280 Q600 305 500 305Z\"/><path d=\"M680 250 Q720 290 712 380 Q690 330 680 250Z\"/><ellipse cx=\"440\" cy=\"470\" rx=\"10\" ry=\"16\"/><path d=\"M560 500 Q620 480 650 540 Q640 620 580 610 Q550 560 560 500Z\"/><ellipse cx=\"700\" cy=\"500\" rx=\"18\" ry=\"9\"/></g><text x=\"120\" y=\"300\" font-size=\"34\" font-weight=\"bold\" fill=\"#2a2018\">FLORIDA</text><text x=\"60\" y=\"690\" font-size=\"26\" font-weight=\"bold\" fill=\"#f3efe6\">FLORIDA KEYS</text><text x=\"770\" y=\"420\" font-size=\"32\" font-weight=\"bold\" fill=\"#f3efe6\">BAHAMAS</text><text x=\"900\" y=\"300\" font-size=\"40\" font-weight=\"bold\" fill=\"#9cc0d8\">ATLANTIC</text><circle cx=\"330\" cy=\"420\" r=\"12\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><text x=\"200\" y=\"408\" font-size=\"22\" font-weight=\"bold\" fill=\"#2a2018\">FT. LAUDERDALE</text><path d=\"M340 420 L480 430\" stroke=\"#e8c14a\" stroke-width=\"9\" fill=\"none\" stroke-dasharray=\"20 12\"/><circle cx=\"480\" cy=\"430\" r=\"14\" fill=\"#f3efe6\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><text x=\"430\" y=\"400\" font-size=\"20\" font-weight=\"bold\" fill=\"#f3efe6\">HENS AND CHICKENS</text><path d=\"M480 430 L660 430\" stroke=\"#e8c14a\" stroke-width=\"9\" fill=\"none\" stroke-dasharray=\"20 12\"/><path d=\"M660 430 L660 235\" stroke=\"#e8c14a\" stroke-width=\"9\" fill=\"none\" stroke-dasharray=\"20 12\"/><path d=\"M660 235 L345 410\" stroke=\"#e8c14a\" stroke-width=\"9\" fill=\"none\" stroke-dasharray=\"20 12\"/>"
+       }
+      ],
+      "focus": 500
+     }
+    },
+    {
+     "text": "About three hours in the air. The briefing says the flying weather is fine, but the sea out there is rough.",
+     "v": {
+      "bg": "radio",
+      "items": [
+       {
+        "k": "p",
+        "role": "khaki45",
+        "x": 640,
+        "y": 640,
+        "s": 1.1,
+        "face": "calm",
+        "pose": "point"
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Your flight leader walks in late. Lieutenant Charles Taylor, a combat pilot from the Pacific with about two thousand five hundred hours in the air.",
+     "v": {
+      "bg": "radio",
+      "items": [
+       {
+        "k": "p",
+        "role": "taylor",
+        "x": 640,
+        "y": 640,
+        "s": 1.15,
+        "face": "calm",
+        "enter": "right"
+       }
+      ],
+      "bubble": {
+       "text": "LT. TAYLOR",
+       "x": 640,
+       "y": 160,
+       "at": 1.4
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "For most of this year he flew out of Miami, over the Florida Keys. Today is his first time leading this route from here.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<rect width=\"1280\" height=\"720\" fill=\"#2f6f8f\"/><g stroke=\"#1a1a1a\" stroke-width=\"5\" fill=\"#c9b88a\"><path d=\"M-20 -20 L330 -20 Q350 120 340 260 Q345 380 330 470 Q300 540 250 520 Q170 430 140 330 Q100 200 -20 160Z\"/><path d=\"M240 560 Q200 600 150 625 Q100 645 40 650\" fill=\"none\" stroke-width=\"9\" stroke-dasharray=\"14 10\"/><path d=\"M500 290 Q580 270 660 280 Q600 305 500 305Z\"/><path d=\"M680 250 Q720 290 712 380 Q690 330 680 250Z\"/><ellipse cx=\"440\" cy=\"470\" rx=\"10\" ry=\"16\"/><path d=\"M560 500 Q620 480 650 540 Q640 620 580 610 Q550 560 560 500Z\"/><ellipse cx=\"700\" cy=\"500\" rx=\"18\" ry=\"9\"/></g><text x=\"120\" y=\"300\" font-size=\"34\" font-weight=\"bold\" fill=\"#2a2018\">FLORIDA</text><text x=\"60\" y=\"690\" font-size=\"26\" font-weight=\"bold\" fill=\"#f3efe6\">FLORIDA KEYS</text><text x=\"770\" y=\"420\" font-size=\"32\" font-weight=\"bold\" fill=\"#f3efe6\">BAHAMAS</text><text x=\"900\" y=\"300\" font-size=\"40\" font-weight=\"bold\" fill=\"#9cc0d8\">ATLANTIC</text><circle cx=\"330\" cy=\"420\" r=\"12\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><text x=\"200\" y=\"408\" font-size=\"22\" font-weight=\"bold\" fill=\"#2a2018\">FT. LAUDERDALE</text><circle cx=\"160\" cy=\"625\" r=\"70\" fill=\"none\" stroke=\"#e8c14a\" stroke-width=\"8\"/>"
+       }
+      ],
+      "focus": 360
+     }
+    },
+    {
+     "text": "And then, witnesses say, he asks to be excused. I just don't want to take this one out.",
+     "v": {
+      "bg": "radio",
+      "items": [
+       {
+        "k": "p",
+        "role": "taylor",
+        "x": 460,
+        "y": 640,
+        "s": 1.05,
+        "face": "worry"
+       },
+       {
+        "k": "p",
+        "role": "khaki45",
+        "x": 860,
+        "y": 640,
+        "s": 1,
+        "face": "look",
+        "flip": true
+       }
+      ],
+      "bubble": {
+       "text": "NOT THIS ONE",
+       "x": 460,
+       "y": 170,
+       "at": "@just"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "There's no other instructor available. The request is turned down.",
+     "v": {
+      "bg": "radio",
+      "items": [
+       {
+        "k": "p",
+        "role": "taylor",
+        "x": 460,
+        "y": 640,
+        "s": 1.05,
+        "face": "sad"
+       },
+       {
+        "k": "p",
+        "role": "khaki45",
+        "x": 860,
+        "y": 640,
+        "s": 1,
+        "face": "stern",
+        "flip": true
+       }
+      ],
+      "bubble": {
+       "text": "NO.",
+       "x": 860,
+       "y": 180,
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Now it's your turn. A Marine corporal named Allan Kosnar has already flown all the hours he needs this month.",
+     "v": {
+      "bg": "airfield",
+      "items": [
+       {
+        "k": "p",
+        "role": "marine45",
+        "x": 560,
+        "y": 640,
+        "s": 1.1,
+        "look": {
+         "hat": "garrison",
+         "hatc": "#6b6a3e",
+         "hair": "#2a2018"
+        },
+        "face": "calm"
+       },
+       {
+        "k": "p",
+        "role": "you45",
+        "x": 840,
+        "y": 640,
+        "s": 1,
+        "face": "look",
+        "flip": true
+       }
+      ],
+      "time": "day",
+      "focus": 680
+     }
+    },
+    {
+     "text": "He asks to sit this one out, and he's allowed to. Do you stay on the ground with him, or climb into your plane?",
+     "v": {
+      "bg": "airfield",
+      "items": [
+       {
+        "k": "p",
+        "role": "marine45",
+        "x": 380,
+        "y": 640,
+        "s": 1,
+        "look": {
+         "hat": "garrison",
+         "hatc": "#6b6a3e",
+         "hair": "#2a2018"
+        },
+        "face": "calm"
+       },
+       {
+        "k": "p",
+        "role": "you45",
+        "x": 900,
+        "y": 640,
+        "s": 1.05,
+        "face": "worry",
+        "flip": true
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "STAY?",
+       "x": 380,
+       "y": 200
+      },
+      "bubble2": {
+       "text": "FLY?",
+       "x": 900,
+       "y": 200,
+       "at": 2.2,
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Years later, Kosnar said there was no dark feeling, no warning. I just decided I didn't want to fly that day.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "p",
+        "role": "marine45",
+        "x": 640,
+        "y": 640,
+        "s": 1.2,
+        "look": {
+         "hat": "garrison",
+         "hatc": "#6b6a3e",
+         "hair": "#2a2018"
+        },
+        "face": "calm"
+       }
+      ],
+      "color": "#5a6a5a",
+      "fx": [
+       "sepia"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "2:10 PM  ·  TAKEOFF",
+   "yt_chapter": "2:10 PM: Takeoff",
+   "scenes": [
+    {
+     "text": "Let's say you fly. At ten past two, five Avengers roar down the runway. Fourteen men in all.",
+     "v": {
+      "bg": "airfield",
+      "items": [
+       {
+        "k": "plane",
+        "x": 200,
+        "y": 450,
+        "s": 0.6,
+        "num": "FT-28",
+        "dx": 900,
+        "dxDur": 5,
+        "dy": -260,
+        "bank": -8
+       },
+       {
+        "k": "count",
+        "to": 14,
+        "at": 0.6,
+        "dur": 1.2,
+        "fs": 110,
+        "y": 200,
+        "post": " MEN"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "DEC 5, 1945",
+       "2:10 PM"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "One plane flies a man short. Kosnar's seat is empty.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "plane",
+        "x": 640,
+        "y": 300,
+        "s": 0.9,
+        "num": "FT-81"
+       }
+      ],
+      "time": "day",
+      "horizon": 520,
+      "bubble": {
+       "text": "1 SEAT EMPTY",
+       "x": 640,
+       "y": 140,
+       "at": "@empty"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "You squeeze into your cramped seat in the belly of the plane. Through a small window, the beaches of Florida slide away behind you.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "p",
+        "role": "you45",
+        "x": 640,
+        "y": 760,
+        "s": 1.6,
+        "face": "happy"
+       },
+       {
+        "k": "raw",
+        "svg": "<rect x=\"140\" y=\"160\" width=\"220\" height=\"150\" rx=\"30\" fill=\"#bfe3f2\" stroke=\"#1a1a1a\" stroke-width=\"8\"/><path d=\"M140 270 Q250 240 360 270 L360 310 L140 310Z\" fill=\"#3a8fbf\"/>"
+       }
+      ],
+      "color": "#4a5248",
+      "focus": 520
+     }
+    },
+    {
+     "text": "Something is odd. The clocks are missing from the instrument panels, in all five planes. Everyone will have to use his own watch.",
+     "v": {
+      "bg": "cockpit",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<circle cx=\"640\" cy=\"590\" r=\"58\" fill=\"#0b0b0b\" stroke=\"#1a1a1a\" stroke-width=\"6\"/><circle cx=\"640\" cy=\"590\" r=\"40\" fill=\"#2a2a2a\"/>"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "NO CLOCK?",
+       "x": 640,
+       "y": 470,
+       "at": "@clocks"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "The tanks hold enough fuel for about five and a half hours. Plenty, for a trip of three.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "fuel",
+        "x": 640,
+        "y": 330,
+        "s": 1.4,
+        "from": 1.0,
+        "to": 1.0
+       }
+      ],
+      "color": "#2a2f3a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Every plane has a radio and a life raft. Below you, the water turns from green to deep blue.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "plane",
+        "x": 640.0,
+        "y": 240.0,
+        "s": 0.38
+       },
+       {
+        "k": "plane",
+        "x": 481.66666666666663,
+        "y": 292.77777777777777,
+        "s": 0.38
+       },
+       {
+        "k": "plane",
+        "x": 798.3333333333334,
+        "y": 288.55555555555554,
+        "s": 0.38
+       },
+       {
+        "k": "plane",
+        "x": 323.3333333333333,
+        "y": 345.55555555555554,
+        "s": 0.38
+       },
+       {
+        "k": "plane",
+        "x": 956.6666666666667,
+        "y": 341.33333333333337,
+        "s": 0.38
+       }
+      ],
+      "time": "day",
+      "horizon": 420,
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "2:30 PM  ·  THE SHOALS",
+   "yt_chapter": "2:30 PM: Hens and Chickens Shoals",
+   "scenes": [
+    {
+     "text": "About twenty minutes out, you reach Hens and Chickens Shoals, a reef just under the surface.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<path d=\"M300 520 Q420 500 560 515 Q700 500 820 525 Q700 545 540 540 Q400 548 300 520Z\" fill=\"#7fd0c8\" opacity=\".8\" stroke=\"#1a1a1a\" stroke-width=\"3\"/>"
+       },
+       {
+        "k": "plane",
+        "x": 640,
+        "y": 230,
+        "s": 0.55
+       }
+      ],
+      "time": "day",
+      "horizon": 400,
+      "badge": [
+       "DEC 5, 1945",
+       "2:30 PM"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "One by one, the planes dive and drop small practice bombs. White splashes burst on the water.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<path d=\"M300 520 Q420 500 560 515 Q700 500 820 525 Q700 545 540 540 Q400 548 300 520Z\" fill=\"#7fd0c8\" opacity=\".8\" stroke=\"#1a1a1a\" stroke-width=\"3\"/>"
+       },
+       {
+        "k": "plane",
+        "x": 300,
+        "y": 200,
+        "s": 0.55,
+        "dx": 700,
+        "dxDur": 4,
+        "dy": 80,
+        "bank": 12
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><g transform=\"translate(560,525)\" stroke=\"#f3f8fb\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M-40 0 q-10 -60 0 -110\"/><path d=\"M0 0 q0 -90 0 -150\"/><path d=\"M40 0 q10 -60 0 -110\"/></g></g>",
+        "from": 1.6
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><g transform=\"translate(720,520)\" stroke=\"#f3f8fb\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M-40 0 q-10 -60 0 -110\"/><path d=\"M0 0 q0 -90 0 -150\"/><path d=\"M40 0 q10 -60 0 -110\"/></g></g>",
+        "from": 2.4
+       }
+      ],
+      "time": "day",
+      "horizon": 400,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Around three o'clock, one pilot asks permission to drop his last bomb. Permission granted. Everyone's in a good mood.",
+     "v": {
+      "bg": "cockpit",
+      "items": [],
+      "time": "day",
+      "bubble": {
+       "text": "LAST BOMB?",
+       "x": 460,
+       "y": 180
+      },
+      "bubble2": {
+       "text": "GO AHEAD!",
+       "x": 840,
+       "y": 180,
+       "at": 2.6,
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "The formation heads east again, then turns north. Islands drift below. Then more water. Then more islands. They all look alike.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "plane",
+        "x": 640.0,
+        "y": 200.0,
+        "s": 0.3
+       },
+       {
+        "k": "plane",
+        "x": 515.0,
+        "y": 241.66666666666669,
+        "s": 0.3
+       },
+       {
+        "k": "plane",
+        "x": 765.0,
+        "y": 238.33333333333331,
+        "s": 0.3
+       },
+       {
+        "k": "plane",
+        "x": 390.0,
+        "y": 283.33333333333337,
+        "s": 0.3
+       },
+       {
+        "k": "plane",
+        "x": 890.0,
+        "y": 280.0,
+        "s": 0.3
+       },
+       {
+        "k": "raw",
+        "svg": "<path d=\"M70 480 Q160 454 250 480Z\" fill=\"#c9b88a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M115 474 Q160 452 205 472\" fill=\"#4e8a4a\"/><path d=\"M360 480 Q420 454 480 480Z\" fill=\"#c9b88a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M390 474 Q420 452 450 472\" fill=\"#4e8a4a\"/><path d=\"M580 480 Q700 454 820 480Z\" fill=\"#c9b88a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M640 474 Q700 452 760 472\" fill=\"#4e8a4a\"/><path d=\"M960 480 Q1040 454 1120 480Z\" fill=\"#c9b88a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M1000 474 Q1040 452 1080 472\" fill=\"#4e8a4a\"/>"
+       }
+      ],
+      "time": "day",
+      "horizon": 440,
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "3:40 PM  ·  LOST",
+   "yt_chapter": "3:40 PM: Lost",
+   "scenes": [
+    {
+     "text": "Twenty minutes to four. Back near Fort Lauderdale, a flight instructor named Robert Cox is in the air with his radio on.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "plane",
+        "x": 640,
+        "y": 300,
+        "s": 0.85,
+        "num": "FT-74",
+        "c": "#4a6a8a"
+       }
+      ],
+      "time": "day",
+      "horizon": 520,
+      "badge": [
+       "DEC 5, 1945",
+       "3:40 PM"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "He hears a voice asking for a compass reading. Then the answer: I don't know where we are.",
+     "v": {
+      "bg": "radio",
+      "items": [
+       {
+        "k": "p",
+        "role": "radio45",
+        "x": 640,
+        "y": 640,
+        "s": 1.1,
+        "face": "shock"
+       }
+      ],
+      "bubble": {
+       "text": "WHERE ARE WE?",
+       "x": 640,
+       "y": 170,
+       "at": "@know"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "We must have got lost after that last turn. The voice belongs to Captain Edward Powers, a Marine pilot in your flight.",
+     "v": {
+      "bg": "cockpit",
+      "items": [
+       {
+        "k": "p",
+        "role": "marine45",
+        "x": 640,
+        "y": 720,
+        "s": 1.7,
+        "face": "worry"
+       }
+      ],
+      "time": "day",
+      "isles": [
+       [
+        300,
+        70
+       ],
+       [
+        900,
+        90
+       ]
+      ],
+      "bubble": {
+       "text": "LOST?",
+       "x": 900,
+       "y": 160,
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Cox calls the flight. Lieutenant Taylor answers. Both my compasses are out.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "compass",
+        "x": 640,
+        "y": 330,
+        "s": 1.5,
+        "dead": true
+       },
+       {
+        "k": "text",
+        "text": "BOTH COMPASSES OUT",
+        "fs": 48,
+        "y": 600,
+        "c": "#ff6a4a",
+        "at": "@compasses"
+       }
+      ],
+      "color": "#2a2f3a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "I'm sure I'm in the Keys, but I don't know how far down.",
+     "v": {
+      "bg": "cockpit",
+      "items": [
+       {
+        "k": "p",
+        "role": "taylor",
+        "x": 640,
+        "y": 720,
+        "s": 1.7,
+        "face": "worry"
+       }
+      ],
+      "time": "day",
+      "isles": [
+       [
+        260,
+        80
+       ],
+       [
+        520,
+        50
+       ],
+       [
+        1000,
+        100
+       ]
+      ],
+      "bubble": {
+       "text": "THE KEYS?",
+       "x": 960,
+       "y": 160,
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Look at the islands below. Taylor sees the Florida Keys, the islands he knows. If he's right, home is to the north.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<rect width=\"1280\" height=\"720\" fill=\"#2f6f8f\"/><g stroke=\"#1a1a1a\" stroke-width=\"5\" fill=\"#c9b88a\"><path d=\"M-20 -20 L330 -20 Q350 120 340 260 Q345 380 330 470 Q300 540 250 520 Q170 430 140 330 Q100 200 -20 160Z\"/><path d=\"M240 560 Q200 600 150 625 Q100 645 40 650\" fill=\"none\" stroke-width=\"9\" stroke-dasharray=\"14 10\"/><path d=\"M500 290 Q580 270 660 280 Q600 305 500 305Z\"/><path d=\"M680 250 Q720 290 712 380 Q690 330 680 250Z\"/><ellipse cx=\"440\" cy=\"470\" rx=\"10\" ry=\"16\"/><path d=\"M560 500 Q620 480 650 540 Q640 620 580 610 Q550 560 560 500Z\"/><ellipse cx=\"700\" cy=\"500\" rx=\"18\" ry=\"9\"/></g><text x=\"120\" y=\"300\" font-size=\"34\" font-weight=\"bold\" fill=\"#2a2018\">FLORIDA</text><text x=\"60\" y=\"690\" font-size=\"26\" font-weight=\"bold\" fill=\"#f3efe6\">FLORIDA KEYS</text><text x=\"770\" y=\"420\" font-size=\"32\" font-weight=\"bold\" fill=\"#f3efe6\">BAHAMAS</text><text x=\"900\" y=\"300\" font-size=\"40\" font-weight=\"bold\" fill=\"#9cc0d8\">ATLANTIC</text><circle cx=\"330\" cy=\"420\" r=\"12\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><text x=\"200\" y=\"408\" font-size=\"22\" font-weight=\"bold\" fill=\"#2a2018\">FT. LAUDERDALE</text><circle cx=\"160\" cy=\"625\" r=\"70\" fill=\"none\" stroke=\"#e8c14a\" stroke-width=\"8\"/><text x=\"120\" y=\"540\" font-size=\"30\" font-weight=\"bold\" fill=\"#e8c14a\">TAYLOR: HERE?</text><path d=\"M160 555 L200 380\" stroke=\"#e8c14a\" stroke-width=\"8\" stroke-dasharray=\"16 10\"/><path d=\"M200 380 l-22 26 M200 380 l14 30\" stroke=\"#e8c14a\" stroke-width=\"8\"/>"
+       }
+      ],
+      "focus": 300
+     }
+    },
+    {
+     "text": "But most historians think you're over the Bahamas, far to the east. And if that's true, home is to the west.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<rect width=\"1280\" height=\"720\" fill=\"#2f6f8f\"/><g stroke=\"#1a1a1a\" stroke-width=\"5\" fill=\"#c9b88a\"><path d=\"M-20 -20 L330 -20 Q350 120 340 260 Q345 380 330 470 Q300 540 250 520 Q170 430 140 330 Q100 200 -20 160Z\"/><path d=\"M240 560 Q200 600 150 625 Q100 645 40 650\" fill=\"none\" stroke-width=\"9\" stroke-dasharray=\"14 10\"/><path d=\"M500 290 Q580 270 660 280 Q600 305 500 305Z\"/><path d=\"M680 250 Q720 290 712 380 Q690 330 680 250Z\"/><ellipse cx=\"440\" cy=\"470\" rx=\"10\" ry=\"16\"/><path d=\"M560 500 Q620 480 650 540 Q640 620 580 610 Q550 560 560 500Z\"/><ellipse cx=\"700\" cy=\"500\" rx=\"18\" ry=\"9\"/></g><text x=\"120\" y=\"300\" font-size=\"34\" font-weight=\"bold\" fill=\"#2a2018\">FLORIDA</text><text x=\"60\" y=\"690\" font-size=\"26\" font-weight=\"bold\" fill=\"#f3efe6\">FLORIDA KEYS</text><text x=\"770\" y=\"420\" font-size=\"32\" font-weight=\"bold\" fill=\"#f3efe6\">BAHAMAS</text><text x=\"900\" y=\"300\" font-size=\"40\" font-weight=\"bold\" fill=\"#9cc0d8\">ATLANTIC</text><circle cx=\"330\" cy=\"420\" r=\"12\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><text x=\"200\" y=\"408\" font-size=\"22\" font-weight=\"bold\" fill=\"#2a2018\">FT. LAUDERDALE</text><circle cx=\"620\" cy=\"300\" r=\"80\" fill=\"none\" stroke=\"#ff6a4a\" stroke-width=\"8\"/><text x=\"560\" y=\"200\" font-size=\"30\" font-weight=\"bold\" fill=\"#ff6a4a\">MORE LIKELY</text><path d=\"M540 310 L370 400\" stroke=\"#ff6a4a\" stroke-width=\"8\" stroke-dasharray=\"16 10\"/><path d=\"M370 400 l30 4 M370 400 l14 -26\" stroke=\"#ff6a4a\" stroke-width=\"8\"/>"
+       }
+      ],
+      "focus": 560
+     }
+    },
+    {
+     "text": "Same islands. Two answers. Only one of them leads home.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<path d=\"M70 470 Q160 444 250 470Z\" fill=\"#c9b88a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M115 464 Q160 442 205 462\" fill=\"#4e8a4a\"/><path d=\"M360 470 Q420 444 480 470Z\" fill=\"#c9b88a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M390 464 Q420 442 450 462\" fill=\"#4e8a4a\"/><path d=\"M580 470 Q700 444 820 470Z\" fill=\"#c9b88a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M640 464 Q700 442 760 462\" fill=\"#4e8a4a\"/><path d=\"M960 470 Q1040 444 1120 470Z\" fill=\"#c9b88a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M1000 464 Q1040 442 1080 462\" fill=\"#4e8a4a\"/>"
+       },
+       {
+        "k": "text",
+        "text": "NORTH OR WEST?",
+        "fs": 72,
+        "y": 220,
+        "c": "#fff",
+        "at": 0.3
+       }
+      ],
+      "time": "day",
+      "horizon": 430,
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "3:45 PM  ·  THE VOICE ON THE RADIO",
+   "yt_chapter": "3:45 PM: The voice on the radio",
+   "scenes": [
+    {
+     "text": "Now let's leave your plane for a moment, and follow Robert Cox.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "plane",
+        "x": 640,
+        "y": 320,
+        "s": 1.0,
+        "num": "FT-74",
+        "c": "#4a6a8a"
+       }
+      ],
+      "time": "day",
+      "horizon": 540,
+      "badge": [
+       "DEC 5, 1945",
+       "3:45 PM"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "He tells Taylor to put the sun on his left wing, and fly north, up the coast.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "p",
+        "role": "flyer45",
+        "x": 500,
+        "y": 660,
+        "s": 1.25,
+        "look": {
+         "coat": "#3a4a5a"
+        },
+        "face": "stern",
+        "pose": "point"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(1040,200) scale(0.55)\"><g><circle r=\"150\" fill=\"#ffd27a\" opacity=\".35\"/><circle r=\"95\" fill=\"#ffd24a\" stroke=\"#1a1a1a\" stroke-width=\"6\"/><path d=\"M120 0 L170 0\" stroke=\"#ffd24a\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M84 84 L120 120\" stroke=\"#ffd24a\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M0 119 L0 169\" stroke=\"#ffd24a\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M-84 84 L-120 120\" stroke=\"#ffd24a\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M-119 0 L-169 0\" stroke=\"#ffd24a\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M-85 -84 L-120 -119\" stroke=\"#ffd24a\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M0 -119 L0 -169\" stroke=\"#ffd24a\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M84 -85 L119 -120\" stroke=\"#ffd24a\" stroke-width=\"14\" stroke-linecap=\"round\"/></g></g>"
+       }
+      ],
+      "color": "#3a5a7a",
+      "bubble": {
+       "text": "SUN ON LEFT WING",
+       "x": 520,
+       "y": 150,
+       "at": "@sun"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Cox offers to fly south and meet them. Taylor's answer is short. Don't come after me.",
+     "v": {
+      "bg": "cockpit",
+      "items": [
+       {
+        "k": "p",
+        "role": "taylor",
+        "x": 640,
+        "y": 720,
+        "s": 1.7,
+        "face": "stern"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "DON'T COME!",
+       "x": 640,
+       "y": 150,
+       "at": "@Don't"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Cox keeps calling anyway. But the voices from the flight keep getting fainter, until he can barely hear them.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "p",
+        "role": "flyer45",
+        "x": 640,
+        "y": 660,
+        "s": 1.25,
+        "look": {
+         "coat": "#3a4a5a"
+        },
+        "face": "worry"
+       }
+      ],
+      "color": "#3a5a7a",
+      "bubble": {
+       "text": "...TAYLOR?",
+       "x": 640,
+       "y": 170,
+       "at": 1.5
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "On the ground, radio stations from Florida to the Bahamas start listening too. Everyone is trying to work out where you are.",
+     "v": {
+      "bg": "radio",
+      "items": [
+       {
+        "k": "p",
+        "role": "radio45",
+        "x": 330,
+        "y": 640,
+        "s": 1,
+        "face": "look"
+       },
+       {
+        "k": "p",
+        "role": "radio45b",
+        "x": 950,
+        "y": 640,
+        "s": 1,
+        "face": "worry",
+        "flip": true
+       },
+       {
+        "k": "radioset",
+        "x": 640,
+        "y": 560,
+        "s": 0.9
+       }
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "4:45 PM  ·  NORTH, EAST, WEST",
+   "yt_chapter": "4:45 PM: North, east, west",
+   "scenes": [
+    {
+     "text": "Back in your plane. The ground asks Taylor to switch to the rescue frequency, where the stations could hear you better.",
+     "v": {
+      "bg": "radio",
+      "items": [
+       {
+        "k": "p",
+        "role": "khaki45",
+        "x": 640,
+        "y": 640,
+        "s": 1.1,
+        "face": "worry",
+        "pose": "point"
+       }
+      ],
+      "badge": [
+       "DEC 5, 1945",
+       "4:45 PM"
+      ],
+      "bubble": {
+       "text": "SWITCH CHANNEL!",
+       "x": 640,
+       "y": 160
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "He refuses. I cannot switch frequencies. I must keep my planes intact.",
+     "v": {
+      "bg": "cockpit",
+      "items": [
+       {
+        "k": "p",
+        "role": "taylor",
+        "x": 640,
+        "y": 720,
+        "s": 1.7,
+        "face": "stern"
+       }
+      ],
+      "time": "day",
+      "storm": 1,
+      "bubble": {
+       "text": "I CAN'T",
+       "x": 640,
+       "y": 150,
+       "at": "@cannot"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "He orders a turn to the northeast, for forty-five minutes. A few minutes later, he turns east instead.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "compass",
+        "x": 640,
+        "y": 340,
+        "s": 1.5,
+        "a": 30
+       },
+       {
+        "k": "text",
+        "text": "NORTHEAST... EAST",
+        "fs": 50,
+        "y": 610,
+        "c": "#fff",
+        "at": "@east"
+       }
+      ],
+      "color": "#2a2f3a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Over the radio, you hear one of the students lose patience.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "p",
+        "role": "you45",
+        "x": 640,
+        "y": 760,
+        "s": 1.6,
+        "face": "worry"
+       }
+      ],
+      "color": "#4a5248",
+      "focus": 640
+     }
+    },
+    {
+     "text": "If we would just fly west, we would get home.",
+     "v": {
+      "bg": "cockpit",
+      "items": [
+       {
+        "k": "p",
+        "role": "marine45",
+        "x": 640,
+        "y": 720,
+        "s": 1.7,
+        "face": "stern"
+       }
+      ],
+      "time": "day",
+      "storm": 1,
+      "bubble": {
+       "text": "FLY WEST!",
+       "x": 640,
+       "y": 150,
+       "at": "@west"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Here's your choice. The students are trained pilots. Some are Marine officers. Any of them could break away and fly west alone.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "plane",
+        "x": 640.0,
+        "y": 240.0,
+        "s": 0.38
+       },
+       {
+        "k": "plane",
+        "x": 481.66666666666663,
+        "y": 292.77777777777777,
+        "s": 0.38
+       },
+       {
+        "k": "plane",
+        "x": 798.3333333333334,
+        "y": 288.55555555555554,
+        "s": 0.38
+       },
+       {
+        "k": "plane",
+        "x": 323.3333333333333,
+        "y": 345.55555555555554,
+        "s": 0.38
+       },
+       {
+        "k": "plane",
+        "x": 956.6666666666667,
+        "y": 341.33333333333337,
+        "s": 0.38
+       }
+      ],
+      "time": "day",
+      "storm": 1,
+      "horizon": 460,
+      "focus": 640
+     }
+    },
+    {
+     "text": "But leaving your leader is something you just don't do. Do you follow him, or point your plane at the sun?",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "plane",
+        "x": 420,
+        "y": 280,
+        "s": 0.6
+       }
+      ],
+      "time": "dusk",
+      "horizon": 470,
+      "bubble": {
+       "text": "FOLLOW?",
+       "x": 360,
+       "y": 140
+      },
+      "bubble2": {
+       "text": "THE SUN?",
+       "x": 1000,
+       "y": 250,
+       "at": 2.4,
+       "tail": "center"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Every plane stays in formation.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "plane",
+        "x": 640.0,
+        "y": 250.0,
+        "s": 0.36
+       },
+       {
+        "k": "plane",
+        "x": 490.0,
+        "y": 300.0,
+        "s": 0.36
+       },
+       {
+        "k": "plane",
+        "x": 790.0,
+        "y": 296.0,
+        "s": 0.36
+       },
+       {
+        "k": "plane",
+        "x": 340.0,
+        "y": 350.0,
+        "s": 0.36
+       },
+       {
+        "k": "plane",
+        "x": 940.0,
+        "y": 346.0,
+        "s": 0.36
+       }
+      ],
+      "time": "dusk",
+      "horizon": 480,
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "5:15 PM  ·  SUNSET",
+   "yt_chapter": "5:15 PM: Sunset",
+   "scenes": [
+    {
+     "text": "Quarter past five. Taylor finally turns. We will fly two-seven-zero until we hit the beach or run out of gas.",
+     "v": {
+      "bg": "cockpit",
+      "items": [
+       {
+        "k": "p",
+        "role": "taylor",
+        "x": 640,
+        "y": 720,
+        "s": 1.7,
+        "face": "stern"
+       }
+      ],
+      "time": "dusk",
+      "bubble": {
+       "text": "WEST: 270",
+       "x": 640,
+       "y": 150,
+       "at": "@two-seven-zero"
+      },
+      "badge": [
+       "DEC 5, 1945",
+       "5:15 PM"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "West. Toward the sun, sinking right in front of you. For a few minutes, everything feels right.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "plane",
+        "x": 560.0,
+        "y": 260.0,
+        "s": 0.34
+       },
+       {
+        "k": "plane",
+        "x": 418.3333333333333,
+        "y": 307.22222222222223,
+        "s": 0.34
+       },
+       {
+        "k": "plane",
+        "x": 701.6666666666667,
+        "y": 303.44444444444446,
+        "s": 0.34
+       },
+       {
+        "k": "plane",
+        "x": 276.66666666666663,
+        "y": 354.44444444444446,
+        "s": 0.34
+       },
+       {
+        "k": "plane",
+        "x": 843.3333333333334,
+        "y": 350.6666666666667,
+        "s": 0.34
+       }
+      ],
+      "time": "dusk",
+      "horizon": 470,
+      "focus": 600
+     }
+    },
+    {
+     "text": "But the weather is turning. Clouds roll in, rain hits the canopy, and the wind blows hard enough to whip the sea white.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "plane",
+        "x": 640.0,
+        "y": 250.0,
+        "s": 0.34
+       },
+       {
+        "k": "plane",
+        "x": 498.3333333333333,
+        "y": 297.22222222222223,
+        "s": 0.34
+       },
+       {
+        "k": "plane",
+        "x": 781.6666666666667,
+        "y": 293.44444444444446,
+        "s": 0.34
+       },
+       {
+        "k": "plane",
+        "x": 356.66666666666663,
+        "y": 344.44444444444446,
+        "s": 0.34
+       },
+       {
+        "k": "plane",
+        "x": 923.3333333333334,
+        "y": 340.6666666666667,
+        "s": 0.34
+       }
+      ],
+      "time": "dusk",
+      "storm": 2,
+      "horizon": 470,
+      "fx": [
+       "rain"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "At about five thirty, the sun goes down. The one compass that always worked has just disappeared.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "plane",
+        "x": 640,
+        "y": 280,
+        "s": 0.7,
+        "lights": true
+       },
+       {
+        "k": "text",
+        "text": "NO MORE SUN",
+        "fs": 72,
+        "y": 200,
+        "c": "#fff",
+        "at": "@down"
+       }
+      ],
+      "time": "night",
+      "storm": 1,
+      "horizon": 480,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Under you, the sea is a black field of foam.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "plane",
+        "x": 640,
+        "y": 220,
+        "s": 0.45,
+        "lights": true
+       }
+      ],
+      "time": "night",
+      "storm": 3,
+      "horizon": 360,
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "6:04 PM  ·  TURN AROUND",
+   "yt_chapter": "6:04 PM: Turn around",
+   "scenes": [
+    {
+     "text": "Ten minutes to six. Radio stations on the ground finally fix your rough position: north of the Bahamas, and well east of Florida.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<rect width=\"1280\" height=\"720\" fill=\"#2f6f8f\"/><g stroke=\"#1a1a1a\" stroke-width=\"5\" fill=\"#c9b88a\"><path d=\"M-20 -20 L330 -20 Q350 120 340 260 Q345 380 330 470 Q300 540 250 520 Q170 430 140 330 Q100 200 -20 160Z\"/><path d=\"M240 560 Q200 600 150 625 Q100 645 40 650\" fill=\"none\" stroke-width=\"9\" stroke-dasharray=\"14 10\"/><path d=\"M500 290 Q580 270 660 280 Q600 305 500 305Z\"/><path d=\"M680 250 Q720 290 712 380 Q690 330 680 250Z\"/><ellipse cx=\"440\" cy=\"470\" rx=\"10\" ry=\"16\"/><path d=\"M560 500 Q620 480 650 540 Q640 620 580 610 Q550 560 560 500Z\"/><ellipse cx=\"700\" cy=\"500\" rx=\"18\" ry=\"9\"/></g><text x=\"120\" y=\"300\" font-size=\"34\" font-weight=\"bold\" fill=\"#2a2018\">FLORIDA</text><text x=\"60\" y=\"690\" font-size=\"26\" font-weight=\"bold\" fill=\"#f3efe6\">FLORIDA KEYS</text><text x=\"770\" y=\"420\" font-size=\"32\" font-weight=\"bold\" fill=\"#f3efe6\">BAHAMAS</text><text x=\"900\" y=\"300\" font-size=\"40\" font-weight=\"bold\" fill=\"#9cc0d8\">ATLANTIC</text><circle cx=\"330\" cy=\"420\" r=\"12\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><text x=\"200\" y=\"408\" font-size=\"22\" font-weight=\"bold\" fill=\"#2a2018\">FT. LAUDERDALE</text><circle cx=\"640\" cy=\"150\" r=\"90\" fill=\"#ff6a4a\" opacity=\".35\" stroke=\"#ff6a4a\" stroke-width=\"6\"/><text x=\"560\" y=\"60\" font-size=\"30\" font-weight=\"bold\" fill=\"#f3efe6\">5:50 PM FIX</text><text x=\"640\" y=\"162\" text-anchor=\"middle\" font-size=\"44\" font-weight=\"bold\" fill=\"#fff\">?</text>"
+       }
+      ],
+      "badge": [
+       "DEC 5, 1945",
+       "5:50 PM"
+      ],
+      "focus": 620
+     }
+    },
+    {
+     "text": "If you keep flying west, you might just make the coast.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<rect width=\"1280\" height=\"720\" fill=\"#2f6f8f\"/><g stroke=\"#1a1a1a\" stroke-width=\"5\" fill=\"#c9b88a\"><path d=\"M-20 -20 L330 -20 Q350 120 340 260 Q345 380 330 470 Q300 540 250 520 Q170 430 140 330 Q100 200 -20 160Z\"/><path d=\"M240 560 Q200 600 150 625 Q100 645 40 650\" fill=\"none\" stroke-width=\"9\" stroke-dasharray=\"14 10\"/><path d=\"M500 290 Q580 270 660 280 Q600 305 500 305Z\"/><path d=\"M680 250 Q720 290 712 380 Q690 330 680 250Z\"/><ellipse cx=\"440\" cy=\"470\" rx=\"10\" ry=\"16\"/><path d=\"M560 500 Q620 480 650 540 Q640 620 580 610 Q550 560 560 500Z\"/><ellipse cx=\"700\" cy=\"500\" rx=\"18\" ry=\"9\"/></g><text x=\"120\" y=\"300\" font-size=\"34\" font-weight=\"bold\" fill=\"#2a2018\">FLORIDA</text><text x=\"60\" y=\"690\" font-size=\"26\" font-weight=\"bold\" fill=\"#f3efe6\">FLORIDA KEYS</text><text x=\"770\" y=\"420\" font-size=\"32\" font-weight=\"bold\" fill=\"#f3efe6\">BAHAMAS</text><text x=\"900\" y=\"300\" font-size=\"40\" font-weight=\"bold\" fill=\"#9cc0d8\">ATLANTIC</text><circle cx=\"330\" cy=\"420\" r=\"12\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><text x=\"200\" y=\"408\" font-size=\"22\" font-weight=\"bold\" fill=\"#2a2018\">FT. LAUDERDALE</text><path d=\"M640 150 L345 400\" stroke=\"#e8c14a\" stroke-width=\"9\" fill=\"none\" stroke-dasharray=\"20 12\"/>"
+       }
+      ],
+      "focus": 500
+     }
+    },
+    {
+     "text": "But that position never reaches your plane.",
+     "v": {
+      "bg": "radio",
+      "items": [
+       {
+        "k": "p",
+        "role": "radio45",
+        "x": 640,
+        "y": 640,
+        "s": 1.1,
+        "face": "sad"
+       }
+      ],
+      "fx": [
+       "night"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "At four minutes past six, Taylor changes his mind again. We didn't go far enough east. We may as well turn around and go east again.",
+     "v": {
+      "bg": "cockpit",
+      "items": [
+       {
+        "k": "p",
+        "role": "taylor",
+        "x": 640,
+        "y": 720,
+        "s": 1.7,
+        "face": "worry"
+       }
+      ],
+      "time": "night",
+      "storm": 1,
+      "bubble": {
+       "text": "GO EAST AGAIN",
+       "x": 640,
+       "y": 150,
+       "at": "@turn"
+      },
+      "badge": [
+       "DEC 5, 1945",
+       "6:04 PM"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "The Navy's investigation would later point to this turn. Back out to sea, into the dark, with the tanks almost empty.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "fuel",
+        "x": 640,
+        "y": 330,
+        "s": 1.4,
+        "from": 0.35,
+        "to": 0.15,
+        "at": 0.5,
+        "dur": 4
+       }
+      ],
+      "color": "#1d2124",
+      "focus": 640
+     }
+    },
+    {
+     "text": "The formation turns east.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "plane",
+        "x": 640.0,
+        "y": 230.0,
+        "s": 0.32,
+        "lights": true
+       },
+       {
+        "k": "plane",
+        "x": 506.66666666666663,
+        "y": 274.44444444444446,
+        "s": 0.32,
+        "lights": true
+       },
+       {
+        "k": "plane",
+        "x": 773.3333333333334,
+        "y": 270.8888888888889,
+        "s": 0.32,
+        "lights": true
+       },
+       {
+        "k": "plane",
+        "x": 373.3333333333333,
+        "y": 318.8888888888889,
+        "s": 0.32,
+        "lights": true
+       },
+       {
+        "k": "plane",
+        "x": 906.6666666666667,
+        "y": 315.3333333333333,
+        "s": 0.32,
+        "lights": true
+       }
+      ],
+      "time": "night",
+      "storm": 2,
+      "horizon": 430,
+      "fx": [
+       "rain"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "7:04 PM  ·  CLOSE UP TIGHT",
+   "yt_chapter": "7:04 PM: Close up tight",
+   "scenes": [
+    {
+     "text": "It's fully dark now. No lights below. No horizon. Just rain on the glass, and the drone of your engine.",
+     "v": {
+      "bg": "cockpit",
+      "items": [],
+      "time": "night",
+      "storm": 2,
+      "fx": [
+       "rain"
+      ],
+      "badge": [
+       "DEC 5, 1945",
+       "7:04 PM"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Then Taylor's voice, faint and broken. All planes close up tight. We'll have to ditch unless landfall.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "p",
+        "role": "you45",
+        "x": 640,
+        "y": 760,
+        "s": 1.6,
+        "face": "shock"
+       }
+      ],
+      "color": "#1d2124",
+      "bubble": {
+       "text": "CLOSE UP TIGHT",
+       "x": 640,
+       "y": 160,
+       "at": "@close"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "When the first plane drops below ten gallons, we all go down together.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "fuel",
+        "x": 640,
+        "y": 330,
+        "s": 1.4,
+        "from": 0.12,
+        "to": 0.04,
+        "dur": 4
+       },
+       {
+        "k": "text",
+        "text": "10 GALLONS",
+        "fs": 60,
+        "y": 610,
+        "c": "#ff6a4a",
+        "at": "@ten"
+       }
+      ],
+      "color": "#1d2124",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Five planes, wingtip to wingtip, somewhere over a black and angry sea.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "plane",
+        "x": 640.0,
+        "y": 260.0,
+        "s": 0.36,
+        "lights": true
+       },
+       {
+        "k": "plane",
+        "x": 490.0,
+        "y": 310.0,
+        "s": 0.36,
+        "lights": true
+       },
+       {
+        "k": "plane",
+        "x": 790.0,
+        "y": 306.0,
+        "s": 0.36,
+        "lights": true
+       },
+       {
+        "k": "plane",
+        "x": 340.0,
+        "y": 360.0,
+        "s": 0.36,
+        "lights": true
+       },
+       {
+        "k": "plane",
+        "x": 940.0,
+        "y": 356.0,
+        "s": 0.36,
+        "lights": true
+       }
+      ],
+      "time": "night",
+      "storm": 3,
+      "horizon": 450,
+      "fx": [
+       "rain"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Around seven o'clock, a radio tower in Florida catches one last faint call. Just letters. F, T. F, T.",
+     "v": {
+      "bg": "radio",
+      "items": [
+       {
+        "k": "p",
+        "role": "radio45b",
+        "x": 640,
+        "y": 640,
+        "s": 1.1,
+        "face": "worry"
+       }
+      ],
+      "fx": [
+       "night"
+      ],
+      "bubble": {
+       "text": "FT... FT...",
+       "x": 640,
+       "y": 170,
+       "at": "@letters"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Then nothing.",
+     "v": {
+      "bg": "black",
+      "items": [],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Landing a heavy bomber on the sea, at night, in waves like these, is close to impossible to survive. Exactly what happened next, nobody knows.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "plane",
+        "x": 640,
+        "y": 300,
+        "s": 0.6,
+        "flip": true,
+        "lights": true,
+        "sink": 1,
+        "sinkAt": 1.5,
+        "sinkDur": 4
+       }
+      ],
+      "time": "night",
+      "storm": 3,
+      "horizon": 480,
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "7:27 PM  ·  TRAINING 49",
+   "yt_chapter": "7:27 PM: Training 49",
+   "scenes": [
+    {
+     "text": "Meanwhile, the rescue is finally moving. At Banana River, up the coast, two big flying boats take off to search for you.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "plane",
+        "mariner": true,
+        "x": 640,
+        "y": 260,
+        "s": 0.75,
+        "lights": true
+       }
+      ],
+      "time": "night",
+      "horizon": 500,
+      "badge": [
+       "DEC 5, 1945",
+       "7:27 PM"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "One of them, call sign Training 49, carries thirteen men under Lieutenant Walter Jeffrey.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "p",
+        "role": "flyer45",
+        "x": 640,
+        "y": 650,
+        "s": 1.15,
+        "look": {
+         "coat": "#2a3440",
+         "hatc": "#3a2a1a"
+        },
+        "face": "stern"
+       },
+       {
+        "k": "count",
+        "to": 13,
+        "at": 0.4,
+        "dur": 1.2,
+        "fs": 110,
+        "y": 190,
+        "post": " MEN"
+       }
+      ],
+      "color": "#2a3a4a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Crews call this kind of plane the flying gas tank, because fuel fumes can build up inside it.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "plane",
+        "mariner": true,
+        "x": 640,
+        "y": 300,
+        "s": 0.85,
+        "lights": true
+       },
+       {
+        "k": "text",
+        "text": "THE FLYING GAS TANK",
+        "fs": 54,
+        "y": 600,
+        "c": "#ffb02e",
+        "at": "@flying"
+       }
+      ],
+      "time": "night",
+      "horizon": 520,
+      "focus": 640
+     }
+    },
+    {
+     "text": "At seven thirty, Training 49 sends a routine radio call. It's never heard from again.",
+     "v": {
+      "bg": "radio",
+      "items": [
+       {
+        "k": "p",
+        "role": "radio45",
+        "x": 640,
+        "y": 640,
+        "s": 1.1,
+        "face": "look"
+       },
+       {
+        "k": "radioset",
+        "x": 1000,
+        "y": 560,
+        "s": 0.7
+       }
+      ],
+      "fx": [
+       "night"
+      ],
+      "bubble": {
+       "text": "...49?",
+       "x": 640,
+       "y": 170,
+       "at": "@never"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "About twenty minutes later, sailors on the tanker Gaines Mills see a burst of flame in the sky, then fire on the water.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<circle cx=\"380\" cy=\"300\" r=\"120\" fill=\"url(#glow)\" opacity=\".9\"/><circle cx=\"380\" cy=\"300\" r=\"40\" fill=\"#ffd24a\"/>",
+        "until": 2.5
+       },
+       {
+        "k": "raw",
+        "svg": "<ellipse cx=\"380\" cy=\"600\" rx=\"160\" ry=\"22\" fill=\"url(#glow)\"/>",
+        "from": 2.0
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(940,560) scale(1)\"><g transform=\"translate(0,0) scale(0.8)\" stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-260 -30 L260 -30 L230 30 L-240 30Z\" fill=\"#3a3a3e\"/><rect x=\"140\" y=\"-90\" width=\"80\" height=\"60\" fill=\"#e6dcc4\"/><rect x=\"-220\" y=\"-70\" width=\"60\" height=\"40\" fill=\"#e6dcc4\"/><rect x=\"160\" y=\"-130\" width=\"26\" height=\"40\" fill=\"#2a2a2a\"/></g></g>"
+       }
+      ],
+      "time": "night",
+      "horizon": 500,
+      "fx": [
+       "glow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "A Navy ship's radar loses an aircraft at the same spot. The tanker searches with its lights. There are no survivors.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(760,560) scale(1)\"><g transform=\"translate(0,0) scale(1)\" stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-260 -30 L260 -30 L230 30 L-240 30Z\" fill=\"#3a3a3e\"/><rect x=\"140\" y=\"-90\" width=\"80\" height=\"60\" fill=\"#e6dcc4\"/><rect x=\"-220\" y=\"-70\" width=\"60\" height=\"40\" fill=\"#e6dcc4\"/><rect x=\"160\" y=\"-130\" width=\"26\" height=\"40\" fill=\"#2a2a2a\"/><path d=\"M180 -80 L-120 -260 L40 -280Z\" fill=\"#fff6c0\" opacity=\".25\" stroke=\"none\"/></g></g>"
+       }
+      ],
+      "time": "night",
+      "storm": 1,
+      "horizon": 500,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Thirteen more men, lost while trying to find you.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "count",
+        "to": 13,
+        "at": 0.3,
+        "dur": 1.2,
+        "fs": 150,
+        "y": 330
+       },
+       {
+        "k": "text",
+        "text": "LOST SEARCHING",
+        "fs": 56,
+        "y": 480,
+        "c": "#fff",
+        "at": 0.8
+       }
+      ],
+      "color": "#2a2f3a",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "DEC 6  ·  THE SEARCH",
+   "yt_chapter": "Dec 6: The search",
+   "scenes": [
+    {
+     "text": "At first light, one of the biggest searches in history begins. Hundreds of boats and planes.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "plane",
+        "x": 640.0,
+        "y": 200.0,
+        "s": 0.26
+       },
+       {
+        "k": "plane",
+        "x": 531.6666666666666,
+        "y": 236.11111111111111,
+        "s": 0.26
+       },
+       {
+        "k": "plane",
+        "x": 748.3333333333334,
+        "y": 233.22222222222223,
+        "s": 0.26
+       },
+       {
+        "k": "plane",
+        "x": 423.3333333333333,
+        "y": 272.22222222222223,
+        "s": 0.26
+       },
+       {
+        "k": "plane",
+        "x": 856.6666666666667,
+        "y": 269.33333333333337,
+        "s": 0.26
+       },
+       {
+        "k": "plane",
+        "x": 200,
+        "y": 120,
+        "s": 0.22
+       },
+       {
+        "k": "plane",
+        "x": 1080,
+        "y": 140,
+        "s": 0.22,
+        "flip": true
+       }
+      ],
+      "time": "dawn",
+      "horizon": 470,
+      "badge": [
+       "DEC 6, 1945",
+       "DAWN"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "For five days they sweep the ocean, the beaches and the swamps, an area of hundreds of thousands of square miles.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<rect width=\"1280\" height=\"720\" fill=\"#2f6f8f\"/><g stroke=\"#1a1a1a\" stroke-width=\"5\" fill=\"#c9b88a\"><path d=\"M-20 -20 L330 -20 Q350 120 340 260 Q345 380 330 470 Q300 540 250 520 Q170 430 140 330 Q100 200 -20 160Z\"/><path d=\"M240 560 Q200 600 150 625 Q100 645 40 650\" fill=\"none\" stroke-width=\"9\" stroke-dasharray=\"14 10\"/><path d=\"M500 290 Q580 270 660 280 Q600 305 500 305Z\"/><path d=\"M680 250 Q720 290 712 380 Q690 330 680 250Z\"/><ellipse cx=\"440\" cy=\"470\" rx=\"10\" ry=\"16\"/><path d=\"M560 500 Q620 480 650 540 Q640 620 580 610 Q550 560 560 500Z\"/><ellipse cx=\"700\" cy=\"500\" rx=\"18\" ry=\"9\"/></g><text x=\"120\" y=\"300\" font-size=\"34\" font-weight=\"bold\" fill=\"#2a2018\">FLORIDA</text><text x=\"60\" y=\"690\" font-size=\"26\" font-weight=\"bold\" fill=\"#f3efe6\">FLORIDA KEYS</text><text x=\"770\" y=\"420\" font-size=\"32\" font-weight=\"bold\" fill=\"#f3efe6\">BAHAMAS</text><text x=\"900\" y=\"300\" font-size=\"40\" font-weight=\"bold\" fill=\"#9cc0d8\">ATLANTIC</text><circle cx=\"330\" cy=\"420\" r=\"12\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><text x=\"200\" y=\"408\" font-size=\"22\" font-weight=\"bold\" fill=\"#2a2018\">FT. LAUDERDALE</text><rect x=\"300\" y=\"40\" width=\"760\" height=\"560\" fill=\"#ffd24a\" opacity=\".22\" stroke=\"#e8c14a\" stroke-width=\"6\" stroke-dasharray=\"20 12\"/>"
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "They find old wrecks and floating junk. But not one piece of Flight 19. Not a single life raft.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "debris",
+        "n": 8,
+        "y": 520,
+        "h": 120
+       },
+       {
+        "k": "text",
+        "text": "NOTHING",
+        "fs": 90,
+        "y": 220,
+        "c": "#fff",
+        "at": "@not"
+       }
+      ],
+      "time": "grey",
+      "horizon": 420,
+      "focus": 640
+     }
+    },
+    {
+     "text": "As one Navy officer later put it: they just vanished.",
+     "v": {
+      "bg": "radio",
+      "items": [
+       {
+        "k": "p",
+        "role": "khaki45",
+        "x": 640,
+        "y": 640,
+        "s": 1.1,
+        "face": "sad"
+       }
+      ],
+      "bubble": {
+       "text": "VANISHED.",
+       "x": 640,
+       "y": 170,
+       "at": "@vanished"
+      },
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "THE LEGEND",
+   "yt_chapter": "The Bermuda Triangle legend",
+   "scenes": [
+    {
+     "text": "A Navy board blames Taylor's confusion. His mother won't accept it. There are no planes, no bodies, no proof, she says.",
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "p",
+        "role": "mom45",
+        "x": 640,
+        "y": 640,
+        "s": 1.15,
+        "face": "stern"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "1946",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "She fights. In the end, the Navy changes the official cause of the loss to: causes or reasons unknown.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "paper",
+        "title": "CAUSE: UNKNOWN",
+        "sub": "U.S. NAVY",
+        "rot": -2
+       }
+      ],
+      "color": "#2a2f3a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Unknown is all a storyteller needs. In 1964, a magazine article gives this stretch of ocean a new name: the Deadly Bermuda Triangle.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "text",
+        "text": "BERMUDA TRIANGLE",
+        "sub": "\"THE DEADLY ...\"  1964",
+        "fs": 74,
+        "y": 330,
+        "c": "#e8c14a",
+        "at": 0.3
+       }
+      ],
+      "color": "#3a2a4a",
+      "badge": [
+       "1964",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Books turn Flight 19 into a supernatural mystery. In a famous 1977 movie, the lost planes turn up in a desert, good as new.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<rect width=\"1280\" height=\"720\" fill=\"#f0d9a8\"/><path d=\"M-20 430 L1300 430 L1300 720 L-20 720Z\" fill=\"#d9b884\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M-20 430 Q300 330 600 400 Q900 300 1300 380 L1300 440 L-20 440Z\" fill=\"#c99a62\" stroke=\"#1a1a1a\" stroke-width=\"5\"/>"
+       },
+       {
+        "k": "plane",
+        "x": 420,
+        "y": 560,
+        "s": 0.5,
+        "gear": true
+       },
+       {
+        "k": "plane",
+        "x": 860,
+        "y": 570,
+        "s": 0.55,
+        "gear": true,
+        "flip": true
+       }
+      ],
+      "badge": [
+       "1977",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "In 1991, a search team does find five Avengers on the seabed off Florida. For a moment, it looks like the mystery is solved.",
+     "v": {
+      "bg": "underwater",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<path d=\"M-20 640 Q300 600 640 630 Q960 660 1300 620 L1300 740 L-20 740Z\" fill=\"#6a6a5a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/>"
+       },
+       {
+        "k": "plane",
+        "x": 380,
+        "y": 600,
+        "s": 0.45,
+        "bank": 6,
+        "c": "#3a4a52"
+       },
+       {
+        "k": "plane",
+        "x": 880,
+        "y": 610,
+        "s": 0.5,
+        "bank": -8,
+        "c": "#3a4a52"
+       },
+       {
+        "k": "p",
+        "role": "diver",
+        "x": 640,
+        "y": 470,
+        "s": 0.7,
+        "pose": "point",
+        "face": "look"
+       }
+      ],
+      "badge": [
+       "1991",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "But the numbers on the planes don't match. They're other training planes, lost in other years.",
+     "v": {
+      "bg": "underwater",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<path d=\"M-20 640 Q300 600 640 630 Q960 660 1300 620 L1300 740 L-20 740Z\" fill=\"#6a6a5a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/>"
+       },
+       {
+        "k": "plane",
+        "x": 640,
+        "y": 560,
+        "s": 0.8,
+        "bank": 6,
+        "c": "#3a4a52",
+        "num": "??"
+       },
+       {
+        "k": "text",
+        "text": "WRONG PLANES",
+        "fs": 72,
+        "y": 200,
+        "c": "#fff",
+        "at": "@don't"
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Most historians see nothing supernatural here. The government says this patch of ocean isn't more dangerous than any other busy sea.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<path d=\"M70 470 Q160 444 250 470Z\" fill=\"#c9b88a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M115 464 Q160 442 205 462\" fill=\"#4e8a4a\"/><path d=\"M360 470 Q420 444 480 470Z\" fill=\"#c9b88a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M390 464 Q420 442 450 462\" fill=\"#4e8a4a\"/><path d=\"M580 470 Q700 444 820 470Z\" fill=\"#c9b88a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M640 464 Q700 442 760 462\" fill=\"#4e8a4a\"/><path d=\"M960 470 Q1040 444 1120 470Z\" fill=\"#c9b88a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M1000 464 Q1040 442 1080 462\" fill=\"#4e8a4a\"/>"
+       }
+      ],
+      "time": "day",
+      "horizon": 430,
+      "badge": [
+       "TODAY",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "The likeliest answer is simple: five lost planes, out of fuel, in a storm. Probably north of the Bahamas, east of Florida.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<rect width=\"1280\" height=\"720\" fill=\"#2f6f8f\"/><g stroke=\"#1a1a1a\" stroke-width=\"5\" fill=\"#c9b88a\"><path d=\"M-20 -20 L330 -20 Q350 120 340 260 Q345 380 330 470 Q300 540 250 520 Q170 430 140 330 Q100 200 -20 160Z\"/><path d=\"M240 560 Q200 600 150 625 Q100 645 40 650\" fill=\"none\" stroke-width=\"9\" stroke-dasharray=\"14 10\"/><path d=\"M500 290 Q580 270 660 280 Q600 305 500 305Z\"/><path d=\"M680 250 Q720 290 712 380 Q690 330 680 250Z\"/><ellipse cx=\"440\" cy=\"470\" rx=\"10\" ry=\"16\"/><path d=\"M560 500 Q620 480 650 540 Q640 620 580 610 Q550 560 560 500Z\"/><ellipse cx=\"700\" cy=\"500\" rx=\"18\" ry=\"9\"/></g><text x=\"120\" y=\"300\" font-size=\"34\" font-weight=\"bold\" fill=\"#2a2018\">FLORIDA</text><text x=\"60\" y=\"690\" font-size=\"26\" font-weight=\"bold\" fill=\"#f3efe6\">FLORIDA KEYS</text><text x=\"770\" y=\"420\" font-size=\"32\" font-weight=\"bold\" fill=\"#f3efe6\">BAHAMAS</text><text x=\"900\" y=\"300\" font-size=\"40\" font-weight=\"bold\" fill=\"#9cc0d8\">ATLANTIC</text><circle cx=\"330\" cy=\"420\" r=\"12\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><text x=\"200\" y=\"408\" font-size=\"22\" font-weight=\"bold\" fill=\"#2a2018\">FT. LAUDERDALE</text><circle cx=\"640\" cy=\"150\" r=\"70\" fill=\"#ff6a4a\" opacity=\".35\" stroke=\"#ff6a4a\" stroke-width=\"6\"/>"
+       }
+      ],
+      "focus": 620
+     }
+    }
+   ]
+  },
+  {
+   "title": "THE ANSWER",
+   "yt_chapter": "Would you have survived?",
+   "scenes": [
+    {
+     "text": "So, would you have survived? If you climbed into one of those Avengers, almost certainly not. None of the fourteen men came back.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "count",
+        "to": 0,
+        "at": 0.3,
+        "dur": 0.6,
+        "fs": 150,
+        "y": 320,
+        "post": " / 14"
+       },
+       {
+        "k": "text",
+        "text": "FLIGHT 19",
+        "fs": 60,
+        "y": 470,
+        "c": "#fff",
+        "at": 0.6
+       }
+      ],
+      "color": "#2f4f78",
+      "badge": [
+       "DEC 5, 1945",
+       "WHO SURVIVED"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Neither did the thirteen men of Training 49. Twenty-seven men in all, and not one of them was ever found.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "count",
+        "to": 27,
+        "at": 0.3,
+        "dur": 1.4,
+        "fs": 150,
+        "y": 320
+       },
+       {
+        "k": "text",
+        "text": "NEVER FOUND",
+        "fs": 60,
+        "y": 470,
+        "c": "#fff",
+        "at": 0.8
+       }
+      ],
+      "color": "#3a2a3a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "If you made Allan Kosnar's choice, you lived. He just didn't feel like flying that day.",
+     "v": {
+      "bg": "airfield",
+      "items": [
+       {
+        "k": "p",
+        "role": "marine45",
+        "x": 640,
+        "y": 640,
+        "s": 1.15,
+        "look": {
+         "hat": "garrison",
+         "hatc": "#6b6a3e",
+         "hair": "#2a2018"
+        },
+        "face": "calm"
+       }
+      ],
+      "time": "dusk",
+      "focus": 640
+     }
+    },
+    {
+     "text": "And the sun? For more than an hour, it hung in the western sky, pointing home. The Navy's board wrote that if the flight had followed the directions it was given, it would have made it back.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "plane",
+        "x": 560,
+        "y": 250,
+        "s": 0.55
+       }
+      ],
+      "time": "dusk",
+      "horizon": 470,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Which choice would you have made? Stay with your leader, or fly toward the sun? Tell me in the comments. And subscribe, for a new true story every day.",
+     "v": {
+      "bg": "cockpit",
+      "items": [
+       {
+        "k": "p",
+        "role": "you45",
+        "x": 640,
+        "y": 720,
+        "s": 1.7,
+        "face": "look"
+       }
+      ],
+      "time": "dusk",
+      "bubble": {
+       "text": "THE LEADER?",
+       "x": 330,
+       "y": 160
+      },
+      "bubble2": {
+       "text": "THE SUN?",
+       "x": 960,
+       "y": 160,
+       "at": 2.0,
+       "tail": "right"
+      },
+      "badge": [
+       "DEC 5, 1945",
+       "YOUR CHOICE"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "label": "SKIP IT?",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+10%",
+   "title": "You Can Skip One Training Flight. Everyone on It Vanishes #Shorts",
+   "description": "December 5, 1945: Marine corporal Allan Kosnar asked to skip a routine training flight. It was Flight 19. Would you have flown? Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #POV #Flight19 #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "never came back.",
+     "prompt": null,
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "plane",
+        "x": 640.0,
+        "y": 250.0,
+        "s": 0.4
+       },
+       {
+        "k": "plane",
+        "x": 473.3333333333333,
+        "y": 305.55555555555554,
+        "s": 0.4
+       },
+       {
+        "k": "plane",
+        "x": 806.6666666666667,
+        "y": 301.11111111111114,
+        "s": 0.4
+       },
+       {
+        "k": "plane",
+        "x": 306.66666666666663,
+        "y": 361.1111111111111,
+        "s": 0.4
+       },
+       {
+        "k": "plane",
+        "x": 973.3333333333334,
+        "y": 356.6666666666667,
+        "s": 0.4
+       }
+      ],
+      "time": "dusk",
+      "horizon": 470,
+      "focus": 640
+     }
+    },
+    {
+     "text": "December 1945, Florida. You're a Marine, and you've already flown all the hours you need this month.",
+     "prompt": null,
+     "src": 14,
+     "fx": 560
+    },
+    {
+     "text": "This afternoon there's one more training flight. Five Navy bombers, out over the ocean and back.",
+     "prompt": null,
+     "src": 17
+    },
+    {
+     "text": "Even the flight leader asked to be excused. He was told no.",
+     "prompt": null,
+     "src": 13,
+     "fx": 560
+    },
+    {
+     "text": "You ask too, and you're allowed to stay on the ground. That's exactly what Allan Kosnar did.",
+     "prompt": null,
+     "src": 15,
+     "fx": 420
+    },
+    {
+     "text": "It was Flight 19. All five planes vanished. Kosnar stayed home. The fourteen men who flew that afternoon",
+     "prompt": null,
+     "src": 62
+    }
+   ]
+  },
+  {
+   "label": "EAST OR WEST?",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+10%",
+   "title": "You Have 1 Hour of Fuel and Your Leader Says Fly East #Shorts",
+   "description": "December 5, 1945: Flight 19 is lost off Florida, the sun is setting, and the leader turns east again. Would you break formation? Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #POV #Flight19 #BermudaTriangle #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "toward the sun.",
+     "prompt": null,
+     "src": 46,
+     "fx": 880
+    },
+    {
+     "text": "1945. You're in one of five Navy bombers, lost off Florida. Your leader's compasses are broken.",
+     "prompt": null,
+     "src": 30
+    },
+    {
+     "text": "He thinks the islands below are the Florida Keys. Most of the pilots think they're the Bahamas.",
+     "prompt": null,
+     "src": 32,
+     "fx": 300
+    },
+    {
+     "text": "On the radio, a voice snaps: if we would just fly west, we would get home.",
+     "prompt": null,
+     "src": 44
+    },
+    {
+     "text": "The sun is going down. The fuel is running low. Your leader says: turn east again.",
+     "prompt": null,
+     "src": 56
+    },
+    {
+     "text": "That was Flight 19. Every plane followed him, and none came back. Would you break formation, and fly west,",
+     "prompt": null,
+     "src": 47
+    }
+   ]
+  },
+  {
+   "label": "STENDEC",
+   "title": "Found Melting Out of a Glacier: A Plane Lost for 51 Years #Shorts",
+   "footer": "Subscribe: a new true story every day",
+   "standalone": true,
+   "style": "cartoon",
+   "rate": "+10%",
+   "description": "1947: the airliner Star Dust vanished over the Andes after sending one strange Morse word, STENDEC. In 1998, climbers found its engines in a glacier. Newest full story: {LONG_URL}\n\nAnimated story based on historical accounts. Sources: Argentine Air Force investigation (2000); NOVA/PBS, Vanished (2001); Wikipedia, 1947 BSAA Avro Lancastrian Star Dust accident.\n\n#History #Mystery #Andes #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "one strange word: STENDEC.",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,470) scale(1.4)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-150\" y=\"-20\" width=\"300\" height=\"40\" rx=\"6\" fill=\"#6b4226\"/><path d=\"M-90 -20 L80 -60\" stroke-width=\"14\" stroke-linecap=\"round\"/><circle cx=\"80\" cy=\"-62\" r=\"22\" fill=\"#2a2a2a\"/><circle cx=\"-100\" cy=\"-22\" r=\"12\" fill=\"#c9a54a\"/></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "STENDEC",
+        "fs": 72,
+        "y": 250,
+        "c": "#e8c14a",
+        "at": 0.2
+       }
+      ],
+      "color": "#2a2f3a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "1947. An airliner called Star Dust is crossing the Andes to Santiago. Eleven people on board.",
+     "prompt": null,
+     "v": {
+      "bg": "andes",
+      "items": [
+       {
+        "k": "plane",
+        "x": 640,
+        "y": 250,
+        "s": 0.7,
+        "liner": true,
+        "name": "STAR DUST"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "AUG 2, 1947",
+       "THE ANDES"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Minutes before landing, the radio operator taps out a Morse message ending in a word nobody understands.",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "p",
+        "role": "airman47",
+        "x": 640,
+        "y": 700,
+        "s": 1.5,
+        "face": "calm",
+        "look": {
+         "phones": 1
+        }
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,660) scale(0.9)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-150\" y=\"-20\" width=\"300\" height=\"40\" rx=\"6\" fill=\"#6b4226\"/><path d=\"M-90 -20 L80 -60\" stroke-width=\"14\" stroke-linecap=\"round\"/><circle cx=\"80\" cy=\"-62\" r=\"22\" fill=\"#2a2a2a\"/><circle cx=\"-100\" cy=\"-22\" r=\"12\" fill=\"#c9a54a\"/></g></g>"
+       }
+      ],
+      "color": "#3a4450",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Then the plane vanishes. For half a century, nobody finds a thing.",
+     "prompt": null,
+     "v": {
+      "bg": "andes",
+      "items": [
+       {
+        "k": "text",
+        "text": "VANISHED",
+        "fs": 70,
+        "y": 200,
+        "c": "#fff",
+        "at": 0.3
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "In 1998, climbers on Mount Tupungato find engine parts sticking out of the ice.",
+     "prompt": null,
+     "v": {
+      "bg": "andes",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g stroke=\"#1a1a1a\" stroke-width=\"4\"><ellipse cx=\"520\" cy=\"610\" rx=\"70\" ry=\"30\" fill=\"#4a4f56\"/><path d=\"M700 640 L780 590 L840 610 L760 650Z\" fill=\"#9aa0a8\"/><circle cx=\"900\" cy=\"630\" r=\"26\" fill=\"#3a3f46\"/><path d=\"M420 650 L470 620 L490 640Z\" fill=\"#9aa0a8\"/></g>"
+       },
+       {
+        "k": "p",
+        "role": "climber",
+        "x": 470,
+        "y": 650,
+        "s": 0.9,
+        "face": "shock",
+        "pose": "point"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "1998",
+       "MT. TUPUNGATO"
+      ],
+      "focus": 560
+     }
+    },
+    {
+     "text": "A hidden high wind had slowed the plane. The crew thought they'd cleared the mountains. They hadn't.",
+     "prompt": null,
+     "v": {
+      "bg": "andes",
+      "items": [
+       {
+        "k": "plane",
+        "x": 500,
+        "y": 240,
+        "s": 0.6,
+        "liner": true,
+        "dx": 200,
+        "dxDur": 5,
+        "dy": 60
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow",
+       "wind"
+      ],
+      "focus": 600
+     }
+    },
+    {
+     "text": "Nobody knows what the operator meant when he sent",
+     "prompt": null,
+     "v": {
+      "bg": "andes",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g stroke=\"#1a1a1a\" stroke-width=\"4\"><ellipse cx=\"520\" cy=\"610\" rx=\"70\" ry=\"30\" fill=\"#4a4f56\"/><path d=\"M700 640 L780 590 L840 610 L760 650Z\" fill=\"#9aa0a8\"/><circle cx=\"900\" cy=\"630\" r=\"26\" fill=\"#3a3f46\"/><path d=\"M420 650 L470 620 L490 640Z\" fill=\"#9aa0a8\"/></g>"
+       },
+       {
+        "k": "count",
+        "to": 51,
+        "at": 0.3,
+        "dur": 1.2,
+        "fs": 110,
+        "y": 200,
+        "post": " YEARS"
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "label": "2 COMPASSES",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+10%",
+   "title": "2 Broken Compasses Made 5 Navy Bombers Vanish #Shorts",
+   "description": "Flight 19, December 5, 1945: the leader's compasses failed and he was sure he was over the Florida Keys. Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #Flight19 #BermudaTriangle #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "his compasses stopped working.",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "compass",
+        "x": 640,
+        "y": 330,
+        "s": 1.5,
+        "dead": true
+       }
+      ],
+      "color": "#2a2f3a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Florida, 1945. Five Navy bombers take off on a three-hour training flight over the ocean.",
+     "prompt": null,
+     "src": 17
+    },
+    {
+     "text": "Halfway through, the leader radios: both my compasses are out. I'm sure I'm in the Keys.",
+     "prompt": null,
+     "src": 31
+    },
+    {
+     "text": "Most historians think he was over the Bahamas, far to the east.",
+     "prompt": null,
+     "src": 33,
+     "fx": 560
+    },
+    {
+     "text": "He leads them back and forth until night falls and the fuel runs out. None of the fourteen men is ever found.",
+     "prompt": null,
+     "src": 62
+    },
+    {
+     "text": "That was Flight 19, the start of the Bermuda Triangle legend. It all began the moment",
+     "prompt": null,
+     "src": 79
+    }
+   ]
+  },
+  {
+   "label": "TRAINING 49",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+10%",
+   "title": "The Rescue Plane That Vanished Looking for Flight 19 #Shorts",
+   "description": "December 5, 1945: a flying boat with 13 men took off to search for the lost Flight 19. Twenty minutes later, a tanker saw flames. Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #Flight19 #Mystery #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "it vanished too.",
+     "prompt": null,
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "plane",
+        "mariner": true,
+        "x": 640,
+        "y": 300,
+        "s": 0.55,
+        "lights": true
+       }
+      ],
+      "time": "night",
+      "horizon": 520,
+      "focus": 640
+     }
+    },
+    {
+     "text": "December 1945. Five Navy bombers called Flight 19 are lost somewhere off Florida, in the dark.",
+     "prompt": null,
+     "src": 62
+    },
+    {
+     "text": "A big flying boat takes off to find them. Thirteen men. Call sign: Training 49.",
+     "prompt": null,
+     "src": 67
+    },
+    {
+     "text": "Crews call this plane the flying gas tank, because fuel fumes can build up inside.",
+     "prompt": null,
+     "src": 66
+    },
+    {
+     "text": "About twenty minutes after takeoff, a tanker sees a burst of flame in the sky. A ship's radar loses the plane.",
+     "prompt": null,
+     "src": 70
+    },
+    {
+     "text": "No survivors were ever found. The plane sent to rescue Flight 19 flew for twenty minutes, and then",
+     "prompt": null,
+     "src": 71
+    }
+   ]
+  }
+ ]
+}

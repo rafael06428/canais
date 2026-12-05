@@ -8,7 +8,7 @@ const ease = x => { x = clamp(x); return x < .5 ? 2 * x * x : 1 - Math.pow(-2 * 
 const back = x => { x = clamp(x); const c = 1.9; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
 const rnd = i => { const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
-const INDOOR = ['engine', 'saloon', 'museum', 'below', 'cellar', 'room', 'desk', 'church', 'plain', 'black', 'underwater', 'club', 'lounge', 'foyer', 'kitchen', 'hospital', 'office'];
+const INDOOR = ['radio', 'engine', 'saloon', 'museum', 'below', 'cellar', 'room', 'desk', 'church', 'plain', 'black', 'underwater', 'club', 'lounge', 'foyer', 'kitchen', 'hospital', 'office'];
 const K = '#1a1a1a';
 let SHORT = null;   // set while drawing a vertical Short: {x0}      // outline colour
 const SW = 4;             // outline width
@@ -124,6 +124,17 @@ const ROLES = {
   owner76:  { coat: '#5a3d2a', hat: 'top', hatc: '#2a2a30', hair: '#3a2a1c', lapel: 1, long: 1, tie: '#b8a040' },
   tar76:    { coat: '#3b4a5a', cap: 'knit', capc: '#b8322a', beard: 1, hair: '#5a4030' },
   wife76:   { dress: '#3a3a52', bonnet: '#f3efe6' },
+  // 1945 Flight 19 / naval aviation
+  you45:    { coat: '#8a7a52', hat: 'flight', hatc: '#6b4226', zip: 1, hair: '#4a2f1c' },
+  flyer45:  { coat: '#5a4632', hat: 'flight', hatc: '#4a3222', zip: 1, hair: '#2b2018' },
+  taylor:   { coat: '#6b4a2e', hat: 'flight', hatc: '#3a2618', zip: 1, scarf: '#f3efe6', hair: '#3a2a1c' },
+  marine45: { coat: '#6b6a3e', hat: 'flight', hatc: '#5a4632', zip: 1, hair: '#6b4a2a' },
+  khaki45:  { coat: '#b8a678', hat: 'peak', hatc: '#b8a678', tie: '#5a4a2a', hair: '#3a2a1c' },
+  radio45:  { coat: '#c9b98a', hair: '#3a2a1c', phones: 1, tie: '#4a3a22' },
+  radio45b: { coat: '#1f2c4a', hat: 'dixie', navy: 1, phones: 1, hair: '#6b4a2a' },
+  mom45:    { dress: '#4a4a62', hair: '#9a9a9a', bob: 1 },
+  airman47: { coat: '#1f2c4a', hat: 'peak', hatc: '#1f2c4a', tie: '#1a1a1a', lapel: 1, hair: '#3a2a1c' },
+  climber:  { coat: '#d8462a', hat: 'beanie', hatc: '#2a4a6a', hair: '#3a2a1c', beard: 1 },
 };
 const FACES = {
   calm:  (b) => b ? `<path d="M-19 -4 L-7 -4 M7 -4 L19 -4" stroke="${K}" stroke-width="4" stroke-linecap="round"/>` : `<ellipse cx="-13" cy="-4" rx="4" ry="6"/><ellipse cx="13" cy="-4" rx="4" ry="6"/>`,
@@ -196,6 +207,7 @@ function person(it, t, lt, wind) {
     if (R.sash) body += `<path d="M-30 60 L36 150" stroke="${R.sash}" stroke-width="10"/>`;
     if (R.vest) body += `<path d="M-22 60 L22 60 L26 150 L-26 150 Z" fill="${R.vest}" stroke="${K}" stroke-width="3"/>`;
     if (R.lapel) body += `<path d="M-16 57 L0 96 L16 57 Z" fill="#f3efe6" stroke="${K}" stroke-width="2.5"/><path d="M-22 57 L0 110 L-12 57 M22 57 L0 110 L12 57" stroke="${K}" stroke-width="3" fill="none"/>`;
+    if (R.zip) body += `<path d="M0 60 L0 165" stroke="${K}" stroke-width="2.5"/><path d="M-30 60 L-18 80 L0 66 L18 80 L30 60" fill="#3a2618" stroke="${K}" stroke-width="3"/><rect x="-26" y="100" width="18" height="14" fill="none" stroke="${K}" stroke-width="2"/>`;
     if (R.tie) body += `<path d="M-5 62 L5 62 L8 104 L0 114 L-8 104 Z" fill="${R.tie}" stroke="${K}" stroke-width="2.5"/>`;
     if (R.bow) body += `<path d="M0 64 L-16 56 L-16 72 Z M0 64 L16 56 L16 72 Z" fill="${R.bow}" stroke="${K}" stroke-width="2"/>`;
     if (R.navy) body += `<path d="M-30 56 L-34 88 L0 104 L34 88 L30 56 Z" fill="#26375c" stroke="${K}" stroke-width="3"/><path d="M-30 64 L-31 84 L0 98 L31 84 L30 64" stroke="#fff" stroke-width="2.5" fill="none"/><path d="M-8 92 L0 112 L8 92" fill="#1a1a1a"/>`;
@@ -225,6 +237,8 @@ function person(it, t, lt, wind) {
   if (R.hat === 'top') front += `<path d="M-60 -16 Q0 -28 60 -16 Q56 -6 0 -12 Q-56 -6 -60 -16Z" fill="${R.hatc}" stroke="${K}" stroke-width="3.5"/><rect x="-34" y="-100" width="68" height="86" rx="4" fill="${R.hatc}" stroke="${K}" stroke-width="3.5"/><path d="M-33 -28 L33 -28" stroke="#5a4a5a" stroke-width="8"/>`;
   if (R.hat === 'peak') front += `<path d="M-50 -38 Q0 -70 50 -38 L42 -22 L-42 -22Z" fill="${R.hatc}" stroke="${K}" stroke-width="3.5"/><rect x="-42" y="-32" width="84" height="12" fill="#151518" stroke="${K}" stroke-width="3"/><path d="M-42 -20 Q-6 -2 40 -16 L42 -20Z" fill="#151518" stroke="${K}" stroke-width="3"/><circle cx="0" cy="-44" r="6" fill="#e2bd4e" stroke="${K}" stroke-width="2"/>`;
   if (R.hat === 'hard') front += `<path d="M-60 -14 L60 -14 L56 -6 L-56 -6Z" fill="${R.hatc}" stroke="${K}" stroke-width="3.5"/><path d="M-42 -14 Q-40 -62 0 -62 Q40 -62 42 -14 Z" fill="${R.hatc}" stroke="${K}" stroke-width="3.5"/>`;
+  if (R.hat === 'flight') { back += `<path d="M-44 -6 Q-48 30 -30 40 L-24 4Z M44 -6 Q48 30 30 40 L24 4Z" fill="${R.hatc}" stroke="${K}" stroke-width="3"/>`; front += `<path d="M-45 0 Q-46 -54 0 -56 Q46 -54 45 0 Q40 -22 0 -26 Q-40 -22 -45 0Z" fill="${R.hatc}" stroke="${K}" stroke-width="3.5"/><path d="M-40 -30 Q0 -40 40 -30" stroke="#3a3a3a" stroke-width="7" fill="none"/><circle cx="-14" cy="-34" r="11" fill="#9fd0e8" stroke="${K}" stroke-width="3"/><circle cx="14" cy="-34" r="11" fill="#9fd0e8" stroke="${K}" stroke-width="3"/>`; }
+  if (R.phones) front += `<path d="M-44 -4 Q-46 -62 0 -62 Q46 -62 44 -4" stroke="#2a2a2a" stroke-width="6" fill="none"/><rect x="-54" y="-18" width="16" height="30" rx="6" fill="#2a2a2a"/><rect x="38" y="-18" width="16" height="30" rx="6" fill="#2a2a2a"/>`;
   if (R.hat === 'beanie') front += `<path d="M-42 -14 Q-40 -58 0 -58 Q40 -58 42 -14 Z" fill="${R.hatc}" stroke="${K}" stroke-width="3.5"/>`;
   if (R.glasses) front += `<circle cx="-13" cy="-4" r="11" fill="none" stroke="${K}" stroke-width="3"/><circle cx="13" cy="-4" r="11" fill="none" stroke="${K}" stroke-width="3"/><path d="M-2 -4 L2 -4" stroke="${K}" stroke-width="3"/>`;
   if (R.bonnet) front += `<path d="M-48 8 Q-52 -52 0 -54 Q52 -52 48 8 Q40 -30 0 -32 Q-40 -30 -48 8Z" fill="${R.bonnet}" stroke="${K}" stroke-width="3.5"/>`;
@@ -480,6 +494,45 @@ function car(it, t, lt) {   // 1940s car or fire engine (truck: true)
    <circle cx="${-100 * w}" cy="-16" r="30" fill="#1a1a1a"/><circle cx="${-100 * w}" cy="-16" r="12" fill="#8a8a90"/><circle cx="${110 * w}" cy="-16" r="30" fill="#1a1a1a"/><circle cx="${110 * w}" cy="-16" r="12" fill="#8a8a90"/><circle cx="${165 * w}" cy="-56" r="10" fill="${flash}" stroke="${K}" stroke-width="2"/></g>`;
 }
 function piano(it) { const x = it.x || 640, y = it.y || 560, s = it.s || 1; return `<g transform="translate(${x},${y}) scale(${s})"><path d="M-120 -40 L-120 -170 Q40 -200 120 -110 L120 -40 Z" fill="#1a1a1e" stroke="${K}" stroke-width="${SW}"/><rect x="-130" y="-60" width="260" height="24" fill="#f3efe6" stroke="${K}" stroke-width="3"/>${Array.from({ length: 12 }, (_, i) => `<rect x="${-124 + i * 21}" y="-60" width="10" height="14" fill="#1a1a1a"/>`).join('')}<rect x="-110" y="-36" width="14" height="36" fill="#1a1a1e"/><rect x="96" y="-36" width="14" height="36" fill="#1a1a1e"/></g>`; }
+function plane(it, t, lt, storm) {   // TBM Avenger side view (nose right). liner: 4-engine airliner; mariner: PBM flying boat
+  const s = it.s || 1, flip = it.flip ? -1 : 1;
+  const k = ease(clamp(lt / (it.dxDur || 6)));
+  let x = (it.x || 640) + (it.dx || 0) * k, y = (it.y || 300) + Math.sin(t * 1.6 + (it.x || 0)) * (5 + storm * 6) + (it.dy || 0) * k;
+  let rot = (it.bank || 0) + Math.sin(t * 1.1 + (it.x || 0)) * (1 + storm * 2.5);
+  const sk = it.sink ? ease(clamp((lt - (it.sinkAt || 0)) / (it.sinkDur || 3))) : 0;
+  if (sk) { rot += 12 * sk; y += it.sink * 260 * sk; }
+  const prop = Math.abs(Math.cos(t * 40)), c = it.c || '#34557e', K2 = K;
+  let body = '';
+  if (it.mariner) {
+    const c2 = it.c || '#4a6a8a';
+    body = `<path d="M-300 -10 L-220 -40 L120 -44 Q200 -40 230 -10 Q200 40 120 46 L-120 40 Q-250 30 -300 -10Z" fill="${c2}" stroke="${K2}" stroke-width="${SW}"/><path d="M-200 30 L180 38" stroke="#e6e8ea" stroke-width="12"/>`
+      + `<path d="M-300 -10 L-330 -110 L-290 -110 L-250 -36Z" fill="${c2}" stroke="${K2}" stroke-width="${SW}"/><path d="M-120 -60 L-60 -150 L140 -150 L60 -60" fill="none"/>`
+      + `<path d="M-260 -70 L360 -110 L370 -90 L-250 -50Z" fill="${c2}" stroke="${K2}" stroke-width="${SW}"/>`
+      + [[-20], [180]].map(([ex]) => `<ellipse cx="${ex}" cy="-82" rx="64" ry="22" fill="#3a3f46" stroke="${K2}" stroke-width="3.5"/><ellipse cx="${ex + 66}" cy="-82" rx="8" ry="${10 + 56 * prop}" fill="#cfd6dc" opacity=".55"/>`).join('')
+      + `<rect x="100" y="-40" width="70" height="22" rx="8" fill="#bfe3f2" stroke="${K2}" stroke-width="3"/>` + (it.lights ? `<circle cx="225" cy="-10" r="9" fill="#ffe08a"/>` : '');
+  } else if (it.liner) {
+    const c2 = it.c || '#c9ccd2';
+    body = `<path d="M-280 -14 Q-120 -40 120 -36 Q230 -30 260 0 Q230 26 120 30 Q-120 34 -280 10Z" fill="${c2}" stroke="${K2}" stroke-width="${SW}"/>`
+      + Array.from({ length: 7 }, (_, i) => `<circle cx="${-150 + i * 40}" cy="-10" r="8" fill="#9fd0e8" stroke="${K2}" stroke-width="2.5"/>`).join('')
+      + `<path d="M-250 -14 L-290 -100 L-262 -100 L-220 -24Z" fill="${c2}" stroke="${K2}" stroke-width="${SW}"/><path d="M200 -26 Q220 -34 240 -16 L200 -12Z" fill="#9fd0e8" stroke="${K2}" stroke-width="3"/>`
+      + `<ellipse cx="30" cy="14" rx="170" ry="15" fill="${it.c2 || '#9aa0a8'}" stroke="${K2}" stroke-width="3.5"/>`
+      + [-40, 80].map(ex => `<ellipse cx="${ex}" cy="20" rx="46" ry="17" fill="#4a4f56" stroke="${K2}" stroke-width="3"/><ellipse cx="${ex + 48}" cy="20" rx="6" ry="${8 + 44 * prop}" fill="#cfd6dc" opacity=".55"/>`).join('')
+      + (it.name ? `<text x="-60" y="-16" font-size="20" font-weight="bold" fill="#1d2f4f">${esc(it.name)}</text>` : '');
+  } else {
+    body = `<path d="M-250 -18 Q-120 -40 40 -46 Q150 -50 205 -24 Q222 0 205 26 Q150 44 40 40 Q-120 30 -250 6Z" fill="${c}" stroke="${K2}" stroke-width="${SW}"/>`
+      + `<path d="M-230 -14 L-285 -125 L-250 -128 L-180 -30Z" fill="${c}" stroke="${K2}" stroke-width="${SW}"/><path d="M-250 -2 L-320 -12 L-310 6 L-240 10Z" fill="${c}" stroke="${K2}" stroke-width="3.5"/>`
+      + `<path d="M-120 -40 Q-110 -78 -40 -80 L110 -76 Q140 -70 140 -46Z" fill="#bfe3f2" stroke="${K2}" stroke-width="3.5"/><path d="M-60 -79 L-56 -42 M10 -79 L12 -44 M80 -77 L80 -46" stroke="${K2}" stroke-width="3"/>`
+      + `<circle cx="-118" cy="-52" r="28" fill="#bfe3f2" stroke="${K2}" stroke-width="3.5"/><path d="M-118 -52 L-160 -60" stroke="${K2}" stroke-width="5"/>`
+      + `<ellipse cx="40" cy="18" rx="130" ry="15" fill="${it.c2 || '#2a4668'}" stroke="${K2}" stroke-width="3.5"/>`
+      + `<circle cx="-40" cy="-4" r="22" fill="#1d2f4f" stroke="#f3efe6" stroke-width="3"/><path d="M-40 -20 L-35 -8 L-22 -8 L-32 0 L-28 12 L-40 5 L-52 12 L-48 0 L-58 -8 L-45 -8Z" fill="#f3efe6"/>`
+      + `<path d="M205 -24 Q228 0 205 26" fill="#3a3f46" stroke="${K2}" stroke-width="3.5"/><ellipse cx="226" cy="0" rx="12" ry="${10 + 74 * prop}" fill="#cfd6dc" opacity=".5"/><circle cx="226" cy="0" r="9" fill="#3a3f46"/>`
+      + (it.num ? `<text x="70" y="8" text-anchor="middle" font-size="24" font-weight="bold" fill="#f3efe6">${esc(it.num)}</text>` : '')
+      + (it.gear ? `<path d="M60 30 L60 66 M-200 8 L-206 30" stroke="${K2}" stroke-width="6"/><circle cx="60" cy="72" r="18" fill="#1a1a1a"/><circle cx="-206" cy="34" r="9" fill="#1a1a1a"/>` : '')
+      + (it.lights ? `<circle cx="-280" cy="-118" r="7" fill="#fff" opacity="${.5 + .5 * Math.sin(t * 8)}"/><circle cx="60" cy="20" r="7" fill="#ff4a3a"/>` : '');
+  }
+  const splash = sk > .55 ? `<g transform="translate(${x + 120 * flip * s},${(it.y || 300) + it.sink * 200})">${[0, 1, 2, 3, 4].map(i => `<path d="M${-80 + i * 40} 0 q${-10 + i * 5} ${-80 - 40 * rnd(i)} ${10 - i * 4} ${-140 * (sk - .5)}" stroke="#f3f8fb" stroke-width="12" fill="none" opacity="${1.6 - sk}" stroke-linecap="round"/>`).join('')}</g>` : '';
+  return `<g transform="translate(${x},${y}) rotate(${rot * flip}) scale(${flip * s},${s})">${body}</g>${splash}`;
+}
 function wreck(it, t, lt) {   // a wooden hull resting on the seabed, with its name
   const x = it.x || 640, y = it.y || 560, s = it.s || 1, lt2 = clamp((lt - (it.lightAt || 0)) / 1.5);
   return `<g transform="translate(${x},${y}) scale(${s})"><circle cx="0" cy="-90" r="${200 + 80 * lt2}" fill="url(#lamp)" opacity="${.15 + .5 * lt2}"/><path d="M-300 -40 L-270 30 Q0 60 270 30 L320 -80 L-300 -80 Z" fill="#3a2a1e" stroke="${K}" stroke-width="${SW}"/><path d="M-290 -50 Q0 -30 310 -60" stroke="#e8e0cc" stroke-width="10" fill="none"/>
@@ -683,6 +736,36 @@ const BG = {
     o += `<rect y="${hz}" width="1280" height="${720 - hz}" fill="${SEA[key]}"/>` + waves(t, hz + 30, st, '#d6eef8');
     return o;
   },
+  airfield(v, t) {  // NAS Fort Lauderdale 1945: hangar, control tower, palms, runway
+    const hz = 470; let o = skyBg(v, t, hz);
+    o += `<rect y="${hz}" width="1280" height="${720 - hz}" fill="#cdbf8e"/><rect y="560" width="1280" height="90" fill="#8a8a86"/><path d="M0 605 L1280 605" stroke="#f3efe6" stroke-width="6" stroke-dasharray="60 40"/>`;
+    o += `<g stroke="${K}" stroke-width="${SW}"><path d="M40 ${hz} L40 330 Q240 220 440 330 L440 ${hz}Z" fill="#9aa0a4"/><rect x="150" y="380" width="180" height="${hz - 380}" fill="#4a4e52"/></g><text x="240" y="355" text-anchor="middle" font-size="22" font-weight="bold" fill="#1d2f4f">${esc(v.label || 'NAS FORT LAUDERDALE')}</text>`;
+    o += `<g stroke="${K}" stroke-width="${SW}"><rect x="1000" y="300" width="60" height="${hz - 300}" fill="#e6dcc4"/><rect x="975" y="250" width="110" height="60" fill="#bfe3f2"/><path d="M965 250 L1095 250 L1080 232 L980 232Z" fill="#6b6258"/></g>`;
+    o += [560, 640, 1180].map((px, i) => `<g transform="translate(${px},${hz})"><path d="M-6 0 Q-2 -90 6 -170" stroke="#7a5a3a" stroke-width="12" fill="none"/>${[-2, -1, 0, 1, 2].map(k2 => `<path d="M6 -170 q${k2 * 34} -26 ${k2 * 66} ${8 + Math.abs(k2) * 20}" stroke="#3f8a4a" stroke-width="12" fill="none" stroke-linecap="round"/>`).join('')}</g>`).join('');
+    return o;
+  },
+  cockpit(v, t) {   // inside an Avenger cockpit, looking forward: sea + sky through the canopy, panel below
+    const key = skyKey(v), st = v.storm || 0, hz = v.horizon || 360, tilt = (v.tilt || 0) * Math.sin(t * .7) + st * 2 * Math.sin(t * 1.3);
+    let o = `<g transform="rotate(${tilt} 640 ${hz})">${skyBg(v, t, hz)}<rect x="-300" y="${hz}" width="1900" height="900" fill="${SEA[key]}"/>${waves(t, hz + 30, st, '#d6eef8')}${(v.isles || []).map(([ix, iw]) => `<path d="M${ix - iw} ${hz + 26} Q${ix} ${hz + 6} ${ix + iw} ${hz + 26}Z" fill="#c9b88a" stroke="${K}" stroke-width="3"/><path d="M${ix - iw * .5} ${hz + 18} Q${ix} ${hz + 2} ${ix + iw * .4} ${hz + 16}" fill="#4e8a4a"/>`).join('')}</g>`;
+    o += `<g stroke="${K}" stroke-width="${SW}"><path d="M-20 -20 L300 -20 L230 470 L-20 470Z M1300 -20 L980 -20 L1050 470 L1300 470Z" fill="#3a4446"/><path d="M300 -20 L980 -20 L960 40 L320 40Z" fill="#3a4446"/><path d="M640 40 L640 470" stroke="#3a4446" stroke-width="16"/>`;
+    o += `<path d="M-20 450 Q640 400 1300 450 L1300 740 L-20 740Z" fill="#2c3234"/></g>`;
+    o += [[200, 560], [400, 590], [880, 590], [1080, 560]].map(([gx, gy], i) => `<circle cx="${gx}" cy="${gy}" r="58" fill="#1d2124" stroke="${K}" stroke-width="5"/><circle cx="${gx}" cy="${gy}" r="46" fill="#111"/><path d="M${gx} ${gy} L${gx + 38 * Math.cos(t * (i + 1) * .3 + i)} ${gy + 38 * Math.sin(t * (i + 1) * .3 + i)}" stroke="#f3efe6" stroke-width="4"/>`).join('');
+    return o;
+  },
+  radio(v, t) {     // radio / operations room: green walls, chart of Florida, radio racks, desk
+    let o = `<rect width="1280" height="720" fill="#7a8a78"/><rect y="560" width="1280" height="160" fill="#5a4a3a"/><rect y="540" width="1280" height="30" fill="#6b4226" stroke="${K}" stroke-width="${SW}"/>`;
+    o += `<g stroke="${K}" stroke-width="${SW}"><rect x="460" y="80" width="360" height="300" fill="#e8dcb8"/><path d="M560 120 L600 110 L640 200 L690 300 L680 350 L650 330 L610 250 L570 160Z" fill="#c9b88a" stroke-width="3"/>${[[740, 260], [770, 300], [720, 320]].map(([a, b]) => `<ellipse cx="${a}" cy="${b}" rx="14" ry="8" fill="#c9b88a" stroke-width="2.5"/>`).join('')}</g>`;
+    o += [80, 1000].map(rx => `<g stroke="${K}" stroke-width="${SW}"><rect x="${rx}" y="120" width="200" height="420" fill="#4a5048"/>${[0, 1, 2].map(r => `<rect x="${rx + 20}" y="${150 + r * 130}" width="160" height="100" fill="#3a3f3a" stroke-width="3"/><circle cx="${rx + 60}" cy="${200 + r * 130}" r="18" fill="#2a2a2a" stroke-width="3"/><circle cx="${rx + 140}" cy="${185 + r * 130}" r="9" fill="${(Math.sin(t * 5 + r + rx) > 0) ? '#ffb02e' : '#7a5a2a'}" stroke-width="2"/>`).join('')}</g>`).join('');
+    return o;
+  },
+  andes(v, t) {     // snowy Andes peaks and a glacier
+    const hz = 520; let o = skyBg(v, t, hz);
+    o += `<g stroke="${K}" stroke-width="${SW}"><path d="M-20 ${hz} L120 260 L260 380 L420 170 L560 330 L700 120 L860 300 L1000 200 L1160 340 L1300 240 L1300 ${hz}Z" fill="#6a6f7a"/>`
+      + `<path d="M380 230 L420 170 L470 230 L440 220 L420 240Z M660 180 L700 120 L750 190 L720 175 L700 200Z M960 250 L1000 200 L1040 260 L1010 245Z" fill="#f3f6f8" stroke-width="3"/>`
+      + `<path d="M-20 720 L-20 ${hz} Q300 470 560 560 Q800 520 1300 ${hz} L1300 720Z" fill="#e8eef2"/><path d="M420 720 Q520 600 700 560 Q860 600 900 720Z" fill="#cfe0ea"/></g>`
+      + [0, 1, 2, 3].map(i => `<path d="M${500 + i * 90} 700 q30 -60 70 -80" stroke="#9ab8c8" stroke-width="4" fill="none"/>`).join('');
+    return o;
+  },
   black(v, t) { return `<rect width="1280" height="720" fill="${v.color || '#0c0f14'}"/>`; },
   plain(v, t) { return `<rect width="1280" height="720" fill="${v.color || '#e9e2d0'}"/>`; },
 };
@@ -751,6 +834,13 @@ function items(v, t, lt) {
         return `<g transform="translate(${x},${y}) rotate(${r}) scale(${(it.flip ? -1 : 1) * s2},${s2})">${sail}${crew}<path d="M-170 -14 Q0 40 170 -14 L150 22 Q0 62 -150 22Z" fill="#7a4e2d" stroke="${K}" stroke-width="${SW}"/><path d="M-160 -6 Q0 40 160 -6" stroke="#c9a06a" stroke-width="4" fill="none"/>${it.name ? `<text x="0" y="28" text-anchor="middle" font-size="22" font-weight="bold" fill="#f3efe6">${it.name}</text>` : ''}</g>`; }
       case 'barrel': { const x = it.x || 640, y = it.y || 600, s2 = it.s || 1; return `<g transform="translate(${x},${y}) scale(${s2})"><path d="M-40 0 Q-52 -60 -40 -120 L40 -120 Q52 -60 40 0Z" fill="#8a5a34" stroke="${K}" stroke-width="4"/><path d="M-46 -30 L46 -30 M-46 -90 L46 -90" stroke="#3a3a3a" stroke-width="7"/>${it.label ? `<text x="0" y="-52" text-anchor="middle" font-size="22" font-weight="bold" fill="#f3efe6">${it.label}</text>` : ''}</g>`; }
       case 'raw': return it.svg || '';
+      case 'plane': return plane(it, t, ilt, st);
+      case 'compass': { const x = it.x || 640, y = it.y || 360, s2 = it.s || 1, a = it.dead ? (40 * Math.sin(t * 1.7) + 90 * Math.sin(t * .6) + 20 * Math.sin(t * 5.3)) : (it.a || 0);
+        return `<g transform="translate(${x},${y}) scale(${s2})"><circle r="120" fill="#2a2e30" stroke="${K}" stroke-width="6"/><circle r="98" fill="#f3efe6" stroke="${K}" stroke-width="4"/>${['N','E','S','W'].map((c, i) => `<text x="${Math.sin(i * 1.5708) * 72}" y="${-Math.cos(i * 1.5708) * 72 + 12}" text-anchor="middle" font-size="34" font-weight="bold" fill="${c === 'N' ? '#b8322a' : '#1a1a1a'}">${c}</text>`).join('')}<g transform="rotate(${a})"><path d="M0 -62 L14 0 L0 62 L-14 0Z" fill="#b8322a" stroke="${K}" stroke-width="3"/><path d="M0 62 L14 0 L-14 0Z" fill="#3a3a3a"/></g><circle r="9" fill="#d9b44a" stroke="${K}" stroke-width="3"/></g>`; }
+      case 'fuel': { const x = it.x || 640, y = it.y || 380, s2 = it.s || 1, k = ease(clamp((ilt - (it.at || 0)) / (it.dur || 2.5))), v0 = it.from ?? 1, v1 = it.to ?? .1, val = v0 + (v1 - v0) * k, a = -120 + 240 * val, warn = val < .2 && Math.sin(t * 10) > 0;
+        return `<g transform="translate(${x},${y}) scale(${s2})"><circle r="120" fill="#2a2e30" stroke="${K}" stroke-width="6"/><circle r="98" fill="#1d2124"/><path d="M-85 49 A98 98 0 0 1 -49 -85" stroke="#b8322a" stroke-width="14" fill="none"/><text x="-60" y="58" font-size="26" font-weight="bold" fill="#f3efe6">E</text><text x="44" y="58" font-size="26" font-weight="bold" fill="#f3efe6">F</text><text y="58" text-anchor="middle" font-size="22" font-weight="bold" fill="#d9c27a">FUEL</text><g transform="rotate(${a})"><path d="M-5 0 L0 -80 L5 0Z" fill="${warn ? '#ff3a2a' : '#f3efe6'}" stroke="${K}" stroke-width="2"/></g><circle r="10" fill="#8a8a8a"/></g>`; }
+      case 'radioset': { const x = it.x || 640, y = it.y || 600, s2 = it.s || 1, on = .6 + .4 * Math.sin(t * 6);
+        return `<g transform="translate(${x},${y}) scale(${s2})"><rect x="-170" y="-200" width="340" height="200" rx="8" fill="#4a5048" stroke="${K}" stroke-width="${SW}"/><rect x="-150" y="-180" width="150" height="70" fill="#d9c98a" stroke="${K}" stroke-width="3"/><path d="M-140 -130 L-10 -130" stroke="${K}" stroke-width="2"/><path d="M${-130 + (t * 20 % 110)} -175 L${-130 + (t * 20 % 110)} -115" stroke="#b8322a" stroke-width="4"/>${[-110, -50, 30, 100].map((cx, i) => `<circle cx="${cx}" cy="-60" r="${i > 1 ? 24 : 18}" fill="#2a2a2a" stroke="${K}" stroke-width="3"/><path d="M${cx} -60 L${cx + 12} ${-72}" stroke="#ddd" stroke-width="3"/>`).join('')}<circle cx="60" cy="-150" r="14" fill="#ffb02e" opacity="${on}" stroke="${K}" stroke-width="3"/><circle cx="110" cy="-150" r="14" fill="#5fd04a" opacity="${1.4 - on}" stroke="${K}" stroke-width="3"/></g>`; }
       case 'gold': { const x = it.x || 640, y = it.y || 560, s2 = it.s || 1, n = it.n || 6, sh = .5 + .5 * Math.sin(t * 4);
         let o = ''; for (let i = 0; i < n; i++) { const r = Math.floor(i / 3), c = i % 3; o += `<path d="M${-110 + c * 74 + r * 36} ${-r * 34} l14 -22 l52 0 l14 22 Z" fill="#e8b928" stroke="${K}" stroke-width="3.5"/>`; }
         for (let i = 0; i < 10; i++) o += `<ellipse cx="${-150 + i * 34}" cy="${18 + (i % 2) * 6}" rx="16" ry="7" fill="#f0c840" stroke="${K}" stroke-width="2.5"/>`;

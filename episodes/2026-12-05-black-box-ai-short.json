@@ -1,0 +1,47 @@
+{
+ "slug": "black-box-ai",
+ "title": "Why Every Plane's Black Box Is Actually Orange",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "chapters": [],
+ "shorts": [
+  {
+   "label": "BLACK BOX",
+   "title": "Why Every Plane's Black Box Is Actually Orange #Shorts",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+12%",
+   "standalone": true,
+   "style": "ai",
+   "description": "In 1934 a plane called Miss Hobart vanished near Australia and nine-year-old David Warren lost his father. He grew up to invent the flight recorder we call the black box. Newest full story: {LONG_URL}\n\nAI-generated visuals and AI narration, based on historical accounts (Australian Defence Science and Technology Group, \"Dr David Warren\"; National Museum of Australia, \"Black box invented\"; Wikipedia, \"David Warren (inventor)\").\n\n#History #Aviation #BlackBox #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "it isn't black at all.",
+     "prompt": "vertical 9:16 cinematic photo-realistic photo, film grain, no text, no letters. a bright orange rectangular metal box with white reflective stripes lying on a clean white laboratory table, studio light, close-up"
+    },
+    {
+     "text": "1934. The plane Miss Hobart vanishes over the sea near Australia. A nine-year-old boy loses his father.",
+     "prompt": "vertical 9:16 cinematic photo-realistic photo, 1930s, sepia tones, film grain, no text, no letters. a small silver twin-engine propeller airliner flying low over a grey stormy sea under dark clouds"
+    },
+    {
+     "text": "Years later, that boy, David Warren, is a scientist investigating jet crashes.",
+     "prompt": "vertical 9:16 cinematic photo-realistic photo, 1950s, film grain, no text, no letters. a serious man with glasses in a white lab coat examining a twisted piece of aircraft aluminium on a workbench, warm lamp light"
+    },
+    {
+     "text": "His idea: a recorder that saves the pilots' voices and the instruments.",
+     "prompt": "vertical 9:16 cinematic photo-realistic photo, 1950s, film grain, no text, no letters. two pilots seen from behind in an old airliner cockpit full of round dials, a small metal box with a spool of wire in the foreground"
+    },
+    {
+     "text": "At first, almost nobody wants it. He keeps building it anyway.",
+     "prompt": "vertical 9:16 cinematic photo-realistic photo, 1950s, film grain, no text, no letters. a man with glasses in a cardigan soldering wires inside a small metal box in a cluttered home garage workshop at night, desk lamp"
+    },
+    {
+     "text": "In 1967, Australia becomes the first country to require one.",
+     "prompt": "vertical 9:16 cinematic photo-realistic photo, film grain, no text, no letters. a large white passenger jet taking off at sunset, wheels just leaving the runway, orange sky"
+    },
+    {
+     "text": "It's painted bright orange, so searchers can find it. We call it the black box, but",
+     "prompt": null
+    }
+   ]
+  }
+ ]
+}
