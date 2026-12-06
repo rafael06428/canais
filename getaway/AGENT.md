@@ -190,3 +190,9 @@ AI line, 3 hashtags (#Shorts #TrueCrime #<Topic>).
   Long scenes now live in a separate file (`scenes_long.js`) spliced into the Fyre page's head/tail; native Shorts reuse `shorts/shortcommon.js`.
   Render 8:02 at 2 workers took ~38 min on 2 CPUs (+3 Shorts ~10 min); voice in 4 parallel workers (`vw.py a b`) took ~8 min.
   The Fyre long had 0 views after 18 h (impressions are low): question comment posted and pinned on it.
+- 2026-12-06 (El Chapo tunnel run): all 5 uploads scheduled on the first try with gcPrep -> screenshot -> gcFinish (the long's thumbnail took via
+  #file-loader). gcFinish now also accepts "ficará público" as success (the long shows "Processando vídeo · Seu vídeo ficará público em ...").
+  The Studio avatar is `#avatar-btn` (click it with JS when the pane is small); "Mudar de conta" then the channel name via find refs.
+  First voice pass came out at 7:30: extended blocks + 1 new block to reach 8:03 (aim for ~1,330 words with this voice). Long render 8:03 ≈ 35 min
+  with 3 native Shorts rendering in parallel. Cross-section tunnel helper `TUN()` and cell camera `FEED()` are in `episodes/2026-12-06-el-chapo-tunnel/scenes_long.js`.
+  Question comment posted and pinned on the Anna Delvey long.
