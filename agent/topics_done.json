@@ -569,5 +569,57 @@
    }
   ],
   "pending": []
+ },
+ {
+  "date": "2026-12-06",
+  "slug": "halifax-explosion-1917",
+  "title": "24 Hours in the Halifax Explosion, 1917: Would You Have Survived?",
+  "long_url": "https://youtu.be/8SE0kwCZjvY",
+  "shorts": [
+   {
+    "title": "You Have 20 Minutes Before This Burning Ship Explodes",
+    "url": "https://youtube.com/shorts/bZAJvDnjXfU",
+    "kind": "cut",
+    "style": "cartoon",
+    "publish_at": "2026-12-06 16:00"
+   },
+   {
+    "title": "Found 52 Meters Down: A Ship Still Full of Christmas Trees",
+    "url": "https://youtube.com/shorts/z5jEDFD5IW0",
+    "kind": "standalone",
+    "style": "ai",
+    "publish_at": "2026-12-06 19:30"
+   },
+   {
+    "title": "You're on a Ship With 2,900 Tons of Explosives. It's on Fire",
+    "url": "https://youtube.com/shorts/MOWf5_V_Fhw",
+    "kind": "cut",
+    "style": "cartoon",
+    "publish_at": "2026-12-06 23:00"
+   },
+   {
+    "title": "The Dog That Swam a Rope to a Shipwreck",
+    "url": "https://youtube.com/shorts/wUgJzpBoGXs",
+    "kind": "standalone",
+    "style": "cartoon",
+    "publish_at": "2026-12-07 02:30"
+   },
+   {
+    "title": "Your Window Decided If You Survived the Halifax Explosion",
+    "url": "https://youtube.com/shorts/iEjkSJ5ZFvw",
+    "kind": "cut",
+    "style": "cartoon",
+    "publish_at": "2026-12-07 06:00"
+   },
+   {
+    "title": "This Telegraph Message Stopped Trains Before a City Exploded",
+    "url": "https://youtube.com/shorts/v_zmsmSVNfc",
+    "kind": "cut",
+    "style": "cartoon",
+    "publish_at": "2026-12-07 09:30"
+   }
+  ],
+  "copied_formula": "Found With a Homemade Tube: A Warship Lost for 333 Years (722 views) -> Found 52 Meters Down: A Ship Still Full of Christmas Trees; also You Have 30 Hours on a Ship Carrying 10 Tons of Gold (680) -> You're on a Ship With 2,900 Tons of Explosives",
+  "pending": []
  }
 ]

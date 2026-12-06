@@ -1,0 +1,3578 @@
+{
+ "slug": "halifax-explosion-1917",
+ "title": "24 Hours in the Halifax Explosion, 1917",
+ "title_yt": "24 Hours in the Halifax Explosion, 1917: Would You Have Survived?",
+ "description": "December 6, 1917, Halifax, Canada. A French cargo ship with nearly 3,000 tons of explosives and no warning flag collides with another ship in the harbour and catches fire. For twenty minutes, half the city comes to watch. Hour by hour, from the collision to the blast, the false alarm, the relief trains and the blizzard, would you have gone to the window, and would you have survived the largest man-made explosion before the atomic age?\n\n{CHAPTERS}\n\nSources: Nova Scotia Museum / Maritime Museum of the Atlantic (Vincent Coleman; the two ships in collision); The Canadian Encyclopedia, Halifax Explosion; U.S. Naval Institute, Naval History magazine, \"Havoc in Halifax\" (2024); Britannica; Parks Canada; Massachusetts Historical Society (the Boston relief train); Nova Scotia Government, Tree for Boston; Historic Places Canada (Mont-Blanc anchor site). Death toll estimates vary from about 1,800 to about 2,000; the narration says \"nearly two thousand\".\n\nAnimated story based on historical accounts. Narration is AI-generated.\n\n#History #POV #HalifaxExplosion #Halifax",
+ "tags": [
+  "halifax explosion",
+  "1917",
+  "mont-blanc",
+  "halifax",
+  "nova scotia",
+  "vince coleman",
+  "ww1 history",
+  "canadian history",
+  "would you survive",
+  "history",
+  "pov history",
+  "animated history",
+  "true story",
+  "disaster history",
+  "shipwreck"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "thumb_text": "THE CITY\nCAME TO WATCH",
+ "thumb_scene": 33,
+ "thumb_t": 2.0,
+ "thumb_dx": 330,
+ "title_card": {
+  "after_scene": 4,
+  "lines": [
+   "24 HOURS IN THE HALIFAX EXPLOSION",
+   "WOULD YOU HAVE SURVIVED?"
+  ]
+ },
+ "style": "cartoon",
+ "chapters": [
+  {
+   "title": "",
+   "yt_chapter": "Intro",
+   "scenes": [
+    {
+     "text": "Twenty minutes from now, a ship will catch fire in the harbour. And half the city will walk to their windows to watch.",
+     "v": {
+      "bg": "halifax",
+      "items": [
+       {
+        "k": "ship",
+        "cargo": true,
+        "x": 560,
+        "y": 440,
+        "s": 0.6,
+        "name": "MONT-BLANC",
+        "hullc": "#34363a",
+        "band": "#b8322a",
+        "barrels": true,
+        "fire": 1,
+        "fireAt": 0
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "DEC 6, 1917",
+       "HALIFAX"
+      ],
+      "focus": 560
+     }
+    },
+    {
+     "text": "Remember the windows. In this city, on this morning, a pane of glass will decide who lives and who doesn't.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "window",
+        "x": 640,
+        "y": 320,
+        "s": 1.1
+       },
+       {
+        "k": "text",
+        "text": "REMEMBER THE WINDOWS",
+        "fs": 48,
+        "y": 620,
+        "c": "#fff",
+        "at": "@Remember"
+       }
+      ],
+      "color": "#3a4450",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Today, you're in Halifax, Canada, in the middle of the First World War. Tomorrow, this harbour will be famous for the biggest man-made explosion the world had ever seen.",
+     "v": {
+      "bg": "halifax",
+      "items": [],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Hour by hour, you'll face the choices the people of Halifax faced. And by the end, you'll know whether you would have survived.",
+     "v": {
+      "bg": "halifax",
+      "items": [
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 640,
+        "y": 680,
+        "s": 1.15,
+        "look": {
+         "beard": 0,
+         "capc": "#5a4a3a",
+         "scarf": "#2f5d8c",
+         "coat": "#4a5a6a"
+        },
+        "face": "look"
+       }
+      ],
+      "time": "dusk",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "DEC 5  ·  THE SHIP WITH NO FLAG",
+   "yt_chapter": "Dec 5: The ship with no flag",
+   "scenes": [
+    {
+     "text": "December fifth, 1917. Halifax is a city of about fifty thousand people, and one of the busiest ports of the war.",
+     "v": {
+      "bg": "halifax",
+      "items": [
+       {
+        "k": "ship",
+        "cargo": true,
+        "x": 300,
+        "y": 450,
+        "s": 0.45,
+        "hullc": "#5a3a22",
+        "band": "#f3efe6",
+        "funnelc": "#b8322a",
+        "smoke": true
+       },
+       {
+        "k": "ship",
+        "cargo": true,
+        "x": 960,
+        "y": 430,
+        "s": 0.5,
+        "name": "",
+        "hullc": "#34363a",
+        "band": "#b8322a",
+        "barrels": false,
+        "smoke": true
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "DEC 5, 1917",
+       "4 PM"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Troop ships, warships, and convoys of supply ships gather here before crossing the Atlantic to Europe.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "cargo": true,
+        "x": 300,
+        "y": 470,
+        "s": 0.45,
+        "name": "",
+        "hullc": "#34363a",
+        "band": "#b8322a",
+        "barrels": false
+       },
+       {
+        "k": "ship",
+        "cargo": true,
+        "x": 700,
+        "y": 450,
+        "s": 0.4,
+        "name": "",
+        "hullc": "#5a5a60",
+        "band": "#b8322a",
+        "barrels": false
+       },
+       {
+        "k": "ship",
+        "cargo": true,
+        "x": 1050,
+        "y": 480,
+        "s": 0.5,
+        "name": "",
+        "hullc": "#3a4a5a",
+        "band": "#b8322a",
+        "barrels": false
+       }
+      ],
+      "time": "day",
+      "horizon": 420,
+      "focus": 640
+     }
+    },
+    {
+     "text": "You're nineteen. You live in Richmond, the working neighbourhood on the hill above the docks.",
+     "v": {
+      "bg": "halifax",
+      "items": [
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 400,
+        "y": 690,
+        "s": 1.1,
+        "look": {
+         "beard": 0,
+         "capc": "#5a4a3a",
+         "scarf": "#2f5d8c",
+         "coat": "#4a5a6a"
+        },
+        "face": "happy"
+       }
+      ],
+      "time": "day",
+      "focus": 460
+     }
+    },
+    {
+     "text": "That evening, a French cargo ship arrives at the harbour mouth. Her name is Mont-Blanc.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "cargo": true,
+        "x": 640,
+        "y": 470,
+        "s": 0.8,
+        "name": "MONT-BLANC",
+        "hullc": "#34363a",
+        "band": "#b8322a",
+        "barrels": false
+       }
+      ],
+      "time": "dusk",
+      "horizon": 430,
+      "bubble": {
+       "text": "MONT-BLANC",
+       "x": 640,
+       "y": 140,
+       "at": "@Mont-Blanc"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "She was loaded in New York. Nearly three thousand tons of explosives: picric acid, TNT and gun cotton.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "count",
+        "to": 2900,
+        "at": 0.5,
+        "dur": 2,
+        "fs": 110,
+        "y": 300,
+        "post": " TONS"
+       },
+       {
+        "k": "text",
+        "text": "OF EXPLOSIVES",
+        "fs": 56,
+        "y": 450,
+        "c": "#ff6a4a",
+        "at": "@explosives"
+       }
+      ],
+      "color": "#2a2f3a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "And on her deck, stacked in barrels, benzol. A fuel that catches fire very easily.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "barrel",
+        "x": 420,
+        "y": 600,
+        "s": 1.1,
+        "label": "BENZOL"
+       },
+       {
+        "k": "barrel",
+        "x": 640,
+        "y": 610,
+        "s": 1.1,
+        "label": "BENZOL"
+       },
+       {
+        "k": "barrel",
+        "x": 860,
+        "y": 600,
+        "s": 1.1,
+        "label": "BENZOL"
+       }
+      ],
+      "time": "dusk",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Ships like this normally fly a red flag, warning everyone what they carry. Mont-Blanc flies none. Nobody in the city knows what she is.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(560,180) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M0 0 L0 260\" stroke-width=\"8\"/><path d=\"M0 0 L170 30 L0 70Z\" fill=\"#b8322a\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(600,180) scale(1)\"><path d=\"M-110 -30 L120 270 M120 -30 L-110 270\" stroke=\"#ff6a4a\" stroke-width=\"18\" stroke-linecap=\"round\"/></g>",
+        "from": 2.2
+       },
+       {
+        "k": "text",
+        "text": "NO WARNING FLAG",
+        "fs": 52,
+        "y": 620,
+        "c": "#fff",
+        "at": "@none"
+       }
+      ],
+      "color": "#3a4450",
+      "focus": 620
+     }
+    },
+    {
+     "text": "She's too late to enter tonight. Every evening, steel nets close the harbour against German submarines.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<path d=\"M-20 520 L1300 520\" stroke=\"#1a1a1a\" stroke-width=\"6\" stroke-dasharray=\"4 10\"/><circle cx=\"60\" cy=\"520\" r=\"12\" fill=\"#e0b021\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><circle cx=\"200\" cy=\"520\" r=\"12\" fill=\"#e0b021\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><circle cx=\"340\" cy=\"520\" r=\"12\" fill=\"#e0b021\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><circle cx=\"480\" cy=\"520\" r=\"12\" fill=\"#e0b021\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><circle cx=\"620\" cy=\"520\" r=\"12\" fill=\"#e0b021\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><circle cx=\"760\" cy=\"520\" r=\"12\" fill=\"#e0b021\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><circle cx=\"900\" cy=\"520\" r=\"12\" fill=\"#e0b021\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><circle cx=\"1040\" cy=\"520\" r=\"12\" fill=\"#e0b021\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><circle cx=\"1180\" cy=\"520\" r=\"12\" fill=\"#e0b021\" stroke=\"#1a1a1a\" stroke-width=\"3\"/>"
+       },
+       {
+        "k": "ship",
+        "cargo": true,
+        "x": 860,
+        "y": 450,
+        "s": 0.5,
+        "name": "MONT-BLANC",
+        "hullc": "#34363a",
+        "band": "#b8322a",
+        "barrels": false,
+        "lights": true
+       }
+      ],
+      "time": "night",
+      "horizon": 400,
+      "focus": 760
+     }
+    },
+    {
+     "text": "So Mont-Blanc drops anchor outside, and waits for morning. Her captain is Aimé Le Médec. Her harbour pilot is Francis Mackey.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "johnsen",
+        "x": 460,
+        "y": 640,
+        "s": 1.05,
+        "look": {
+         "coat": "#1d2f4f",
+         "hair": "#4a3626"
+        },
+        "face": "stern"
+       },
+       {
+        "k": "p",
+        "role": "shack",
+        "x": 840,
+        "y": 640,
+        "s": 1.05,
+        "look": {
+         "coat": "#3a3a42",
+         "hair": "#5a4030"
+        },
+        "face": "calm",
+        "flip": true
+       }
+      ],
+      "time": "night",
+      "bubble": {
+       "text": "CAPT. LE MÉDEC",
+       "x": 460,
+       "y": 170,
+       "at": 2.4
+      },
+      "bubble2": {
+       "text": "PILOT MACKEY",
+       "x": 840,
+       "y": 170,
+       "at": "@Mackey",
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Inside the harbour, another ship is stuck too. The Norwegian ship Imo, chartered to carry relief supplies to Belgium.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "cargo": true,
+        "x": 640,
+        "y": 470,
+        "s": 0.8,
+        "name": "BELGIAN RELIEF",
+        "hullc": "#4a4440",
+        "band": "#e0b021",
+        "funnelc": "#2a2a2e",
+        "flip": true
+       }
+      ],
+      "time": "dusk",
+      "horizon": 430,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Her coal arrived late. By the time she was ready, the nets were closed. Her captain, Haakon From, is not a patient man.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "worsley",
+        "x": 640,
+        "y": 640,
+        "s": 1.15,
+        "look": {
+         "hair": "#c8b89a"
+        },
+        "face": "stern"
+       }
+      ],
+      "time": "night",
+      "bubble": {
+       "text": "CAPT. FROM",
+       "x": 640,
+       "y": 160,
+       "at": "@From"
+      },
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "7:30 AM  ·  THE NARROWS",
+   "yt_chapter": "7:30 AM: The Narrows",
+   "scenes": [
+    {
+     "text": "December sixth. A clear, mild morning. At half past seven, the nets open.",
+     "v": {
+      "bg": "halifax",
+      "items": [],
+      "time": "dawn",
+      "badge": [
+       "DEC 6, 1917",
+       "7:30 AM"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "The Imo heads out from Bedford Basin, going faster than the harbour's speed limit, toward the open sea.",
+     "v": {
+      "bg": "halifax",
+      "items": [
+       {
+        "k": "ship",
+        "cargo": true,
+        "x": 250,
+        "y": 430,
+        "s": 0.55,
+        "name": "BELGIAN RELIEF",
+        "hullc": "#4a4440",
+        "band": "#e0b021",
+        "funnelc": "#2a2a2e",
+        "flip": true,
+        "dx": 380,
+        "dxDur": 6
+       }
+      ],
+      "time": "day",
+      "focus": 440
+     }
+    },
+    {
+     "text": "At the same time, Mont-Blanc steams in from the sea, heading up the harbour to join her convoy.",
+     "v": {
+      "bg": "halifax",
+      "items": [
+       {
+        "k": "ship",
+        "cargo": true,
+        "x": 1050,
+        "y": 440,
+        "s": 0.55,
+        "name": "MONT-BLANC",
+        "hullc": "#34363a",
+        "band": "#b8322a",
+        "barrels": false,
+        "dx": -380,
+        "dxDur": 6
+       }
+      ],
+      "time": "day",
+      "focus": 840
+     }
+    },
+    {
+     "text": "Between them lies the Narrows, the tightest stretch of the harbour, between Halifax and Dartmouth.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<rect width=\"1280\" height=\"720\" fill=\"#2f6f8f\"/><g stroke=\"#1a1a1a\" stroke-width=\"5\" fill=\"#c9b88a\"><path d=\"M-20 740 L-20 260 Q160 250 300 300 Q440 340 540 400 Q600 470 620 560 Q630 650 600 740Z\"/><path d=\"M1300 740 L1300 230 Q1120 220 980 290 Q880 350 820 430 Q780 520 790 620 Q800 680 840 740Z\"/><path d=\"M-20 -20 L-20 170 Q150 190 300 160 Q380 120 420 -20Z\"/><path d=\"M1300 -20 L1300 150 Q1150 170 1000 130 Q920 90 900 -20Z\"/></g><text x=\"130\" y=\"520\" font-size=\"38\" font-weight=\"bold\" fill=\"#2a2018\">HALIFAX</text><text x=\"930\" y=\"560\" font-size=\"38\" font-weight=\"bold\" fill=\"#2a2018\">DARTMOUTH</text><text x=\"520\" y=\"80\" font-size=\"32\" font-weight=\"bold\" fill=\"#f3efe6\">BEDFORD BASIN</text><text x=\"650\" y=\"300\" font-size=\"26\" font-weight=\"bold\" fill=\"#9cc0d8\">THE NARROWS</text><text x=\"640\" y=\"700\" font-size=\"24\" font-weight=\"bold\" fill=\"#9cc0d8\">TO THE ATLANTIC</text><circle cx=\"560\" cy=\"430\" r=\"14\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><text x=\"380\" y=\"420\" font-size=\"26\" font-weight=\"bold\" fill=\"#2a2018\">PIER 6</text><path d=\"M640 140 Q680 260 700 400\" stroke=\"#e0b021\" stroke-width=\"9\" fill=\"none\" stroke-dasharray=\"20 12\"/><text x=\"560\" y=\"200\" font-size=\"24\" font-weight=\"bold\" fill=\"#e0b021\">IMO</text><path d=\"M740 690 Q730 560 705 420\" stroke=\"#ff6a4a\" stroke-width=\"9\" fill=\"none\" stroke-dasharray=\"20 12\"/><text x=\"760\" y=\"620\" font-size=\"24\" font-weight=\"bold\" fill=\"#ff6a4a\">MONT-BLANC</text>"
+       }
+      ],
+      "focus": 680
+     }
+    },
+    {
+     "text": "You're walking down to work at the dockyard. Children are heading to school. Kitchen stoves are lit in every house.",
+     "v": {
+      "bg": "halifax",
+      "items": [
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 360,
+        "y": 690,
+        "s": 1.05,
+        "look": {
+         "beard": 0,
+         "capc": "#5a4a3a",
+         "scarf": "#2f5d8c",
+         "coat": "#4a5a6a"
+        },
+        "pose": "walk",
+        "dx": 200,
+        "dxDur": 5
+       },
+       {
+        "k": "p",
+        "role": "child57",
+        "x": 900,
+        "y": 690,
+        "s": 0.8,
+        "look": {
+         "dress": "#7a3b4a",
+         "bonnet": 0,
+         "hair": "#6b3a1e",
+         "bob": 1
+        },
+        "pose": "walk",
+        "flip": true
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "8:40 AM  ·  COLLISION",
+   "yt_chapter": "8:40 AM: Collision",
+   "scenes": [
+    {
+     "text": "Just before a quarter to nine, the two ships see each other, coming straight on.",
+     "v": {
+      "bg": "halifax",
+      "items": [
+       {
+        "k": "ship",
+        "cargo": true,
+        "x": 260,
+        "y": 430,
+        "s": 0.55,
+        "name": "BELGIAN RELIEF",
+        "hullc": "#4a4440",
+        "band": "#e0b021",
+        "funnelc": "#2a2a2e",
+        "flip": true,
+        "dx": 200,
+        "dxDur": 6
+       },
+       {
+        "k": "ship",
+        "cargo": true,
+        "x": 1020,
+        "y": 440,
+        "s": 0.55,
+        "name": "MONT-BLANC",
+        "hullc": "#34363a",
+        "band": "#b8322a",
+        "barrels": false,
+        "dx": -200,
+        "dxDur": 6
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "DEC 6, 1917",
+       "8:40 AM"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "They trade whistle signals. One blast, two blasts. Each expects the other to give way. Neither does.",
+     "v": {
+      "bg": "halifax",
+      "items": [
+       {
+        "k": "ship",
+        "cargo": true,
+        "x": 380,
+        "y": 430,
+        "s": 0.55,
+        "name": "BELGIAN RELIEF",
+        "hullc": "#4a4440",
+        "band": "#e0b021",
+        "funnelc": "#2a2a2e",
+        "flip": true
+       },
+       {
+        "k": "ship",
+        "cargo": true,
+        "x": 900,
+        "y": 440,
+        "s": 0.55,
+        "name": "MONT-BLANC",
+        "hullc": "#34363a",
+        "band": "#b8322a",
+        "barrels": false
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "TOOT!",
+       "x": 380,
+       "y": 180,
+       "at": 0.4
+      },
+      "bubble2": {
+       "text": "TOOT! TOOT!",
+       "x": 900,
+       "y": 180,
+       "at": 2.0,
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "At the last moment, both ships turn and cut their engines. It's too late.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "shack",
+        "x": 640,
+        "y": 640,
+        "s": 1.15,
+        "look": {
+         "coat": "#3a3a42",
+         "hair": "#5a4030"
+        },
+        "face": "shock",
+        "pose": "point"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "HARD TO PORT!",
+       "x": 640,
+       "y": 160,
+       "at": 0.3
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "At eight forty-five, the Imo's bow slices into Mont-Blanc's side. Barely walking speed. A scrape, almost.",
+     "v": {
+      "bg": "halifax",
+      "items": [
+       {
+        "k": "ship",
+        "cargo": true,
+        "x": 700,
+        "y": 440,
+        "s": 0.65,
+        "name": "MONT-BLANC",
+        "hullc": "#34363a",
+        "band": "#b8322a",
+        "barrels": true
+       },
+       {
+        "k": "ship",
+        "cargo": true,
+        "x": 420,
+        "y": 430,
+        "s": 0.6,
+        "name": "BELGIAN RELIEF",
+        "hullc": "#4a4440",
+        "band": "#e0b021",
+        "funnelc": "#2a2a2e",
+        "flip": true,
+        "dx": 40,
+        "dxDur": 1.5
+       }
+      ],
+      "time": "day",
+      "shakeAt": 1.4,
+      "badge": [
+       "DEC 6, 1917",
+       "8:45 AM"
+      ],
+      "focus": 600
+     }
+    },
+    {
+     "text": "But on Mont-Blanc's deck, the benzol barrels split open. When the Imo reverses her engines, sparks fly. The fuel catches.",
+     "v": {
+      "bg": "halifax",
+      "items": [
+       {
+        "k": "ship",
+        "cargo": true,
+        "x": 700,
+        "y": 440,
+        "s": 0.65,
+        "name": "MONT-BLANC",
+        "hullc": "#34363a",
+        "band": "#b8322a",
+        "barrels": true,
+        "fire": 0.5,
+        "fireAt": 2.5
+       },
+       {
+        "k": "ship",
+        "cargo": true,
+        "x": 380,
+        "y": 430,
+        "s": 0.6,
+        "name": "BELGIAN RELIEF",
+        "hullc": "#4a4440",
+        "band": "#e0b021",
+        "funnelc": "#2a2a2e",
+        "flip": true,
+        "dx": -120,
+        "dxDur": 4
+       }
+      ],
+      "time": "day",
+      "fx": [
+       "embers"
+      ],
+      "focus": 620
+     }
+    },
+    {
+     "text": "Within minutes, the front of the ship is wrapped in flames, and a column of black smoke climbs over the harbour.",
+     "v": {
+      "bg": "halifax",
+      "items": [
+       {
+        "k": "ship",
+        "cargo": true,
+        "x": 640,
+        "y": 440,
+        "s": 0.7,
+        "name": "MONT-BLANC",
+        "hullc": "#34363a",
+        "band": "#b8322a",
+        "barrels": true,
+        "fire": 1
+       }
+      ],
+      "time": "day",
+      "fx": [
+       "embers",
+       "glow"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "8:47 AM  ·  ABANDON SHIP",
+   "yt_chapter": "8:47 AM: Abandon ship",
+   "scenes": [
+    {
+     "text": "On board, the captain and the pilot know exactly what's under their feet.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "johnsen",
+        "x": 460,
+        "y": 640,
+        "s": 1.05,
+        "look": {
+         "coat": "#1d2f4f",
+         "hair": "#4a3626"
+        },
+        "face": "shock"
+       },
+       {
+        "k": "p",
+        "role": "shack",
+        "x": 840,
+        "y": 640,
+        "s": 1.05,
+        "look": {
+         "coat": "#3a3a42",
+         "hair": "#5a4030"
+        },
+        "face": "shock",
+        "flip": true
+       }
+      ],
+      "time": "day",
+      "fx": [
+       "embers",
+       "glow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "There's no way to flood the holds in time. The captain gives the order. Abandon ship.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "johnsen",
+        "x": 640,
+        "y": 640,
+        "s": 1.15,
+        "look": {
+         "coat": "#1d2f4f",
+         "hair": "#4a3626"
+        },
+        "face": "stern",
+        "pose": "point"
+       }
+      ],
+      "time": "day",
+      "fx": [
+       "embers",
+       "glow"
+      ],
+      "bubble": {
+       "text": "ABANDON SHIP!",
+       "x": 640,
+       "y": 160,
+       "at": "@Abandon"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Now, imagine you're one of the forty men on that deck. Would you stay and fight the fire, or row for your life?",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 420,
+        "y": 640,
+        "s": 1,
+        "look": {
+         "capc": "#2f5d8c",
+         "coat": "#3a3a42"
+        },
+        "face": "worry"
+       },
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 860,
+        "y": 640,
+        "s": 1,
+        "look": {
+         "capc": "#b8322a",
+         "coat": "#3a3a42"
+        },
+        "face": "shock",
+        "flip": true
+       }
+      ],
+      "time": "day",
+      "fx": [
+       "embers",
+       "glow"
+      ],
+      "bubble": {
+       "text": "FIGHT?",
+       "x": 420,
+       "y": 190
+      },
+      "bubble2": {
+       "text": "ROW?",
+       "x": 860,
+       "y": 190,
+       "at": 2.6,
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "The crew climbs into two lifeboats and rows as hard as they can, for the Dartmouth shore.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "longboat",
+        "x": 500,
+        "y": 560,
+        "s": 1.0,
+        "n": 6,
+        "dx": 300,
+        "dxDur": 6,
+        "sail": false
+       },
+       {
+        "k": "ship",
+        "cargo": true,
+        "x": 1100,
+        "y": 420,
+        "s": 0.5,
+        "name": "MONT-BLANC",
+        "hullc": "#34363a",
+        "band": "#b8322a",
+        "barrels": true,
+        "fire": 1
+       }
+      ],
+      "time": "day",
+      "horizon": 420,
+      "focus": 640
+     }
+    },
+    {
+     "text": "They shout at the boats they pass. It's going to explode! But they shout in French, and almost nobody understands.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "longboat",
+        "x": 640,
+        "y": 560,
+        "s": 1.1,
+        "n": 6,
+        "sail": false
+       }
+      ],
+      "time": "day",
+      "horizon": 420,
+      "bubble": {
+       "text": "ÇA VA SAUTER!",
+       "x": 640,
+       "y": 220,
+       "at": 0.5
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Empty and burning, Mont-Blanc drifts across the Narrows, toward the Halifax side. Toward Pier 6, right below Richmond.",
+     "v": {
+      "bg": "halifax",
+      "items": [
+       {
+        "k": "ship",
+        "cargo": true,
+        "x": 900,
+        "y": 440,
+        "s": 0.6,
+        "name": "MONT-BLANC",
+        "hullc": "#34363a",
+        "band": "#b8322a",
+        "barrels": true,
+        "fire": 1,
+        "dx": -340,
+        "dxDur": 7
+       }
+      ],
+      "time": "day",
+      "fx": [
+       "embers"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "8:50 AM  ·  THE SHOW",
+   "yt_chapter": "8:50 AM: The show",
+   "scenes": [
+    {
+     "text": "And now, the city does something very human. It comes to watch.",
+     "v": {
+      "bg": "halifax",
+      "items": [
+       {
+        "k": "ship",
+        "cargo": true,
+        "x": 560,
+        "y": 440,
+        "s": 0.6,
+        "name": "MONT-BLANC",
+        "hullc": "#34363a",
+        "band": "#b8322a",
+        "barrels": true,
+        "fire": 1
+       },
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 900,
+        "y": 690,
+        "s": 1.0,
+        "look": {
+         "beard": 0,
+         "capc": "#5a4a3a",
+         "scarf": "#2f5d8c",
+         "coat": "#4a5a6a"
+        },
+        "face": "look",
+        "flip": true
+       },
+       {
+        "k": "p",
+        "role": "wife76",
+        "x": 1080,
+        "y": 690,
+        "s": 0.9,
+        "look": {
+         "dress": "#3a5a4a"
+        },
+        "face": "look",
+        "flip": true
+       }
+      ],
+      "time": "day",
+      "focus": 760
+     }
+    },
+    {
+     "text": "The ship is a spectacle. Barrels of burning benzol shoot into the sky and burst, like fireworks.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "cargo": true,
+        "x": 640,
+        "y": 460,
+        "s": 0.9,
+        "name": "MONT-BLANC",
+        "hullc": "#34363a",
+        "band": "#b8322a",
+        "barrels": true,
+        "fire": 1
+       }
+      ],
+      "time": "day",
+      "horizon": 420,
+      "fx": [
+       "embers",
+       "glow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "People line the docks and climb the hill. Hundreds crowd onto a bridge over the railway yards for a better view.",
+     "v": {
+      "bg": "halifax",
+      "items": [
+       {
+        "k": "p",
+        "role": "gent",
+        "x": 250,
+        "y": 690,
+        "s": 0.85,
+        "face": "look"
+       },
+       {
+        "k": "p",
+        "role": "wife76",
+        "x": 420,
+        "y": 690,
+        "s": 0.85,
+        "look": {
+         "dress": "#3a5a4a"
+        },
+        "face": "look"
+       },
+       {
+        "k": "p",
+        "role": "woman57",
+        "x": 590,
+        "y": 690,
+        "s": 0.85,
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "stoker",
+        "x": 760,
+        "y": 690,
+        "s": 0.85,
+        "face": "look"
+       },
+       {
+        "k": "p",
+        "role": "child57",
+        "x": 920,
+        "y": 690,
+        "s": 0.7,
+        "look": {
+         "dress": "#7a3b4a",
+         "bonnet": 0,
+         "hair": "#6b3a1e",
+         "bob": 1
+        },
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "gent2",
+        "x": 1080,
+        "y": 690,
+        "s": 0.85,
+        "face": "look"
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "In the houses above, people stop what they're doing and go to their windows. Children press their faces to the glass.",
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "window",
+        "x": 640,
+        "y": 290,
+        "s": 0.9,
+        "view": "<g transform=\"translate(40,80) scale(1)\"><circle r=\"70\" fill=\"#2a2a2e\"/><circle cx=\"-30\" cy=\"-60\" r=\"50\" fill=\"#2a2a2e\"/><circle cx=\"20\" cy=\"-110\" r=\"40\" fill=\"#3a3a3e\"/></g>"
+       },
+       {
+        "k": "p",
+        "role": "child57",
+        "x": 640,
+        "y": 690,
+        "s": 0.9,
+        "look": {
+         "dress": "#7a3b4a",
+         "bonnet": 0,
+         "hair": "#6b3a1e",
+         "bob": 1
+        },
+        "face": "look"
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "You're on your way to work, and the best view in town is just up the street. Do you go and watch?",
+     "v": {
+      "bg": "halifax",
+      "items": [
+       {
+        "k": "ship",
+        "cargo": true,
+        "x": 300,
+        "y": 440,
+        "s": 0.5,
+        "name": "MONT-BLANC",
+        "hullc": "#34363a",
+        "band": "#b8322a",
+        "barrels": true,
+        "fire": 1
+       },
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 800,
+        "y": 690,
+        "s": 1.15,
+        "look": {
+         "beard": 0,
+         "capc": "#5a4a3a",
+         "scarf": "#2f5d8c",
+         "coat": "#4a5a6a"
+        },
+        "face": "worry",
+        "flip": true
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "GO WATCH?",
+       "x": 800,
+       "y": 190,
+       "at": "@watch",
+       "tail": "right"
+      },
+      "focus": 760
+     }
+    },
+    {
+     "text": "Most people do. Nobody has told them what's aboard. There's no flag. And no warning has reached the city.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(560,180) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M0 0 L0 260\" stroke-width=\"8\"/><path d=\"M0 0 L170 30 L0 70Z\" fill=\"#b8322a\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(600,180) scale(1)\"><path d=\"M-110 -30 L120 270 M120 -30 L-110 270\" stroke=\"#ff6a4a\" stroke-width=\"18\" stroke-linecap=\"round\"/></g>"
+       },
+       {
+        "k": "text",
+        "text": "NO WARNING",
+        "fs": 60,
+        "y": 620,
+        "c": "#fff",
+        "at": "@warning"
+       }
+      ],
+      "color": "#3a4450",
+      "focus": 620
+     }
+    }
+   ]
+  },
+  {
+   "title": "8:55 AM  ·  THE FIREFIGHTERS",
+   "yt_chapter": "8:55 AM: The firefighters",
+   "scenes": [
+    {
+     "text": "The fire alarm rings. Halifax's pride, the Patricia, races down to Pier 6. It's Canada's first motorized fire engine.",
+     "v": {
+      "bg": "halifax",
+      "items": [
+       {
+        "k": "car",
+        "x": 300,
+        "y": 650,
+        "s": 1.1,
+        "dx": 500,
+        "dxDur": 4,
+        "c": "#b8322a"
+       },
+       {
+        "k": "p",
+        "role": "fireman",
+        "x": 1000,
+        "y": 690,
+        "s": 1,
+        "face": "stern"
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Its crew drags out the hoses. The pier itself is starting to burn.",
+     "v": {
+      "bg": "halifax",
+      "items": [
+       {
+        "k": "ship",
+        "cargo": true,
+        "x": 640,
+        "y": 440,
+        "s": 0.7,
+        "name": "MONT-BLANC",
+        "hullc": "#34363a",
+        "band": "#b8322a",
+        "barrels": true,
+        "fire": 1
+       },
+       {
+        "k": "p",
+        "role": "fireman",
+        "x": 360,
+        "y": 700,
+        "s": 1.1,
+        "face": "stern",
+        "pose": "hold"
+       },
+       {
+        "k": "p",
+        "role": "fireman",
+        "x": 980,
+        "y": 700,
+        "s": 1.05,
+        "face": "worry",
+        "pose": "hold",
+        "flip": true
+       }
+      ],
+      "time": "day",
+      "fx": [
+       "embers",
+       "glow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "A tugboat, the Stella Maris, sprays water from close by. Sailors from two warships row over to try to tow the burning ship away from the pier.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "cargo": true,
+        "x": 500,
+        "y": 450,
+        "s": 0.65,
+        "name": "MONT-BLANC",
+        "hullc": "#34363a",
+        "band": "#b8322a",
+        "barrels": true,
+        "fire": 1
+       },
+       {
+        "k": "ship",
+        "cargo": true,
+        "x": 980,
+        "y": 500,
+        "s": 0.45,
+        "hullc": "#5a3a22",
+        "band": "#f3efe6",
+        "funnelc": "#b8322a",
+        "smoke": true
+       },
+       {
+        "k": "longboat",
+        "x": 850,
+        "y": 580,
+        "s": 0.8,
+        "n": 5,
+        "sail": false
+       }
+      ],
+      "time": "day",
+      "horizon": 420,
+      "fx": [
+       "embers"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "They're brave, and they have no idea. Some of them are just a few meters from almost three thousand tons of explosives.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "count",
+        "to": 2900,
+        "at": 0.3,
+        "dur": 1.6,
+        "fs": 110,
+        "y": 300,
+        "post": " TONS"
+       },
+       {
+        "k": "text",
+        "text": "A FEW METERS AWAY",
+        "fs": 56,
+        "y": 450,
+        "c": "#ff6a4a",
+        "at": "@few"
+       }
+      ],
+      "color": "#2a2f3a",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "8:58 AM  ·  THE DISPATCHER",
+   "yt_chapter": "8:58 AM: The dispatcher",
+   "scenes": [
+    {
+     "text": "Now let's leave the crowd for a moment, and step into the little railway station at Richmond.",
+     "v": {
+      "bg": "depot",
+      "items": [],
+      "time": "day",
+      "smoke": true,
+      "badge": [
+       "DEC 6, 1917",
+       "8:58 AM"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Vince Coleman is the train dispatcher here. He's forty-five, with a wife and children at home.",
+     "v": {
+      "bg": "depot",
+      "items": [
+       {
+        "k": "p",
+        "role": "engineer56",
+        "x": 420,
+        "y": 680,
+        "s": 1.15,
+        "look": {
+         "glasses": 0,
+         "hair": "#2a2018",
+         "coat": "#3a3a42",
+         "tie": "#2a2a2e"
+        },
+        "face": "calm"
+       },
+       {
+        "k": "key",
+        "x": 420,
+        "y": 700,
+        "s": 0.8
+       }
+      ],
+      "time": "day",
+      "smoke": true,
+      "bubble": {
+       "text": "VINCE COLEMAN",
+       "x": 420,
+       "y": 150,
+       "at": 0.8
+      },
+      "focus": 520
+     }
+    },
+    {
+     "text": "The station is a few hundred meters from Pier 6. A sailor bursts in: that ship is full of explosives. Get out.",
+     "v": {
+      "bg": "depot",
+      "items": [
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 820,
+        "y": 680,
+        "s": 1.1,
+        "face": "shock",
+        "pose": "point"
+       },
+       {
+        "k": "p",
+        "role": "engineer56",
+        "x": 380,
+        "y": 680,
+        "s": 1.05,
+        "look": {
+         "glasses": 0,
+         "hair": "#2a2018",
+         "coat": "#3a3a42",
+         "tie": "#2a2a2e"
+        },
+        "face": "shock"
+       }
+      ],
+      "time": "day",
+      "smoke": true,
+      "bubble": {
+       "text": "GET OUT!",
+       "x": 820,
+       "y": 160,
+       "at": "@Get",
+       "tail": "right"
+      },
+      "focus": 600
+     }
+    },
+    {
+     "text": "Coleman and his chief clerk, William Lovett, start to run.",
+     "v": {
+      "bg": "halifax",
+      "items": [
+       {
+        "k": "p",
+        "role": "engineer56",
+        "x": 500,
+        "y": 690,
+        "s": 1,
+        "look": {
+         "glasses": 0,
+         "hair": "#2a2018",
+         "coat": "#3a3a42",
+         "tie": "#2a2a2e"
+        },
+        "face": "shock",
+        "pose": "run",
+        "dx": -260,
+        "dxDur": 3
+       },
+       {
+        "k": "p",
+        "role": "prof",
+        "x": 700,
+        "y": 690,
+        "s": 1,
+        "look": {
+         "glasses": 0,
+         "hair": "#6a6a6a",
+         "coat": "#4a3a2a"
+        },
+        "face": "shock",
+        "pose": "run",
+        "dx": -260,
+        "dxDur": 3
+       }
+      ],
+      "time": "day",
+      "focus": 520
+     }
+    },
+    {
+     "text": "Then Coleman remembers. The overnight passenger train from Saint John is due any minute. About three hundred people on board.",
+     "v": {
+      "bg": "halifax",
+      "items": [
+       {
+        "k": "train",
+        "x": 760,
+        "y": 640,
+        "s": 0.8,
+        "n": 3,
+        "dx": 200,
+        "dxDur": 6
+       },
+       {
+        "k": "count",
+        "to": 300,
+        "at": 1.5,
+        "dur": 1.4,
+        "fs": 90,
+        "y": 170,
+        "post": " PEOPLE"
+       }
+      ],
+      "time": "day",
+      "houses": false,
+      "focus": 520
+     }
+    },
+    {
+     "text": "You're Coleman. You could keep running. Or you could go back to a building a few hundred meters from a burning bomb.",
+     "v": {
+      "bg": "halifax",
+      "items": [
+       {
+        "k": "p",
+        "role": "engineer56",
+        "x": 640,
+        "y": 690,
+        "s": 1.15,
+        "look": {
+         "glasses": 0,
+         "hair": "#2a2018",
+         "coat": "#3a3a42",
+         "tie": "#2a2a2e"
+        },
+        "face": "worry"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "RUN?",
+       "x": 400,
+       "y": 200
+      },
+      "bubble2": {
+       "text": "GO BACK?",
+       "x": 900,
+       "y": 200,
+       "at": 2.8,
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "He goes back. He sits down at his telegraph key and taps out a message down the line.",
+     "v": {
+      "bg": "depot",
+      "items": [
+       {
+        "k": "p",
+        "role": "engineer56",
+        "x": 420,
+        "y": 680,
+        "s": 1.15,
+        "look": {
+         "glasses": 0,
+         "hair": "#2a2018",
+         "coat": "#3a3a42",
+         "tie": "#2a2a2e"
+        },
+        "face": "stern",
+        "pose": "write"
+       },
+       {
+        "k": "key",
+        "x": 420,
+        "y": 700,
+        "s": 0.8,
+        "at": 1.5
+       }
+      ],
+      "time": "day",
+      "smoke": true,
+      "focus": 520
+     }
+    },
+    {
+     "text": "Hold up the train. Ammunition ship afire in harbour, making for Pier 6, and will explode.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "key",
+        "x": 640,
+        "y": 600,
+        "s": 1.3,
+        "at": 0
+       },
+       {
+        "k": "text",
+        "text": "HOLD UP THE TRAIN",
+        "fs": 62,
+        "y": 230,
+        "c": "#e0b021",
+        "at": "@Hold"
+       }
+      ],
+      "color": "#2a2f3a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Guess this will be my last message. Good-bye, boys.",
+     "v": {
+      "bg": "depot",
+      "items": [
+       {
+        "k": "p",
+        "role": "engineer56",
+        "x": 420,
+        "y": 680,
+        "s": 1.15,
+        "look": {
+         "glasses": 0,
+         "hair": "#2a2018",
+         "coat": "#3a3a42",
+         "tie": "#2a2a2e"
+        },
+        "face": "calm"
+       },
+       {
+        "k": "key",
+        "x": 420,
+        "y": 700,
+        "s": 0.8,
+        "at": 0,
+        "stop": 2.5
+       }
+      ],
+      "time": "day",
+      "smoke": true,
+      "bubble": {
+       "text": "GOOD-BYE, BOYS",
+       "x": 420,
+       "y": 150,
+       "at": "@Good-bye"
+      },
+      "focus": 520
+     }
+    }
+   ]
+  },
+  {
+   "title": "9:04 AM  ·  THE FLASH",
+   "yt_chapter": "9:04 AM: The flash",
+   "scenes": [
+    {
+     "text": "It's four minutes past nine, and thirty-five seconds. Mont-Blanc has been burning for about twenty minutes.",
+     "v": {
+      "bg": "halifax",
+      "items": [
+       {
+        "k": "ship",
+        "cargo": true,
+        "x": 560,
+        "y": 440,
+        "s": 0.65,
+        "name": "MONT-BLANC",
+        "hullc": "#34363a",
+        "band": "#b8322a",
+        "barrels": true,
+        "fire": 1
+       }
+      ],
+      "time": "day",
+      "fx": [
+       "embers",
+       "glow"
+      ],
+      "badge": [
+       "DEC 6, 1917",
+       "9:04 AM"
+      ],
+      "focus": 560
+     }
+    },
+    {
+     "text": "Then the fire reaches the cargo.",
+     "v": {
+      "bg": "halifax",
+      "items": [
+       {
+        "k": "ship",
+        "cargo": true,
+        "x": 560,
+        "y": 440,
+        "s": 0.65,
+        "name": "MONT-BLANC",
+        "hullc": "#34363a",
+        "band": "#b8322a",
+        "barrels": true,
+        "fire": 1,
+        "until": 1.0
+       },
+       {
+        "k": "blast",
+        "x": 560,
+        "y": 470,
+        "s": 1.2,
+        "at": 1.0
+       }
+      ],
+      "time": "day",
+      "shakeAt": 1.0,
+      "focus": 560
+     }
+    },
+    {
+     "text": "Mont-Blanc vanishes. In a fraction of a second, the ship is blown into pieces of hot steel that rain down across both towns.",
+     "v": {
+      "bg": "halifax",
+      "items": [
+       {
+        "k": "blast",
+        "x": 560,
+        "y": 470,
+        "s": 1.2,
+        "at": -0.8
+       }
+      ],
+      "time": "day",
+      "fx": [
+       "shake",
+       "embers"
+      ],
+      "focus": 560
+     }
+    },
+    {
+     "text": "It's the largest explosion people have ever made. A white cloud climbs several kilometers into the sky. It's felt more than two hundred kilometers away.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "blast",
+        "x": 640,
+        "y": 470,
+        "s": 0.9,
+        "at": -3
+       }
+      ],
+      "time": "day",
+      "horizon": 470,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Mont-Blanc's anchor shaft, weighing about half a ton, is thrown about four kilometers across the city.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,360) scale(1.2)\"><g stroke=\"#1a1a1a\" stroke-width=\"6\" fill=\"#4a4a50\"><rect x=\"-14\" y=\"-150\" width=\"28\" height=\"230\"/><circle cy=\"-165\" r=\"22\" fill=\"none\" stroke-width=\"10\" stroke=\"#4a4a50\"/><path d=\"M-110 40 Q0 130 110 40 L130 70 Q0 170 -130 70Z\"/><path d=\"M-60 -110 L60 -110\" stroke-width=\"16\" stroke=\"#4a4a50\"/></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "4 KM",
+        "fs": 90,
+        "y": 620,
+        "c": "#fff",
+        "at": "@four"
+       }
+      ],
+      "color": "#3a4450",
+      "focus": 640
+     }
+    },
+    {
+     "text": "The shock wave rolls up the hill. In Richmond, almost every building is knocked flat.",
+     "v": {
+      "bg": "halifax",
+      "items": [],
+      "time": "day",
+      "ruin": true,
+      "fx": [
+       "shake"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Every building within about two and a half kilometers is destroyed or badly damaged. More than twelve thousand in all.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<rect width=\"1280\" height=\"720\" fill=\"#2f6f8f\"/><g stroke=\"#1a1a1a\" stroke-width=\"5\" fill=\"#c9b88a\"><path d=\"M-20 740 L-20 260 Q160 250 300 300 Q440 340 540 400 Q600 470 620 560 Q630 650 600 740Z\"/><path d=\"M1300 740 L1300 230 Q1120 220 980 290 Q880 350 820 430 Q780 520 790 620 Q800 680 840 740Z\"/><path d=\"M-20 -20 L-20 170 Q150 190 300 160 Q380 120 420 -20Z\"/><path d=\"M1300 -20 L1300 150 Q1150 170 1000 130 Q920 90 900 -20Z\"/></g><text x=\"130\" y=\"520\" font-size=\"38\" font-weight=\"bold\" fill=\"#2a2018\">HALIFAX</text><text x=\"930\" y=\"560\" font-size=\"38\" font-weight=\"bold\" fill=\"#2a2018\">DARTMOUTH</text><text x=\"520\" y=\"80\" font-size=\"32\" font-weight=\"bold\" fill=\"#f3efe6\">BEDFORD BASIN</text><text x=\"650\" y=\"300\" font-size=\"26\" font-weight=\"bold\" fill=\"#9cc0d8\">THE NARROWS</text><text x=\"640\" y=\"700\" font-size=\"24\" font-weight=\"bold\" fill=\"#9cc0d8\">TO THE ATLANTIC</text><circle cx=\"560\" cy=\"430\" r=\"14\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><text x=\"380\" y=\"420\" font-size=\"26\" font-weight=\"bold\" fill=\"#2a2018\">PIER 6</text><circle cx=\"560\" cy=\"430\" r=\"250\" fill=\"#ff6a4a\" opacity=\".22\" stroke=\"#ff6a4a\" stroke-width=\"6\" stroke-dasharray=\"20 12\"/><text x=\"300\" y=\"150\" font-size=\"28\" font-weight=\"bold\" fill=\"#f3efe6\">EVERY BUILDING: DESTROYED OR DAMAGED</text>"
+       }
+      ],
+      "focus": 560
+     }
+    },
+    {
+     "text": "And the windows. All over the city, glass blows inward, straight into the faces of the people standing behind it.",
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "window",
+        "x": 640,
+        "y": 300,
+        "s": 1,
+        "at": 0.6
+       }
+      ],
+      "time": "day",
+      "fx": [
+       "shake"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Hundreds are hurt in the eyes. Dozens lose their sight completely.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "count",
+        "to": 41,
+        "at": 0.4,
+        "dur": 1,
+        "fs": 120,
+        "y": 320
+       },
+       {
+        "k": "text",
+        "text": "TOTALLY BLINDED",
+        "fs": 56,
+        "y": 470,
+        "c": "#fff",
+        "at": 0.9
+       }
+      ],
+      "color": "#2a2f3a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Down at the water, the harbour rises up. A wave sweeps over the shore, many meters high, and pulls people and wreckage back with it.",
+     "v": {
+      "bg": "halifax",
+      "items": [
+       {
+        "k": "wave",
+        "dur": 6,
+        "from": 0.3
+       }
+      ],
+      "time": "day",
+      "ruin": true,
+      "houses": false,
+      "storm": 1,
+      "focus": 640
+     }
+    },
+    {
+     "text": "On the Dartmouth side, it floods Turtle Grove, a small Mi'kmaq community on the shore. The community is never rebuilt.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "wave",
+        "dur": 6,
+        "from": 0.3
+       },
+       {
+        "k": "tree",
+        "x": 1060,
+        "y": 560,
+        "s": 0.8
+       },
+       {
+        "k": "tree",
+        "x": 180,
+        "y": 560,
+        "s": 0.7
+       }
+      ],
+      "time": "grey",
+      "horizon": 460,
+      "focus": 640
+     }
+    },
+    {
+     "text": "At the railway station, Vince Coleman was still at his key. William Lovett had stayed to warn people too. Both men died.",
+     "v": {
+      "bg": "depot",
+      "items": [
+       {
+        "k": "key",
+        "x": 640,
+        "y": 640,
+        "s": 1
+       }
+      ],
+      "time": "day",
+      "fx": [
+       "sepia"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Of the eight men on the Patricia, one survived: Billy Wells. The tug Stella Maris lost most of its crew.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "p",
+        "role": "fireman",
+        "x": 640,
+        "y": 660,
+        "s": 1.2,
+        "face": "sad"
+       },
+       {
+        "k": "text",
+        "text": "1 OF 8",
+        "fs": 72,
+        "y": 200,
+        "c": "#fff",
+        "at": "@one"
+       }
+      ],
+      "color": "#3a2a2a",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "9:10 AM  ·  UP FROM THE RUBBLE",
+   "yt_chapter": "9:10 AM: Up from the rubble",
+   "scenes": [
+    {
+     "text": "If you went to watch, you were standing in the open, a few hundred meters from the blast. The air is black with soot and falling ash.",
+     "v": {
+      "bg": "halifax",
+      "items": [
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 640,
+        "y": 690,
+        "s": 1.15,
+        "look": {
+         "beard": 0,
+         "capc": "#5a4a3a",
+         "scarf": "#2f5d8c",
+         "coat": "#4a5a6a"
+        },
+        "face": "shock",
+        "pose": "kneel"
+       }
+      ],
+      "time": "grey",
+      "ruin": true,
+      "fx": [
+       "ash"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Ask a girl named Barbara Orr. She's fourteen, and she was on her way to school when the ship blew up.",
+     "v": {
+      "bg": "halifax",
+      "items": [
+       {
+        "k": "p",
+        "role": "child57",
+        "x": 640,
+        "y": 690,
+        "s": 1.0,
+        "look": {
+         "dress": "#7a3b4a",
+         "bonnet": 0,
+         "hair": "#6b3a1e",
+         "bob": 1
+        },
+        "face": "look"
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "The blast threw her about half a kilometer through the air. She landed on the slope of Fort Needham hill, alive.",
+     "v": {
+      "bg": "halifax",
+      "items": [
+       {
+        "k": "p",
+        "role": "child57",
+        "x": 300,
+        "y": 690,
+        "s": 0.9,
+        "look": {
+         "dress": "#7a3b4a",
+         "bonnet": 0,
+         "hair": "#6b3a1e",
+         "bob": 1
+        },
+        "face": "shock",
+        "pose": "armsup",
+        "dx": 600,
+        "dxDur": 2.5
+       }
+      ],
+      "time": "grey",
+      "ruin": true,
+      "fx": [
+       "ash"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Her mother, her father, and five of her brothers and sisters were all killed.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "p",
+        "role": "child57",
+        "x": 640,
+        "y": 690,
+        "s": 1.1,
+        "look": {
+         "dress": "#7a3b4a",
+         "bonnet": 0,
+         "hair": "#6b3a1e",
+         "bob": 1
+        },
+        "face": "sad"
+       }
+      ],
+      "color": "#3a3a42",
+      "fx": [
+       "sepia"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "All over Richmond, the stoves that heated every kitchen have been knocked over. The wooden houses begin to burn.",
+     "v": {
+      "bg": "halifax",
+      "items": [],
+      "time": "grey",
+      "ruin": true,
+      "fire": true,
+      "fx": [
+       "embers",
+       "glow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Soldiers and sailors arrive within minutes, digging people out with their hands.",
+     "v": {
+      "bg": "halifax",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<path d=\"M-20 640 L20 600 L70 620 L110 640Z\" fill=\"#6a5e52\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M100 640 L140 586 L190 600 L230 640Z\" fill=\"#6a5e52\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M220 640 L260 572 L310 620 L350 640Z\" fill=\"#6a5e52\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M340 640 L380 600 L430 600 L470 640Z\" fill=\"#6a5e52\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M460 640 L500 586 L550 620 L590 640Z\" fill=\"#6a5e52\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M580 640 L620 572 L670 600 L710 640Z\" fill=\"#6a5e52\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M700 640 L740 600 L790 620 L830 640Z\" fill=\"#6a5e52\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M820 640 L860 586 L910 600 L950 640Z\" fill=\"#6a5e52\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M940 640 L980 572 L1030 620 L1070 640Z\" fill=\"#6a5e52\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M1060 640 L1100 600 L1150 600 L1190 640Z\" fill=\"#6a5e52\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M1180 640 L1220 586 L1270 620 L1310 640Z\" fill=\"#6a5e52\" stroke=\"#1a1a1a\" stroke-width=\"4\"/>"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 400,
+        "y": 690,
+        "s": 1,
+        "face": "stern",
+        "pose": "cling"
+       },
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 820,
+        "y": 690,
+        "s": 1,
+        "face": "worry",
+        "pose": "cling",
+        "flip": true
+       }
+      ],
+      "time": "grey",
+      "ruin": true,
+      "fx": [
+       "ash"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "10:00 AM  ·  THE SECOND EXPLOSION?",
+   "yt_chapter": "10:00 AM: The second explosion?",
+   "scenes": [
+    {
+     "text": "Then a new panic. At the army's Wellington Barracks, a cloud of steam pours out of a damaged magazine.",
+     "v": {
+      "bg": "halifax",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<circle cx=\"900\" cy=\"400\" r=\"90\" fill=\"#e6e6e8\" opacity=\".85\"/><circle cx=\"960\" cy=\"320\" r=\"70\" fill=\"#e6e6e8\" opacity=\".8\"/><circle cx=\"860\" cy=\"300\" r=\"60\" fill=\"#e6e6e8\" opacity=\".75\"/>"
+       }
+      ],
+      "time": "grey",
+      "ruin": true,
+      "badge": [
+       "DEC 6, 1917",
+       "10 AM"
+      ],
+      "focus": 760
+     }
+    },
+    {
+     "text": "Soldiers run through the streets shouting: there's going to be another explosion. Get to open ground!",
+     "v": {
+      "bg": "halifax",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 640,
+        "y": 690,
+        "s": 1.15,
+        "face": "shock",
+        "pose": "point"
+       }
+      ],
+      "time": "grey",
+      "ruin": true,
+      "bubble": {
+       "text": "OPEN GROUND!",
+       "x": 640,
+       "y": 170,
+       "at": "@open"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Your house is a ruin. Someone you love may still be under it. Do you run for the fields, or keep digging?",
+     "v": {
+      "bg": "halifax",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<path d=\"M-20 640 L20 600 L70 620 L110 640Z\" fill=\"#6a5e52\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M100 640 L140 586 L190 600 L230 640Z\" fill=\"#6a5e52\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M220 640 L260 572 L310 620 L350 640Z\" fill=\"#6a5e52\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M340 640 L380 600 L430 600 L470 640Z\" fill=\"#6a5e52\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M460 640 L500 586 L550 620 L590 640Z\" fill=\"#6a5e52\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M580 640 L620 572 L670 600 L710 640Z\" fill=\"#6a5e52\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M700 640 L740 600 L790 620 L830 640Z\" fill=\"#6a5e52\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M820 640 L860 586 L910 600 L950 640Z\" fill=\"#6a5e52\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M940 640 L980 572 L1030 620 L1070 640Z\" fill=\"#6a5e52\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M1060 640 L1100 600 L1150 600 L1190 640Z\" fill=\"#6a5e52\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M1180 640 L1220 586 L1270 620 L1310 640Z\" fill=\"#6a5e52\" stroke=\"#1a1a1a\" stroke-width=\"4\"/>"
+       },
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 640,
+        "y": 690,
+        "s": 1.15,
+        "look": {
+         "beard": 0,
+         "capc": "#5a4a3a",
+         "scarf": "#2f5d8c",
+         "coat": "#4a5a6a"
+        },
+        "face": "worry",
+        "pose": "cling"
+       }
+      ],
+      "time": "grey",
+      "ruin": true,
+      "bubble": {
+       "text": "RUN?",
+       "x": 380,
+       "y": 200
+      },
+      "bubble2": {
+       "text": "DIG?",
+       "x": 900,
+       "y": 200,
+       "at": 2.8,
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Thousands run, many of them bleeding and barely dressed, to parks and hilltops in the cold. For about two hours, the city waits.",
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "p",
+        "role": "wife76",
+        "x": 380,
+        "y": 640,
+        "s": 0.9,
+        "look": {
+         "dress": "#3a5a4a"
+        },
+        "face": "worry",
+        "pose": "run"
+       },
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 640,
+        "y": 640,
+        "s": 1,
+        "look": {
+         "beard": 0,
+         "capc": "#5a4a3a",
+         "scarf": "#2f5d8c",
+         "coat": "#4a5a6a"
+        },
+        "face": "worry",
+        "pose": "run"
+       },
+       {
+        "k": "p",
+        "role": "child57",
+        "x": 880,
+        "y": 640,
+        "s": 0.75,
+        "look": {
+         "dress": "#7a3b4a",
+         "bonnet": 0,
+         "hair": "#6b3a1e",
+         "bob": 1
+        },
+        "face": "sad",
+        "pose": "run"
+       }
+      ],
+      "time": "grey",
+      "focus": 640
+     }
+    },
+    {
+     "text": "The second explosion never comes. Around noon, people are told it's safe. They walk back into the ruins.",
+     "v": {
+      "bg": "halifax",
+      "items": [
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 640,
+        "y": 690,
+        "s": 1.1,
+        "look": {
+         "beard": 0,
+         "capc": "#5a4a3a",
+         "scarf": "#2f5d8c",
+         "coat": "#4a5a6a"
+        },
+        "face": "sad",
+        "pose": "walk"
+       }
+      ],
+      "time": "grey",
+      "ruin": true,
+      "badge": [
+       "DEC 6, 1917",
+       "NOON"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Back on the Dartmouth shore, Mont-Blanc's crew are mostly alive. They had thrown themselves down in the woods. All but one of them survived.",
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 500,
+        "y": 640,
+        "s": 1,
+        "look": {
+         "capc": "#2f5d8c",
+         "coat": "#3a3a42"
+        },
+        "face": "shock",
+        "pose": "kneel"
+       },
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 800,
+        "y": 640,
+        "s": 1,
+        "look": {
+         "capc": "#2f5d8c",
+         "coat": "#3a3a42"
+        },
+        "face": "sad",
+        "pose": "kneel",
+        "flip": true
+       },
+       {
+        "k": "tree",
+        "x": 180,
+        "y": 600,
+        "s": 0.9
+       },
+       {
+        "k": "tree",
+        "x": 1100,
+        "y": 600,
+        "s": 0.9
+       }
+      ],
+      "time": "grey",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "1:00 PM  ·  THE TRAINS",
+   "yt_chapter": "1:00 PM: The trains",
+   "scenes": [
+    {
+     "text": "Coleman's message did get out. Down the line, the railway learned within minutes that Halifax was in trouble.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "key",
+        "x": 640,
+        "y": 600,
+        "s": 1.3
+       },
+       {
+        "k": "text",
+        "text": "HALIFAX NEEDS HELP",
+        "fs": 60,
+        "y": 230,
+        "c": "#e0b021",
+        "at": 0.4
+       }
+      ],
+      "color": "#2a2f3a",
+      "badge": [
+       "DEC 6, 1917",
+       "1 PM"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Did he stop the train from Saint John? Historians aren't sure. Some accounts say it was already close, and running late anyway.",
+     "v": {
+      "bg": "halifax",
+      "items": [
+       {
+        "k": "train",
+        "x": 640,
+        "y": 640,
+        "s": 0.8,
+        "n": 3
+       }
+      ],
+      "time": "grey",
+      "houses": false,
+      "ruin": true,
+      "bubble": {
+       "text": "SAVED?",
+       "x": 640,
+       "y": 170,
+       "at": "@sure"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "But by noon, the first relief train had arrived from Truro. Others followed, from all over the province, with doctors and nurses on board.",
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "train",
+        "x": 500,
+        "y": 620,
+        "s": 0.8,
+        "n": 3,
+        "dx": 400,
+        "dxDur": 6,
+        "lights": true
+       }
+      ],
+      "time": "grey",
+      "focus": 640
+     }
+    },
+    {
+     "text": "One of the first trains out of the city carried the wounded. Hospitals overflow. Camp Hill hospital takes in about fourteen hundred people in one day.",
+     "v": {
+      "bg": "hospital",
+      "items": [
+       {
+        "k": "p",
+        "role": "doctor",
+        "x": 420,
+        "y": 640,
+        "s": 1.05,
+        "face": "worry"
+       },
+       {
+        "k": "p",
+        "role": "nurse",
+        "x": 840,
+        "y": 640,
+        "s": 1,
+        "face": "stern",
+        "flip": true
+       },
+       {
+        "k": "count",
+        "to": 1400,
+        "at": 1.2,
+        "dur": 1.6,
+        "fs": 90,
+        "y": 180
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "In Boston, the governor of Massachusetts reads the news and sends a telegram. Massachusetts stands ready to go the limit.",
+     "v": {
+      "bg": "office",
+      "items": [
+       {
+        "k": "p",
+        "role": "gent2",
+        "x": 640,
+        "y": 640,
+        "s": 1.1,
+        "face": "stern"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "GO THE LIMIT",
+       "x": 640,
+       "y": 160,
+       "at": "@limit"
+      },
+      "badge": [
+       "DEC 6, 1917",
+       "BOSTON"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "That night, a relief train leaves Boston, led by a banker named Abraham Ratshesky, with doctors, nurses and supplies.",
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "train",
+        "x": 400,
+        "y": 620,
+        "s": 0.8,
+        "n": 3,
+        "dx": 400,
+        "dxDur": 6,
+        "lights": true
+       }
+      ],
+      "time": "night",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "DEC 7  ·  THE BLIZZARD",
+   "yt_chapter": "Dec 7: The blizzard",
+   "scenes": [
+    {
+     "text": "And then, as if the city hadn't suffered enough, the weather turns.",
+     "v": {
+      "bg": "halifax",
+      "items": [],
+      "time": "grey",
+      "ruin": true,
+      "snow": true,
+      "fx": [
+       "snow",
+       "wind"
+      ],
+      "storm": 1,
+      "badge": [
+       "DEC 7, 1917",
+       "BLIZZARD"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "A blizzard. About forty centimeters of snow fall on a city with thousands of broken windows and no roofs.",
+     "v": {
+      "bg": "halifax",
+      "items": [
+       {
+        "k": "count",
+        "to": 40,
+        "at": 0.5,
+        "dur": 1.2,
+        "fs": 100,
+        "y": 200,
+        "post": " CM"
+       }
+      ],
+      "time": "grey",
+      "ruin": true,
+      "snow": true,
+      "fx": [
+       "snow",
+       "wind"
+      ],
+      "storm": 2,
+      "focus": 640
+     }
+    },
+    {
+     "text": "About twenty-five thousand people have lost their homes, or have no proper shelter. Survivors nail blankets over empty window frames.",
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "window",
+        "x": 640,
+        "y": 300,
+        "s": 1,
+        "sky": "#9aa3a8"
+       },
+       {
+        "k": "p",
+        "role": "wife76",
+        "x": 300,
+        "y": 690,
+        "s": 1.1,
+        "look": {
+         "dress": "#3a5a4a"
+        },
+        "face": "sad",
+        "pose": "hold"
+       }
+      ],
+      "time": "grey",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Rescuers keep digging in the snow. Some people are pulled out alive, days later.",
+     "v": {
+      "bg": "halifax",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<path d=\"M-20 640 Q200 600 420 630 Q700 590 960 640 Q1140 610 1300 630 L1300 740 L-20 740Z\" fill=\"#f3f6f8\" stroke=\"#1a1a1a\" stroke-width=\"4\"/>"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 420,
+        "y": 690,
+        "s": 1,
+        "face": "stern",
+        "pose": "cling"
+       },
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 860,
+        "y": 690,
+        "s": 1.05,
+        "look": {
+         "beard": 0,
+         "capc": "#5a4a3a",
+         "scarf": "#2f5d8c",
+         "coat": "#4a5a6a"
+        },
+        "face": "worry",
+        "pose": "cling",
+        "flip": true
+       }
+      ],
+      "time": "grey",
+      "ruin": true,
+      "snow": true,
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "The Boston train crawls through the snowdrifts. It reaches Halifax on the morning of December eighth.",
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<path d=\"M-20 640 Q200 600 420 630 Q700 590 960 640 Q1140 610 1300 630 L1300 740 L-20 740Z\" fill=\"#f3f6f8\" stroke=\"#1a1a1a\" stroke-width=\"4\"/>"
+       },
+       {
+        "k": "train",
+        "x": 640,
+        "y": 640,
+        "s": 0.8,
+        "n": 2
+       },
+       {
+        "k": "p",
+        "role": "gent",
+        "x": 1050,
+        "y": 690,
+        "s": 0.9,
+        "look": {
+         "coat": "#2a2a30",
+         "hair": "#6a6a6a"
+        },
+        "face": "stern"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow",
+       "wind"
+      ],
+      "storm": 1,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Its doctors set up a hospital and get to work. Boston will keep sending help for months.",
+     "v": {
+      "bg": "hospital",
+      "items": [
+       {
+        "k": "p",
+        "role": "doctor",
+        "x": 380,
+        "y": 640,
+        "s": 1,
+        "face": "calm"
+       },
+       {
+        "k": "p",
+        "role": "nurse",
+        "x": 640,
+        "y": 640,
+        "s": 1,
+        "face": "calm"
+       },
+       {
+        "k": "p",
+        "role": "gent",
+        "x": 900,
+        "y": 640,
+        "s": 1,
+        "look": {
+         "coat": "#2a2a30",
+         "hair": "#6a6a6a"
+        },
+        "face": "happy",
+        "flip": true
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "AFTERMATH  ·  WHO WAS TO BLAME?",
+   "yt_chapter": "Aftermath: Who was to blame?",
+   "scenes": [
+    {
+     "text": "When the count was finished, nearly two thousand people were dead. About nine thousand were injured.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "count",
+        "to": 2000,
+        "at": 0.3,
+        "dur": 1.6,
+        "fs": 120,
+        "y": 300,
+        "pre": "~"
+       },
+       {
+        "k": "text",
+        "text": "LIVES LOST",
+        "fs": 56,
+        "y": 450,
+        "c": "#fff",
+        "at": 1.0
+       }
+      ],
+      "color": "#2a2f3a",
+      "badge": [
+       "1918",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "An inquiry blamed Mont-Blanc's captain, her pilot Francis Mackey, and the naval officer in charge of harbour traffic.",
+     "v": {
+      "bg": "church",
+      "items": [
+       {
+        "k": "p",
+        "role": "bishop",
+        "x": 640,
+        "y": 640,
+        "s": 1.15,
+        "face": "stern"
+       },
+       {
+        "k": "p",
+        "role": "shack",
+        "x": 300,
+        "y": 640,
+        "s": 0.95,
+        "look": {
+         "coat": "#3a3a42",
+         "hair": "#5a4030"
+        },
+        "face": "sad"
+       },
+       {
+        "k": "p",
+        "role": "johnsen",
+        "x": 980,
+        "y": 640,
+        "s": 0.95,
+        "look": {
+         "coat": "#1d2f4f",
+         "hair": "#4a3626"
+        },
+        "face": "sad",
+        "flip": true
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Mackey was charged with manslaughter. The charges were dropped. Later, Canada's Supreme Court ruled that both ships were equally to blame.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "paper",
+        "title": "BOTH TO BLAME",
+        "sub": "SUPREME COURT, 1919",
+        "rot": -2
+       }
+      ],
+      "color": "#3a4450",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Nobody was ever convicted of a crime. Mackey went back to work as a harbour pilot in Halifax.",
+     "v": {
+      "bg": "halifax",
+      "items": [
+       {
+        "k": "p",
+        "role": "shack",
+        "x": 640,
+        "y": 690,
+        "s": 1.1,
+        "look": {
+         "coat": "#3a3a42",
+         "hair": "#5a4030"
+        },
+        "face": "sad"
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "The north end was rebuilt with a new neighbourhood of fireproof concrete houses, called the Hydrostone.",
+     "v": {
+      "bg": "halifax",
+      "items": [],
+      "time": "day",
+      "houses": true,
+      "badge": [
+       "1920s",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "In 1918, Halifax sent Boston a Christmas tree to say thank you. Since 1971, Nova Scotia has sent one every year. Every year, it's lit on Boston Common.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,530) scale(0.85)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-22\" y=\"0\" width=\"44\" height=\"70\" fill=\"#6b4226\"/><path d=\"M0 -330 L120 -150 L60 -150 L170 20 L-170 20 L-60 -150 L-120 -150Z\" fill=\"#2f6a3a\"/><path d=\"M0 -380 l12 30 l32 2 l-25 20 l9 31 l-28 -18 l-28 18 l9 -31 l-25 -20 l32 -2z\" fill=\"#e0b021\"/></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "THANK YOU, BOSTON",
+        "fs": 52,
+        "y": 110,
+        "c": "#fff",
+        "at": "@thank"
+       }
+      ],
+      "color": "#1d2f4f",
+      "fx": [
+       "snow"
+      ],
+      "badge": [
+       "EVERY YEAR",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "And Mont-Blanc's anchor shaft is still there today, near the spot where it came down, kilometers from the harbour.",
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,500) scale(0.9)\"><g stroke=\"#1a1a1a\" stroke-width=\"6\" fill=\"#4a4a50\"><rect x=\"-14\" y=\"-150\" width=\"28\" height=\"230\"/><circle cy=\"-165\" r=\"22\" fill=\"none\" stroke-width=\"10\" stroke=\"#4a4a50\"/><path d=\"M-110 40 Q0 130 110 40 L130 70 Q0 170 -130 70Z\"/><path d=\"M-60 -110 L60 -110\" stroke-width=\"16\" stroke=\"#4a4a50\"/></g></g>"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "TODAY",
+       null
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "THE ANSWER",
+   "yt_chapter": "Would you have survived?",
+   "scenes": [
+    {
+     "text": "So, would you have survived? It depends on one choice you made, in the twenty minutes the ship was burning.",
+     "v": {
+      "bg": "halifax",
+      "items": [
+       {
+        "k": "ship",
+        "cargo": true,
+        "x": 560,
+        "y": 440,
+        "s": 0.6,
+        "name": "MONT-BLANC",
+        "hullc": "#34363a",
+        "band": "#b8322a",
+        "barrels": true,
+        "fire": 1
+       }
+      ],
+      "time": "day",
+      "fx": [
+       "embers"
+      ],
+      "badge": [
+       "DEC 6, 1917",
+       "WHO SURVIVED"
+      ],
+      "focus": 560
+     }
+    },
+    {
+     "text": "If you went to watch, from the docks, the bridge, or the window, you were in the most dangerous place in Halifax.",
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "window",
+        "x": 640,
+        "y": 300,
+        "s": 1
+       },
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 330,
+        "y": 690,
+        "s": 1.05,
+        "look": {
+         "beard": 0,
+         "capc": "#5a4a3a",
+         "scarf": "#2f5d8c",
+         "coat": "#4a5a6a"
+        },
+        "face": "look"
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "If you kept walking, if you were behind a hill, in a cellar, or just facing away from the glass, your odds were far better.",
+     "v": {
+      "bg": "halifax",
+      "items": [
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 640,
+        "y": 690,
+        "s": 1.1,
+        "look": {
+         "beard": 0,
+         "capc": "#5a4a3a",
+         "scarf": "#2f5d8c",
+         "coat": "#4a5a6a"
+        },
+        "face": "calm",
+        "pose": "walk",
+        "flip": true
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Remember the windows. On the morning of December sixth, the people who looked away were the lucky ones.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "window",
+        "x": 640,
+        "y": 320,
+        "s": 1.1,
+        "at": 1.6
+       }
+      ],
+      "color": "#3a4450",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Which choice would you have made? Go and watch the burning ship, or keep walking? Tell me in the comments. And subscribe, for a new true story every day.",
+     "v": {
+      "bg": "halifax",
+      "items": [
+       {
+        "k": "ship",
+        "cargo": true,
+        "x": 300,
+        "y": 440,
+        "s": 0.45,
+        "name": "MONT-BLANC",
+        "hullc": "#34363a",
+        "band": "#b8322a",
+        "barrels": true,
+        "fire": 1
+       },
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 760,
+        "y": 690,
+        "s": 1.15,
+        "look": {
+         "beard": 0,
+         "capc": "#5a4a3a",
+         "scarf": "#2f5d8c",
+         "coat": "#4a5a6a"
+        },
+        "face": "look"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "WATCH?",
+       "x": 560,
+       "y": 200
+      },
+      "bubble2": {
+       "text": "WALK ON?",
+       "x": 980,
+       "y": 200,
+       "at": 2.0,
+       "tail": "right"
+      },
+      "badge": [
+       "DEC 6, 1917",
+       "YOUR CHOICE"
+      ],
+      "focus": 700
+     }
+    }
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "label": "20 MINUTES",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+10%",
+   "title": "You Have 20 Minutes Before This Burning Ship Explodes #Shorts",
+   "description": "Halifax, December 6, 1917: a ship is burning in the harbour, and the whole city comes to watch. Nobody knows what's aboard. Would you go and look? Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #POV #HalifaxExplosion #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "go to the window.",
+     "prompt": null,
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "window",
+        "x": 640,
+        "y": 300,
+        "s": 1
+       },
+       {
+        "k": "p",
+        "role": "child57",
+        "x": 640,
+        "y": 690,
+        "s": 0.9,
+        "look": {
+         "dress": "#7a3b4a",
+         "bonnet": 0,
+         "hair": "#6b3a1e",
+         "bob": 1
+        },
+        "face": "look"
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Halifax, 1917. Two ships bump in the harbour. Barely walking speed. But one of them catches fire.",
+     "prompt": null,
+     "src": 25,
+     "fx": 640
+    },
+    {
+     "text": "The crew jumps into lifeboats and rows away as fast as they can, shouting something in French.",
+     "prompt": null,
+     "src": 30
+    },
+    {
+     "text": "Burning barrels shoot into the sky like fireworks. People line the docks to watch.",
+     "prompt": null,
+     "src": 33
+    },
+    {
+     "text": "Nobody told them the ship is carrying almost three thousand tons of explosives.",
+     "prompt": null,
+     "src": 37,
+     "fx": 620
+    },
+    {
+     "text": "Twenty minutes later, it explodes, and the glass blows in on everyone who chose to",
+     "prompt": null,
+     "src": 52,
+     "fx": 560
+    }
+   ]
+  },
+  {
+   "label": "ROW?",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+10%",
+   "title": "You're on a Ship With 2,900 Tons of Explosives. It's on Fire #Shorts",
+   "description": "December 6, 1917: the Mont-Blanc collides in Halifax harbour and her deck catches fire. Her crew knows exactly what's below. Would you stay or row? Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #POV #HalifaxExplosion #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "toward the city.",
+     "prompt": null,
+     "v": {
+      "bg": "halifax",
+      "items": [
+       {
+        "k": "ship",
+        "cargo": true,
+        "x": 760,
+        "y": 440,
+        "s": 0.6,
+        "name": "MONT-BLANC",
+        "hullc": "#34363a",
+        "band": "#b8322a",
+        "barrels": true,
+        "fire": 1,
+        "dx": -160,
+        "dxDur": 10
+       }
+      ],
+      "time": "day",
+      "fx": [
+       "embers"
+      ],
+      "focus": 680
+     }
+    },
+    {
+     "text": "1917. You're a sailor on the Mont-Blanc. Below your feet: nearly three thousand tons of explosives.",
+     "prompt": null,
+     "src": 8
+    },
+    {
+     "text": "In the harbour of Halifax, another ship hits you. The fuel barrels on deck catch fire.",
+     "prompt": null,
+     "src": 24,
+     "fx": 620
+    },
+    {
+     "text": "The captain shouts: abandon ship. You row for the far shore, yelling a warning nobody understands.",
+     "prompt": null,
+     "src": 30
+    },
+    {
+     "text": "Almost the whole crew survives. Twenty minutes later, almost two thousand people in the city don't.",
+     "prompt": null,
+     "src": 53,
+     "fx": 560
+    },
+    {
+     "text": "Because the empty, burning ship you left behind drifted, slowly,",
+     "prompt": null,
+     "src": 25
+    }
+   ]
+  },
+  {
+   "label": "THE DOG",
+   "title": "The Dog That Swam a Rope to a Shipwreck #Shorts",
+   "footer": "Subscribe: a new true story every day",
+   "standalone": true,
+   "style": "cartoon",
+   "rate": "+10%",
+   "description": "December 1919, Newfoundland: the steamer Ethie is driven onto the rocks in a blizzard with 92 people aboard. Survivors said a dog helped bring the rope ashore. Newest full story: {LONG_URL}\n\nAnimated story based on historical accounts. Sources: Memorial University, Maritime History Archive (SS Ethie); Mysteries of Canada, The Wreck of the SS Ethie and the Hero Dog. Historians still debate the dog's role.\n\n#History #Dogs #Shipwreck #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "swam the rope to shore.",
+     "prompt": null,
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<path d=\"M-20 300 Q640 420 1300 470\" stroke=\"#d8c8a0\" stroke-width=\"8\" fill=\"none\"/>"
+       },
+       {
+        "k": "dog",
+        "x": 640,
+        "y": 470,
+        "s": 1.4,
+        "c": "#1e1e22"
+       }
+      ],
+      "time": "grey",
+      "storm": 2,
+      "horizon": 300,
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "December 1919, Newfoundland. A blizzard drives the little steamer Ethie onto the rocks. Ninety-two people aboard.",
+     "prompt": null,
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "cargo": true,
+        "x": 640,
+        "y": 460,
+        "s": 0.7,
+        "name": "ETHIE",
+        "hullc": "#34363a",
+        "band": "#b8322a",
+        "barrels": false,
+        "tilt": -8,
+        "smoke": false
+       },
+       {
+        "k": "rocks",
+        "x": 640,
+        "y": 590,
+        "n": 6
+       }
+      ],
+      "time": "grey",
+      "storm": 3,
+      "horizon": 420,
+      "fx": [
+       "snow"
+      ],
+      "badge": [
+       "DEC 10, 1919",
+       "NEWFOUNDLAND"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "The beach is close, but the waves are far too wild for a boat.",
+     "prompt": null,
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "rocks",
+        "x": 640,
+        "y": 600,
+        "n": 7
+       }
+      ],
+      "time": "grey",
+      "storm": 3,
+      "horizon": 380,
+      "fx": [
+       "snow",
+       "spray"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "On shore, a local man named Reuben Decker gets a line tied fast to the land.",
+     "prompt": null,
+     "v": {
+      "bg": "beach",
+      "items": [
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 640,
+        "y": 640,
+        "s": 1.15,
+        "face": "stern",
+        "pose": "hold"
+       },
+       {
+        "k": "dog",
+        "x": 920,
+        "y": 640,
+        "s": 0.9,
+        "c": "#1e1e22"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "focus": 700
+     }
+    },
+    {
+     "text": "One by one, all ninety-two ride a sling along the rope. A baby crosses in a mail bag. Every single one survives.",
+     "prompt": null,
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<path d=\"M-20 200 L1300 520\" stroke=\"#d8c8a0\" stroke-width=\"7\"/><g transform=\"translate(640,360)\"><path d=\"M0 -40 L0 0\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle r=\"26\" fill=\"#f3efe6\" stroke=\"#1a1a1a\" stroke-width=\"4\"/></g>"
+       },
+       {
+        "k": "count",
+        "to": 92,
+        "at": 2.4,
+        "dur": 1.4,
+        "fs": 100,
+        "y": 600,
+        "post": " SAVED"
+       }
+      ],
+      "time": "grey",
+      "storm": 2,
+      "horizon": 420,
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Historians still argue about one detail. But the survivors swore that a big black dog",
+     "prompt": null,
+     "v": {
+      "bg": "beach",
+      "items": [
+       {
+        "k": "dog",
+        "x": 640,
+        "y": 640,
+        "s": 1.5,
+        "c": "#1e1e22"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "label": "THE WINDOW",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+10%",
+   "title": "Your Window Decided If You Survived the Halifax Explosion #Shorts",
+   "description": "Halifax, December 6, 1917: a burning ship drew thousands of people to their windows. Then it exploded. Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #HalifaxExplosion #POV #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "blew in.",
+     "prompt": null,
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "window",
+        "x": 640,
+        "y": 300,
+        "s": 1,
+        "at": 0.2
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Halifax, 1917. A ship is burning in the harbour, and the smoke is the best show in town.",
+     "prompt": null,
+     "src": 25,
+     "fx": 640
+    },
+    {
+     "text": "All over the city, people stop what they're doing and walk to their windows.",
+     "prompt": null,
+     "src": 35
+    },
+    {
+     "text": "Nobody knows the ship is full of explosives. At four minutes past nine, it blows up.",
+     "prompt": null,
+     "src": 52,
+     "fx": 560
+    },
+    {
+     "text": "The shock wave smashes the glass straight into the faces of everyone watching. Dozens lose their sight.",
+     "prompt": null,
+     "src": 59
+    },
+    {
+     "text": "The people who looked away were the lucky ones. Everyone at the window was hit when the glass",
+     "prompt": null,
+     "src": 98
+    }
+   ]
+  },
+  {
+   "label": "LAST MESSAGE",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+10%",
+   "title": "This Telegraph Message Stopped Trains Before a City Exploded #Shorts",
+   "description": "December 6, 1917: Halifax train dispatcher Vince Coleman learned a burning ship was full of explosives. He went back to his telegraph key. Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #HalifaxExplosion #Hero #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "Good-bye, boys.",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "key",
+        "x": 640,
+        "y": 560,
+        "s": 1.3,
+        "at": 0
+       }
+      ],
+      "color": "#2a2f3a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Halifax, 1917. Train dispatcher Vince Coleman learns the burning ship in the harbour is full of explosives.",
+     "prompt": null,
+     "v": {
+      "bg": "depot",
+      "items": [
+       {
+        "k": "p",
+        "role": "engineer56",
+        "x": 900,
+        "y": 680,
+        "s": 1.15,
+        "look": {
+         "glasses": 0,
+         "hair": "#2a2018",
+         "coat": "#3a3a42",
+         "tie": "#2a2a2e"
+        },
+        "face": "shock"
+       }
+      ],
+      "time": "day",
+      "smoke": true,
+      "bubble": {
+       "text": "EXPLOSIVES!",
+       "x": 900,
+       "y": 170,
+       "at": 1.0
+      },
+      "focus": 900
+     }
+    },
+    {
+     "text": "He starts to run. Then he remembers a passenger train is due any minute, with about three hundred people.",
+     "prompt": null,
+     "src": 46,
+     "fx": 520
+    },
+    {
+     "text": "He goes back to his key. Hold up the train. Ammunition ship afire in harbour, and will explode.",
+     "prompt": null,
+     "src": 49
+    },
+    {
+     "text": "Minutes later, the ship explodes. Coleman dies at his post. His warning helps bring relief trains racing to the city.",
+     "prompt": null,
+     "src": 78
+    },
+    {
+     "text": "His last message ended: guess this will be my last message.",
+     "prompt": null,
+     "src": 50,
+     "fx": 520
+    }
+   ]
+  }
+ ]
+}

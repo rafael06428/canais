@@ -8,7 +8,7 @@ const ease = x => { x = clamp(x); return x < .5 ? 2 * x * x : 1 - Math.pow(-2 * 
 const back = x => { x = clamp(x); const c = 1.9; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
 const rnd = i => { const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
-const INDOOR = ['radio', 'engine', 'saloon', 'museum', 'below', 'cellar', 'room', 'desk', 'church', 'plain', 'black', 'underwater', 'club', 'lounge', 'foyer', 'kitchen', 'hospital', 'office'];
+const INDOOR = ['radio', 'engine', 'saloon', 'museum', 'below', 'cellar', 'room', 'desk', 'church', 'plain', 'black', 'underwater', 'club', 'lounge', 'foyer', 'kitchen', 'hospital', 'office', 'depot'];
 const K = '#1a1a1a';
 let SHORT = null;   // set while drawing a vertical Short: {x0}      // outline colour
 const SW = 4;             // outline width
@@ -314,8 +314,30 @@ function ship(it, t, lt, storm) {
      <g transform="translate(-30,-24)"><path d="M-84 0 A84 84 0 0 1 84 0 Z" fill="#ece5d4" stroke="${K}" stroke-width="${SW}"/>${Array.from({ length: 6 }, (_, i) => { const a = (ang + i * 30) * Math.PI / 180; return `<path d="M0 0 L${Math.cos(a) * 70} ${-Math.abs(Math.sin(a)) * 70}" stroke="#8a6a44" stroke-width="5"/>`; }).join('')}<path d="M-84 0 A84 84 0 0 1 84 0" fill="none" stroke="${K}" stroke-width="${SW}"/></g>${fd}`;
     masts = mast(-170, 230, 0) + mast(150, 210, broken > 1 ? 1 : 3);
   }
+  if (it.cargo) {   // 1917 tramp steamer: dark hull, white bridge, one funnel, two pole masts with derricks; fire on the fore deck
+    const hc = it.hullc || '#2a2c30', fc = it.funnelc || '#1e1e22', band = it.band || '#b8322a';
+    const f = (it.fire || 0) * clamp((lt - (it.fireAt || 0)) / 2.5);
+    const smoke = it.smoke === false || f > .3 ? '' : Array.from({ length: 6 }, (_, i) => { const k = (t * .3 + i / 6) % 1; return `<circle cx="${95 + 110 * k}" cy="${-200 - k * 90}" r="${12 + k * 28}" fill="#5a5a60" opacity="${.55 * (1 - k)}"/>`; }).join('');
+    const pole = (mx, h) => `<path d="M${mx} -30 L${mx} ${-h}" stroke="#3a3530" stroke-width="9"/><path d="M${mx - 34} ${-h * .62} L${mx + 34} ${-h * .62}" stroke="#3a3530" stroke-width="6"/><path d="M${mx} ${-h * .45} L${mx + (mx < 0 ? 90 : -90)} -40" stroke="#3a3530" stroke-width="5"/><path d="M${mx} ${-h} L-262 -36 M${mx} ${-h} L262 -46" stroke="#3a2a1a" stroke-width="1.6" opacity=".55"/>`;
+    masts = pole(-150, 230) + pole(185, 215);
+    let fireSvg = '';
+    if (f > 0) {
+      fireSvg = Array.from({ length: 9 }, (_, i) => { const k = (t * .22 + i / 9) % 1; return `<circle cx="${150 - 60 * k + Math.sin(t + i) * 10}" cy="${-90 - k * 520 * (.5 + f)}" r="${(30 + k * 120) * (.4 + f * .8)}" fill="${i % 3 ? '#2a2a2e' : '#4a4448'}" opacity="${.85 * (1 - k * .8)}"/>`; }).join('')
+        + `<circle cx="150" cy="-60" r="${120 + 60 * f}" fill="url(#glow)" opacity="${.9 * f}"/>`
+        + Array.from({ length: 7 }, (_, i) => { const k = (t * 1.7 + i / 7) % 1, xx = 70 + i * 26; return `<g transform="translate(${xx},${-40 - k * 90 * f}) scale(${.7 + f})"><path d="M0 0 q18 -40 0 -80 q-18 38 0 80" fill="${i % 2 ? '#ff8a2a' : '#ffd24a'}" opacity="${f * (1 - k)}"/></g>`; }).join('')
+        + Array.from({ length: 10 }, (_, i) => { const k = (t * (1.1 + rnd(i) * .8) + rnd(i + 3)) % 1; return `<circle cx="${100 + rnd(i) * 120 + Math.sin(t * 4 + i) * 20}" cy="${-60 - k * 260}" r="${3 + rnd(i + 9) * 4}" fill="${i % 2 ? '#ffd24a' : '#fff4c4'}" opacity="${f * (1 - k)}"/>`; }).join('');
+    }
+    const drums = it.barrels ? [60, 92, 124, 156, 188].map((dx, i) => `<rect x="${dx - 12}" y="${-62 - (i % 2) * 4}" width="24" height="30" rx="4" fill="#8a6a3a" stroke="${K}" stroke-width="3"/>`).join('') : '';
+    H = `${smoke}<path d="M-272 -44 L-246 48 Q0 72 238 48 L262 -52 L190 -40 L-200 -36 Z" fill="${hc}" stroke="${K}" stroke-width="${SW}" stroke-linejoin="round"/>
+     <path d="M-262 -16 Q0 2 252 -22" stroke="${band}" stroke-width="7" fill="none"/>
+     <rect x="-266" y="-70" width="80" height="30" fill="${hc}" stroke="${K}" stroke-width="4"/><rect x="190" y="-76" width="70" height="30" fill="${hc}" stroke="${K}" stroke-width="4"/>
+     <rect x="-40" y="-112" width="120" height="76" fill="#ece5d4" stroke="${K}" stroke-width="4"/><rect x="-52" y="-124" width="144" height="16" fill="#ece5d4" stroke="${K}" stroke-width="4"/>
+     ${[-28, 0, 28, 56].map(wx => `<rect x="${wx - 8}" y="-100" width="18" height="16" rx="2" fill="${lights ? '#ffd27a' : '#2b3040'}" stroke="${K}" stroke-width="2"/>`).join('')}
+     <rect x="88" y="-196" width="38" height="90" fill="${fc}" stroke="${K}" stroke-width="${SW}"/><rect x="88" y="-178" width="38" height="14" fill="${band}" stroke="${K}" stroke-width="3"/>
+     <rect x="-170" y="-48" width="70" height="12" fill="#1a1a1a"/><rect x="120" y="-50" width="60" height="12" fill="#1a1a1a"/>${drums}${fireSvg}`;
+  }
   if (it.funnel) H = `<rect x="58" y="-130" width="34" height="110" fill="#d8c8a0" stroke="${K}" stroke-width="${SW}"/><rect x="58" y="-130" width="34" height="16" fill="#1e1e22" stroke="${K}" stroke-width="3"/>` + H;
-  if (it.name) H += `<text x="0" y="26" text-anchor="middle" font-size="26" font-weight="bold" fill="#f3efe6">${it.name}</text>`;
+  if (it.name) H += `<text x="0" y="26" text-anchor="middle" font-size="26" font-weight="bold" fill="#f3efe6" transform="scale(${flip},1)">${it.name}</text>`;
   let g = `<g transform="translate(${x},${y}) rotate(${roll * flip}) scale(${flip * s},${s})">${masts}${H}${lamp}</g>`;
   if (it.waterY != null) {   // clip below the waterline and draw a foam line
     const id = `wc${Math.round(it.x || 640)}_${Math.round(it.waterY)}`;
@@ -766,6 +788,37 @@ const BG = {
       + [0, 1, 2, 3].map(i => `<path d="M${500 + i * 90} 700 q30 -60 70 -80" stroke="#9ab8c8" stroke-width="4" fill="none"/>`).join('');
     return o;
   },
+  halifax(v, t) {   // Halifax Narrows, 1917: Dartmouth hills across the water, wooden houses on the near slope (ruin, snow, fire)
+    const key = skyKey(v), hz = v.horizon || 300, snow = v.snow, ruin = v.ruin;
+    let o = skyBg(v, t, hz);
+    o += `<path d="M-20 ${hz + 10} Q200 ${hz - 60} 420 ${hz - 30} Q700 ${hz - 80} 960 ${hz - 40} Q1150 ${hz - 70} 1300 ${hz - 30} L1300 ${hz + 20} L-20 ${hz + 20}Z" fill="${snow ? '#dfe6ea' : key === 'night' ? '#2a3a3a' : '#6f8a62'}" stroke="${K}" stroke-width="4"/>`;
+    if (v.far !== false) o += [180, 330, 760, 900, 1100].map((hx, i) => `<rect x="${hx}" y="${hz - 28 - (i % 2) * 10}" width="34" height="26" fill="${ruin ? '#6a6460' : '#e6dcc4'}" opacity=".85"/>`).join('');
+    o += `<rect y="${hz + 20}" width="1280" height="${480 - hz}" fill="${SEA[key]}"/>` + waves(t, hz + 50, v.storm || 0, '#d6eef8', 5);
+    if (v.piers !== false) o += [120, 520, 980].map(px => `<rect x="${px}" y="470" width="150" height="26" fill="#7a5a3a" stroke="${K}" stroke-width="4"/>${[0, 50, 100, 140].map(q => `<rect x="${px + q}" y="494" width="10" height="24" fill="#5a4028"/>`).join('')}`).join('');
+    o += `<path d="M-20 505 L1300 505 L1300 740 L-20 740Z" fill="${snow ? '#eef2f4' : '#8a8a72'}" stroke="${K}" stroke-width="${SW}"/>`;
+    if (v.houses !== false) {
+      const cols = ['#c8503a', '#e2d2a6', '#6a8aaa', '#d8b04a', '#7a9a6a', '#b8b0a0', '#a85a6a', '#e6dcc4', '#5a7a8a'];
+      o += Array.from({ length: 9 }, (_, i) => {
+        const hx = -30 + i * 150, hy = 640 + (i % 2) * 8, w = 110, h = 70 + (i % 3) * 12, c = cols[i];
+        if (ruin) return `<path d="M${hx} ${hy} L${hx} ${hy - h * .5} L${hx + 20} ${hy - h * .7} L${hx + 40} ${hy - h * .45} L${hx + 70} ${hy - h * .8} L${hx + 90} ${hy - h * .4} L${hx + w} ${hy - h * .55} L${hx + w} ${hy}Z" fill="${snow ? '#cfd4d6' : '#6a5e52'}" stroke="${K}" stroke-width="4"/><path d="M${hx + 14} ${hy - 6} L${hx + 50} ${hy - 30} M${hx + 60} ${hy - 4} L${hx + 108} ${hy - 26}" stroke="#4a3a2a" stroke-width="8"/>`;
+        return `<rect x="${hx}" y="${hy - h}" width="${w}" height="${h}" fill="${c}" stroke="${K}" stroke-width="4"/><path d="M${hx - 10} ${hy - h} L${hx + w / 2} ${hy - h - 50} L${hx + w + 10} ${hy - h}Z" fill="${snow ? '#f3f6f8' : '#4a3e3a'}" stroke="${K}" stroke-width="4"/>`
+          + [0, 1].map(j => `<rect x="${hx + 18 + j * 52}" y="${hy - h + 18}" width="32" height="30" fill="${v.time === 'night' ? '#ffd27a' : '#bfe3f2'}" stroke="${K}" stroke-width="3"/>`).join('') + `<rect x="${hx + 46}" y="${hy - 44}" width="28" height="44" fill="#4a3428" stroke="${K}" stroke-width="3"/>`;
+      }).join('');
+      if (ruin) o += Array.from({ length: 5 }, (_, i) => { const k = (t * .18 + i / 5) % 1; return `<circle cx="${120 + i * 260 + Math.sin(t * .7 + i) * 30}" cy="${520 - k * 260}" r="${20 + k * 60}" fill="#5a5a5e" opacity="${.45 * (1 - k)}"/>`; }).join('');
+    }
+    if (v.fire) o += `<circle cx="${v.fireX || 640}" cy="480" r="${300 + Math.sin(t * 7) * 20}" fill="url(#glow)" opacity=".5"/>`;
+    return o;
+  },
+  depot(v, t) {   // railway dispatcher's office: wooden walls, big window on the harbour (smoke column if v.smoke)
+    let o = `<rect width="1280" height="720" fill="#b08a5a"/>${Array.from({ length: 16 }, (_, i) => `<path d="M${i * 84} 0 L${i * 84} 720" stroke="#9a764a" stroke-width="3"/>`).join('')}`;
+    o += `<rect x="700" y="90" width="460" height="300" fill="${v.time === 'night' ? '#1c2a44' : '#bfe3f2'}" stroke="#5a3a22" stroke-width="16"/>`;
+    o += `<rect x="708" y="300" width="444" height="82" fill="#3a8fbf"/><path d="M708 300 Q860 270 1000 290 Q1080 280 1152 296 L1152 304 L708 304Z" fill="#6f8a62"/>`;
+    if (v.smoke) o += `<circle cx="930" cy="320" r="${60 + Math.sin(t * 6) * 6}" fill="url(#glow)"/>` + Array.from({ length: 7 }, (_, i) => { const k = (t * .25 + i / 7) % 1; return `<circle cx="${930 - k * 40}" cy="${310 - k * 220}" r="${16 + k * 50}" fill="#2a2a2e" opacity="${.8 * (1 - k * .7)}"/>`; }).join('');
+    o += `<path d="M930 90 L930 390 M700 240 L1160 240" stroke="#5a3a22" stroke-width="10"/>`;
+    o += `<rect x="40" y="130" width="300" height="200" fill="#e6dcc4" stroke="${K}" stroke-width="4"/>${Array.from({ length: 6 }, (_, i) => `<path d="M60 ${160 + i * 28} L${300 - (i % 3) * 30} ${160 + i * 28}" stroke="#8a7a62" stroke-width="5"/>`).join('')}<text x="190" y="152" text-anchor="middle" font-size="20" font-weight="bold" fill="#3a2a1a">TRAIN ORDERS</text>`;
+    o += `<rect y="560" width="1280" height="160" fill="#6b4a2e" stroke="${K}" stroke-width="${SW}"/>`;
+    return o;
+  },
   black(v, t) { return `<rect width="1280" height="720" fill="${v.color || '#0c0f14'}"/>`; },
   plain(v, t) { return `<rect width="1280" height="720" fill="${v.color || '#e9e2d0'}"/>`; },
 };
@@ -833,6 +886,41 @@ function items(v, t, lt) {
         const sail = it.sail !== false ? `<path d="M0 -20 L0 -260" stroke="#4a3020" stroke-width="8"/><path d="M6 -250 Q${90 + Math.sin(t * 2) * 8} -150 6 -40Z" fill="#f1e6cf" stroke="${K}" stroke-width="3"/><path d="M-6 -230 Q${-70 + Math.sin(t * 2) * 6} -150 -6 -60Z" fill="#e6dcc4" stroke="${K}" stroke-width="3"/>` : '';
         return `<g transform="translate(${x},${y}) rotate(${r}) scale(${(it.flip ? -1 : 1) * s2},${s2})">${sail}${crew}<path d="M-170 -14 Q0 40 170 -14 L150 22 Q0 62 -150 22Z" fill="#7a4e2d" stroke="${K}" stroke-width="${SW}"/><path d="M-160 -6 Q0 40 160 -6" stroke="#c9a06a" stroke-width="4" fill="none"/>${it.name ? `<text x="0" y="28" text-anchor="middle" font-size="22" font-weight="bold" fill="#f3efe6">${it.name}</text>` : ''}</g>`; }
       case 'barrel': { const x = it.x || 640, y = it.y || 600, s2 = it.s || 1; return `<g transform="translate(${x},${y}) scale(${s2})"><path d="M-40 0 Q-52 -60 -40 -120 L40 -120 Q52 -60 40 0Z" fill="#8a5a34" stroke="${K}" stroke-width="4"/><path d="M-46 -30 L46 -30 M-46 -90 L46 -90" stroke="#3a3a3a" stroke-width="7"/>${it.label ? `<text x="0" y="-52" text-anchor="middle" font-size="22" font-weight="bold" fill="#f3efe6">${it.label}</text>` : ''}</g>`; }
+      case 'blast': {   // the explosion: white flash, fireball, then a rising white mushroom cloud
+        const x = it.x || 640, y = it.y || 520, s2 = it.s || 1, k = lt - (it.at || 0);
+        if (k < 0) return '';
+        const fl = clamp(1 - k / .7), fb = clamp(k / .45), up = ease(clamp(k / 5)), sz = .4 + .6 * ease(clamp(k / 3));
+        let o = `<g transform="translate(${x},${y}) scale(${s2})">`;
+        o += `<circle r="${520 * fb}" fill="url(#glow)" opacity="${.9 * clamp(1.4 - k / 3)}"/>`;
+        o += `<path d="M-70 0 Q-40 ${-200 * up} -60 ${-380 * up} L60 ${-380 * up} Q40 ${-200 * up} 70 0Z" fill="#e8e6e2" stroke="${K}" stroke-width="5" opacity="${fb}"/>`;
+        o += Array.from({ length: 9 }, (_, i) => { const a = i / 9 * Math.PI * 2; return `<circle cx="${Math.cos(a) * 150 * sz}" cy="${-420 * up + Math.sin(a) * 70 * sz}" r="${(90 + rnd(i) * 40) * sz}" fill="${i % 2 ? '#f3f1ec' : '#d8d6d0'}" stroke="${K}" stroke-width="5"/>`; }).join('');
+        o += `<circle cy="${-420 * up}" r="${110 * sz}" fill="#fbfaf6"/>`;
+        o += Array.from({ length: 6 }, (_, i) => `<circle cx="${(i - 2.5) * 60}" cy="-10" r="${50 + rnd(i) * 30}" fill="#d8d6d0" stroke="${K}" stroke-width="4" opacity="${fb}"/>`).join('');
+        o += `</g><rect width="1280" height="720" fill="#fffbe8" opacity="${fl}"/>`;
+        return o; }
+      case 'train': {   // steam locomotive (nose right) + n cars; dx/dxDur to move; stop with brake
+        const s2 = it.s || 1, x = (it.x || 640) + (it.dx || 0) * ease(ilt / (it.dxDur || 5)), y = it.y || 600, n = it.n == null ? 3 : it.n, rot = t * (it.dx ? 300 : 0);
+        const wheel = (wx, r) => `<g transform="translate(${wx},-${r})"><circle r="${r}" fill="#2a2a2e" stroke="${K}" stroke-width="4"/><path d="M${-r * .8} 0 L${r * .8} 0" stroke="#8a8a90" stroke-width="4" transform="rotate(${rot})"/></g>`;
+        let o = `<g transform="translate(${x},${y}) scale(${(it.flip ? -1 : 1) * s2},${s2})">`;
+        if (it.smoke !== false) o += Array.from({ length: 7 }, (_, i) => { const k = (t * .5 + i / 7) % 1; return `<circle cx="${150 - k * 260}" cy="${-230 - k * 90}" r="${14 + k * 36}" fill="#e6e6e8" stroke="${K}" stroke-width="2" opacity="${.85 * (1 - k)}"/>`; }).join('');
+        o += `<rect x="-40" y="-150" width="200" height="90" rx="40" fill="#2a2c30" stroke="${K}" stroke-width="${SW}"/><rect x="-60" y="-200" width="90" height="140" fill="#3a3c40" stroke="${K}" stroke-width="${SW}"/><rect x="-46" y="-186" width="34" height="34" fill="#ffd27a" stroke="${K}" stroke-width="3"/>`;
+        o += `<rect x="130" y="-220" width="30" height="70" fill="#2a2c30" stroke="${K}" stroke-width="4"/><rect x="122" y="-228" width="46" height="14" fill="#2a2c30" stroke="${K}" stroke-width="4"/><circle cx="190" cy="-110" r="14" fill="#ffe8a0" stroke="${K}" stroke-width="3"/><path d="M160 -60 L215 -60 L190 -30 L160 -30Z" fill="#b8322a" stroke="${K}" stroke-width="3"/><rect x="-70" y="-62" width="240" height="14" fill="#b8322a"/>`;
+        o += wheel(-30, 30) + wheel(40, 30) + wheel(110, 30);
+        for (let i = 0; i < n; i++) { const cx = -320 - i * 270; o += `<rect x="${cx}" y="-180" width="250" height="120" rx="8" fill="${it.c || '#6a2a22'}" stroke="${K}" stroke-width="${SW}"/><path d="M${cx - 6} -180 Q${cx + 125} -210 ${cx + 256} -180" fill="#3a3c40" stroke="${K}" stroke-width="4"/>${[0, 1, 2, 3, 4].map(j => `<rect x="${cx + 16 + j * 46}" y="-160" width="30" height="34" fill="${it.lights ? '#ffd27a' : '#bfe3f2'}" stroke="${K}" stroke-width="3"/>`).join('')}${wheel(cx + 40, 22)}${wheel(cx + 210, 22)}<path d="M${cx + 250} -80 L${cx + 270} -80" stroke="${K}" stroke-width="6"/>`; }
+        o += `<path d="M${-340 - n * 270} 0 L400 0" stroke="#4a3a2a" stroke-width="8"/>`;
+        return o + '</g>'; }
+      case 'key': {   // telegraph key on a wooden base; taps while lt in [at, until]
+        const x = it.x || 640, y = it.y || 600, s2 = it.s || 1, tapping = lt > (it.at || 0) && (it.stop == null || lt < it.stop);
+        const dn = tapping && Math.sin(t * 22) + Math.sin(t * 9) > .4 ? 1 : 0;
+        return `<g transform="translate(${x},${y}) scale(${s2})" stroke="${K}" stroke-width="5"><rect x="-180" y="-30" width="360" height="50" rx="8" fill="#7a4e2d"/><rect x="-40" y="-70" width="40" height="40" fill="#c9a54a"/><g transform="rotate(${dn ? 4 : -4},-20,-70)"><path d="M-120 -76 L130 -${dn ? 62 : 92}" stroke-width="16" stroke-linecap="round" stroke="#c9a54a"/><circle cx="135" cy="-${dn ? 62 : 92}" r="28" fill="#1e1e22"/></g>${dn ? '<path d="M150 -20 l14 -10 l-4 14 l16 -6" stroke="#ffd24a" stroke-width="4" fill="none"/>' : ''}</g>`; }
+      case 'window': {   // a sash window seen from inside; at "at" the glass blows inward (shards fly at the camera and fade)
+        const x = it.x || 640, y = it.y || 300, s2 = it.s || 1, k = it.at == null ? -1 : lt - it.at, view = it.view || '';
+        let o = `<g transform="translate(${x},${y}) scale(${s2})"><rect x="-200" y="-150" width="400" height="300" fill="${it.sky || '#bfe3f2'}"/>${view}`;
+        if (k < 0) o += `<rect x="-200" y="-150" width="400" height="300" fill="#ffffff" opacity=".18"/>`;
+        else o += [[-200, -150, 1, 1], [200, -150, -1, 1], [-200, 150, 1, -1], [200, 150, -1, -1], [0, -150, 1, 1], [0, 150, -1, -1], [-200, 0, 1, -1], [200, 0, -1, 1]].map(([cx, cy, sx, sy]) => `<path d="M${cx} ${cy} L${cx + sx * 70} ${cy} L${cx + sx * 18} ${cy + sy * 34} L${cx} ${cy + sy * 80}Z" fill="#dff3fb" stroke="#6a8a9a" stroke-width="2" opacity=".9"/>`).join('');
+        o += `<path d="M0 -150 L0 150 M-200 0 L200 0" stroke="#f3efe6" stroke-width="14"/><rect x="-200" y="-150" width="400" height="300" fill="none" stroke="#f3efe6" stroke-width="20"/><rect x="-212" y="-162" width="424" height="324" fill="none" stroke="${K}" stroke-width="5"/></g>`;
+        if (k >= 0 && k < 1.6) o += Array.from({ length: 22 }, (_, i) => { const a = rnd(i) * Math.PI * 2, d = ease(clamp(k / 1.2)) * (300 + rnd(i + 3) * 500); return `<path d="M0 -14 L10 10 L-8 6Z" transform="translate(${x + Math.cos(a) * d * .9 + (rnd(i + 8) - .5) * 300 * s2},${y + Math.sin(a) * d * .6 + (rnd(i + 9) - .5) * 200 * s2}) scale(${1 + k * 3}) rotate(${k * 400 + i * 40})" fill="#dff3fb" stroke="#6a8a9a" stroke-width="1.5" opacity="${clamp(1.4 - k)}"/>`; }).join('');
+        return o; }
       case 'raw': return it.svg || '';
       case 'plane': return plane(it, t, ilt, st);
       case 'compass': { const x = it.x || 640, y = it.y || 360, s2 = it.s || 1, a = it.dead ? (40 * Math.sin(t * 1.7) + 90 * Math.sin(t * .6) + 20 * Math.sin(t * 5.3)) : (it.a || 0);

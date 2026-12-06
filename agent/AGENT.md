@@ -323,6 +323,23 @@ In the **built-in browser** (`mcp__remote-devices__Claude_Browser__*`), tab on `
   ("Legendas em Inglês enviadas"). Setting the first loader in the DOM did nothing. Then Editar legendas → Publicar twice → toast "Legendas em Inglês publicadas".
 - Last day of the style test (11-29 to 12-05). Shorts render alongside the long (2 CPUs) took ~55 min total.
 
+**Notes from 2026-12-06 (Halifax Explosion 1917, everything worked end to end in ~4 h):**
+- New 1917 cartoon pieces (engine.js): any ship `cargo: true` (WWI tramp steamer: dark hull, white bridge, one funnel, two pole masts with
+  derricks; `hullc`, `funnelc`, `band`, `barrels` (drums on deck), `fire` 0-1 + `fireAt` = flames, sparks and a tall black smoke column
+  on the fore deck); flipped ships now keep their `name` readable; items `blast` (`at`: white flash, fireball, rising mushroom cloud),
+  `train` (steam locomotive + `n` cars, `dx`/`dxDur`, `lights`), `key` (telegraph key tapping from `at` until `stop`), `window` (sash window
+  from inside, `view` SVG, `sky`; at `at` the glass blows inward and leaves jagged edges); backgrounds `halifax` (harbour Narrows with
+  far hills, piers, a row of wooden houses; `ruin`, `snow`, `fire`, `houses:false`, `piers:false`) and `depot` (railway office with a
+  harbour window, `smoke` column). Harbour map helper `MAP()` and anchor/flag/tree SVGs are in `episodes/2026-12-06-halifax-explosion-1917.build.py`.
+- Fake-voice preview: `voice.py` with VOICE_FAKE needs kokoro (not installed); a 25-line script that writes voice.json (0.36 s/word)
+  + Short voice.json + cartoon/data.js did the job (see the builder idea in the 12-04 notes).
+- The real voice (100 scenes) took ~55 min this time; the long render with the 5 Shorts in parallel took ~95 min (2 CPUs). Start the
+  voice as soon as episode.json exists and do the visual checks with the fake voice meanwhile.
+- 4 of 6 scheduled Shorts ended as **Rascunho** although ytUpload returned a link, and one kept the file name as title
+  ("halifax explosion 1917 short4"). Fix that worked every time: Editar rascunho (find) → set title/description again if wrong →
+  next ×3 → screenshot → `gcSchedule(d, when)` → click `#done-button` → `finishShort()` ("done"). Then reload the Shorts list and check
+  all 6 show "Programado".
+
 The thumbnail upload is skipped automatically until the channel is phone-verified. Once it is verified, the custom thumbnail goes up with the long video.
 
 ### 5. Wrap up

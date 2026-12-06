@@ -1,0 +1,47 @@
+{
+ "slug": "tree-ship-ai",
+ "title": "Found 52 Meters Down: A Ship Still Full of Christmas Trees",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "chapters": [],
+ "shorts": [
+  {
+   "label": "TREE SHIP",
+   "title": "Found 52 Meters Down: A Ship Still Full of Christmas Trees #Shorts",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+10%",
+   "standalone": true,
+   "style": "ai",
+   "description": "November 1912: the schooner Rouse Simmons sank in a Lake Michigan storm with thousands of Christmas trees for Chicago. In 1971 a diver found her, trees still in the hold. Newest full story: {LONG_URL}\n\nAI-generated visuals and AI narration, based on historical accounts (Wikipedia, \"Rouse Simmons\"; National Archives, Prologue magazine, \"The Christmas Tree Ship\"; Wisconsin Shipwrecks, \"Rouse Simmons\").\n\n#History #Christmas #Shipwreck #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "still full of Christmas trees.",
+     "prompt": "vertical 9:16 cinematic photo-realistic photo, film grain, no text, no letters. underwater, dark green lake water, a diver's flashlight beam lighting dozens of old brown pine trees lying stacked inside the wooden hold of a sunken ship"
+    },
+    {
+     "text": "1912, Chicago. Every winter, Captain Herman Schuenemann sails in with a ship full of Christmas trees.",
+     "prompt": "vertical 9:16 cinematic photo-realistic photo, film grain, no text, no letters. 1910s, sepia tones. an old wooden two-masted schooner docked at a city river pier, its deck piled high with green fir trees, snow falling"
+    },
+    {
+     "text": "Kids call him Captain Santa. He gives trees to families who can't afford one.",
+     "prompt": "vertical 9:16 cinematic photo-realistic photo, film grain, no text, no letters. 1910s, warm light. a bearded sea captain in a wool coat and cap handing a small fir tree to a smiling boy on a snowy dock"
+    },
+    {
+     "text": "That November, he loads about five thousand trees and sails into a storm on Lake Michigan.",
+     "prompt": "vertical 9:16 cinematic photo-realistic photo, film grain, no text, no letters. 1910s. a wooden schooner with fir trees stacked on deck sailing through huge grey waves in a winter storm, dark sky"
+    },
+    {
+     "text": "The ship never arrives. Everyone aboard is lost.",
+     "prompt": "vertical 9:16 cinematic photo-realistic photo, film grain, no text, no letters. a grey empty stormy lake horizon at dusk, floating green pine branches in the foreground water, no ship"
+    },
+    {
+     "text": "In 1971, a diver searching for another wreck finds her, fifty meters down.",
+     "prompt": "vertical 9:16 cinematic photo-realistic photo, film grain, no text, no letters. underwater, a scuba diver with a flashlight swimming toward the dark wooden hull of a sunken schooner on the bottom of a lake, murky green water"
+    },
+    {
+     "text": "And the ship is",
+     "prompt": null
+    }
+   ]
+  }
+ ]
+}
