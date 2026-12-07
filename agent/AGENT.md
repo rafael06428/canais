@@ -340,6 +340,25 @@ In the **built-in browser** (`mcp__remote-devices__Claude_Browser__*`), tab on `
   next ×3 → screenshot → `gcSchedule(d, when)` → click `#done-button` → `finishShort()` ("done"). Then reload the Shorts list and check
   all 6 show "Programado".
 
+**Notes from 2026-12-07 (Pearl Harbor 1941, owner-queued topic):**
+- New 1941 cartoon pieces (engine.js): item `bship` (1941 battleship side view, nose right: grey hull, 4 turrets, 2 tripod masts, funnel,
+  US flag; `name`, `fire`/`fireAt`/`fireX`, `smoke`, `tilt`/`tiltAt`/`tiltDur`, `sink`/`sinkAt`/`sinkDur`, `waterY`, `dx`/`dxDur`, `lights`),
+  `bbfront` (battleship bow-on that rolls over: `roll` degrees, `rollAt`, `rollDur`, `waterY`, `hits: [times]` torpedo splashes, `men`),
+  `hull` (capsized hull bottom with propellers; `holes: [x]`, `tap` = time the yellow TAP marks start), `wake` (torpedo wake x0,y0 → x1,y1,
+  `at`, `dur`, `hit`), `scope` (SCR-270 radar A-scope, spike grows at `at`, `px`), `msub` (midget submarine: `peri` periscope only, `hole`,
+  `rust`, `dx`), `oilfire` (burning oil on water: x, y, w, `at`); plane `jp: true` (grey-green, red disc) + `torp: true` (`dropAt`);
+  background `pearl` (green Ko'olau ridges + harbour: `ford` (Ford Island strip with hangars/palms, `fordY`, `fordX0/1`), `shore`/`shoreY`,
+  `smoke: [x...]` black smoke columns, `glow`). Raw helpers (Hotel Street, bunks, hatch, carrier, radar truck, KGMB mic, wrench, Arizona
+  memorial, oil sheen, DNA, Navy Cross, exit doors, Riace bronzes) are in `episodes/2026-12-07-pearl-harbor-1941.build.py`.
+- Shorts views (Studio, 12-07): AI-image standalones keep flopping (Christmas trees 0, black box 29, Old Tom 3, Mayday 3, Plimsoll 2) while
+  cartoon ones get 40-450: today both standalones were made in cartoon style. Winners copied: revolving door (1,044) → push bar; Vasa tube (722) → Riace bronzes.
+- Fake-voice preview is now a script: `python3 agent/cartoon/fake_voice.py <scratch dir with episode.json>` then `cartoon.py <dir> shots`
+  (and `render.cjs <dir> sshots k ...`); it caught every crop problem while the real voice ran (voice 93 scenes ≈ 20 min, long + 6 Shorts in parallel ≈ 55 min).
+- The bridge dropped right after the first Short's Programar click: that Short became Rascunho. After reconnecting, re-paste upload.js + helpers,
+  Editar rascunho → next ×3 → `gcSchedule` in the background (`.then(()=>__g='ok')`) + screenshots while it waits for the calendar → `#done-button` → finishShort.
+  For every Short, taking 2 screenshots right after `__shot = true` let gcSchedule find the calendar on the first try.
+- Related-video picker sometimes opens empty: wait 7 s and screenshot before clicking the first tile; reload the edit page to confirm it saved.
+
 The thumbnail upload is skipped automatically until the channel is phone-verified. Once it is verified, the custom thumbnail goes up with the long video.
 
 ### 5. Wrap up

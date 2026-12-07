@@ -1,0 +1,3767 @@
+{
+ "slug": "pearl-harbor-1941",
+ "title": "24 Hours at Pearl Harbor, 1941",
+ "title_yt": "24 Hours at Pearl Harbor, 1941: Would You Have Survived?",
+ "description": "December 6 to 8, 1941. You're a 19-year-old sailor on the battleship USS Oklahoma, moored on the outside of Battleship Row. A destroyer fires at a midget submarine at 6:37 AM, a radar sees a giant blip at 7:02, and nobody sounds the alarm. At 7:55 the planes come. Hour by hour, from Saturday night liberty to the tapping inside an upside-down hull, would you have survived Pearl Harbor? Made for the 85th anniversary.\n\n{CHAPTERS}\n\nSources: National Park Service, Pearl Harbor National Memorial (Remembering Pearl Harbor: Minute by Minute; Opana Mobile Radar Site; USS Oklahoma; USS Oklahoma casualties identified); The National WWII Museum (Pearl Harbor fact sheet; The Three Missed Tactical Warnings); Naval History and Heritage Command (Doris Miller biography); Smithsonian Magazine (Julio DeCastro and the Oklahoma rescue); NOAA, Japanese midget submarines at Pearl Harbor; Axios (USS Arizona oil). Where accounts disagree on exact times, the narration says \"about\".\n\nAnimated story based on historical accounts. Narration is AI-generated.\n\n#History #POV #PearlHarbor #WW2",
+ "tags": [
+  "pearl harbor",
+  "december 7 1941",
+  "uss oklahoma",
+  "uss arizona",
+  "doris miller",
+  "battleship row",
+  "ww2 history",
+  "85th anniversary",
+  "uss ward",
+  "opana radar",
+  "would you survive",
+  "history",
+  "pov history",
+  "animated history",
+  "true story"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "thumb_text": "12 MINUTES\nTO GET OUT",
+ "thumb_scene": 42,
+ "thumb_t": 4.0,
+ "thumb_dx": 260,
+ "title_card": {
+  "after_scene": 4,
+  "lines": [
+   "24 HOURS AT PEARL HARBOR",
+   "WOULD YOU HAVE SURVIVED?"
+  ]
+ },
+ "style": "cartoon",
+ "chapters": [
+  {
+   "title": "",
+   "yt_chapter": "Intro",
+   "scenes": [
+    {
+     "text": "Fourteen hours from now, on a quiet Sunday morning, the sky above your battleship will fill with planes. And three warnings that could have saved you will go nowhere.",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "plane",
+        "jp": true,
+        "x": 300,
+        "y": 170,
+        "s": 0.3
+       },
+       {
+        "k": "plane",
+        "jp": true,
+        "x": 560,
+        "y": 120,
+        "s": 0.26
+       },
+       {
+        "k": "plane",
+        "jp": true,
+        "x": 860,
+        "y": 190,
+        "s": 0.3
+       },
+       {
+        "k": "plane",
+        "jp": true,
+        "torp": true,
+        "x": 1080,
+        "y": 260,
+        "s": 0.34
+       },
+       {
+        "k": "bship",
+        "x": 180,
+        "y": 500,
+        "s": 0.5,
+        "fire": 0,
+        "fireAt": 0.2,
+        "smoke": false
+       },
+       {
+        "k": "bship",
+        "x": 640,
+        "y": 500,
+        "s": 0.5,
+        "fire": 0,
+        "fireAt": 0.2,
+        "smoke": false
+       },
+       {
+        "k": "bship",
+        "x": 1100,
+        "y": 500,
+        "s": 0.5,
+        "fire": 0,
+        "fireAt": 0.2,
+        "smoke": false
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "DEC 7, 1941",
+       "PEARL HARBOR"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "You're nineteen, a sailor on the battleship Oklahoma, at Pearl Harbor, Hawaii. It's Saturday night, December sixth, 1941. America is not at war.",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "bship",
+        "x": 640,
+        "y": 500,
+        "s": 0.75,
+        "name": "OKLAHOMA",
+        "lights": true
+       },
+       {
+        "k": "p",
+        "role": "you42",
+        "x": 300,
+        "y": 690,
+        "s": 0.9,
+        "look": {
+         "coat": "#f3f3ee",
+         "scarf2": "#1a1a1a"
+        },
+        "face": "happy"
+       }
+      ],
+      "time": "night",
+      "badge": [
+       "DEC 6, 1941",
+       "PEARL HARBOR"
+      ],
+      "focus": 520
+     }
+    },
+    {
+     "text": "Remember one sound: a wrench, tapping on steel. By Monday morning, it will be the most important sound in this harbor.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,330) scale(1.4)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-140 0 L100 0\" stroke-width=\"30\" stroke-linecap=\"round\"/><path d=\"M-140 0 L100 0\" stroke=\"#9aa0a8\" stroke-width=\"20\" stroke-linecap=\"round\"/><path d=\"M100 -40 Q160 -40 160 0 Q160 40 100 40 L120 14 L150 14 L150 -14 L120 -14Z\" fill=\"#9aa0a8\"/></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "TAP  TAP  TAP",
+        "fs": 64,
+        "y": 560,
+        "c": "#e8c14a",
+        "at": "@tapping"
+       }
+      ],
+      "color": "#2a2f3a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Hour by hour, you'll face the choices the men at Pearl Harbor faced. And by the end, you'll know whether you would have survived.",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "bship",
+        "x": 180,
+        "y": 500,
+        "s": 0.5,
+        "fire": 0,
+        "fireAt": 0.2,
+        "smoke": false
+       },
+       {
+        "k": "bship",
+        "x": 640,
+        "y": 500,
+        "s": 0.5,
+        "fire": 0,
+        "fireAt": 0.2,
+        "smoke": false
+       },
+       {
+        "k": "bship",
+        "x": 1100,
+        "y": 500,
+        "s": 0.5,
+        "fire": 0,
+        "fireAt": 0.2,
+        "smoke": false
+       }
+      ],
+      "time": "dawn",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "SATURDAY, 8 PM  ·  LIBERTY",
+   "yt_chapter": "Saturday night: Liberty",
+   "scenes": [
+    {
+     "text": "Honolulu is warm and loud. Sailors in white uniforms crowd Hotel Street: tattoo parlors, bars, and a line for everything.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#1c2a44\"/><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-10\" y=\"180\" width=\"330\" height=\"420\" fill=\"#8a5a3a\"/><rect x=\"320\" y=\"240\" width=\"300\" height=\"360\" fill=\"#c8a46a\"/><rect x=\"620\" y=\"200\" width=\"340\" height=\"400\" fill=\"#7a6a8a\"/><rect x=\"960\" y=\"260\" width=\"330\" height=\"340\" fill=\"#a05a4a\"/></g><rect x=\"40\" y=\"260\" width=\"50\" height=\"60\" fill=\"#ffd27a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"40\" y=\"360\" width=\"50\" height=\"60\" fill=\"#ffd27a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"160\" y=\"260\" width=\"50\" height=\"60\" fill=\"#ffd27a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"160\" y=\"360\" width=\"50\" height=\"60\" fill=\"#ffd27a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"370\" y=\"260\" width=\"50\" height=\"60\" fill=\"#ffd27a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"370\" y=\"360\" width=\"50\" height=\"60\" fill=\"#ffd27a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"500\" y=\"260\" width=\"50\" height=\"60\" fill=\"#ffd27a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"500\" y=\"360\" width=\"50\" height=\"60\" fill=\"#ffd27a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"680\" y=\"260\" width=\"50\" height=\"60\" fill=\"#ffd27a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"680\" y=\"360\" width=\"50\" height=\"60\" fill=\"#ffd27a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"820\" y=\"260\" width=\"50\" height=\"60\" fill=\"#ffd27a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"820\" y=\"360\" width=\"50\" height=\"60\" fill=\"#ffd27a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"1010\" y=\"260\" width=\"50\" height=\"60\" fill=\"#ffd27a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"1010\" y=\"360\" width=\"50\" height=\"60\" fill=\"#ffd27a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"1150\" y=\"260\" width=\"50\" height=\"60\" fill=\"#ffd27a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"1150\" y=\"360\" width=\"50\" height=\"60\" fill=\"#ffd27a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><text x=\"160\" y=\"230\" text-anchor=\"middle\" font-size=\"40\" font-weight=\"bold\" fill=\"#ff5a8a\" stroke=\"#1a1a1a\" stroke-width=\"2\">TATTOO</text><text x=\"470\" y=\"290\" text-anchor=\"middle\" font-size=\"40\" font-weight=\"bold\" fill=\"#7dff8a\" stroke=\"#1a1a1a\" stroke-width=\"2\">BAR</text><text x=\"790\" y=\"250\" text-anchor=\"middle\" font-size=\"40\" font-weight=\"bold\" fill=\"#ffd24a\" stroke=\"#1a1a1a\" stroke-width=\"2\">PHOTOS</text><text x=\"1120\" y=\"310\" text-anchor=\"middle\" font-size=\"40\" font-weight=\"bold\" fill=\"#5ad2ff\" stroke=\"#1a1a1a\" stroke-width=\"2\">CAFE</text><rect y=\"600\" width=\"1280\" height=\"120\" fill=\"#4a4a50\" stroke=\"#1a1a1a\" stroke-width=\"5\"/></g>"
+       },
+       {
+        "k": "p",
+        "role": "you42",
+        "x": 560,
+        "y": 690,
+        "s": 0.95,
+        "look": {
+         "coat": "#f3f3ee",
+         "scarf2": "#1a1a1a"
+        },
+        "face": "happy",
+        "pose": "walk"
+       },
+       {
+        "k": "p",
+        "role": "sailor42",
+        "x": 760,
+        "y": 690,
+        "s": 0.9,
+        "look": {
+         "coat": "#f3f3ee"
+        },
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "sailor42",
+        "x": 380,
+        "y": 700,
+        "s": 0.85,
+        "look": {
+         "coat": "#f3f3ee"
+        },
+        "flip": true
+       }
+      ],
+      "color": "#1c2a44",
+      "badge": [
+       "DEC 6, 1941",
+       "HONOLULU"
+      ],
+      "focus": 600
+     }
+    },
+    {
+     "text": "This weekend, the fleet's battleships are in port. Seven of them are tied up in a neat line beside Ford Island.",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "bship",
+        "x": 180,
+        "y": 500,
+        "s": 0.5,
+        "fire": 0,
+        "fireAt": 0.2,
+        "smoke": false
+       },
+       {
+        "k": "bship",
+        "x": 640,
+        "y": 500,
+        "s": 0.5,
+        "fire": 0,
+        "fireAt": 0.2,
+        "smoke": false
+       },
+       {
+        "k": "bship",
+        "x": 1100,
+        "y": 500,
+        "s": 0.5,
+        "fire": 0,
+        "fireAt": 0.2,
+        "smoke": false
+       },
+       {
+        "k": "count",
+        "to": 7,
+        "at": 0.5,
+        "dur": 1.2,
+        "fs": 96,
+        "y": 160,
+        "post": " BATTLESHIPS"
+       }
+      ],
+      "time": "dusk",
+      "ford": true,
+      "fordY": 40,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Sailors call it Battleship Row. Your ship, the Oklahoma, is moored on the outside, next to the Maryland.",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "bship",
+        "x": 560,
+        "y": 440,
+        "s": 0.6,
+        "name": "MARYLAND"
+       },
+       {
+        "k": "bship",
+        "x": 700,
+        "y": 540,
+        "s": 0.72,
+        "name": "OKLAHOMA"
+       }
+      ],
+      "time": "dusk",
+      "ford": true,
+      "fordY": 36,
+      "bubble": {
+       "text": "THE OUTSIDE",
+       "x": 1000,
+       "y": 520,
+       "tail": "left",
+       "at": "@outside"
+      },
+      "focus": 700
+     }
+    },
+    {
+     "text": "Here's your first choice. Your liberty runs out at midnight. Stay ashore and risk being late, or catch the boat back to the ship?",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#1c2a44\"/><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-10\" y=\"180\" width=\"330\" height=\"420\" fill=\"#8a5a3a\"/><rect x=\"320\" y=\"240\" width=\"300\" height=\"360\" fill=\"#c8a46a\"/><rect x=\"620\" y=\"200\" width=\"340\" height=\"400\" fill=\"#7a6a8a\"/><rect x=\"960\" y=\"260\" width=\"330\" height=\"340\" fill=\"#a05a4a\"/></g><rect x=\"40\" y=\"260\" width=\"50\" height=\"60\" fill=\"#ffd27a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"40\" y=\"360\" width=\"50\" height=\"60\" fill=\"#ffd27a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"160\" y=\"260\" width=\"50\" height=\"60\" fill=\"#ffd27a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"160\" y=\"360\" width=\"50\" height=\"60\" fill=\"#ffd27a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"370\" y=\"260\" width=\"50\" height=\"60\" fill=\"#ffd27a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"370\" y=\"360\" width=\"50\" height=\"60\" fill=\"#ffd27a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"500\" y=\"260\" width=\"50\" height=\"60\" fill=\"#ffd27a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"500\" y=\"360\" width=\"50\" height=\"60\" fill=\"#ffd27a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"680\" y=\"260\" width=\"50\" height=\"60\" fill=\"#ffd27a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"680\" y=\"360\" width=\"50\" height=\"60\" fill=\"#ffd27a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"820\" y=\"260\" width=\"50\" height=\"60\" fill=\"#ffd27a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"820\" y=\"360\" width=\"50\" height=\"60\" fill=\"#ffd27a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"1010\" y=\"260\" width=\"50\" height=\"60\" fill=\"#ffd27a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"1010\" y=\"360\" width=\"50\" height=\"60\" fill=\"#ffd27a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"1150\" y=\"260\" width=\"50\" height=\"60\" fill=\"#ffd27a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"1150\" y=\"360\" width=\"50\" height=\"60\" fill=\"#ffd27a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><text x=\"160\" y=\"230\" text-anchor=\"middle\" font-size=\"40\" font-weight=\"bold\" fill=\"#ff5a8a\" stroke=\"#1a1a1a\" stroke-width=\"2\">TATTOO</text><text x=\"470\" y=\"290\" text-anchor=\"middle\" font-size=\"40\" font-weight=\"bold\" fill=\"#7dff8a\" stroke=\"#1a1a1a\" stroke-width=\"2\">BAR</text><text x=\"790\" y=\"250\" text-anchor=\"middle\" font-size=\"40\" font-weight=\"bold\" fill=\"#ffd24a\" stroke=\"#1a1a1a\" stroke-width=\"2\">PHOTOS</text><text x=\"1120\" y=\"310\" text-anchor=\"middle\" font-size=\"40\" font-weight=\"bold\" fill=\"#5ad2ff\" stroke=\"#1a1a1a\" stroke-width=\"2\">CAFE</text><rect y=\"600\" width=\"1280\" height=\"120\" fill=\"#4a4a50\" stroke=\"#1a1a1a\" stroke-width=\"5\"/></g>"
+       },
+       {
+        "k": "p",
+        "role": "you42",
+        "x": 640,
+        "y": 690,
+        "s": 1.05,
+        "look": {
+         "coat": "#f3f3ee",
+         "scarf2": "#1a1a1a"
+        },
+        "face": "look"
+       }
+      ],
+      "color": "#1c2a44",
+      "bubble": {
+       "text": "STAY?",
+       "x": 380,
+       "y": 200,
+       "tail": "right"
+      },
+      "bubble2": {
+       "text": "GO BACK?",
+       "x": 900,
+       "y": 200,
+       "at": 2.0,
+       "tail": "left"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "You go back. Most young sailors have to. Thousands of men sleep aboard their ships tonight.",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "boat",
+        "x": 640,
+        "y": 580,
+        "s": 0.8
+       },
+       {
+        "k": "bship",
+        "x": 900,
+        "y": 470,
+        "s": 0.5,
+        "lights": true
+       }
+      ],
+      "time": "night",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Some historians think one detail will cost the Oklahoma dearly: with an inspection planned for Monday, many hatches below decks have been left open.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(520,340) scale(1.1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-120\" y=\"-90\" width=\"240\" height=\"180\" rx=\"30\" fill=\"#1a1a1a\"/><path d=\"M120 -90 L260 -170 L260 10 L120 90Z\" fill=\"#8a9096\"/><circle cx=\"210\" cy=\"-60\" r=\"16\" fill=\"#5e666c\"/></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "OPEN",
+        "fs": 64,
+        "y": 620,
+        "c": "#e8c14a",
+        "at": "@open"
+       }
+      ],
+      "color": "#5e666c",
+      "focus": 600
+     }
+    },
+    {
+     "text": "You climb into your bunk. And somewhere north of you, in the dark, six Japanese aircraft carriers are steaming south.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#8a9096\"/><rect x=\"80\" y=\"120\" width=\"300\" height=\"70\" rx=\"8\" fill=\"#e6e2d6\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M80 190 L80 240 M380 190 L380 240\" stroke=\"#3a3f44\" stroke-width=\"8\"/><rect x=\"80\" y=\"330\" width=\"300\" height=\"70\" rx=\"8\" fill=\"#e6e2d6\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M80 400 L80 450 M380 400 L380 450\" stroke=\"#3a3f44\" stroke-width=\"8\"/><rect x=\"900\" y=\"120\" width=\"300\" height=\"70\" rx=\"8\" fill=\"#e6e2d6\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M900 190 L900 240 M1200 190 L1200 240\" stroke=\"#3a3f44\" stroke-width=\"8\"/><rect x=\"900\" y=\"330\" width=\"300\" height=\"70\" rx=\"8\" fill=\"#e6e2d6\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M900 400 L900 450 M1200 400 L1200 450\" stroke=\"#3a3f44\" stroke-width=\"8\"/><path d=\"M0 60 L1280 60 M0 90 L1280 90\" stroke=\"#5e666c\" stroke-width=\"16\"/><circle cx=\"640\" cy=\"160\" r=\"26\" fill=\"#ffe8a0\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect y=\"600\" width=\"1280\" height=\"120\" fill=\"#5e666c\" stroke=\"#1a1a1a\" stroke-width=\"5\"/></g>"
+       },
+       {
+        "k": "p",
+        "role": "you42",
+        "x": 230,
+        "y": 360,
+        "s": 0.7,
+        "look": {
+         "coat": "#6f8fb5"
+        },
+        "face": "sleep",
+        "pose": "sleep"
+       }
+      ],
+      "color": "#8a9096",
+      "fx": [
+       "dark"
+      ],
+      "focus": 400
+     }
+    }
+   ]
+  },
+  {
+   "title": "3:42 AM  ·  A PERISCOPE",
+   "yt_chapter": "3:42 AM: A periscope",
+   "scenes": [
+    {
+     "text": "Three forty-two in the morning. Outside the harbor, a minesweeper spots something odd: a periscope, where no submarine should be.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "msub",
+        "x": 640,
+        "y": 560,
+        "s": 1,
+        "peri": true
+       },
+       {
+        "k": "ship",
+        "x": 1060,
+        "y": 470,
+        "s": 0.35,
+        "cargo": true,
+        "hullc": "#5e666c",
+        "lights": true
+       }
+      ],
+      "time": "night",
+      "horizon": 470,
+      "badge": [
+       "DEC 7, 1941",
+       "3:42 AM"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "She signals the destroyer Ward. The Ward searches for about an hour, and finds nothing.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "x": 640,
+        "y": 480,
+        "s": 0.6,
+        "cargo": true,
+        "hullc": "#6a7278",
+        "name": "WARD",
+        "lights": true
+       }
+      ],
+      "time": "night",
+      "horizon": 470,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Her captain, Lieutenant William Outerbridge, is on his very first patrol in command. He goes back to his bunk.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#8a9096\"/><rect x=\"80\" y=\"120\" width=\"300\" height=\"70\" rx=\"8\" fill=\"#e6e2d6\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M80 190 L80 240 M380 190 L380 240\" stroke=\"#3a3f44\" stroke-width=\"8\"/><rect x=\"80\" y=\"330\" width=\"300\" height=\"70\" rx=\"8\" fill=\"#e6e2d6\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M80 400 L80 450 M380 400 L380 450\" stroke=\"#3a3f44\" stroke-width=\"8\"/><rect x=\"900\" y=\"120\" width=\"300\" height=\"70\" rx=\"8\" fill=\"#e6e2d6\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M900 190 L900 240 M1200 190 L1200 240\" stroke=\"#3a3f44\" stroke-width=\"8\"/><rect x=\"900\" y=\"330\" width=\"300\" height=\"70\" rx=\"8\" fill=\"#e6e2d6\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M900 400 L900 450 M1200 400 L1200 450\" stroke=\"#3a3f44\" stroke-width=\"8\"/><path d=\"M0 60 L1280 60 M0 90 L1280 90\" stroke=\"#5e666c\" stroke-width=\"16\"/><circle cx=\"640\" cy=\"160\" r=\"26\" fill=\"#ffe8a0\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect y=\"600\" width=\"1280\" height=\"120\" fill=\"#5e666c\" stroke=\"#1a1a1a\" stroke-width=\"5\"/></g>"
+       },
+       {
+        "k": "p",
+        "role": "khaki45",
+        "x": 820,
+        "y": 660,
+        "s": 1.05,
+        "look": {
+         "coat": "#8a3a5a",
+         "hat": null
+        },
+        "face": "sleep"
+       }
+      ],
+      "color": "#8a9096",
+      "fx": [
+       "dark"
+      ],
+      "focus": 820
+     }
+    },
+    {
+     "text": "At the harbor mouth, the gate in the anti-submarine net is opened so ships can come and go. It will stay open for hours.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><circle cx=\"60\" cy=\"520\" r=\"14\" fill=\"#e8c14a\"/><circle cx=\"130\" cy=\"520\" r=\"14\" fill=\"#e8c14a\"/><circle cx=\"200\" cy=\"520\" r=\"14\" fill=\"#e8c14a\"/><circle cx=\"270\" cy=\"520\" r=\"14\" fill=\"#e8c14a\"/><circle cx=\"340\" cy=\"520\" r=\"14\" fill=\"#e8c14a\"/><circle cx=\"410\" cy=\"520\" r=\"14\" fill=\"#e8c14a\"/><circle cx=\"480\" cy=\"520\" r=\"14\" fill=\"#e8c14a\"/><circle cx=\"550\" cy=\"520\" r=\"14\" fill=\"#e8c14a\"/><circle cx=\"800\" cy=\"520\" r=\"14\" fill=\"#e8c14a\"/><circle cx=\"870\" cy=\"520\" r=\"14\" fill=\"#e8c14a\"/><circle cx=\"940\" cy=\"520\" r=\"14\" fill=\"#e8c14a\"/><circle cx=\"1010\" cy=\"520\" r=\"14\" fill=\"#e8c14a\"/><circle cx=\"1080\" cy=\"520\" r=\"14\" fill=\"#e8c14a\"/><circle cx=\"1150\" cy=\"520\" r=\"14\" fill=\"#e8c14a\"/><circle cx=\"1220\" cy=\"520\" r=\"14\" fill=\"#e8c14a\"/></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "GATE OPEN",
+        "fs": 56,
+        "y": 200,
+        "c": "#fff",
+        "at": "@opened"
+       }
+      ],
+      "time": "night",
+      "horizon": 440,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Two hundred miles to the north, Japanese aircrews are climbing into their planes.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><g transform=\"translate(640,520) scale(1.1)\" stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-330 -20 L-300 40 L300 40 L340 -20Z\" fill=\"#5a5e5a\"/><rect x=\"-360\" y=\"-44\" width=\"720\" height=\"26\" fill=\"#9a8a6a\"/><rect x=\"140\" y=\"-110\" width=\"50\" height=\"66\" fill=\"#5a5e5a\"/><rect x=\"200\" y=\"-90\" width=\"22\" height=\"46\" fill=\"#3a3a3a\"/><path d=\"M-308 -48 L-252 -48 L-280 -62Z\" fill=\"#a9ae95\"/><path d=\"M-228 -48 L-172 -48 L-200 -62Z\" fill=\"#a9ae95\"/><path d=\"M-148 -48 L-92 -48 L-120 -62Z\" fill=\"#a9ae95\"/><path d=\"M-68 -48 L-12 -48 L-40 -62Z\" fill=\"#a9ae95\"/><path d=\"M12 -48 L68 -48 L40 -62Z\" fill=\"#a9ae95\"/></g></g>"
+       }
+      ],
+      "time": "dawn",
+      "horizon": 470,
+      "focus": 640
+     }
+    },
+    {
+     "text": "At about ten past six, the first fighter roars off the carrier Akagi. More than one hundred eighty planes follow.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><g transform=\"translate(820,540) scale(0.9)\" stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-330 -20 L-300 40 L300 40 L340 -20Z\" fill=\"#5a5e5a\"/><rect x=\"-360\" y=\"-44\" width=\"720\" height=\"26\" fill=\"#9a8a6a\"/><rect x=\"140\" y=\"-110\" width=\"50\" height=\"66\" fill=\"#5a5e5a\"/><rect x=\"200\" y=\"-90\" width=\"22\" height=\"46\" fill=\"#3a3a3a\"/><path d=\"M-308 -48 L-252 -48 L-280 -62Z\" fill=\"#a9ae95\"/><path d=\"M-228 -48 L-172 -48 L-200 -62Z\" fill=\"#a9ae95\"/><path d=\"M-148 -48 L-92 -48 L-120 -62Z\" fill=\"#a9ae95\"/><path d=\"M-68 -48 L-12 -48 L-40 -62Z\" fill=\"#a9ae95\"/><path d=\"M12 -48 L68 -48 L40 -62Z\" fill=\"#a9ae95\"/></g></g>"
+       },
+       {
+        "k": "plane",
+        "jp": true,
+        "x": 420,
+        "y": 240,
+        "s": 0.36,
+        "dx": -200,
+        "dxDur": 6
+       },
+       {
+        "k": "plane",
+        "jp": true,
+        "x": 700,
+        "y": 160,
+        "s": 0.3
+       },
+       {
+        "k": "plane",
+        "jp": true,
+        "torp": true,
+        "x": 260,
+        "y": 330,
+        "s": 0.32
+       },
+       {
+        "k": "count",
+        "to": 183,
+        "at": 1.5,
+        "dur": 1.6,
+        "fs": 80,
+        "y": 570,
+        "post": " PLANES"
+       }
+      ],
+      "time": "dawn",
+      "horizon": 480,
+      "badge": [
+       "DEC 7, 1941",
+       "6:10 AM"
+      ],
+      "focus": 560
+     }
+    }
+   ]
+  },
+  {
+   "title": "6:37 AM  ·  THE FIRST SHOT",
+   "yt_chapter": "6:37 AM: The first shot",
+   "scenes": [
+    {
+     "text": "Six thirty. A supply ship heading into the harbor reports a small conning tower in the water behind it.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "x": 880,
+        "y": 470,
+        "s": 0.5,
+        "cargo": true,
+        "hullc": "#5e666c"
+       },
+       {
+        "k": "msub",
+        "x": 360,
+        "y": 560,
+        "s": 0.7,
+        "waterY": 530
+       }
+      ],
+      "time": "dawn",
+      "horizon": 470,
+      "badge": [
+       "DEC 7, 1941",
+       "6:30 AM"
+      ],
+      "focus": 500
+     }
+    },
+    {
+     "text": "This time Outerbridge reaches the bridge in a hurry, still wearing a kimono over his pajamas. The Ward charges.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "khaki45",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "coat": "#8a3a5a",
+         "hat": null
+        },
+        "face": "stern",
+        "pose": "point"
+       }
+      ],
+      "time": "dawn",
+      "bubble": {
+       "text": "GO!",
+       "x": 920,
+       "y": 200,
+       "at": "@charges",
+       "tail": "left"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "At six thirty-seven, the Ward opens fire. Her second shot hits the base of the conning tower. Then come the depth charges.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "x": 1000,
+        "y": 480,
+        "s": 0.5,
+        "cargo": true,
+        "hullc": "#6a7278",
+        "name": "WARD"
+       },
+       {
+        "k": "msub",
+        "x": 360,
+        "y": 560,
+        "s": 0.7,
+        "waterY": 530
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><circle cx=\"360\" cy=\"500\" r=\"80\" fill=\"url(#glow)\"/></g>",
+        "from": 0
+       }
+      ],
+      "time": "dawn",
+      "horizon": 470,
+      "fx": [
+       "shake"
+      ],
+      "shakeAt": 1.0,
+      "focus": 600
+     }
+    },
+    {
+     "text": "It's a midget submarine, one of five sent to slip into Pearl Harbor. The first American shot of the Pacific war has just been fired.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "msub",
+        "x": 640,
+        "y": 380,
+        "s": 0.9
+       },
+       {
+        "k": "count",
+        "to": 5,
+        "at": 1.0,
+        "dur": 0.8,
+        "fs": 80,
+        "y": 580,
+        "post": " MIDGET SUBS"
+       }
+      ],
+      "color": "#2f6f8f",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Outerbridge radios headquarters: we have attacked, fired upon, and dropped depth charges upon a submarine.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "p",
+        "role": "khaki45",
+        "x": 500,
+        "y": 690,
+        "s": 1.2,
+        "look": {
+         "coat": "#8a3a5a",
+         "hat": null
+        },
+        "face": "stern"
+       },
+       {
+        "k": "radioset",
+        "x": 880,
+        "y": 620,
+        "s": 1.2
+       }
+      ],
+      "color": "#3a4450",
+      "focus": 640
+     }
+    },
+    {
+     "text": "At headquarters, officers want the report confirmed first. False submarine sightings are common. No alarm is sounded.",
+     "v": {
+      "bg": "office",
+      "items": [
+       {
+        "k": "p",
+        "role": "khaki45",
+        "x": 520,
+        "y": 660,
+        "s": 1,
+        "face": "look"
+       },
+       {
+        "k": "p",
+        "role": "khaki45",
+        "x": 780,
+        "y": 660,
+        "s": 1,
+        "face": "calm",
+        "flip": true
+       }
+      ],
+      "bubble": {
+       "text": "CONFIRM IT",
+       "x": 640,
+       "y": 220
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "On the Oklahoma, you're still asleep. Nobody tells you a thing.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#8a9096\"/><rect x=\"80\" y=\"120\" width=\"300\" height=\"70\" rx=\"8\" fill=\"#e6e2d6\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M80 190 L80 240 M380 190 L380 240\" stroke=\"#3a3f44\" stroke-width=\"8\"/><rect x=\"80\" y=\"330\" width=\"300\" height=\"70\" rx=\"8\" fill=\"#e6e2d6\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M80 400 L80 450 M380 400 L380 450\" stroke=\"#3a3f44\" stroke-width=\"8\"/><rect x=\"900\" y=\"120\" width=\"300\" height=\"70\" rx=\"8\" fill=\"#e6e2d6\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M900 190 L900 240 M1200 190 L1200 240\" stroke=\"#3a3f44\" stroke-width=\"8\"/><rect x=\"900\" y=\"330\" width=\"300\" height=\"70\" rx=\"8\" fill=\"#e6e2d6\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M900 400 L900 450 M1200 400 L1200 450\" stroke=\"#3a3f44\" stroke-width=\"8\"/><path d=\"M0 60 L1280 60 M0 90 L1280 90\" stroke=\"#5e666c\" stroke-width=\"16\"/><circle cx=\"640\" cy=\"160\" r=\"26\" fill=\"#ffe8a0\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect y=\"600\" width=\"1280\" height=\"120\" fill=\"#5e666c\" stroke=\"#1a1a1a\" stroke-width=\"5\"/></g>"
+       },
+       {
+        "k": "p",
+        "role": "you42",
+        "x": 230,
+        "y": 360,
+        "s": 0.7,
+        "look": {
+         "coat": "#6f8fb5"
+        },
+        "face": "sleep",
+        "pose": "sleep"
+       }
+      ],
+      "color": "#8a9096",
+      "focus": 400
+     }
+    }
+   ]
+  },
+  {
+   "title": "7:02 AM  ·  THE BIG BLIP",
+   "yt_chapter": "7:02 AM: The big blip",
+   "scenes": [
+    {
+     "text": "On a hilltop at the northern tip of Oahu, two Army privates, George Elliott and Joseph Lockard, are running a brand-new radar set.",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(620,640) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-160\" y=\"-110\" width=\"220\" height=\"110\" fill=\"#6b6a3e\"/><rect x=\"60\" y=\"-80\" width=\"100\" height=\"80\" fill=\"#6b6a3e\"/><rect x=\"80\" y=\"-70\" width=\"50\" height=\"30\" fill=\"#bfe3f2\"/><circle cx=\"-110\" cy=\"10\" r=\"28\" fill=\"#2a2a2a\"/><circle cx=\"110\" cy=\"10\" r=\"28\" fill=\"#2a2a2a\"/><path d=\"M-60 -110 L-60 -190\" stroke-width=\"8\"/><rect x=\"-170\" y=\"-300\" width=\"220\" height=\"110\" fill=\"none\" stroke=\"#3a3a3a\" stroke-width=\"6\"/><path d=\"M-160 -300 L-160 -190\" stroke=\"#3a3a3a\" stroke-width=\"4\"/><path d=\"M-130 -300 L-130 -190\" stroke=\"#3a3a3a\" stroke-width=\"4\"/><path d=\"M-100 -300 L-100 -190\" stroke=\"#3a3a3a\" stroke-width=\"4\"/><path d=\"M-70 -300 L-70 -190\" stroke=\"#3a3a3a\" stroke-width=\"4\"/><path d=\"M-40 -300 L-40 -190\" stroke=\"#3a3a3a\" stroke-width=\"4\"/><path d=\"M-10 -300 L-10 -190\" stroke=\"#3a3a3a\" stroke-width=\"4\"/><path d=\"M20 -300 L20 -190\" stroke=\"#3a3a3a\" stroke-width=\"4\"/><path d=\"M50 -300 L50 -190\" stroke=\"#3a3a3a\" stroke-width=\"4\"/><path d=\"M-170 -290 L50 -290\" stroke=\"#3a3a3a\" stroke-width=\"3\"/><path d=\"M-170 -264 L50 -264\" stroke=\"#3a3a3a\" stroke-width=\"3\"/><path d=\"M-170 -238 L50 -238\" stroke=\"#3a3a3a\" stroke-width=\"3\"/><path d=\"M-170 -212 L50 -212\" stroke=\"#3a3a3a\" stroke-width=\"3\"/><path d=\"M-170 -186 L50 -186\" stroke=\"#3a3a3a\" stroke-width=\"3\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "soldier42",
+        "x": 900,
+        "y": 660,
+        "s": 0.9,
+        "look": {
+         "hair": "#6b4a2a"
+        }
+       },
+       {
+        "k": "p",
+        "role": "soldier42",
+        "x": 1040,
+        "y": 660,
+        "s": 0.9,
+        "look": {
+         "hair": "#2a2018"
+        },
+        "flip": true
+       }
+      ],
+      "time": "dawn",
+      "shore": true,
+      "shoreY": 620,
+      "badge": [
+       "DEC 7, 1941",
+       "OPANA RADAR"
+      ],
+      "focus": 760
+     }
+    },
+    {
+     "text": "Their shift ends at seven, but the breakfast truck is late, so they keep the set running for practice.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "scope",
+        "x": 640,
+        "y": 300,
+        "s": 0.8
+       },
+       {
+        "k": "p",
+        "role": "soldier42",
+        "x": 400,
+        "y": 700,
+        "s": 1,
+        "look": {
+         "hair": "#6b4a2a"
+        },
+        "face": "calm",
+        "pose": "sit"
+       },
+       {
+        "k": "text",
+        "text": "7:00 AM",
+        "fs": 52,
+        "y": 620,
+        "c": "#fff"
+       }
+      ],
+      "color": "#3a3f34",
+      "focus": 640
+     }
+    },
+    {
+     "text": "At seven-oh-two, a shape appears on the screen, bigger than anything they've ever seen. A hundred and thirty miles north, and coming closer.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "scope",
+        "x": 640,
+        "y": 300,
+        "s": 1,
+        "at": "@shape"
+       },
+       {
+        "k": "p",
+        "role": "soldier42",
+        "x": 1040,
+        "y": 720,
+        "s": 1,
+        "look": {
+         "hair": "#2a2018"
+        },
+        "face": "shock"
+       }
+      ],
+      "color": "#3a3f34",
+      "badge": [
+       "DEC 7, 1941",
+       "7:02 AM"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Elliott calls the information center. A young lieutenant, Kermit Tyler, on only his second day there, takes the call.",
+     "v": {
+      "bg": "office",
+      "items": [
+       {
+        "k": "p",
+        "role": "khaki45",
+        "x": 700,
+        "y": 660,
+        "s": 1,
+        "look": {
+         "hatc": "#6b6a3e",
+         "coat": "#a89a6e"
+        },
+        "face": "calm"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(940,600) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-70\" y=\"-20\" width=\"140\" height=\"70\" rx=\"10\" fill=\"#2a2a2e\"/><path d=\"M-60 -30 Q0 -70 60 -30\" stroke-width=\"22\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-60 -30 Q0 -70 60 -30\" stroke=\"#2a2a2e\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"0\" cy=\"15\" r=\"22\" fill=\"#e6dcc4\"/></g></g>"
+       }
+      ],
+      "focus": 760
+     }
+    },
+    {
+     "text": "Tyler knows a flight of American B-17 bombers is due from California this morning. He tells them, in so many words, not to worry about it.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "plane",
+        "liner": true,
+        "c": "#b8bcc2",
+        "x": 640,
+        "y": 260,
+        "s": 0.5
+       },
+       {
+        "k": "plane",
+        "liner": true,
+        "c": "#b8bcc2",
+        "x": 380,
+        "y": 340,
+        "s": 0.4
+       }
+      ],
+      "time": "day",
+      "horizon": 470,
+      "bubble": {
+       "text": "DON'T WORRY",
+       "x": 640,
+       "y": 520,
+       "at": "@worry"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "There's even music in the air. A Honolulu radio station is playing all night to guide those bombers in. The Japanese planes tune in too.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,470) scale(1.1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-40\" y=\"-120\" width=\"80\" height=\"120\" rx=\"30\" fill=\"#b8bcc2\"/><path d=\"M-30 -100 L30 -100\" stroke-width=\"3\"/><path d=\"M-30 -82 L30 -82\" stroke-width=\"3\"/><path d=\"M-30 -64 L30 -64\" stroke-width=\"3\"/><path d=\"M-30 -46 L30 -46\" stroke-width=\"3\"/><path d=\"M-30 -28 L30 -28\" stroke-width=\"3\"/><path d=\"M0 0 L0 120 M-60 120 L60 120\" stroke-width=\"10\"/><text x=\"0\" y=\"-140\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"bold\" fill=\"#e8c14a\" stroke=\"none\">KGMB</text></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><text x=\"420\" y=\"200\" font-size=\"54\" fill=\"#e8c14a\">♪</text><text x=\"860\" y=\"160\" font-size=\"54\" fill=\"#e8c14a\">♪</text><text x=\"980\" y=\"300\" font-size=\"54\" fill=\"#e8c14a\">♪</text><text x=\"300\" y=\"320\" font-size=\"54\" fill=\"#e8c14a\">♪</text></g>"
+       },
+       {
+        "k": "plane",
+        "jp": true,
+        "x": 1050,
+        "y": 150,
+        "s": 0.25,
+        "flip": true
+       }
+      ],
+      "color": "#2a2f3a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "The blip keeps coming, then fades into the clutter near the island. The truck arrives. Elliott and Lockard go to breakfast.",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "car",
+        "x": 640,
+        "y": 640,
+        "s": 1,
+        "c": "#6b6a3e"
+       },
+       {
+        "k": "p",
+        "role": "soldier42",
+        "x": 300,
+        "y": 660,
+        "s": 0.9,
+        "look": {
+         "hair": "#6b4a2a"
+        },
+        "pose": "walk"
+       }
+      ],
+      "time": "day",
+      "shore": true,
+      "shoreY": 620,
+      "focus": 520
+     }
+    }
+   ]
+  },
+  {
+   "title": "7:55 AM  ·  THIS IS NOT DRILL",
+   "yt_chapter": "7:55 AM: This is not drill",
+   "scenes": [
+    {
+     "text": "Seven fifty. On the Oklahoma, it's a lazy Sunday. Some men eat breakfast. Some dress for church.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you42",
+        "x": 480,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#6f8fb5"
+        },
+        "face": "calm"
+       },
+       {
+        "k": "p",
+        "role": "sailor42",
+        "x": 700,
+        "y": 650,
+        "s": 0.95,
+        "look": {
+         "coat": "#6f8fb5"
+        },
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "sailor42",
+        "x": 900,
+        "y": 650,
+        "s": 0.95,
+        "look": {
+         "coat": "#f3f3ee"
+        },
+        "pose": "hold"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "DEC 7, 1941",
+       "7:50 AM"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "You hear airplanes. Lots of them. Someone at the rail says it must be an Army drill. On a Sunday.",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "plane",
+        "jp": true,
+        "x": 380,
+        "y": 140,
+        "s": 0.26
+       },
+       {
+        "k": "plane",
+        "jp": true,
+        "x": 620,
+        "y": 100,
+        "s": 0.22
+       },
+       {
+        "k": "plane",
+        "jp": true,
+        "x": 860,
+        "y": 150,
+        "s": 0.26
+       },
+       {
+        "k": "p",
+        "role": "you42",
+        "x": 1000,
+        "y": 720,
+        "s": 1.2,
+        "look": {
+         "coat": "#6f8fb5"
+        },
+        "face": "look",
+        "pose": "point"
+       }
+      ],
+      "time": "day",
+      "ford": true,
+      "fordY": 60,
+      "bubble": {
+       "text": "A DRILL?",
+       "x": 760,
+       "y": 360,
+       "tail": "right",
+       "at": "@drill"
+      },
+      "focus": 820
+     }
+    },
+    {
+     "text": "Then a plane with red circles on its wings dives on Ford Island. A hangar disappears in smoke.",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "plane",
+        "jp": true,
+        "x": 500,
+        "y": 150,
+        "s": 0.5,
+        "bank": 20,
+        "dx": 300,
+        "dy": 60,
+        "dxDur": 3
+       }
+      ],
+      "time": "day",
+      "ford": true,
+      "fordY": 60,
+      "smoke": [
+       300
+      ],
+      "fx": [
+       "shake"
+      ],
+      "shakeAt": 1.8,
+      "focus": 480
+     }
+    },
+    {
+     "text": "At seven fifty-eight, a radio message goes out to the whole fleet: Air raid, Pearl Harbor. This is not drill.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "radioset",
+        "x": 640,
+        "y": 640,
+        "s": 1.3
+       },
+       {
+        "k": "text",
+        "text": "THIS IS NOT DRILL",
+        "fs": 60,
+        "y": 240,
+        "c": "#ff6a4a",
+        "at": "@not"
+       }
+      ],
+      "color": "#2a2f3a",
+      "badge": [
+       "DEC 7, 1941",
+       "7:58 AM"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "On the battleship Nevada, it's eight. The band plays the national anthem for morning colors, while planes roar over the deck. They finish the song. Then they run.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(830,90) scale(0.8)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"20\" fill=\"#b8322a\" stroke=\"none\"/><rect x=\"0\" y=\"20\" width=\"300\" height=\"20\" fill=\"#f3efe6\" stroke=\"none\"/><rect x=\"0\" y=\"40\" width=\"300\" height=\"20\" fill=\"#b8322a\" stroke=\"none\"/><rect x=\"0\" y=\"60\" width=\"300\" height=\"20\" fill=\"#f3efe6\" stroke=\"none\"/><rect x=\"0\" y=\"80\" width=\"300\" height=\"20\" fill=\"#b8322a\" stroke=\"none\"/><rect x=\"0\" y=\"100\" width=\"300\" height=\"20\" fill=\"#f3efe6\" stroke=\"none\"/><rect x=\"0\" y=\"120\" width=\"300\" height=\"20\" fill=\"#b8322a\" stroke=\"none\"/><rect x=\"0\" y=\"140\" width=\"300\" height=\"20\" fill=\"#f3efe6\" stroke=\"none\"/><rect x=\"0\" y=\"160\" width=\"300\" height=\"20\" fill=\"#b8322a\" stroke=\"none\"/><rect x=\"0\" y=\"0\" width=\"130\" height=\"100\" fill=\"#2f4a8c\" stroke=\"none\"/><rect x=\"0\" y=\"0\" width=\"300\" height=\"180\" fill=\"none\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "sailor42",
+        "x": 380,
+        "y": 650,
+        "s": 0.9,
+        "look": {
+         "coat": "#f3f3ee"
+        },
+        "pose": "hold"
+       },
+       {
+        "k": "p",
+        "role": "sailor42",
+        "x": 560,
+        "y": 650,
+        "s": 0.9,
+        "look": {
+         "coat": "#f3f3ee"
+        },
+        "pose": "hold"
+       },
+       {
+        "k": "plane",
+        "jp": true,
+        "x": 700,
+        "y": 200,
+        "s": 0.3,
+        "dx": -500,
+        "dxDur": 2.5
+       }
+      ],
+      "time": "day",
+      "focus": 600
+     }
+    },
+    {
+     "text": "The alarm sounds. General quarters! Every man to his battle station. Yours is deep below, passing shells up to a gun turret.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you42",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "coat": "#6f8fb5"
+        },
+        "face": "shock",
+        "pose": "run"
+       },
+       {
+        "k": "p",
+        "role": "sailor42",
+        "x": 380,
+        "y": 650,
+        "s": 0.95,
+        "look": {
+         "coat": "#6f8fb5"
+        },
+        "pose": "run"
+       },
+       {
+        "k": "p",
+        "role": "sailor42",
+        "x": 900,
+        "y": 650,
+        "s": 0.95,
+        "look": {
+         "coat": "#6f8fb5"
+        },
+        "pose": "run",
+        "flip": true
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "GENERAL QUARTERS!",
+       "x": 640,
+       "y": 170
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Here's your choice. Run down the ladders into the ship, as you've been trained? Or stay up on deck, where you can see what's coming?",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you42",
+        "x": 640,
+        "y": 650,
+        "s": 1.15,
+        "look": {
+         "coat": "#6f8fb5"
+        },
+        "face": "look"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "GO BELOW?",
+       "x": 360,
+       "y": 200,
+       "tail": "right"
+      },
+      "bubble2": {
+       "text": "STAY UP?",
+       "x": 920,
+       "y": 200,
+       "at": 2.2,
+       "tail": "left"
+      },
+      "badge": [
+       "DEC 7, 1941",
+       "YOUR CHOICE"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Torpedo planes come in low, just above the water, one after another, straight at the outside row.",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "plane",
+        "jp": true,
+        "torp": true,
+        "x": 260,
+        "y": 420,
+        "s": 0.42,
+        "dx": 500,
+        "dxDur": 6
+       },
+       {
+        "k": "plane",
+        "jp": true,
+        "torp": true,
+        "x": -80,
+        "y": 380,
+        "s": 0.36,
+        "dx": 600,
+        "dxDur": 6
+       },
+       {
+        "k": "bship",
+        "x": 1100,
+        "y": 520,
+        "s": 0.5
+       }
+      ],
+      "time": "day",
+      "focus": 520
+     }
+    },
+    {
+     "text": "Their torpedoes have been fitted with wooden fins, so they won't sink into the mud of this shallow harbor.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,330) scale(1.2)\"><g stroke=\"#1a1a1a\" stroke-width=\"6\"><path d=\"M-300 -30 L260 -30 Q330 0 260 30 L-300 30Z\" fill=\"#3a3a3a\"/><path d=\"M-300 -30 L-380 -70 L-380 70 L-300 30Z\" fill=\"#c9a06a\"/><path d=\"M-340 -50 L-340 50\" stroke=\"#7a5a3a\" stroke-width=\"5\"/></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "WOODEN FINS",
+        "fs": 56,
+        "y": 560,
+        "c": "#e8c14a",
+        "at": "@wooden"
+       }
+      ],
+      "color": "#2f6f8f",
+      "focus": 520
+     }
+    },
+    {
+     "text": "Watch the water. White trails, racing toward you.",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "bship",
+        "x": 640,
+        "y": 470,
+        "s": 0.7,
+        "name": "OKLAHOMA"
+       },
+       {
+        "k": "wake",
+        "x0": 100,
+        "y0": 700,
+        "x1": 520,
+        "y1": 500,
+        "at": 0.3,
+        "dur": 2.4
+       },
+       {
+        "k": "wake",
+        "x0": -60,
+        "y0": 660,
+        "x1": 380,
+        "y1": 500,
+        "at": 1.1,
+        "dur": 2.4
+       }
+      ],
+      "time": "day",
+      "horizon": 300,
+      "focus": 500
+     }
+    },
+    {
+     "text": "The first torpedo hits the Oklahoma. The whole ship jumps. Then another. Then another. Most accounts say as many as nine.",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "bbfront",
+        "x": 640,
+        "y": 520,
+        "s": 1,
+        "hits": [
+         0.3,
+         1.8,
+         2.8,
+         3.8
+        ],
+        "waterY": 520
+       },
+       {
+        "k": "count",
+        "to": 9,
+        "at": 4.2,
+        "dur": 1,
+        "fs": 80,
+        "y": 590,
+        "post": " TORPEDOES"
+       }
+      ],
+      "time": "day",
+      "fx": [
+       "shake"
+      ],
+      "shakeAt": 0.3,
+      "badge": [
+       "DEC 7, 1941",
+       "7:57 AM"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "She starts to lean, fast. Lockers fall, men lose their footing. The deck becomes a wall.",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "bbfront",
+        "x": 640,
+        "y": 520,
+        "s": 1,
+        "roll": -35,
+        "rollAt": 0,
+        "rollDur": 5,
+        "waterY": 520,
+        "men": true
+       },
+       {
+        "k": "plane",
+        "jp": true,
+        "x": 1040,
+        "y": 130,
+        "s": 0.34,
+        "bank": -8
+       }
+      ],
+      "time": "day",
+      "smoke": [
+       1180
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "If you went below, the lights are going out, and the water is pouring in. Men climb toward any opening they can find.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#1d2228\"/><path d=\"M0 520 L1280 520 L1280 720 L0 720Z\" fill=\"#26353a\"/><path d=\"M0 520 Q320 510 640 522 T1280 518\" stroke=\"#4a6a7a\" stroke-width=\"5\" fill=\"none\"/><rect x=\"80\" y=\"80\" width=\"90\" height=\"70\" fill=\"#4a3a2a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"190\" y=\"80\" width=\"90\" height=\"70\" fill=\"#4a3a2a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"1000\" y=\"90\" width=\"90\" height=\"70\" fill=\"#4a3a2a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"1110\" y=\"90\" width=\"90\" height=\"70\" fill=\"#4a3a2a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"90\" y=\"170\" width=\"90\" height=\"70\" fill=\"#4a3a2a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/></g>"
+       },
+       {
+        "k": "p",
+        "role": "you42",
+        "x": 560,
+        "y": 640,
+        "s": 1,
+        "look": {
+         "coat": "#6f8fb5"
+        },
+        "face": "shock",
+        "pose": "armsup"
+       },
+       {
+        "k": "p",
+        "role": "sailor42",
+        "x": 780,
+        "y": 640,
+        "s": 0.95,
+        "look": {
+         "coat": "#6f8fb5"
+        },
+        "face": "worry",
+        "pose": "armsup"
+       }
+      ],
+      "color": "#1d2228",
+      "fx": [
+       "dark"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "If you stayed on deck, you're clinging to the rail as the ship rolls. The order comes: abandon ship.",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "bbfront",
+        "x": 640,
+        "y": 520,
+        "s": 1,
+        "roll": -60,
+        "rollAt": -2,
+        "rollDur": 6,
+        "waterY": 520,
+        "men": true
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "ABANDON SHIP!",
+       "x": 980,
+       "y": 200,
+       "at": "@abandon",
+       "tail": "left"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Men slide down the side, or jump. Some climb across to the Maryland and start passing ammunition to her guns.",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "bship",
+        "x": 400,
+        "y": 470,
+        "s": 0.55,
+        "name": "MARYLAND"
+       },
+       {
+        "k": "p",
+        "role": "you42",
+        "x": 860,
+        "y": 720,
+        "s": 1.1,
+        "look": {
+         "coat": "#6f8fb5"
+        },
+        "face": "shock",
+        "pose": "run"
+       },
+       {
+        "k": "p",
+        "role": "sailor42",
+        "x": 1060,
+        "y": 720,
+        "s": 1,
+        "look": {
+         "coat": "#6f8fb5"
+        },
+        "pose": "run"
+       }
+      ],
+      "time": "day",
+      "smoke": [
+       200
+      ],
+      "focus": 760
+     }
+    },
+    {
+     "text": "About twelve minutes after the first torpedo, the Oklahoma rolls over completely. Only her bottom shows above the water.",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "bbfront",
+        "x": 640,
+        "y": 520,
+        "s": 1,
+        "roll": -150,
+        "rollAt": -1,
+        "rollDur": 5,
+        "waterY": 520
+       }
+      ],
+      "time": "day",
+      "smoke": [
+       200,
+       1050
+      ],
+      "badge": [
+       "DEC 7, 1941",
+       "8:08 AM"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Hundreds of men are still inside.",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "hull",
+        "x": 640,
+        "y": 540,
+        "s": 1
+       }
+      ],
+      "time": "grey",
+      "smoke": [
+       1100
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "8:06 AM  ·  ARIZONA",
+   "yt_chapter": "8:06 AM: Arizona",
+   "scenes": [
+    {
+     "text": "You're in the water now, thick with oil. You swim toward Ford Island, a few hundred feet away.",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "p",
+        "role": "you42",
+        "x": 640,
+        "y": 700,
+        "s": 1.1,
+        "look": {
+         "coat": "#6f8fb5"
+        },
+        "face": "worry"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect x=\"-20\" y=\"615\" width=\"1320\" height=\"140\" fill=\"#26353a\"/><path d=\"M-20 615 Q160 605 320 615 T640 615 T960 615 T1300 615\" stroke=\"#d6eef8\" stroke-width=\"5\" fill=\"none\"/></g>"
+       }
+      ],
+      "time": "day",
+      "ford": true,
+      "fordY": 60,
+      "smoke": [
+       300,
+       1000
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Behind you, a bomb dropped from high above punches through the deck of the Arizona, near her ammunition.",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "bship",
+        "x": 640,
+        "y": 490,
+        "s": 0.75,
+        "name": "ARIZONA"
+       },
+       {
+        "k": "plane",
+        "jp": true,
+        "x": 640,
+        "y": 80,
+        "s": 0.22
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><path d=\"M640 120 L640 380\" stroke=\"#1a1a1a\" stroke-width=\"6\" stroke-dasharray=\"14 12\"/></g>"
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "At about six minutes past eight, the Arizona explodes. A fireball rises hundreds of feet. Men on ships nearby are knocked off their feet.",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "bship",
+        "x": 640,
+        "y": 490,
+        "s": 0.75,
+        "fire": 1,
+        "fireAt": 0.6,
+        "fireX": 200
+       },
+       {
+        "k": "blast",
+        "x": 760,
+        "y": 480,
+        "s": 0.6,
+        "at": 0.5
+       }
+      ],
+      "time": "day",
+      "fx": [
+       "shake"
+      ],
+      "shakeAt": 0.5,
+      "badge": [
+       "DEC 7, 1941",
+       "8:06 AM"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "The Arizona sinks in minutes. One thousand one hundred seventy-seven of her men are killed: nearly half of all the Americans who die this day.",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "bship",
+        "x": 640,
+        "y": 500,
+        "s": 0.75,
+        "fire": 1,
+        "fireX": 200,
+        "sink": 0.35,
+        "sinkAt": 0.3,
+        "sinkDur": 6,
+        "waterY": 520
+       },
+       {
+        "k": "count",
+        "to": 1177,
+        "at": 2.0,
+        "dur": 2,
+        "fs": 90,
+        "y": 160
+       }
+      ],
+      "time": "grey",
+      "glow": true,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Burning oil spreads across the water toward you. Your choice: swim on the surface and risk the flames, or dive under them?",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "oilfire",
+        "x": 420,
+        "y": 590,
+        "w": 700,
+        "at": 0
+       },
+       {
+        "k": "p",
+        "role": "you42",
+        "x": 980,
+        "y": 700,
+        "s": 1.1,
+        "look": {
+         "coat": "#6f8fb5"
+        },
+        "face": "shock"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect x=\"-20\" y=\"630\" width=\"1320\" height=\"140\" fill=\"#26353a\"/><path d=\"M-20 630 Q160 620 320 630 T640 630 T960 630 T1300 630\" stroke=\"#d6eef8\" stroke-width=\"5\" fill=\"none\"/></g>"
+       }
+      ],
+      "time": "grey",
+      "bubble": {
+       "text": "DIVE?",
+       "x": 900,
+       "y": 230,
+       "at": "@dive",
+       "tail": "right"
+      },
+      "focus": 760
+     }
+    },
+    {
+     "text": "Some survivors said the trick was this: swim under, then come up splashing hard to push the fire away before each breath.",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "oilfire",
+        "x": 640,
+        "y": 590,
+        "w": 900
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect x=\"-20\" y=\"600\" width=\"1320\" height=\"140\" fill=\"#1f4a5f\"/><path d=\"M-20 600 Q160 590 320 600 T640 600 T960 600 T1300 600\" stroke=\"#d6eef8\" stroke-width=\"5\" fill=\"none\"/></g>"
+       },
+       {
+        "k": "p",
+        "role": "you42",
+        "x": 640,
+        "y": 740,
+        "s": 1.1,
+        "look": {
+         "coat": "#6f8fb5"
+        },
+        "face": "worry",
+        "pose": "armsup"
+       }
+      ],
+      "time": "grey",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Your hands hit the sand of Ford Island. You're alive. You're covered in black oil. And you have no idea what to do next.",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "p",
+        "role": "you42",
+        "x": 640,
+        "y": 680,
+        "s": 1.15,
+        "look": {
+         "coat": "#3a3a3a"
+        },
+        "face": "sad",
+        "pose": "kneel"
+       }
+      ],
+      "time": "grey",
+      "shore": true,
+      "shoreY": 600,
+      "smoke": [
+       250,
+       900
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "8:10 AM  ·  DORIS MILLER",
+   "yt_chapter": "8:10 AM: Doris Miller",
+   "scenes": [
+    {
+     "text": "Next to the Oklahoma, on the West Virginia, a twenty-two-year-old mess attendant named Doris Miller is collecting laundry when the alarm goes off.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "p",
+        "role": "sailor42",
+        "x": 640,
+        "y": 640,
+        "s": 1.1,
+        "look": {
+         "coat": "#f3f3ee",
+         "hair": "#1f1a14"
+        },
+        "face": "calm",
+        "pose": "hold"
+       }
+      ],
+      "badge": [
+       "DEC 7, 1941",
+       "USS WEST VIRGINIA"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "In this Navy, Black sailors can serve almost only as cooks and stewards. Miller is also the ship's heavyweight boxing champion.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "p",
+        "role": "sailor42",
+        "x": 640,
+        "y": 680,
+        "s": 1.25,
+        "look": {
+         "coat": "#f3f3ee",
+         "hair": "#1f1a14"
+        },
+        "face": "happy",
+        "pose": "cheer"
+       }
+      ],
+      "color": "#3a4450",
+      "bubble": {
+       "text": "CHAMP",
+       "x": 900,
+       "y": 230,
+       "at": "@boxing",
+       "tail": "left"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "His battle station, a magazine below decks, has been wrecked by a torpedo. So he goes up on deck, and starts carrying wounded men to safety.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "sailor42",
+        "x": 560,
+        "y": 650,
+        "s": 1.05,
+        "look": {
+         "coat": "#f3f3ee",
+         "hair": "#1f1a14"
+        },
+        "face": "stern",
+        "pose": "walk"
+       },
+       {
+        "k": "p",
+        "role": "sailor42",
+        "x": 760,
+        "y": 650,
+        "s": 0.95,
+        "look": {
+         "coat": "#6f8fb5"
+        },
+        "face": "sad",
+        "pose": "cling"
+       }
+      ],
+      "time": "day",
+      "fx": [
+       "smoke"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "He's sent to the bridge to help the captain, Mervyn Bennion, who has been badly wounded and is still giving orders.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "khaki45",
+        "x": 520,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "hair": "#8a8a8a"
+        },
+        "face": "stern",
+        "pose": "sit"
+       },
+       {
+        "k": "p",
+        "role": "sailor42",
+        "x": 780,
+        "y": 650,
+        "s": 1.05,
+        "look": {
+         "coat": "#f3f3ee",
+         "hair": "#1f1a14"
+        },
+        "face": "worry"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "KEEP FIRING",
+       "x": 420,
+       "y": 230,
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Then Miller takes over a machine gun he has never been trained to use, and fires at the planes until it runs out of ammunition.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "sailor42",
+        "x": 560,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "coat": "#f3f3ee",
+         "hair": "#1f1a14"
+        },
+        "face": "stern",
+        "pose": "hold"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,470) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"6\"><path d=\"M0 0 L220 -120\" stroke-width=\"18\" stroke-linecap=\"round\"/><rect x=\"-30\" y=\"-20\" width=\"60\" height=\"50\" fill=\"#3a3f44\"/><path d=\"M0 30 L0 140\"/></g></g>"
+       },
+       {
+        "k": "plane",
+        "jp": true,
+        "x": 1050,
+        "y": 150,
+        "s": 0.3,
+        "dx": -300,
+        "dxDur": 3
+       }
+      ],
+      "time": "day",
+      "fx": [
+       "shake"
+      ],
+      "shakeAt": 1.0,
+      "focus": 700
+     }
+    },
+    {
+     "text": "Later he'll say: it wasn't hard. I just pulled the trigger and she worked fine.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "p",
+        "role": "sailor42",
+        "x": 640,
+        "y": 690,
+        "s": 1.3,
+        "look": {
+         "coat": "#f3f3ee",
+         "hair": "#1f1a14"
+        },
+        "face": "calm"
+       }
+      ],
+      "color": "#2f4a8c",
+      "bubble": {
+       "text": "IT WASN'T HARD",
+       "x": 640,
+       "y": 170
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "In May 1942, Admiral Chester Nimitz pins the Navy Cross on his chest, the first Black American to receive it.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,380) scale(1.5)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-40 -160 L40 -160 L30 -60 L-30 -60Z\" fill=\"#2f4a8c\"/><path d=\"M-10 -160 L10 -160 L8 -60 L-8 -60Z\" fill=\"#f3efe6\" stroke=\"none\"/><path d=\"M0 -60 L22 -10 L76 -10 L32 22 L48 76 L0 44 L-48 76 L-32 22 L-76 -10 L-22 -10Z\" fill=\"#c9a54a\"/><circle r=\"20\" fill=\"#e8c14a\"/></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "NAVY CROSS",
+        "fs": 58,
+        "y": 620,
+        "c": "#e8c14a",
+        "at": "@Cross"
+       }
+      ],
+      "color": "#1d2f4f",
+      "badge": [
+       "MAY 27, 1942",
+       "USS ENTERPRISE"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Two years later, Miller is lost at sea when his ship is sunk. He was twenty-four. Today a Navy aircraft carrier is being built in his name.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><g transform=\"translate(640,520) scale(1.2)\" stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-330 -20 L-300 40 L300 40 L340 -20Z\" fill=\"#5a5e5a\"/><rect x=\"-360\" y=\"-44\" width=\"720\" height=\"26\" fill=\"#9a8a6a\"/><rect x=\"140\" y=\"-110\" width=\"50\" height=\"66\" fill=\"#5a5e5a\"/><rect x=\"200\" y=\"-90\" width=\"22\" height=\"46\" fill=\"#3a3a3a\"/><path d=\"M-308 -48 L-252 -48 L-280 -62Z\" fill=\"#a9ae95\"/><path d=\"M-228 -48 L-172 -48 L-200 -62Z\" fill=\"#a9ae95\"/><path d=\"M-148 -48 L-92 -48 L-120 -62Z\" fill=\"#a9ae95\"/><path d=\"M-68 -48 L-12 -48 L-40 -62Z\" fill=\"#a9ae95\"/><path d=\"M12 -48 L68 -48 L40 -62Z\" fill=\"#a9ae95\"/></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "USS DORIS MILLER",
+        "fs": 50,
+        "y": 200,
+        "c": "#fff",
+        "at": "@carrier"
+       }
+      ],
+      "time": "dusk",
+      "horizon": 480,
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "8:54 AM  ·  THE SECOND WAVE",
+   "yt_chapter": "8:54 AM: The second wave",
+   "scenes": [
+    {
+     "text": "Eight fifty-four. Just when it seems to be over, a second wave arrives. About one hundred seventy more planes.",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "plane",
+        "jp": true,
+        "x": 260,
+        "y": 130,
+        "s": 0.26
+       },
+       {
+        "k": "plane",
+        "jp": true,
+        "x": 520,
+        "y": 90,
+        "s": 0.22
+       },
+       {
+        "k": "plane",
+        "jp": true,
+        "x": 800,
+        "y": 140,
+        "s": 0.26
+       },
+       {
+        "k": "plane",
+        "jp": true,
+        "x": 1060,
+        "y": 100,
+        "s": 0.22
+       },
+       {
+        "k": "count",
+        "to": 170,
+        "at": 1,
+        "dur": 1.5,
+        "fs": 80,
+        "y": 580,
+        "post": " MORE"
+       }
+      ],
+      "time": "grey",
+      "smoke": [
+       200,
+       640,
+       1080
+      ],
+      "badge": [
+       "DEC 7, 1941",
+       "8:54 AM"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "And then, something amazing: one battleship is moving. The Nevada is steaming down the channel, past the burning Arizona.",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "bship",
+        "x": 300,
+        "y": 500,
+        "s": 0.62,
+        "name": "NEVADA",
+        "dx": 600,
+        "dxDur": 9,
+        "smoke": true
+       }
+      ],
+      "time": "grey",
+      "smoke": [
+       150,
+       1100
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "The Japanese dive bombers go after her. If she sinks in the narrow channel, she could block the whole harbor for months.",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "bship",
+        "x": 700,
+        "y": 500,
+        "s": 0.62,
+        "name": "NEVADA",
+        "fire": 1,
+        "fireAt": 2.5,
+        "fireX": -120
+       },
+       {
+        "k": "plane",
+        "jp": true,
+        "x": 500,
+        "y": 100,
+        "s": 0.3,
+        "bank": 30,
+        "dx": 150,
+        "dy": 120,
+        "dxDur": 2.5
+       }
+      ],
+      "time": "grey",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Bomb after bomb hits her. Her officers make a hard choice: run her aground on purpose, at Hospital Point, out of the channel.",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "bship",
+        "x": 640,
+        "y": 520,
+        "s": 0.62,
+        "name": "NEVADA",
+        "fire": 1,
+        "fireX": -120,
+        "tilt": -4,
+        "tiltAt": 1,
+        "tiltDur": 3
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><path d=\"M-20 600 Q400 560 1300 590 L1300 740 L-20 740Z\" fill=\"#b9b08a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/></g>"
+       }
+      ],
+      "time": "grey",
+      "badge": [
+       "DEC 7, 1941",
+       "9:10 AM"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "On Ford Island, someone hands you a job: pull men out of the water. Your choice: stay under cover, or wade back out into the oil?",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "p",
+        "role": "you42",
+        "x": 640,
+        "y": 690,
+        "s": 1.1,
+        "look": {
+         "coat": "#3a3a3a"
+        },
+        "face": "look"
+       },
+       {
+        "k": "p",
+        "role": "khaki45",
+        "x": 380,
+        "y": 690,
+        "s": 1,
+        "pose": "point"
+       }
+      ],
+      "time": "grey",
+      "shore": true,
+      "shoreY": 620,
+      "smoke": [
+       900
+      ],
+      "bubble": {
+       "text": "COVER?",
+       "x": 880,
+       "y": 200,
+       "tail": "left"
+      },
+      "bubble2": {
+       "text": "THE WATER?",
+       "x": 1080,
+       "y": 340,
+       "at": 2.4,
+       "tail": "left"
+      },
+      "focus": 760
+     }
+    },
+    {
+     "text": "You wade in. Everyone does. Sailors, Marines, nurses, civilians from the Navy Yard. Nobody waits for orders.",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "p",
+        "role": "you42",
+        "x": 500,
+        "y": 720,
+        "s": 1.05,
+        "look": {
+         "coat": "#3a3a3a"
+        },
+        "face": "stern",
+        "pose": "armsup"
+       },
+       {
+        "k": "p",
+        "role": "nurse",
+        "x": 880,
+        "y": 690,
+        "s": 1,
+        "face": "worry"
+       },
+       {
+        "k": "p",
+        "role": "sailor42",
+        "x": 1080,
+        "y": 720,
+        "s": 0.95,
+        "look": {
+         "coat": "#6f8fb5"
+        },
+        "pose": "cling"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect x=\"-20\" y=\"640\" width=\"1320\" height=\"140\" fill=\"#26353a\"/><path d=\"M-20 640 Q160 630 320 640 T640 640 T960 640 T1300 640\" stroke=\"#d6eef8\" stroke-width=\"5\" fill=\"none\"/></g>"
+       }
+      ],
+      "time": "grey",
+      "shore": true,
+      "shoreY": 600,
+      "smoke": [
+       300
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Then, a little before ten, the sky goes quiet. The planes are gone. The attack is over in less than two hours.",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "hull",
+        "x": 380,
+        "y": 540,
+        "s": 0.6
+       },
+       {
+        "k": "bship",
+        "x": 980,
+        "y": 500,
+        "s": 0.5,
+        "fire": 1,
+        "fireX": 0
+       }
+      ],
+      "time": "grey",
+      "smoke": [
+       380,
+       980
+      ],
+      "badge": [
+       "DEC 7, 1941",
+       "10 AM"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "AFTERNOON  ·  THE TAPPING",
+   "yt_chapter": "Afternoon: The tapping",
+   "scenes": [
+    {
+     "text": "Twenty American ships and more than three hundred planes are sunk, wrecked or damaged.",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "count",
+        "to": 20,
+        "at": 0.6,
+        "dur": 1,
+        "fs": 80,
+        "y": 230,
+        "post": " SHIPS"
+       },
+       {
+        "k": "count",
+        "to": 347,
+        "at": 2.2,
+        "dur": 1.4,
+        "fs": 80,
+        "y": 330,
+        "post": " PLANES"
+       },
+       {
+        "k": "hull",
+        "x": 640,
+        "y": 560,
+        "s": 0.7
+       }
+      ],
+      "time": "grey",
+      "smoke": [
+       200,
+       1080
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "And then, someone standing on the Oklahoma's upturned hull hears it. Tapping. From inside.",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "hull",
+        "x": 640,
+        "y": 560,
+        "s": 1,
+        "tap": "@Tapping"
+       },
+       {
+        "k": "p",
+        "role": "sailor42",
+        "x": 520,
+        "y": 470,
+        "s": 0.55,
+        "look": {
+         "coat": "#6f8fb5"
+        },
+        "face": "shock"
+       },
+       {
+        "k": "p",
+        "role": "sailor42",
+        "x": 760,
+        "y": 470,
+        "s": 0.55,
+        "look": {
+         "coat": "#6f8fb5"
+        },
+        "face": "look",
+        "flip": true
+       }
+      ],
+      "time": "grey",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Men are alive in there, in pockets of trapped air, upside down, in the dark. They're banging on the steel with wrenches.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#1d2228\"/><path d=\"M0 520 L1280 520 L1280 720 L0 720Z\" fill=\"#26353a\"/><path d=\"M0 520 Q320 510 640 522 T1280 518\" stroke=\"#4a6a7a\" stroke-width=\"5\" fill=\"none\"/><rect x=\"80\" y=\"80\" width=\"90\" height=\"70\" fill=\"#4a3a2a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"190\" y=\"80\" width=\"90\" height=\"70\" fill=\"#4a3a2a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"1000\" y=\"90\" width=\"90\" height=\"70\" fill=\"#4a3a2a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"1110\" y=\"90\" width=\"90\" height=\"70\" fill=\"#4a3a2a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"90\" y=\"170\" width=\"90\" height=\"70\" fill=\"#4a3a2a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/></g>"
+       },
+       {
+        "k": "p",
+        "role": "sailor42",
+        "x": 640,
+        "y": 640,
+        "s": 1.05,
+        "look": {
+         "coat": "#6f8fb5",
+         "hair": "#3a2a1c"
+        },
+        "face": "worry",
+        "pose": "armsup"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(800,140) scale(0.5)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-140 0 L100 0\" stroke-width=\"30\" stroke-linecap=\"round\"/><path d=\"M-140 0 L100 0\" stroke=\"#9aa0a8\" stroke-width=\"20\" stroke-linecap=\"round\"/><path d=\"M100 -40 Q160 -40 160 0 Q160 40 100 40 L120 14 L150 14 L150 -14 L120 -14Z\" fill=\"#9aa0a8\"/></g></g>"
+       }
+      ],
+      "color": "#1d2228",
+      "fx": [
+       "dark"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "A civilian worker from the Navy Yard, Julio DeCastro, hears it too. He's a Hawaii-born caulker. He says: we'll get 'em out.",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "hull",
+        "x": 640,
+        "y": 600,
+        "s": 0.9
+       },
+       {
+        "k": "p",
+        "role": "digger",
+        "x": 560,
+        "y": 520,
+        "s": 0.75,
+        "look": {
+         "coat": "#5a6a7a",
+         "hatc": "#e8c14a",
+         "hair": "#1f1a14"
+        },
+        "face": "stern"
+       }
+      ],
+      "time": "grey",
+      "bubble": {
+       "text": "WE'LL GET 'EM OUT",
+       "x": 820,
+       "y": 220,
+       "at": "@out",
+       "tail": "left"
+      },
+      "badge": [
+       "DEC 7, 1941",
+       "USS OKLAHOMA"
+      ],
+      "focus": 600
+     }
+    },
+    {
+     "text": "He gathers a team and air-powered tools. Using the ship's plans, they choose where to cut. Torches fill the spaces with smoke, so they switch to air hammers.",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "hull",
+        "x": 640,
+        "y": 600,
+        "s": 0.9,
+        "holes": [
+         -120
+        ]
+       },
+       {
+        "k": "p",
+        "role": "digger",
+        "x": 500,
+        "y": 520,
+        "s": 0.7,
+        "look": {
+         "coat": "#5a6a7a",
+         "hatc": "#e8c14a",
+         "hair": "#1f1a14"
+        },
+        "pose": "kneel"
+       },
+       {
+        "k": "p",
+        "role": "digger",
+        "x": 700,
+        "y": 520,
+        "s": 0.7,
+        "look": {
+         "coat": "#7a6a4a",
+         "hatc": "#f3efe6"
+        },
+        "pose": "hold"
+       }
+      ],
+      "time": "grey",
+      "focus": 600
+     }
+    },
+    {
+     "text": "It's slow. Every hole lets trapped air escape, and the water inside rises. One mistake, and they could drown the very men they're trying to save.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#1d2228\"/><path d=\"M0 520 L1280 520 L1280 720 L0 720Z\" fill=\"#26353a\"/><path d=\"M0 520 Q320 510 640 522 T1280 518\" stroke=\"#4a6a7a\" stroke-width=\"5\" fill=\"none\"/><rect x=\"80\" y=\"80\" width=\"90\" height=\"70\" fill=\"#4a3a2a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"190\" y=\"80\" width=\"90\" height=\"70\" fill=\"#4a3a2a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"1000\" y=\"90\" width=\"90\" height=\"70\" fill=\"#4a3a2a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"1110\" y=\"90\" width=\"90\" height=\"70\" fill=\"#4a3a2a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"90\" y=\"170\" width=\"90\" height=\"70\" fill=\"#4a3a2a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/></g>"
+       },
+       {
+        "k": "p",
+        "role": "sailor42",
+        "x": 640,
+        "y": 640,
+        "s": 1,
+        "look": {
+         "coat": "#6f8fb5",
+         "hair": "#3a2a1c"
+        },
+        "face": "shock"
+       },
+       {
+        "k": "gauge",
+        "x": 1000,
+        "y": 380,
+        "s": 0.9,
+        "from": 0.7,
+        "to": 0.2
+       }
+      ],
+      "color": "#1d2228",
+      "fx": [
+       "dark"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Night falls. Nervous gunners fire at shadows all over the harbor. The rescuers lie flat against the hull, and keep going.",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "hull",
+        "x": 640,
+        "y": 600,
+        "s": 0.9,
+        "holes": [
+         -120,
+         80
+        ]
+       },
+       {
+        "k": "p",
+        "role": "digger",
+        "x": 560,
+        "y": 530,
+        "s": 0.7,
+        "look": {
+         "coat": "#5a6a7a",
+         "hatc": "#e8c14a",
+         "hair": "#1f1a14"
+        },
+        "face": "stern",
+        "pose": "kneel"
+       }
+      ],
+      "time": "night",
+      "fx": [
+       "shake"
+      ],
+      "shakeAt": 1.5,
+      "focus": 600
+     }
+    }
+   ]
+  },
+  {
+   "title": "MONDAY  ·  THE LUCKY BAG",
+   "yt_chapter": "Monday: The Lucky Bag",
+   "scenes": [
+    {
+     "text": "Inside, in a storage room called the Lucky Bag, a nineteen-year-old sailor named Stephen Bower Young is trapped with ten other men.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#1d2228\"/><path d=\"M0 520 L1280 520 L1280 720 L0 720Z\" fill=\"#26353a\"/><path d=\"M0 520 Q320 510 640 522 T1280 518\" stroke=\"#4a6a7a\" stroke-width=\"5\" fill=\"none\"/><rect x=\"80\" y=\"80\" width=\"90\" height=\"70\" fill=\"#4a3a2a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"190\" y=\"80\" width=\"90\" height=\"70\" fill=\"#4a3a2a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"1000\" y=\"90\" width=\"90\" height=\"70\" fill=\"#4a3a2a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"1110\" y=\"90\" width=\"90\" height=\"70\" fill=\"#4a3a2a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"90\" y=\"170\" width=\"90\" height=\"70\" fill=\"#4a3a2a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/></g>"
+       },
+       {
+        "k": "p",
+        "role": "sailor42",
+        "x": 520,
+        "y": 640,
+        "s": 1,
+        "look": {
+         "coat": "#6f8fb5",
+         "hair": "#3a2a1c"
+        },
+        "face": "worry",
+        "pose": "sit"
+       },
+       {
+        "k": "p",
+        "role": "sailor42",
+        "x": 760,
+        "y": 640,
+        "s": 0.9,
+        "look": {
+         "coat": "#6f8fb5"
+        },
+        "face": "sad",
+        "pose": "sit"
+       },
+       {
+        "k": "count",
+        "to": 11,
+        "at": 2.5,
+        "dur": 0.8,
+        "fs": 80,
+        "y": 330,
+        "post": " MEN"
+       }
+      ],
+      "color": "#1d2228",
+      "badge": [
+       "DEC 8, 1941",
+       "THE LUCKY BAG"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "The air is getting thin. The water is rising. They tap out S, O, S with a wrench, over and over, not knowing if anyone hears.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#1d2228\"/><path d=\"M0 520 L1280 520 L1280 720 L0 720Z\" fill=\"#26353a\"/><path d=\"M0 520 Q320 510 640 522 T1280 518\" stroke=\"#4a6a7a\" stroke-width=\"5\" fill=\"none\"/><rect x=\"80\" y=\"80\" width=\"90\" height=\"70\" fill=\"#4a3a2a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"190\" y=\"80\" width=\"90\" height=\"70\" fill=\"#4a3a2a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"1000\" y=\"90\" width=\"90\" height=\"70\" fill=\"#4a3a2a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"1110\" y=\"90\" width=\"90\" height=\"70\" fill=\"#4a3a2a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"90\" y=\"170\" width=\"90\" height=\"70\" fill=\"#4a3a2a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/></g>"
+       },
+       {
+        "k": "p",
+        "role": "sailor42",
+        "x": 640,
+        "y": 640,
+        "s": 1.05,
+        "look": {
+         "coat": "#6f8fb5",
+         "hair": "#3a2a1c"
+        },
+        "face": "stern",
+        "pose": "armsup"
+       },
+       {
+        "k": "text",
+        "text": "· · ·  – – –  · · ·",
+        "fs": 60,
+        "y": 300,
+        "c": "#e8c14a",
+        "at": "@S"
+       }
+      ],
+      "color": "#1d2228",
+      "fx": [
+       "dark"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Monday morning. A worker named Joe Bulgo breaks through into the compartment next door, then cuts through the last wall.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#1d2228\"/><path d=\"M0 520 L1280 520 L1280 720 L0 720Z\" fill=\"#26353a\"/><path d=\"M0 520 Q320 510 640 522 T1280 518\" stroke=\"#4a6a7a\" stroke-width=\"5\" fill=\"none\"/><rect x=\"80\" y=\"80\" width=\"90\" height=\"70\" fill=\"#4a3a2a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"190\" y=\"80\" width=\"90\" height=\"70\" fill=\"#4a3a2a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"1000\" y=\"90\" width=\"90\" height=\"70\" fill=\"#4a3a2a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"1110\" y=\"90\" width=\"90\" height=\"70\" fill=\"#4a3a2a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"90\" y=\"170\" width=\"90\" height=\"70\" fill=\"#4a3a2a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><circle cx=\"640\" cy=\"0\" r=\"220\" fill=\"#fff4c4\" opacity=\".55\"/><ellipse cx=\"640\" cy=\"20\" rx=\"90\" ry=\"40\" fill=\"#fffbe8\" stroke=\"#1a1a1a\" stroke-width=\"5\"/></g>",
+        "from": 0
+       },
+       {
+        "k": "p",
+        "role": "digger",
+        "x": 640,
+        "y": 400,
+        "s": 0.8,
+        "look": {
+         "coat": "#7a6a4a",
+         "hatc": "#f3efe6"
+        },
+        "face": "stern",
+        "pose": "hold"
+       },
+       {
+        "k": "p",
+        "role": "sailor42",
+        "x": 640,
+        "y": 680,
+        "s": 1,
+        "look": {
+         "coat": "#6f8fb5",
+         "hair": "#3a2a1c"
+        },
+        "face": "shock"
+       }
+      ],
+      "color": "#1d2228",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Light. Fresh air. Hands reaching in. Young and the others climb out into the daylight.",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "hull",
+        "x": 640,
+        "y": 600,
+        "s": 0.9,
+        "holes": [
+         0
+        ]
+       },
+       {
+        "k": "p",
+        "role": "sailor42",
+        "x": 640,
+        "y": 520,
+        "s": 0.7,
+        "look": {
+         "coat": "#6f8fb5",
+         "hair": "#3a2a1c"
+        },
+        "face": "happy",
+        "pose": "armsup"
+       },
+       {
+        "k": "p",
+        "role": "digger",
+        "x": 480,
+        "y": 520,
+        "s": 0.7,
+        "look": {
+         "coat": "#5a6a7a",
+         "hatc": "#e8c14a",
+         "hair": "#1f1a14"
+        },
+        "face": "happy"
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "In all, the rescuers pull thirty-two men out of the Oklahoma alive.",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "hull",
+        "x": 640,
+        "y": 600,
+        "s": 0.9,
+        "holes": [
+         -120,
+         0,
+         80
+        ]
+       },
+       {
+        "k": "count",
+        "to": 32,
+        "at": 0.5,
+        "dur": 1.2,
+        "fs": 110,
+        "y": 220,
+        "post": " ALIVE"
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "That day, President Roosevelt calls December seventh a date which will live in infamy. America goes to war.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "radioset",
+        "x": 420,
+        "y": 620,
+        "s": 1.2
+       },
+       {
+        "k": "paper",
+        "title": "U.S. DECLARES WAR",
+        "sub": "Dec. 8, 1941",
+        "at": 1.5,
+        "rot": 3
+       }
+      ],
+      "color": "#3a4450",
+      "badge": [
+       "DEC 8, 1941",
+       "WASHINGTON"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Across the island, a Japanese officer, Kazuo Sakamaki, washes ashore from his stranded midget sub. He becomes America's first prisoner of the war.",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "msub",
+        "x": 560,
+        "y": 600,
+        "s": 0.6
+       },
+       {
+        "k": "p",
+        "role": "soldier42",
+        "x": 940,
+        "y": 680,
+        "s": 1,
+        "face": "stern"
+       }
+      ],
+      "time": "day",
+      "shore": true,
+      "shoreY": 610,
+      "badge": [
+       "DEC 8, 1941",
+       "BELLOWS BEACH"
+      ],
+      "focus": 700
+     }
+    }
+   ]
+  },
+  {
+   "title": "HOW WE KNOW",
+   "yt_chapter": "How we know",
+   "scenes": [
+    {
+     "text": "For sixty years, the Ward's report was hard to prove. Then, in 2002, a research submarine found the midget sub, eleven hundred feet down.",
+     "v": {
+      "bg": "underwater",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><path d=\"M-20 620 Q300 590 640 615 Q960 640 1300 600 L1300 740 L-20 740Z\" fill=\"#4a4a40\" stroke=\"#1a1a1a\" stroke-width=\"5\"/></g>"
+       },
+       {
+        "k": "msub",
+        "x": 560,
+        "y": 580,
+        "s": 0.7,
+        "rust": true
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><path d=\"M1000 120 L600 520 L900 560Z\" fill=\"#fff6c0\" opacity=\".18\"/><g stroke=\"#1a1a1a\" stroke-width=\"5\"><ellipse cx=\"1060\" cy=\"110\" rx=\"110\" ry=\"60\" fill=\"#f3f3ee\"/><circle cx=\"1000\" cy=\"120\" r=\"24\" fill=\"#9fd0e8\"/></g></g>"
+       }
+      ],
+      "badge": [
+       "2002",
+       "1,100 FEET DOWN"
+      ],
+      "focus": 600
+     }
+    },
+    {
+     "text": "There was a shell hole right at the base of its conning tower, exactly where the Ward's gunners said they hit it.",
+     "v": {
+      "bg": "underwater",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><path d=\"M-20 620 Q300 590 640 615 Q960 640 1300 600 L1300 740 L-20 740Z\" fill=\"#4a4a40\" stroke=\"#1a1a1a\" stroke-width=\"5\"/></g>"
+       },
+       {
+        "k": "msub",
+        "x": 640,
+        "y": 480,
+        "s": 1.3,
+        "rust": true,
+        "hole": true
+       }
+      ],
+      "focus": 600
+     }
+    },
+    {
+     "text": "The Arizona still lies where she sank, with most of her crew aboard. Every day, up to nine quarts of oil rise to the surface. People call them black tears.",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,520) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-300 0 L-260 -90 Q0 -40 260 -90 L300 0Z\" fill=\"#f3f3ee\"/><rect x=\"-220\" y=\"-70\" width=\"18\" height=\"40\" fill=\"#9aa0a8\" stroke-width=\"2\"/><rect x=\"-180\" y=\"-70\" width=\"18\" height=\"40\" fill=\"#9aa0a8\" stroke-width=\"2\"/><rect x=\"-140\" y=\"-70\" width=\"18\" height=\"40\" fill=\"#9aa0a8\" stroke-width=\"2\"/><rect x=\"-100\" y=\"-70\" width=\"18\" height=\"40\" fill=\"#9aa0a8\" stroke-width=\"2\"/><rect x=\"-60\" y=\"-70\" width=\"18\" height=\"40\" fill=\"#9aa0a8\" stroke-width=\"2\"/><rect x=\"-20\" y=\"-70\" width=\"18\" height=\"40\" fill=\"#9aa0a8\" stroke-width=\"2\"/><rect x=\"20\" y=\"-70\" width=\"18\" height=\"40\" fill=\"#9aa0a8\" stroke-width=\"2\"/><rect x=\"60\" y=\"-70\" width=\"18\" height=\"40\" fill=\"#9aa0a8\" stroke-width=\"2\"/><rect x=\"100\" y=\"-70\" width=\"18\" height=\"40\" fill=\"#9aa0a8\" stroke-width=\"2\"/><rect x=\"140\" y=\"-70\" width=\"18\" height=\"40\" fill=\"#9aa0a8\" stroke-width=\"2\"/><rect x=\"180\" y=\"-70\" width=\"18\" height=\"40\" fill=\"#9aa0a8\" stroke-width=\"2\"/><rect x=\"220\" y=\"-70\" width=\"18\" height=\"40\" fill=\"#9aa0a8\" stroke-width=\"2\"/><path d=\"M300 -10 L300 -150\" stroke-width=\"5\"/><g transform=\"translate(300,-150)\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"7\" fill=\"#b8322a\" stroke=\"none\"/><rect x=\"0\" y=\"7\" width=\"60\" height=\"7\" fill=\"#f3efe6\" stroke=\"none\"/><rect x=\"0\" y=\"14\" width=\"60\" height=\"7\" fill=\"#b8322a\" stroke=\"none\"/><rect x=\"0\" y=\"21\" width=\"60\" height=\"7\" fill=\"#f3efe6\" stroke=\"none\"/><rect x=\"0\" y=\"28\" width=\"60\" height=\"7\" fill=\"#b8322a\" stroke=\"none\"/><rect x=\"0\" y=\"35\" width=\"60\" height=\"7\" fill=\"#f3efe6\" stroke=\"none\"/><rect x=\"0\" y=\"0\" width=\"26\" height=\"20\" fill=\"#2f4a8c\" stroke=\"none\"/></g></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><ellipse cx=\"420\" cy=\"560\" rx=\"70\" ry=\"24\" fill=\"none\" stroke=\"#c87ad8\" stroke-width=\"4\" opacity=\".8\"/><ellipse cx=\"420\" cy=\"560\" rx=\"42\" ry=\"14\" fill=\"none\" stroke=\"#7ad8c8\" stroke-width=\"3\" opacity=\".8\"/><ellipse cx=\"700\" cy=\"610\" rx=\"90\" ry=\"31\" fill=\"none\" stroke=\"#c87ad8\" stroke-width=\"4\" opacity=\".8\"/><ellipse cx=\"700\" cy=\"610\" rx=\"54\" ry=\"18\" fill=\"none\" stroke=\"#7ad8c8\" stroke-width=\"3\" opacity=\".8\"/><ellipse cx=\"960\" cy=\"570\" rx=\"60\" ry=\"21\" fill=\"none\" stroke=\"#c87ad8\" stroke-width=\"4\" opacity=\".8\"/><ellipse cx=\"960\" cy=\"570\" rx=\"36\" ry=\"12\" fill=\"none\" stroke=\"#7ad8c8\" stroke-width=\"3\" opacity=\".8\"/><ellipse cx=\"560\" cy=\"660\" rx=\"50\" ry=\"18\" fill=\"none\" stroke=\"#c87ad8\" stroke-width=\"4\" opacity=\".8\"/><ellipse cx=\"560\" cy=\"660\" rx=\"30\" ry=\"10\" fill=\"none\" stroke=\"#7ad8c8\" stroke-width=\"3\" opacity=\".8\"/></g>"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "TODAY",
+       "USS ARIZONA"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "And the Oklahoma's unknown dead? Starting in 2015, scientists used DNA to give names back to hundreds of them.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><circle cx=\"640.0\" cy=\"120\" r=\"9\" fill=\"#5ad2ff\"/><circle cx=\"640.0\" cy=\"120\" r=\"9\" fill=\"#ff8a5a\"/><circle cx=\"683.1482984743783\" cy=\"138\" r=\"9\" fill=\"#5ad2ff\"/><circle cx=\"596.8517015256217\" cy=\"138\" r=\"9\" fill=\"#ff8a5a\"/><circle cx=\"715.7323886327107\" cy=\"156\" r=\"9\" fill=\"#5ad2ff\"/><circle cx=\"564.2676113672893\" cy=\"156\" r=\"9\" fill=\"#ff8a5a\"/><circle cx=\"729.7745487943649\" cy=\"174\" r=\"9\" fill=\"#5ad2ff\"/><circle cx=\"550.2254512056351\" cy=\"174\" r=\"9\" fill=\"#ff8a5a\"/><circle cx=\"721.8367684143113\" cy=\"192\" r=\"9\" fill=\"#5ad2ff\"/><circle cx=\"558.1632315856887\" cy=\"192\" r=\"9\" fill=\"#ff8a5a\"/><circle cx=\"693.8624929693561\" cy=\"210\" r=\"9\" fill=\"#5ad2ff\"/><circle cx=\"586.1375070306439\" cy=\"210\" r=\"9\" fill=\"#ff8a5a\"/><circle cx=\"652.700800725388\" cy=\"228\" r=\"9\" fill=\"#5ad2ff\"/><circle cx=\"627.299199274612\" cy=\"228\" r=\"9\" fill=\"#ff8a5a\"/><circle cx=\"608.4295095079342\" cy=\"246\" r=\"9\" fill=\"#5ad2ff\"/><circle cx=\"671.5704904920658\" cy=\"246\" r=\"9\" fill=\"#ff8a5a\"/><circle cx=\"571.8877754222865\" cy=\"264\" r=\"9\" fill=\"#5ad2ff\"/><circle cx=\"708.1122245777135\" cy=\"264\" r=\"9\" fill=\"#ff8a5a\"/><circle cx=\"552.0222894101413\" cy=\"282\" r=\"9\" fill=\"#5ad2ff\"/><circle cx=\"727.9777105898587\" cy=\"282\" r=\"9\" fill=\"#ff8a5a\"/><circle cx=\"553.6968152803175\" cy=\"300\" r=\"9\" fill=\"#5ad2ff\"/><circle cx=\"726.3031847196825\" cy=\"300\" r=\"9\" fill=\"#ff8a5a\"/><circle cx=\"576.5013706986647\" cy=\"318\" r=\"9\" fill=\"#5ad2ff\"/><circle cx=\"703.4986293013353\" cy=\"318\" r=\"9\" fill=\"#ff8a5a\"/><circle cx=\"614.8526051620967\" cy=\"336\" r=\"9\" fill=\"#5ad2ff\"/><circle cx=\"665.1473948379033\" cy=\"336\" r=\"9\" fill=\"#ff8a5a\"/><circle cx=\"659.3607989279034\" cy=\"354\" r=\"9\" fill=\"#5ad2ff\"/><circle cx=\"620.6392010720966\" cy=\"354\" r=\"9\" fill=\"#ff8a5a\"/><circle cx=\"699.128793884691\" cy=\"372\" r=\"9\" fill=\"#5ad2ff\"/><circle cx=\"580.871206115309\" cy=\"372\" r=\"9\" fill=\"#ff8a5a\"/><circle cx=\"724.4199979097265\" cy=\"390\" r=\"9\" fill=\"#5ad2ff\"/><circle cx=\"555.5800020902735\" cy=\"390\" r=\"9\" fill=\"#ff8a5a\"/><circle cx=\"729.0422421961043\" cy=\"408\" r=\"9\" fill=\"#5ad2ff\"/><circle cx=\"550.9577578038957\" cy=\"408\" r=\"9\" fill=\"#ff8a5a\"/><circle cx=\"711.8638401361142\" cy=\"426\" r=\"9\" fill=\"#5ad2ff\"/><circle cx=\"568.1361598638858\" cy=\"426\" r=\"9\" fill=\"#ff8a5a\"/><circle cx=\"677.0906636717581\" cy=\"444\" r=\"9\" fill=\"#5ad2ff\"/><circle cx=\"602.9093363282419\" cy=\"444\" r=\"9\" fill=\"#ff8a5a\"/><circle cx=\"633.2363991584372\" cy=\"462\" r=\"9\" fill=\"#5ad2ff\"/><circle cx=\"646.7636008415628\" cy=\"462\" r=\"9\" fill=\"#ff8a5a\"/><circle cx=\"591.0381000199567\" cy=\"480\" r=\"9\" fill=\"#5ad2ff\"/><circle cx=\"688.9618999800433\" cy=\"480\" r=\"9\" fill=\"#ff8a5a\"/><circle cx=\"560.8273816025497\" cy=\"498\" r=\"9\" fill=\"#5ad2ff\"/><circle cx=\"719.1726183974503\" cy=\"498\" r=\"9\" fill=\"#ff8a5a\"/><circle cx=\"550.0008814104367\" cy=\"516\" r=\"9\" fill=\"#5ad2ff\"/><circle cx=\"729.9991185895633\" cy=\"516\" r=\"9\" fill=\"#ff8a5a\"/><circle cx=\"561.2093042780414\" cy=\"534\" r=\"9\" fill=\"#5ad2ff\"/><circle cx=\"718.7906957219586\" cy=\"534\" r=\"9\" fill=\"#ff8a5a\"/></g>"
+       },
+       {
+        "k": "count",
+        "to": 338,
+        "at": 1.5,
+        "dur": 1.5,
+        "fs": 80,
+        "y": 600,
+        "post": " NAMES"
+       }
+      ],
+      "color": "#1d2f4f",
+      "badge": [
+       "2015-2021",
+       "DNA"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "THE ANSWER",
+   "yt_chapter": "The answer",
+   "scenes": [
+    {
+     "text": "So, would you have survived? It depended on where you were at five to eight, on a Sunday morning.",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "bship",
+        "x": 180,
+        "y": 500,
+        "s": 0.5,
+        "fire": 0,
+        "fireAt": 0.2,
+        "smoke": false
+       },
+       {
+        "k": "bship",
+        "x": 640,
+        "y": 500,
+        "s": 0.5,
+        "fire": 0,
+        "fireAt": 0.2,
+        "smoke": false
+       },
+       {
+        "k": "bship",
+        "x": 1100,
+        "y": 500,
+        "s": 0.5,
+        "fire": 0,
+        "fireAt": 0.2,
+        "smoke": false
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "DEC 7, 1941",
+       "WHO SURVIVED"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "If you stayed ashore on Saturday night, you almost certainly did. If you were on deck and got off the ship, your odds were good: most of the Oklahoma's crew got out.",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "p",
+        "role": "you42",
+        "x": 640,
+        "y": 680,
+        "s": 1.1,
+        "look": {
+         "coat": "#6f8fb5"
+        },
+        "face": "calm"
+       }
+      ],
+      "time": "day",
+      "shore": true,
+      "shoreY": 620,
+      "focus": 640
+     }
+    },
+    {
+     "text": "If you went below on the Oklahoma, the odds were far worse. And on the Arizona, they were worst of all.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,340) scale(1.1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-120\" y=\"-90\" width=\"240\" height=\"180\" rx=\"30\" fill=\"#1a1a1a\"/><path d=\"M120 -90 L260 -170 L260 10 L120 90Z\" fill=\"#8a9096\"/><circle cx=\"210\" cy=\"-60\" r=\"16\" fill=\"#5e666c\"/></g></g>"
+       }
+      ],
+      "color": "#5e666c",
+      "fx": [
+       "dark"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "But some men below decks did survive, because of one sound: a wrench tapping on steel, and a civilian who said: we'll get 'em out.",
+     "v": {
+      "bg": "pearl",
+      "items": [
+       {
+        "k": "hull",
+        "x": 640,
+        "y": 600,
+        "s": 1,
+        "tap": 0
+       },
+       {
+        "k": "p",
+        "role": "digger",
+        "x": 560,
+        "y": 520,
+        "s": 0.7,
+        "look": {
+         "coat": "#5a6a7a",
+         "hatc": "#e8c14a",
+         "hair": "#1f1a14"
+        },
+        "face": "calm"
+       }
+      ],
+      "time": "dusk",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Which choice would you have made? Run below to your battle station, or stay on deck? Tell me in the comments. And subscribe, for a new true story every day.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you42",
+        "x": 640,
+        "y": 650,
+        "s": 1.15,
+        "look": {
+         "coat": "#6f8fb5"
+        },
+        "face": "look"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "GO BELOW?",
+       "x": 360,
+       "y": 200,
+       "tail": "right"
+      },
+      "bubble2": {
+       "text": "STAY UP?",
+       "x": 920,
+       "y": 200,
+       "at": 2.0,
+       "tail": "left"
+      },
+      "badge": [
+       "DEC 7, 1941",
+       "YOUR CHOICE"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "label": "12 MINUTES",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+10%",
+   "title": "You Have 12 Minutes Before Your Battleship Turns Upside Down #Shorts",
+   "description": "Pearl Harbor, December 7, 1941: torpedoes hit the USS Oklahoma, and in about twelve minutes she rolls over. Do you go below to your battle station, or stay on deck? Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #POV #PearlHarbor #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "rolls over completely.",
+     "prompt": null,
+     "src": 46
+    },
+    {
+     "text": "Pearl Harbor, 1941. You're nineteen, on the battleship Oklahoma. Then planes with red circles fill the sky.",
+     "prompt": null,
+     "src": 33
+    },
+    {
+     "text": "The alarm sounds. Your battle station is deep below. Do you go down, or stay on deck?",
+     "prompt": null,
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you42",
+        "x": 640,
+        "y": 650,
+        "s": 1.15,
+        "look": {
+         "coat": "#6f8fb5"
+        },
+        "face": "look"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "GO BELOW?",
+       "x": 560,
+       "y": 150,
+       "tail": "right"
+      },
+      "bubble2": {
+       "text": "STAY UP?",
+       "x": 730,
+       "y": 290,
+       "at": 1.8,
+       "tail": "left"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Torpedoes hit. As many as nine. The ship leans so fast the deck becomes a wall.",
+     "prompt": null,
+     "src": 41
+    },
+    {
+     "text": "The men who stayed on deck could jump. Hundreds below were trapped.",
+     "prompt": null,
+     "src": 44
+    },
+    {
+     "text": "Would you go below? You've got twelve minutes before your ship",
+     "prompt": null,
+     "offset": 1.0,
+     "src": 37
+    }
+   ]
+  },
+  {
+   "label": "PUSH BAR",
+   "title": "Why Every Emergency Exit Has a Push Bar #Shorts",
+   "footer": "Subscribe: a new true story every day",
+   "standalone": true,
+   "style": "cartoon",
+   "rate": "+10%",
+   "description": "1883, Sunderland: a bolted door at the bottom of a staircase. 1903, Chicago: theatre exits nobody could open. That's why every emergency exit now opens outward with a push bar. Newest full story: {LONG_URL}\n\nAnimated story based on historical accounts. Sources: Wikipedia, Victoria Hall disaster; Wikipedia, Crash bar; Smithsonian Magazine, 183 Children Died in a Stampede for Toys in 1883; Sunderland City Council heritage.\n\n#History #Safety #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "a bar you just push.",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,400) scale(1.1)\"><g stroke=\"#1a1a1a\" stroke-width=\"6\"><rect x=\"-150\" y=\"-260\" width=\"300\" height=\"420\" fill=\"#b8322a\"/><rect x=\"-170\" y=\"-280\" width=\"340\" height=\"460\" fill=\"none\" stroke-width=\"10\"/><rect x=\"-130\" y=\"-20\" width=\"260\" height=\"34\" rx=\"14\" fill=\"#c9ccd2\"/><rect x=\"-60\" y=\"-250\" width=\"120\" height=\"44\" fill=\"#2e8a4a\"/></g><text x=\"0\" y=\"-218\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"bold\" fill=\"#fff\">EXIT</text></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><path d=\"M120 360 L240 360\" stroke=\"#e8c14a\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M240 360 l-30 -26 M240 360 l-30 26\" stroke=\"#e8c14a\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M260 360 L380 360\" stroke=\"#e8c14a\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M380 360 l-30 -26 M380 360 l-30 26\" stroke=\"#e8c14a\" stroke-width=\"16\" stroke-linecap=\"round\"/></g>"
+       }
+      ],
+      "color": "#3a4450",
+      "focus": 640
+     }
+    },
+    {
+     "text": "1883, England. A children's show ends, and hundreds of kids rush downstairs for free toys.",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#3a2230\"/><path d=\"M0 0 L240 0 Q200 300 260 720 L0 720Z M1280 0 L1040 0 Q1080 300 1020 720 L1280 720Z\" fill=\"#8a1f2a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><rect y=\"560\" width=\"1280\" height=\"160\" fill=\"#6b4226\" stroke=\"#1a1a1a\" stroke-width=\"5\"/></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><g transform=\"translate(380,420)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"-26\" y=\"-26\" width=\"52\" height=\"52\" fill=\"#b8322a\"/><path d=\"M-26 0 L26 0 M0 -26 L0 26\" stroke=\"#e8c14a\" stroke-width=\"6\"/></g><g transform=\"translate(520,380)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"-26\" y=\"-26\" width=\"52\" height=\"52\" fill=\"#2f5d9c\"/><path d=\"M-26 0 L26 0 M0 -26 L0 26\" stroke=\"#e8c14a\" stroke-width=\"6\"/></g><g transform=\"translate(660,430)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"-26\" y=\"-26\" width=\"52\" height=\"52\" fill=\"#2e8a4a\"/><path d=\"M-26 0 L26 0 M0 -26 L0 26\" stroke=\"#e8c14a\" stroke-width=\"6\"/></g><g transform=\"translate(800,390)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"-26\" y=\"-26\" width=\"52\" height=\"52\" fill=\"#8a3a8a\"/><path d=\"M-26 0 L26 0 M0 -26 L0 26\" stroke=\"#e8c14a\" stroke-width=\"6\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "modern",
+        "x": 640,
+        "y": 600,
+        "s": 1,
+        "look": {
+         "coat": "#3a2a5a"
+        },
+        "pose": "armsup"
+       }
+      ],
+      "color": "#3a2230",
+      "badge": [
+       "JUNE 16, 1883",
+       "SUNDERLAND"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "At the bottom, the door opens inward, and it's bolted. Only one child fits through at a time.",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,420) scale(1.1)\"><g stroke=\"#1a1a1a\" stroke-width=\"6\"><rect x=\"-150\" y=\"-260\" width=\"300\" height=\"420\" fill=\"#6b4226\"/><path d=\"M-150 -260 L-90 -240 L-90 180 L-150 160Z\" fill=\"#1a1a1a\"/><rect x=\"40\" y=\"-40\" width=\"90\" height=\"26\" fill=\"#9aa0a8\"/><rect x=\"100\" y=\"-56\" width=\"30\" height=\"58\" fill=\"#5e666c\"/></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "BOLTED",
+        "fs": 56,
+        "y": 640,
+        "c": "#ff6a4a",
+        "at": 1.2
+       }
+      ],
+      "color": "#c8b28a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Britain starts demanding doors that open outward. Then, in 1903, a Chicago theatre fire kills six hundred people, many at exits nobody could open.",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#2a1a1a\"/><path d=\"M200 720 L200 260 Q640 120 1080 260 L1080 720Z\" fill=\"#6a2a2a\" stroke=\"#1a1a1a\" stroke-width=\"6\"/><rect x=\"380\" y=\"330\" width=\"520\" height=\"300\" fill=\"#1a1010\" stroke=\"#1a1a1a\" stroke-width=\"6\"/><text x=\"640\" y=\"250\" text-anchor=\"middle\" font-size=\"44\" font-weight=\"bold\" fill=\"#e8c14a\">IROQUOIS</text></g>"
+       },
+       {
+        "k": "count",
+        "to": 602,
+        "at": 3.2,
+        "dur": 1.2,
+        "fs": 80,
+        "y": 560
+       }
+      ],
+      "color": "#2a1a1a",
+      "badge": [
+       "DEC 30, 1903",
+       "CHICAGO"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "So inventors build a latch that pops open when a crowd pushes on it.",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,400) scale(1.1)\"><g stroke=\"#1a1a1a\" stroke-width=\"6\"><rect x=\"-150\" y=\"-260\" width=\"300\" height=\"420\" fill=\"#b8322a\"/><rect x=\"-170\" y=\"-280\" width=\"340\" height=\"460\" fill=\"none\" stroke-width=\"10\"/><rect x=\"-130\" y=\"-20\" width=\"260\" height=\"34\" rx=\"14\" fill=\"#c9ccd2\"/><rect x=\"-60\" y=\"-250\" width=\"120\" height=\"44\" fill=\"#2e8a4a\"/></g><text x=\"0\" y=\"-218\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"bold\" fill=\"#fff\">EXIT</text></g>"
+       },
+       {
+        "k": "text",
+        "text": "PUSH",
+        "fs": 60,
+        "y": 560,
+        "c": "#e8c14a",
+        "at": 1.0
+       }
+      ],
+      "color": "#3a4450",
+      "focus": 640
+     }
+    },
+    {
+     "text": "That's why every emergency exit opens outward, with",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,400) scale(1.1)\"><g stroke=\"#1a1a1a\" stroke-width=\"6\"><rect x=\"-150\" y=\"-260\" width=\"300\" height=\"420\" fill=\"#b8322a\"/><rect x=\"-170\" y=\"-280\" width=\"340\" height=\"460\" fill=\"none\" stroke-width=\"10\"/><rect x=\"-130\" y=\"-20\" width=\"260\" height=\"34\" rx=\"14\" fill=\"#c9ccd2\"/><rect x=\"-60\" y=\"-250\" width=\"120\" height=\"44\" fill=\"#2e8a4a\"/></g><text x=\"0\" y=\"-218\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"bold\" fill=\"#fff\">EXIT</text></g>"
+       },
+       {
+        "k": "text",
+        "text": "OUTWARD",
+        "fs": 60,
+        "y": 120,
+        "c": "#e8c14a",
+        "at": 0.4
+       }
+      ],
+      "color": "#3a4450",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "label": "53 MINUTES",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+10%",
+   "title": "A Radar Saw Pearl Harbor Coming 53 Minutes Early #Shorts",
+   "description": "December 7, 1941, 7:02 AM: two Army privates at the Opana radar site saw the biggest blip of their lives, coming at Oahu. Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #PearlHarbor #Radar #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "to worry about it.",
+     "prompt": null,
+     "offset": 2.0,
+     "src": 26
+    },
+    {
+     "text": "Hawaii, 1941. Seven in the morning. Two Army privates are practicing on a brand-new radar set.",
+     "prompt": null,
+     "src": 24
+    },
+    {
+     "text": "At seven-oh-two, the biggest blip they've ever seen appears. Over a hundred thirty miles out, and closing.",
+     "prompt": null,
+     "src": 26
+    },
+    {
+     "text": "They phone it in. The officer on duty knows American bombers are due from California.",
+     "prompt": null,
+     "src": 27
+    },
+    {
+     "text": "Fifty-three minutes later, Japanese planes are over Pearl Harbor.",
+     "prompt": null,
+     "src": 33
+    },
+    {
+     "text": "The blip was the attack. The radar had seen it coming, and the privates were told not",
+     "prompt": null,
+     "src": 28
+    }
+   ]
+  },
+  {
+   "label": "RIACE",
+   "title": "Found by a Snorkeler: 2 Bronze Warriors Lost for 2,500 Years #Shorts",
+   "footer": "Subscribe: a new true story every day",
+   "standalone": true,
+   "style": "cartoon",
+   "rate": "+10%",
+   "description": "August 1972, Riace, Italy: a holidaymaker snorkeling off the beach saw a dark shoulder sticking out of the sand. It was a bronze warrior, and there was a second one. Newest full story: {LONG_URL}\n\nAnimated story based on historical accounts. Sources: Wikipedia, Riace bronzes; World History Encyclopedia, Riace Bronzes; Atlas Obscura, Riace Bronzes.\n\n#History #Archaeology #Italy #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "two bronze warriors, lost for 2,500 years.",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#e6dcc4\"/><rect y=\"600\" width=\"1280\" height=\"120\" fill=\"#b8a678\" stroke=\"#1a1a1a\" stroke-width=\"5\"/></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><g transform=\"translate(555,620) scale(0.8) rotate(0)\" stroke=\"#1a1a1a\" stroke-width=\"6\"><path d=\"M-14 0 L-20 -200 M14 0 L22 -200\" stroke=\"#5a4a2a\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M-14 0 L-20 -200 M14 0 L22 -200\" stroke=\"#7a6232\" stroke-width=\"22\" stroke-linecap=\"round\"/><path d=\"M-60 -200 L60 -200 L50 -360 L-50 -360Z\" fill=\"#7a6232\"/><path d=\"M-50 -350 L-110 -240 M50 -350 L100 -460\" stroke=\"#7a6232\" stroke-width=\"26\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"-410\" r=\"50\" fill=\"#7a6232\"/><path d=\"M-50 -420 Q0 -470 50 -420\" fill=\"#4a3a1a\"/><path d=\"M-30 -400 Q0 -370 30 -400\" stroke=\"#4a3a1a\" stroke-width=\"16\" fill=\"none\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><g transform=\"translate(745,620) scale(0.8) rotate(0)\" stroke=\"#1a1a1a\" stroke-width=\"6\"><path d=\"M-14 0 L-20 -200 M14 0 L22 -200\" stroke=\"#5a4a2a\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M-14 0 L-20 -200 M14 0 L22 -200\" stroke=\"#7a6232\" stroke-width=\"22\" stroke-linecap=\"round\"/><path d=\"M-60 -200 L60 -200 L50 -360 L-50 -360Z\" fill=\"#7a6232\"/><path d=\"M-50 -350 L-110 -240 M50 -350 L100 -460\" stroke=\"#7a6232\" stroke-width=\"26\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"-410\" r=\"50\" fill=\"#7a6232\"/><path d=\"M-50 -420 Q0 -470 50 -420\" fill=\"#4a3a1a\"/><path d=\"M-30 -400 Q0 -370 30 -400\" stroke=\"#4a3a1a\" stroke-width=\"16\" fill=\"none\"/></g></g>"
+       }
+      ],
+      "color": "#e6dcc4",
+      "focus": 650
+     }
+    },
+    {
+     "text": "1972, southern Italy. A man from Rome is snorkeling off the beach at Riace.",
+     "prompt": null,
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "p",
+        "role": "diver",
+        "x": 640,
+        "y": 620,
+        "s": 1,
+        "pose": "row"
+       }
+      ],
+      "time": "day",
+      "horizon": 380,
+      "badge": [
+       "AUG 16, 1972",
+       "RIACE, ITALY"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "A few meters down, a dark shoulder sticks out of the sand. He's afraid it's a body.",
+     "prompt": null,
+     "v": {
+      "bg": "underwater",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><path d=\"M-20 600 Q300 570 640 590 Q960 610 1300 580 L1300 740 L-20 740Z\" fill=\"#d8c48e\" stroke=\"#1a1a1a\" stroke-width=\"5\"/></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,590) scale(1.4)\"><g stroke=\"#1a1a1a\" stroke-width=\"6\"><path d=\"M-80 0 Q-40 -60 20 -70\" stroke=\"#5a4a2a\" stroke-width=\"44\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-80 0 Q-40 -60 20 -70\" stroke=\"#7a6232\" stroke-width=\"32\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"34\" cy=\"-72\" r=\"20\" fill=\"#7a6232\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "diver",
+        "x": 790,
+        "y": 330,
+        "s": 0.7,
+        "face": "shock"
+       }
+      ],
+      "focus": 700
+     }
+    },
+    {
+     "text": "He touches it. It's metal. Nearby, a knee and a toe. There's a second one.",
+     "prompt": null,
+     "v": {
+      "bg": "underwater",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><path d=\"M-20 600 Q300 570 640 590 Q960 610 1300 580 L1300 740 L-20 740Z\" fill=\"#d8c48e\" stroke=\"#1a1a1a\" stroke-width=\"5\"/></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(480,590) scale(1.1)\"><g stroke=\"#1a1a1a\" stroke-width=\"6\"><path d=\"M-80 0 Q-40 -60 20 -70\" stroke=\"#5a4a2a\" stroke-width=\"44\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-80 0 Q-40 -60 20 -70\" stroke=\"#7a6232\" stroke-width=\"32\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"34\" cy=\"-72\" r=\"20\" fill=\"#7a6232\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(820,600) scale(0.9)\"><g stroke=\"#1a1a1a\" stroke-width=\"6\"><path d=\"M-80 0 Q-40 -60 20 -70\" stroke=\"#5a4a2a\" stroke-width=\"44\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-80 0 Q-40 -60 20 -70\" stroke=\"#7a6232\" stroke-width=\"32\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"34\" cy=\"-72\" r=\"20\" fill=\"#7a6232\"/></g></g>"
+       },
+       {
+        "k": "count",
+        "to": 2,
+        "at": 1.8,
+        "dur": 0.6,
+        "fs": 100,
+        "y": 200
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Raised with air bags, they're two warriors, almost two meters tall, cast around 450 BC.",
+     "prompt": null,
+     "v": {
+      "bg": "underwater",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><g transform=\"translate(640,720) scale(0.7) rotate(0)\" stroke=\"#1a1a1a\" stroke-width=\"6\"><path d=\"M-14 0 L-20 -200 M14 0 L22 -200\" stroke=\"#5a4a2a\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M-14 0 L-20 -200 M14 0 L22 -200\" stroke=\"#7a6232\" stroke-width=\"22\" stroke-linecap=\"round\"/><path d=\"M-60 -200 L60 -200 L50 -360 L-50 -360Z\" fill=\"#7a6232\"/><path d=\"M-50 -350 L-110 -240 M50 -350 L100 -460\" stroke=\"#7a6232\" stroke-width=\"26\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"-410\" r=\"50\" fill=\"#7a6232\"/><path d=\"M-50 -420 Q0 -470 50 -420\" fill=\"#4a3a1a\"/><path d=\"M-30 -400 Q0 -370 30 -400\" stroke=\"#4a3a1a\" stroke-width=\"16\" fill=\"none\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><ellipse cx=\"640\" cy=\"190\" rx=\"60\" ry=\"80\" fill=\"#e8c14a\"/><path d=\"M640 270 L640 370\" stroke-width=\"6\"/></g></g>"
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Nobody knows which ship lost them. He feared he'd found a body. Instead, he'd found",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#2f6f8f\"/><path d=\"M380 40 Q520 120 600 260 Q700 380 820 470 Q900 560 880 640 L940 700 Q1000 640 980 560 Q900 420 760 300 Q640 180 520 40Z\" fill=\"#c9b88a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><circle cx=\"935\" cy=\"600\" r=\"14\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><text x=\"700\" y=\"560\" font-size=\"30\" font-weight=\"bold\" fill=\"#f3efe6\">RIACE</text><text x=\"440\" y=\"200\" font-size=\"36\" font-weight=\"bold\" fill=\"#2a2018\">ITALY</text></g>"
+       }
+      ],
+      "color": "#2f6f8f",
+      "focus": 760
+     }
+    }
+   ]
+  },
+  {
+   "label": "32 ALIVE",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+10%",
+   "title": "Found Alive Inside an Upside-Down Battleship: 32 Men #Shorts",
+   "description": "Pearl Harbor, December 1941: the USS Oklahoma capsized with hundreds of men inside. Then someone heard tapping. Civilian worker Julio DeCastro said: we'll get 'em out. Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #PearlHarbor #Rescue #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "tapping on the steel.",
+     "prompt": null,
+     "src": 71
+    },
+    {
+     "text": "Pearl Harbor, 1941. Torpedoes roll the battleship Oklahoma upside down. Hundreds of men are trapped inside.",
+     "prompt": null,
+     "src": 46
+    },
+    {
+     "text": "A civilian from the Navy Yard, Julio DeCastro, hears the tapping. He says: we'll get 'em out.",
+     "prompt": null,
+     "src": 73
+    },
+    {
+     "text": "Every hole they cut lets air escape and the water rise. They work all night.",
+     "prompt": null,
+     "src": 76
+    },
+    {
+     "text": "Inside, eleven sailors in a storeroom tap out S, O, S with a wrench.",
+     "prompt": null,
+     "src": 78
+    },
+    {
+     "text": "In all, thirty-two men come out alive. It all started when someone heard",
+     "prompt": null,
+     "src": 81
+    }
+   ]
+  },
+  {
+   "label": "UNDER THE FIRE",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+10%",
+   "title": "You Must Swim Under Burning Oil to Survive Pearl Harbor #Shorts",
+   "description": "December 7, 1941: you've jumped from your ship into the harbor, and burning oil is spreading toward you. Swim on the surface, or dive under the flames? Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #POV #PearlHarbor #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "to push the fire away.",
+     "prompt": null,
+     "src": 53
+    },
+    {
+     "text": "Pearl Harbor, 1941. Your battleship has just rolled over. You're in the water, thick with oil.",
+     "prompt": null,
+     "src": 48
+    },
+    {
+     "text": "Behind you, the Arizona explodes. A fireball rises hundreds of feet into the air.",
+     "prompt": null,
+     "src": 50
+    },
+    {
+     "text": "Now the oil on the water is burning, and the flames are coming your way.",
+     "prompt": null,
+     "src": 52,
+     "fx": 820
+    },
+    {
+     "text": "Swim on the surface, or dive under the fire? You can't see where it ends.",
+     "prompt": null,
+     "offset": 2.0,
+     "src": 52,
+     "fx": 900
+    },
+    {
+     "text": "Survivors said: swim under, and each time you come up for air, splash hard",
+     "prompt": null,
+     "src": 53
+    }
+   ]
+  }
+ ]
+}
