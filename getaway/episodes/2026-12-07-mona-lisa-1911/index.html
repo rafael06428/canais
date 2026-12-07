@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+:root{--bg:#06131f;--ice:#e6f1f6;--or:#ff6b3d;--cy:#7fd6ff;--sub:#9dbccd;--red:#ff3b47;--panel:#0b1d2c;--line:#1b3447}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#000}
+#stage{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,#0b2233 0%,#06131f 55%,#030a11 100%);overflow:hidden;font-family:Inter,sans-serif;color:var(--ice)}
+.scene{position:absolute;inset:0;opacity:0;transform-origin:50% 50%;display:none}
+.abs{position:absolute}
+.anton{font-family:Anton,sans-serif;letter-spacing:1px;text-transform:uppercase}
+.mono{font-family:"DejaVu Sans Mono",monospace}
+.chip{font-family:"DejaVu Sans Mono",monospace;font-size:28px;letter-spacing:6px;color:var(--or);text-transform:uppercase;white-space:nowrap}
+.panel{background:linear-gradient(180deg,#0d2233,#091826);border:2px solid var(--line);border-radius:22px;box-shadow:0 30px 80px rgba(0,0,0,.55)}
+.sub{color:var(--sub)}
+.glow{text-shadow:0 0 30px rgba(255,107,61,.35)}
+#grid{position:absolute;inset:0;background-image:linear-gradient(rgba(127,214,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(127,214,255,.05) 1px,transparent 1px);background-size:80px 80px}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 50%,rgba(0,0,0,.7) 100%);pointer-events:none}
+#grain{position:absolute;left:-40px;top:-40px;width:2000px;height:1160px;opacity:.10;mix-blend-mode:overlay;pointer-events:none}
+#scan{position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 4px);pointer-events:none}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none;mix-blend-mode:overlay}
+#hud{position:absolute;inset:0;pointer-events:none}
+.hudL{left:70px;top:48px;font-family:Anton;font-size:30px;letter-spacing:2px}
+.hudR{right:70px;top:54px;font-family:"DejaVu Sans Mono";font-size:22px;letter-spacing:4px;color:var(--sub)}
+.row{position:absolute;height:110px;display:flex;align-items:center;gap:34px;white-space:nowrap}
+.box{width:62px;height:62px;border:4px solid var(--sub);border-radius:12px;position:relative;flex:none}
+.box .fill{position:absolute;inset:-4px;border-radius:12px;background:var(--or)}
+.box svg{position:absolute;inset:-4px}
+.rowtxt{font-family:Anton;font-size:64px;text-transform:uppercase;letter-spacing:1px}
+.big{font-family:Anton;font-size:170px;line-height:1;color:var(--or)}
+.stamp{position:absolute;border:8px solid var(--red);color:var(--red);font-family:Anton;font-size:84px;padding:6px 36px;letter-spacing:4px;border-radius:10px;text-transform:uppercase;white-space:nowrap;background:rgba(6,19,31,.55)}
+.paper{position:absolute;background:#e8e1cf;border-radius:10px;color:#1d1a16;font-family:"DejaVu Sans Mono",monospace;padding:44px 56px;box-shadow:0 40px 120px rgba(0,0,0,.7)}
+.paper .hdr{font-size:27px;letter-spacing:4px;border-bottom:3px solid #1d1a16;padding-bottom:16px;display:flex;justify-content:space-between}
+.paper .f{font-size:46px;margin-top:28px;white-space:pre}
+.paper .lbl{color:#6f675a;font-size:28px;letter-spacing:4px}
+.paper .stamp{background:transparent}
+.clock{padding:18px 40px;font-family:"DejaVu Sans Mono",monospace;font-size:96px;color:var(--or);font-weight:bold;letter-spacing:4px;min-width:420px;height:150px;white-space:nowrap}
+.tlab{font-family:Anton;font-size:52px;text-transform:uppercase;text-align:center;line-height:1.05}
+.tsm2{font-size:26px;letter-spacing:4px;color:var(--or);text-align:center}
+.ring{position:absolute;width:250px;height:250px}
+.ringnum{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:Anton;font-size:100px}
+.ringlab{position:absolute;left:-40px;right:-40px;top:270px;text-align:center;font-family:"DejaVu Sans Mono";font-size:28px;letter-spacing:5px;color:var(--sub)}
+.strike{position:absolute;left:-10px;right:-10px;top:50%;height:12px;background:var(--red);transform-origin:0 50%;transform:scaleX(0)}
+.quote{font-size:60px;line-height:1.3;font-style:italic;font-weight:500}
+.lbl26{font-family:"DejaVu Sans Mono";font-size:26px;letter-spacing:4px;color:var(--sub);white-space:nowrap}
+.city{font-family:"DejaVu Sans Mono";font-size:30px;letter-spacing:3px;fill:#e6f1f6}
+</style></head>
+<body>
+<div id="stage">
+  <div id="grid"></div>
+  <div id="scenes"></div>
+  <div id="hud"><div class="abs hudL" id="brand">THE GETAWAY <span style="color:var(--or)">CASE</span></div><div class="abs hudR" id="hudr">CASE FILE · MONA LISA · 1911</div></div>
+  <canvas id="grain" width="640" height="360" style="display:none"></canvas>
+  <div id="scan"></div>
+  <div id="vig"></div>
+  <div id="flash"></div>
+</div>
+<script src="timing.js"></script>
+<script>
+const T = window.TIMING;
+const B = T.blocks;
+const MISS = [];
+const W = (b, pre, n = 0) => { const ws = B[b].words; let k = 0; const P = pre.toLowerCase(); for (const w of ws) { if (w.w.toLowerCase().replace(/^[^a-z0-9$]+/, '').startsWith(P)) { if (k === n) return w.t; k++; } } if (!MISS.includes(b + ':' + pre)) { MISS.push(b + ':' + pre); console.error('MISS ' + b + ' ' + pre); } return B[b].start + B[b].dur * .5; };
+const S = B.map(b => b.start);
+const DUR = T.total + 1.2;
+window.DUR = DUR;
+const $ = id => document.getElementById(id);
+const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const p = (t, a, d) => cl((t - a) / d);
+const eo = x => 1 - Math.pow(1 - x, 3);
+const eb = x => { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+const rnd = s => { const x = Math.sin(s * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+function pop(el, t, a, d = .35, dy = 40) { if (typeof el === 'string') el = $(el); const k = p(t, a, d); el.style.opacity = k; el.style.transform = `translateY(${(1 - eo(k)) * dy}px) scale(${.92 + .08 * eb(k)})`; }
+function slideX(el, t, a, d = .4, dx = -80) { if (typeof el === 'string') el = $(el); const k = p(t, a, d); el.style.opacity = k; el.style.transform = `translateX(${(1 - eo(k)) * dx}px)`; }
+function stamp(el, t, a, rot = -8) { const k = p(t, a, .22); el.style.opacity = k; el.style.transform = `rotate(${rot}deg) scale(${2.2 - 1.2 * eo(k)})`; }
+function type(el, t, a, b, txt) { const n = Math.round(cl((t - a) / (b - a)) * txt.length); el.textContent = txt.slice(0, n); return n < txt.length && t >= a; }
+function rgb(el, amt) { if (typeof el === 'string') el = $(el); el.style.textShadow = amt > 0 ? `${-amt}px 0 rgba(255,42,109,.85), ${amt}px 0 rgba(42,244,255,.85)` : ''; }
+const fmt = n => '$' + Math.round(n).toLocaleString('en-US');
+const num = n => Math.round(n).toLocaleString('en-US');
+
+// ---- sound events collected from the helpers
+const SFX = {}; const sfx = (k, o) => { SFX[k] = o; }; window.SFX = SFX;
+function tk(id, t, a, red = false) { const r = $(id); slideX(r, t, a - .45, .35, -60); const k = p(t, a, .22); const f = r.querySelector('.fill'); f.style.opacity = k; f.style.transform = `scale(${.6 + .4 * eb(k)})`; r.querySelector('path').style.strokeDashoffset = (red ? 90 : 60) * (1 - p(t, a + .08, .25)); sfx(id, { t: a, fx: red ? 'thump' : 'tick', g: red ? .45 : 1 }); }
+function stp(id, t, a, rot = -8) { stamp($(id), t, a, rot); sfx(id, { t: a, fx: 'thump' }); }
+function ty(id, t, a, b, txt) { sfx(id, { t: a, fx: 'typing', d: Math.max(.2, b - a) }); return type($(id), t, a, b, txt); }
+function cnt(id, t, a, d, v0, v1, f = num) { $(id).textContent = f(v0 + (v1 - v0) * eo(p(t, a, d))); sfx(id, { t: a, fx: 'rattle', d }); }
+function glt(id, t, a, d = .3) { const el = $(id); const k = p(t, a, d); el.style.opacity = k; el.style.transform = `translateX(${(1 - eo(k)) * -70}px)`; rgb(el, k > 0 && k < 1 ? 10 * (1 - k) : (t - a < .6 && t > a ? 4 : 0)); }
+function dim(ids, t, a, to = .25) { const k = p(t, a, .4); ids.forEach(i => { const el = $(i); el.style.opacity = Math.min(+el.style.opacity || 1, 1 - (1 - to) * k); }); }
+
+// ---- HTML builders
+const P = (id, x, y, w, h, inner = '', ex = '') => `<div class="abs panel" id="${id}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;${ex}">${inner}</div>`;
+const TX = (id, x, y, fs, txt, ex = '') => `<div class="abs anton" id="${id}" style="left:${x}px;top:${y}px;font-size:${fs}px;line-height:1.05;white-space:nowrap;${ex}">${txt}</div>`;
+const MO = (id, x, y, fs, txt, ex = '') => `<div class="abs mono" id="${id}" style="left:${x}px;top:${y}px;font-size:${fs}px;letter-spacing:4px;white-space:nowrap;${ex}">${txt}</div>`;
+const CH = (id, x, y, txt, ex = '') => `<div class="abs chip" id="${id}" style="left:${x}px;top:${y}px;${ex}">${txt}</div>`;
+const ST = (id, x, y, txt, fs = 84, ex = '') => `<div class="stamp" id="${id}" style="left:${x}px;top:${y}px;font-size:${fs}px;${ex}">${txt}</div>`;
+const CLK = (id, x, y) => `<div class="abs panel clock" id="${id}" style="left:${x}px;top:${y}px"><span id="${id}t"></span></div>`;
+const ROW = (id, txt, x, y, red = false, fs = 64) => `<div class="row" id="${id}" style="left:${x}px;top:${y}px"><div class="box"><div class="fill" style="${red ? 'background:#ff3b47' : ''}"></div><svg width="70" height="70" viewBox="0 0 70 70"><path d="${red ? 'M22 22 L48 48 M48 22 L22 48' : 'M17 36 L30 49 L54 22'}" fill="none" stroke="#06131f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="${red ? 90 : 60}" stroke-dashoffset="${red ? 90 : 60}"/></svg></div><div class="rowtxt" style="font-size:${fs}px">${txt}</div></div>`;
+const TILE = (id, x, y, w, h, icon, label, sub = '') => P(id, x, y, w, h, `${icon}<div class="tlab">${label}</div>${sub ? `<div class="tsm2 mono">${sub}</div>` : ''}`, 'display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:20px');
+const DOC = (id, x, y, w, h, hl, hr, fields, ex = '') => `<div class="paper" id="${id}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;${ex}"><div class="hdr"><span>${hl}</span><span style="color:#8a7f6e">${hr}</span></div>${fields.map(([l, fid, pad]) => `<div class="f"><span class="lbl">${l}</span>${' '.repeat(pad || 3)}<span id="${fid}"></span></div>`).join('')}</div>`;
+const RING = (id, x, y, col, lab) => `<div class="ring" style="left:${x}px;top:${y}px" id="${id}"><svg width="250" height="250"><circle cx="125" cy="125" r="105" fill="none" stroke="#1b3447" stroke-width="16"/><circle id="${id}c" cx="125" cy="125" r="105" fill="none" stroke="${col}" stroke-width="16" stroke-linecap="round" stroke-dasharray="660" stroke-dashoffset="660" transform="rotate(-90 125 125)"/></svg><div class="ringnum" id="${id}n">0</div><div class="ringlab">${lab}</div></div>`;
+function ringSet(id, t, a, d, v, max) { const k = eo(p(t, a, d)); $(id + 'c').style.strokeDashoffset = 660 * (1 - k * Math.min(1, v / max) * .999); $(id + 'n').textContent = Math.round(v * k); sfx(id, { t: a, fx: 'rattle', d }); }
+
+// ---- icons (all drawn by code)
+const I = {
+  person: (w = 300, mark = '') => `<svg width="${w}" height="${w * 1.1}" viewBox="0 0 300 330"><circle cx="150" cy="105" r="70" fill="#132a3b" stroke="#9dbccd" stroke-width="6"/><path d="M30 330 Q30 200 150 200 Q270 200 270 330" fill="#132a3b" stroke="#9dbccd" stroke-width="6"/><path d="M135 200 L150 300 L165 200 Z" fill="#06131f"/>${mark ? `<text x="150" y="128" text-anchor="middle" font-family="Anton" font-size="70" fill="#ff6b3d">${mark}</text>` : ''}</svg>`,
+  tower: (h = 300) => `<svg width="${h * .62}" height="${h}" viewBox="0 0 186 300"><rect x="10" y="288" width="166" height="10" fill="#1b3447"/>${[0, 1, 2].map(i => `<rect x="${30 + i * 14}" y="${30 + i * 0}" width="${126 - i * 28}" height="${258}" rx="${40 - i * 8}" fill="#132a3b" stroke="#e6f1f6" stroke-width="4" transform="translate(0 ${i * 70}) scale(1 ${1 - i * .27})"/>`).join('')}${[...Array(10)].map((_, i) => `<line x1="40" y1="${60 + i * 22}" x2="146" y2="${60 + i * 22}" stroke="#7fd6ff" stroke-width="2" opacity=".35"/>`).join('')}</svg>`,
+  buoy: (w = 180) => `<svg width="${w}" height="${w}" viewBox="0 0 180 180"><circle cx="90" cy="90" r="62" fill="none" stroke="#e6f1f6" stroke-width="30"/>${[0, 1, 2, 3].map(i => `<path d="M90 28 A62 62 0 0 1 134 46" fill="none" stroke="#ff6b3d" stroke-width="30" transform="rotate(${i * 90 + 20} 90 90)"/>`).join('')}</svg>`,
+  screen: (w = 200) => `<svg width="${w}" height="${w * .8}" viewBox="0 0 200 160"><rect x="15" y="12" width="170" height="110" rx="10" fill="#132a3b" stroke="#e6f1f6" stroke-width="6"/><path d="M35 95 L70 70 L100 82 L135 45 L165 55" fill="none" stroke="#7fd6ff" stroke-width="7" stroke-linecap="round"/><rect x="85" y="122" width="30" height="18" fill="#9dbccd"/><rect x="55" y="140" width="90" height="10" rx="4" fill="#9dbccd"/></svg>`,
+  door: (w = 170) => `<svg width="${w}" height="${w * 1.2}" viewBox="0 0 170 204"><rect x="30" y="10" width="110" height="190" rx="6" fill="#132a3b" stroke="#e6f1f6" stroke-width="6"/><rect x="70" y="95" width="44" height="40" rx="6" fill="#ff6b3d"/><path d="M78 95 V80 Q92 62 106 80 V95" fill="none" stroke="#ff6b3d" stroke-width="7"/></svg>`,
+  paper: (w = 150, n = 4) => `<svg width="${w}" height="${w * 1.2}" viewBox="0 0 150 180"><rect x="15" y="10" width="120" height="160" rx="6" fill="#e8e1cf"/>${[...Array(n)].map((_, i) => `<line x1="32" y1="${45 + i * 28}" x2="${i % 2 ? 98 : 118}" y2="${45 + i * 28}" stroke="#6f675a" stroke-width="7"/>`).join('')}<rect x="32" y="22" width="50" height="9" fill="#ff6b3d"/></svg>`,
+  news: (w = 200) => `<svg width="${w}" height="${w * .8}" viewBox="0 0 200 160"><rect x="10" y="10" width="180" height="140" rx="6" fill="#e8e1cf"/><rect x="25" y="22" width="150" height="20" fill="#1d1a16"/><rect x="25" y="55" width="70" height="80" fill="#9a907c"/>${[0, 1, 2, 3, 4].map(i => `<line x1="108" y1="${60 + i * 17}" x2="175" y2="${60 + i * 17}" stroke="#6f675a" stroke-width="6"/>`).join('')}</svg>`,
+  bank: (w = 200) => `<svg width="${w}" height="${w * .85}" viewBox="0 0 200 170"><path d="M15 55 L100 12 L185 55 Z" fill="#132a3b" stroke="#e6f1f6" stroke-width="6"/>${[0, 1, 2, 3].map(i => `<rect x="${35 + i * 38}" y="65" width="18" height="70" fill="#9dbccd"/>`).join('')}<rect x="15" y="140" width="170" height="16" fill="#e6f1f6"/><text x="100" y="48" text-anchor="middle" font-family="Anton" font-size="30" fill="#ff6b3d">$</text></svg>`,
+  market: (w = 200) => `<svg width="${w}" height="${w * .7}" viewBox="0 0 200 140"><rect x="10" y="10" width="180" height="120" rx="10" fill="#132a3b" stroke="#9dbccd" stroke-width="5"/>${[0, 1, 2, 3, 4, 5].map(i => { const h = 20 + rnd(i + 3) * 60; return `<rect x="${28 + i * 27}" y="${110 - h}" width="16" height="${h}" fill="${i % 2 ? '#7fd6ff' : '#ff6b3d'}"/>`; }).join('')}</svg>`,
+  flag: (w = 50) => `<svg width="${w}" height="${w}" viewBox="0 0 50 50"><line x1="10" y1="4" x2="10" y2="48" stroke="#e6f1f6" stroke-width="4"/><path d="M12 6 L44 14 L12 24 Z" fill="#ff3b47"/></svg>`,
+  office: (w = 170) => `<svg width="${w}" height="${w}" viewBox="0 0 170 170"><rect x="40" y="70" width="90" height="80" fill="#132a3b" stroke="#e6f1f6" stroke-width="5"/><path d="M30 72 L85 35 L140 72" fill="none" stroke="#e6f1f6" stroke-width="5"/><rect x="74" y="110" width="22" height="40" fill="#ff6b3d"/><rect x="52" y="88" width="16" height="14" fill="#7fd6ff"/><rect x="102" y="88" width="16" height="14" fill="#7fd6ff"/></svg>`,
+  folder: (w = 110) => `<svg width="${w}" height="${w * .8}" viewBox="0 0 110 88"><path d="M5 18 H40 L48 8 H105 V82 H5 Z" fill="#132a3b" stroke="#9dbccd" stroke-width="4"/><rect x="18" y="34" width="60" height="6" fill="#ff6b3d"/><rect x="18" y="50" width="45" height="6" fill="#9dbccd"/></svg>`,
+  gavel: (w = 200) => `<svg width="${w}" height="${w * .8}" viewBox="0 0 200 160"><g transform="rotate(-30 100 70)"><rect x="55" y="30" width="90" height="40" rx="8" fill="#c98a4b" stroke="#e6f1f6" stroke-width="5"/><rect x="95" y="70" width="12" height="80" fill="#9dbccd"/></g><rect x="40" y="135" width="120" height="16" rx="4" fill="#e6f1f6"/></svg>`,
+  tank: (w = 180) => `<svg width="${w}" height="${w * 1.3}" viewBox="0 0 180 234"><rect x="20" y="10" width="140" height="210" rx="16" fill="#0d2233" stroke="#e6f1f6" stroke-width="6"/><rect id="TANKFILL" x="30" y="20" width="120" height="190" rx="10" fill="#7fd6ff" opacity=".8"/></svg>`,
+};
+const SRC = (id, txt, y = 990) => MO(id, 160, y, 26, txt, 'color:#9dbccd');
+const Q = (id, x, y, w, h, label) => P(id, x, y, w, h, `<div class="quote" id="${id}t" style="position:absolute;left:44px;top:40px;right:44px;font-size:56px"></div><div class="lbl26" style="position:absolute;left:44px;bottom:30px;color:#ff6b3d">${label}</div>`);
+const ARW = (id, x1, y1, x2, y2, col = '#9dbccd') => { const L = Math.hypot(x2 - x1, y2 - y1); return `<svg class="abs" style="left:0;top:0;overflow:visible" width="1920" height="1080"><line id="${id}" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${col}" stroke-width="8" stroke-linecap="round" stroke-dasharray="${L}" stroke-dashoffset="${L}" data-l="${L}"/></svg>`; };
+function draw(id, t, a, d = .4) { const el = $(id); el.style.strokeDashoffset = (+el.dataset.l) * (1 - eo(p(t, a, d))); }
+const B$ = v => '$' + v.toFixed(1) + 'B';
+// ---- scenes: one per narration block
+const SC = [];
+function scene(html, run) { SC.push({ html, run }); }
+const CEN = 'left:0;right:0;text-align:center';
+const RIM = '#e6f1f6', BLOOD = '#d9343f';
+Object.assign(I, {
+  drop: (w = 200) => `<svg width="${w}" height="${w * 1.3}" viewBox="0 0 200 260"><path d="M100 12 Q160 110 165 160 A65 65 0 0 1 35 160 Q40 110 100 12Z" fill="${BLOOD}" stroke="${RIM}" stroke-width="6"/><path d="M68 160 Q70 130 88 112" stroke="#ffb3a8" stroke-width="10" fill="none" stroke-linecap="round"/></svg>`,
+  finger: (w = 220) => `<svg width="${w}" height="${w}" viewBox="0 0 220 220"><rect x="70" y="60" width="80" height="160" rx="40" fill="#d9a27e" stroke="#7a5236" stroke-width="5"/><path d="M88 92 Q110 78 132 92" stroke="#7a5236" stroke-width="4" fill="none"/><path d="M110 20 Q126 44 126 54 A16 16 0 0 1 94 54 Q94 44 110 20Z" fill="${BLOOD}"/></svg>`,
+  needle: (w = 240) => `<svg width="${w}" height="${w * .5}" viewBox="0 0 240 120"><rect x="60" y="40" width="120" height="40" rx="6" fill="#132a3b" stroke="${RIM}" stroke-width="5"/><rect x="66" y="46" width="70" height="28" fill="${BLOOD}" opacity=".8"/><rect x="180" y="52" width="30" height="16" fill="${RIM}"/><line x1="210" y1="60" x2="238" y2="60" stroke="${RIM}" stroke-width="4"/><rect x="20" y="52" width="40" height="16" fill="#9dbccd"/><rect x="8" y="34" width="12" height="52" fill="#9dbccd"/></svg>`,
+  vials: (w = 220) => `<svg width="${w}" height="${w * .9}" viewBox="0 0 220 200">${[0, 1, 2, 3].map(i => `<rect x="${20 + i * 50}" y="30" width="34" height="150" rx="17" fill="#132a3b" stroke="${RIM}" stroke-width="4"/><rect x="${24 + i * 50}" y="80" width="26" height="96" rx="13" fill="${BLOOD}"/><rect x="${16 + i * 50}" y="18" width="42" height="22" rx="4" fill="${['#7fd6ff', '#ff6b3d', '#9dbccd', '#e6f1f6'][i]}"/>`).join('')}</svg>`,
+  device: (w = 360) => `<svg width="${w}" height="${w * .8}" viewBox="0 0 360 288"><rect x="20" y="20" width="320" height="250" rx="22" fill="#e6f1f6" stroke="#9dbccd" stroke-width="5"/><rect x="40" y="40" width="160" height="110" rx="10" fill="#06131f"/><path d="M55 120 L90 90 L120 105 L150 70 L185 80" stroke="#7fd6ff" stroke-width="6" fill="none"/><rect x="225" y="50" width="90" height="16" rx="8" fill="#1b3447"/><rect x="225" y="80" width="90" height="16" rx="8" fill="#1b3447"/><rect x="40" y="180" width="280" height="56" rx="10" fill="#c9d6de"/><rect x="150" y="196" width="60" height="24" rx="6" fill="#06131f"/><circle cx="300" cy="135" r="12" fill="#ff6b3d"/></svg>`,
+  tube: (h = 220) => `<svg width="${h * .45}" height="${h}" viewBox="0 0 99 220"><rect x="30" y="40" width="40" height="160" rx="20" fill="#132a3b" stroke="${RIM}" stroke-width="5"/><rect x="36" y="150" width="28" height="44" rx="12" fill="${BLOOD}"/><rect x="22" y="14" width="56" height="36" rx="8" fill="#ff6b3d"/></svg>`,
+  store: (w = 260) => `<svg width="${w}" height="${w * .8}" viewBox="0 0 260 208"><rect x="20" y="60" width="220" height="140" fill="#132a3b" stroke="${RIM}" stroke-width="5"/><path d="M10 60 L30 20 H230 L250 60 Z" fill="#ff6b3d"/>${[0, 1, 2, 3, 4].map(i => `<rect x="${30 + i * 40}" y="40" width="20" height="20" fill="#fff" opacity=".25"/>`).join('')}<rect x="40" y="90" width="80" height="60" fill="#7fd6ff" opacity=".5"/><rect x="150" y="100" width="60" height="100" fill="#1b3447" stroke="${RIM}" stroke-width="4"/><path d="M80 105 V135 M65 120 H95" stroke="#e6f1f6" stroke-width="8"/></svg>`,
+  heli: (w = 300) => `<svg width="${w}" height="${w * .55}" viewBox="0 0 300 165"><line x1="40" y1="22" x2="260" y2="22" stroke="${RIM}" stroke-width="8"/><rect x="146" y="22" width="10" height="24" fill="${RIM}"/><path d="M70 50 H190 Q240 50 240 95 Q240 125 200 125 H90 Q60 125 60 95 Z" fill="#4b5d3a" stroke="${RIM}" stroke-width="5"/><path d="M190 58 Q228 60 230 92 H190Z" fill="#7fd6ff" opacity=".6"/><rect x="0" y="78" width="70" height="12" fill="#4b5d3a"/><rect x="100" y="78" width="40" height="34" fill="#fff"/><path d="M120 82 V108 M107 95 H133" stroke="${BLOOD}" stroke-width="8"/><line x1="80" y1="145" x2="220" y2="145" stroke="${RIM}" stroke-width="6"/><line x1="110" y1="125" x2="105" y2="145" stroke="${RIM}" stroke-width="5"/><line x1="190" y1="125" x2="195" y2="145" stroke="${RIM}" stroke-width="5"/></svg>`,
+  analyzer: (w = 240) => `<svg width="${w}" height="${w * .85}" viewBox="0 0 240 204"><rect x="10" y="20" width="220" height="170" rx="10" fill="#c9d6de" stroke="#9dbccd" stroke-width="5"/><rect x="25" y="35" width="110" height="70" fill="#06131f"/><path d="M35 90 L60 70 L80 80 L105 55 L125 62" stroke="#7fd6ff" stroke-width="5" fill="none"/>${[0, 1, 2, 3, 4, 5].map(i => `<circle cx="${40 + i * 30}" cy="150" r="11" fill="#1b3447"/>`).join('')}<rect x="150" y="40" width="65" height="12" fill="#1b3447"/><rect x="150" y="64" width="65" height="12" fill="#1b3447"/></svg>`,
+  magazine: (w = 200, c = '#ff6b3d') => `<svg width="${w}" height="${w * 1.3}" viewBox="0 0 200 260"><rect x="10" y="10" width="180" height="240" rx="6" fill="#e8e1cf"/><rect x="24" y="24" width="152" height="34" fill="${c}"/><circle cx="100" cy="140" r="42" fill="#9a907c"/><path d="M40 250 Q40 190 100 190 Q160 190 160 250Z" fill="#1d1a16"/><rect x="24" y="68" width="90" height="10" fill="#6f675a"/></svg>`,
+  report: (w = 160) => `<svg width="${w}" height="${w * 1.25}" viewBox="0 0 160 200"><rect x="10" y="10" width="140" height="180" rx="6" fill="#e8e1cf"/><rect x="24" y="24" width="56" height="34" fill="none" stroke="#9a907c" stroke-width="4" stroke-dasharray="6 5"/>${[0, 1, 2, 3, 4].map(i => `<line x1="24" y1="${80 + i * 20}" x2="${i % 2 ? 110 : 136}" y2="${80 + i * 20}" stroke="#6f675a" stroke-width="6"/>`).join('')}</svg>`,
+  bars: (w = 220) => `<svg width="${w}" height="${w * .9}" viewBox="0 0 220 198"><rect x="10" y="10" width="200" height="178" rx="8" fill="#132a3b" stroke="${RIM}" stroke-width="5"/>${[0, 1, 2, 3, 4].map(i => `<rect x="${32 + i * 38}" y="10" width="12" height="178" fill="#9dbccd"/>`).join('')}</svg>`,
+  dollar: (w = 160) => `<svg width="${w}" height="${w}" viewBox="0 0 160 160"><circle cx="80" cy="80" r="70" fill="#132a3b" stroke="#ff6b3d" stroke-width="6"/><text x="80" y="112" text-anchor="middle" font-family="Anton" font-size="96" fill="#ff6b3d">$</text></svg>`,
+});
+const $M = v => '$' + (v / 1e6).toFixed(v < 1e7 ? 2 : 0) + 'M';
+const BIGN = (id, x, y, lab, col = '#ff6b3d', fs = 150, w = 760) => P(id, x, y, w, fs + 110, `<div class="lbl26" style="position:absolute;left:36px;top:24px">${lab}</div><div class="abs anton" id="${id}n" style="left:36px;top:62px;font-size:${fs}px;color:${col};line-height:1">0</div>`);
+
+// ---- MH370 icons and map builders (all drawn by code; map from Natural Earth via world-atlas)
+Object.assign(I, {
+  plane: (w = 260, rot = 0, col = '#e6f1f6') => `<svg width="${w}" height="${w}" viewBox="0 0 200 200"><g transform="rotate(${rot} 100 100)" fill="${col}"><path d="M100 10 Q108 10 108 30 L108 80 L185 120 L185 135 L108 112 L108 160 L130 175 L130 186 L100 178 L70 186 L70 175 L92 160 L92 112 L15 135 L15 120 L92 80 L92 30 Q92 10 100 10Z"/></g></svg>`,
+  sat: (w = 300) => `<svg width="${w}" height="${w * .7}" viewBox="0 0 300 210"><rect x="10" y="70" width="95" height="60" fill="#1b4a72" stroke="#7fd6ff" stroke-width="4"/>${[0, 1, 2].map(i => `<line x1="${10 + (i + 1) * 24}" y1="70" x2="${10 + (i + 1) * 24}" y2="130" stroke="#7fd6ff" stroke-width="2"/>`).join('')}<rect x="195" y="70" width="95" height="60" fill="#1b4a72" stroke="#7fd6ff" stroke-width="4"/>${[0, 1, 2].map(i => `<line x1="${195 + (i + 1) * 24}" y1="70" x2="${195 + (i + 1) * 24}" y2="130" stroke="#7fd6ff" stroke-width="2"/>`).join('')}<line x1="105" y1="100" x2="195" y2="100" stroke="#9dbccd" stroke-width="6"/><rect x="120" y="60" width="60" height="80" rx="8" fill="#e6f1f6"/><path d="M150 140 L150 165 M128 190 Q150 160 172 190" stroke="#ff6b3d" stroke-width="7" fill="none"/></svg>`,
+  radar: (w = 300, id = '') => `<svg width="${w}" height="${w}" viewBox="0 0 300 300"><circle cx="150" cy="150" r="140" fill="#04140d" stroke="#2f7a52" stroke-width="5"/><circle cx="150" cy="150" r="95" fill="none" stroke="#1f5a3c" stroke-width="3"/><circle cx="150" cy="150" r="50" fill="none" stroke="#1f5a3c" stroke-width="3"/><line x1="10" y1="150" x2="290" y2="150" stroke="#1f5a3c" stroke-width="3"/><line x1="150" y1="10" x2="150" y2="290" stroke="#1f5a3c" stroke-width="3"/><path id="${id}sw" d="M150 150 L150 10 A140 140 0 0 1 249 51 Z" fill="rgba(90,255,160,.25)"/><circle id="${id}bl" cx="205" cy="95" r="11" fill="#5aff9f"/></svg>`,
+  ship: (w = 300) => `<svg width="${w}" height="${w * .45}" viewBox="0 0 300 135"><path d="M10 70 H290 L262 120 H40 Z" fill="#e6f1f6" stroke="#9dbccd" stroke-width="4"/><rect x="90" y="35" width="110" height="35" fill="#ff6b3d"/><rect x="140" y="10" width="30" height="25" fill="#e6f1f6"/><rect x="215" y="45" width="40" height="25" fill="#9dbccd"/></svg>`,
+  auv: (w = 260) => `<svg width="${w}" height="${w * .35}" viewBox="0 0 260 91"><rect x="20" y="25" width="200" height="42" rx="21" fill="#ffcf3d" stroke="#e6f1f6" stroke-width="4"/><path d="M220 46 L250 20 L250 72 Z" fill="#9dbccd"/><circle cx="50" cy="46" r="8" fill="#06131f"/><rect x="90" y="18" width="40" height="10" fill="#9dbccd"/></svg>`,
+  flaperon: (w = 420) => `<svg width="${w}" height="${w * .42}" viewBox="0 0 420 176"><path d="M20 120 L60 40 L400 20 L400 80 L70 150 Z" fill="#cfd8dc" stroke="#e6f1f6" stroke-width="4"/><path d="M60 40 L70 150" stroke="#8a9aa3" stroke-width="5"/>${[...Array(26)].map((_, i) => `<circle cx="${90 + rnd(i) * 300}" cy="${50 + rnd(i + 40) * 70}" r="${3 + rnd(i + 9) * 6}" fill="#8f8a6a"/>`).join('')}<rect x="180" y="58" width="80" height="18" fill="#3b4b55"/></svg>`,
+  wave: (w = 220) => `<svg width="${w}" height="${w * .6}" viewBox="0 0 220 132"><path d="M10 66 Q32 10 55 66 T100 66 T145 66 T190 66 T210 66" stroke="#7fd6ff" stroke-width="8" fill="none"/></svg>`,
+  ruler: (w = 220) => `<svg width="${w}" height="${w * .6}" viewBox="0 0 220 132"><circle cx="40" cy="66" r="14" fill="#ff6b3d"/><circle cx="180" cy="66" r="14" fill="#7fd6ff"/><line x1="58" y1="66" x2="162" y2="66" stroke="#e6f1f6" stroke-width="6" stroke-dasharray="12 8"/></svg>`,
+  clockf: (w = 160) => `<svg width="${w}" height="${w}" viewBox="0 0 160 160"><circle cx="80" cy="80" r="66" fill="#132a3b" stroke="#e6f1f6" stroke-width="6"/><line x1="80" y1="80" x2="80" y2="36" stroke="#ff6b3d" stroke-width="8" stroke-linecap="round"/><line x1="80" y1="80" x2="112" y2="92" stroke="#e6f1f6" stroke-width="6" stroke-linecap="round"/></svg>`,
+  tower2: (w = 160) => `<svg width="${w}" height="${w * 1.1}" viewBox="0 0 160 176"><rect x="60" y="60" width="40" height="110" fill="#132a3b" stroke="#e6f1f6" stroke-width="5"/><path d="M30 60 H130 L115 20 H45 Z" fill="#7fd6ff" opacity=".6" stroke="#e6f1f6" stroke-width="5"/></svg>`,
+});
+const SVG = (inner, ex = '') => `<svg class="abs" style="left:0;top:0;${ex}" width="1920" height="1080">${inner}</svg>`;
+const LINE = (id, d, col, sw = 8, dash = '') => `<path id="${id}" d="${d}" fill="none" stroke="${col}" stroke-width="${sw}" stroke-linecap="round" pathLength="1" stroke-dasharray="${dash || '1 1'}" stroke-dashoffset="${dash ? 0 : 1}"/>`;
+function drawP(id, t, a, d = .8) { $(id).style.strokeDashoffset = 1 - eo(p(t, a, d)); }
+const DOT = (id, pt, col = '#ff6b3d', r = 14) => `<circle id="${id}" cx="${pt[0]}" cy="${pt[1]}" r="${r}" fill="${col}" stroke="#06131f" stroke-width="4"/>`;
+const LBL = (id, x, y, txt, fs = 34, ex = '') => `<div class="abs mono" id="${id}" style="left:${x}px;top:${y}px;font-size:${fs}px;letter-spacing:3px;white-space:nowrap;padding:6px 14px;background:rgba(6,19,31,.8);border-radius:8px;${ex}">${txt}</div>`;
+function pulse(id, t, a, r0 = 14, r1 = 60) { const k = ((t - a) % 1.2) / 1.2; const el = $(id); if (t < a) { el.setAttribute('r', 0); return; } el.setAttribute('r', r0 + (r1 - r0) * k); el.style.opacity = 1 - k; }
+const LOG = (id, x, y, w, rows, title) => P(id, x, y, w, 120 + rows.length * 86, `<div class="lbl26" style="position:absolute;left:36px;top:26px;color:#ff6b3d">${title}</div>` + rows.map((r, i) => `<div class="abs mono" id="${id}r${i}" style="left:36px;top:${86 + i * 86}px;font-size:50px;letter-spacing:3px;white-space:nowrap">${r}</div>`).join(''));
+
+// ---- Fyre icons (all drawn by code)
+Object.assign(I, {
+  tent: (w = 220) => `<svg width="${w}" height="${w * .8}" viewBox="0 0 200 160"><path d="M100 18 L184 142 H16 Z" fill="#e6f1f6" stroke="#9dbccd" stroke-width="5"/><path d="M100 18 V142" stroke="#9dbccd" stroke-width="4"/><path d="M100 78 L78 142 H122 Z" fill="#132a3b"/></svg>`,
+  foam: (w = 260) => `<svg width="${w}" height="${w * .83}" viewBox="0 0 240 200"><path d="M20 100 L42 22 H198 L220 100" fill="#e9e5db" stroke="#9dbccd" stroke-width="5"/><path d="M20 100 H220 L205 182 H35 Z" fill="#f4f1ea" stroke="#9dbccd" stroke-width="5"/><rect x="50" y="108" width="74" height="56" rx="10" fill="#e3c27f" stroke="#a9843f" stroke-width="4"/><rect x="62" y="116" width="74" height="56" rx="10" fill="#efd39a" stroke="#a9843f" stroke-width="4"/><rect x="70" y="128" width="58" height="16" fill="#ffcf3d"/><circle cx="172" cy="142" r="24" fill="#6abf5a"/><circle cx="162" cy="134" r="10" fill="#8fd67e"/></svg>`,
+  phone: (w = 160, inner = '<rect x="24" y="60" width="112" height="112" fill="#ff6b3d"/>') => `<svg width="${w}" height="${w * 1.75}" viewBox="0 0 160 280"><rect x="10" y="10" width="140" height="260" rx="22" fill="#0d2233" stroke="#e6f1f6" stroke-width="6"/>${inner}<circle cx="34" cy="38" r="9" fill="#9dbccd"/><rect x="50" y="33" width="60" height="10" rx="5" fill="#9dbccd"/><rect x="24" y="188" width="84" height="10" rx="5" fill="#9dbccd"/><rect x="24" y="208" width="60" height="10" rx="5" fill="#2b4558"/></svg>`,
+  palm: (w = 260) => `<svg width="${w}" height="${w * .75}" viewBox="0 0 240 180"><ellipse cx="120" cy="150" rx="100" ry="22" fill="#e9d8a6"/><path d="M120 150 Q126 100 112 60" stroke="#8a6a3a" stroke-width="10" fill="none"/><path d="M112 60 Q80 40 50 62 M112 60 Q140 30 176 46 M112 60 Q102 26 122 10 M112 60 Q150 60 168 86 M112 60 Q80 70 64 96" stroke="#5fbf7a" stroke-width="12" fill="none" stroke-linecap="round"/><path d="M0 166 Q60 156 120 168 T240 166" stroke="#7fd6ff" stroke-width="6" fill="none"/></svg>`,
+  lot: (w = 260) => `<svg width="${w}" height="${w * .62}" viewBox="0 0 240 150"><rect x="8" y="30" width="224" height="112" rx="6" fill="#55595c" stroke="#9dbccd" stroke-width="4"/>${[...Array(60)].map((_, i) => `<circle cx="${18 + rnd(i) * 204}" cy="${40 + rnd(i + 99) * 94}" r="${2 + rnd(i + 7) * 4}" fill="${i % 3 ? '#8a8f93' : '#b9bdc0'}"/>`).join('')}</svg>`,
+  yacht: (w = 260) => `<svg width="${w}" height="${w * .55}" viewBox="0 0 240 140"><path d="M10 88 H230 L200 122 H42 Z" fill="#e6f1f6"/><path d="M60 88 L80 58 H180 L202 88 Z" fill="#cfd8dc"/><rect x="95" y="64" width="72" height="14" fill="#06131f"/><path d="M0 132 Q60 120 120 132 T240 132" stroke="#7fd6ff" stroke-width="6" fill="none"/></svg>`,
+  villa: (w = 240) => `<svg width="${w}" height="${w * .7}" viewBox="0 0 240 168"><rect x="30" y="70" width="180" height="90" fill="#e6f1f6"/><path d="M15 75 L120 20 L225 75 Z" fill="#ff6b3d"/><rect x="60" y="95" width="40" height="40" fill="#7fd6ff"/><rect x="140" y="95" width="40" height="65" fill="#132a3b"/></svg>`,
+  ticket: (w = 300, label = '') => `<svg width="${w}" height="${w * .5}" viewBox="0 0 260 130"><path d="M10 10 H250 V50 A15 15 0 0 0 250 80 V120 H10 V80 A15 15 0 0 0 10 50 Z" fill="#132a3b" stroke="#ff6b3d" stroke-width="5"/><line x1="196" y1="16" x2="196" y2="114" stroke="#ff6b3d" stroke-width="4" stroke-dasharray="8 6"/><text x="104" y="80" text-anchor="middle" font-family="Anton" font-size="${Math.min(40, Math.floor(300 / Math.max(1, label.length)))}" fill="#e6f1f6">${label}</text></svg>`,
+  mail: (w = 200) => `<svg width="${w}" height="${w * .7}" viewBox="0 0 200 140"><rect x="10" y="10" width="180" height="120" rx="10" fill="#e6f1f6"/><path d="M12 16 L100 80 L188 16" fill="none" stroke="#9dbccd" stroke-width="6"/></svg>`,
+  mic: (w = 200) => `<svg width="${w}" height="${w}" viewBox="0 0 200 200"><rect x="78" y="20" width="44" height="80" rx="22" fill="#132a3b" stroke="#e6f1f6" stroke-width="6"/><path d="M55 80 Q55 130 100 130 Q145 130 145 80" fill="none" stroke="#e6f1f6" stroke-width="6"/><line x1="100" y1="130" x2="100" y2="170" stroke="#e6f1f6" stroke-width="6"/><rect x="40" y="170" width="120" height="12" rx="4" fill="#ff6b3d"/></svg>`,
+  box: (w = 280) => `<svg width="${w}" height="${w * .55}" viewBox="0 0 260 143"><rect x="8" y="16" width="244" height="118" fill="#b5502f" stroke="#e6f1f6" stroke-width="5"/>${[...Array(11)].map((_, i) => `<line x1="${28 + i * 21}" y1="22" x2="${28 + i * 21}" y2="128" stroke="#7e3720" stroke-width="7"/>`).join('')}</svg>`,
+  lock: (w = 150) => `<svg width="${w}" height="${w * 1.15}" viewBox="0 0 160 184"><rect x="25" y="82" width="110" height="92" rx="12" fill="#132a3b" stroke="#e6f1f6" stroke-width="6"/><path d="M50 82 V50 Q50 14 85 14 Q116 14 120 44" fill="none" stroke="#e6f1f6" stroke-width="10"/><circle cx="80" cy="122" r="12" fill="#ff6b3d"/></svg>`,
+  card: (w = 260) => `<svg width="${w}" height="${w * .65}" viewBox="0 0 260 170"><rect x="10" y="10" width="240" height="150" rx="16" fill="#151515" stroke="#9dbccd" stroke-width="4"/><rect x="34" y="52" width="46" height="34" rx="6" fill="#c9a94b"/><rect x="34" y="114" width="150" height="10" rx="5" fill="#9dbccd"/><rect x="34" y="134" width="90" height="8" rx="4" fill="#2b4558"/></svg>`,
+  rain: (w = 300) => `<svg width="${w}" height="${w * .6}" viewBox="0 0 300 180"><path d="M60 80 Q60 30 110 34 Q130 0 175 16 Q230 10 236 60 Q270 66 262 96 H58 Q30 92 60 80 Z" fill="#9dbccd"/>${[...Array(9)].map((_, i) => `<line x1="${70 + i * 22}" y1="${112 + (i % 3) * 8}" x2="${60 + i * 22}" y2="${150 + (i % 3) * 8}" stroke="#7fd6ff" stroke-width="5" stroke-linecap="round"/>`).join('')}</svg>`,
+  qmark: (w = 200) => `<svg width="${w}" height="${w}" viewBox="0 0 200 200"><circle cx="100" cy="100" r="88" fill="#132a3b" stroke="#ff6b3d" stroke-width="8"/><text x="100" y="140" text-anchor="middle" font-family="Anton" font-size="120" fill="#ff6b3d">?</text></svg>`,
+  film: (w = 240, label = '') => `<svg width="${w}" height="${w * .7}" viewBox="0 0 240 168"><rect x="10" y="10" width="220" height="148" rx="12" fill="#132a3b" stroke="#e6f1f6" stroke-width="5"/><polygon points="100,52 100,116 152,84" fill="#ff6b3d"/></svg>`,
+  people: (w = 260) => `<svg width="${w}" height="${w * .6}" viewBox="0 0 260 156">${[0, 1, 2].map(i => `<circle cx="${50 + i * 80}" cy="50" r="28" fill="#132a3b" stroke="#9dbccd" stroke-width="5"/><path d="M${10 + i * 80} 150 Q${10 + i * 80} 92 ${50 + i * 80} 92 Q${90 + i * 80} 92 ${90 + i * 80} 150" fill="#132a3b" stroke="#9dbccd" stroke-width="5"/>`).join('')}</svg>`,
+});
+const PH = (id, x, y, w = 150) => `<div class="abs" id="${id}" style="left:${x}px;top:${y}px">${I.phone(w)}</div>`;
+const ICO = (id, x, y, svg) => `<div class="abs" id="${id}" style="left:${x}px;top:${y}px">${svg}</div>`;
+const BAR = (id, x, y, w, h, col) => `<div class="abs" id="${id}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;background:${col};transform-origin:50% 100%;border-radius:8px 8px 0 0"></div>`;
+function grow(id, t, a, d = .6) { const k = eo(p(t, a, d)); $(id).style.transform = `scaleY(${k})`; $(id).style.opacity = k > 0 ? 1 : 0; sfx(id, { t: a, fx: 'rattle', d }); }
+function strike(id, t, a) { const el = $(id); el.style.transform = `scaleX(${eo(p(t, a, .25))})`; sfx(id, { t: a, fx: 'thump', g: .5 }); }
+
+Object.assign(I, {
+  prison: (w = 400) => `<svg width="${w}" height="${w * .65}" viewBox="0 0 400 260"><rect x="20" y="120" width="360" height="130" fill="#132a3b" stroke="#e6f1f6" stroke-width="6"/><path d="M20 116 ${[...Array(18)].map((_, i) => `L${30 + i * 20} ${i % 2 ? 116 : 104}`).join(' ')} L380 116" fill="none" stroke="#9dbccd" stroke-width="4"/><rect x="30" y="40" width="50" height="210" fill="#0d2233" stroke="#e6f1f6" stroke-width="6"/><rect x="320" y="40" width="50" height="210" fill="#0d2233" stroke="#e6f1f6" stroke-width="6"/><path d="M22 44 L55 14 L88 44Z M312 44 L345 14 L378 44Z" fill="#ff6b3d"/><rect x="130" y="80" width="140" height="170" fill="#0d2233" stroke="#9dbccd" stroke-width="5"/>${[0, 1, 2].map(r => [0, 1, 2].map(c => `<rect x="${150 + c * 40}" y="${100 + r * 45}" width="22" height="28" fill="#06131f" stroke="#9dbccd" stroke-width="3"/>`).join('')).join('')}</svg>`,
+  cam: (w = 240) => `<svg width="${w}" height="${w * .67}" viewBox="0 0 240 160"><rect x="40" y="128" width="60" height="16" fill="#9dbccd"/><line x1="70" y1="128" x2="70" y2="96" stroke="#9dbccd" stroke-width="10"/><g transform="rotate(14 120 70)"><rect x="40" y="40" width="150" height="62" rx="10" fill="#e6f1f6"/><rect x="186" y="50" width="30" height="42" fill="#9dbccd"/><circle cx="201" cy="71" r="13" fill="#06131f"/></g><circle cx="64" cy="58" r="8" fill="#ff3b47"/></svg>`,
+  shower: (w = 200) => `<svg width="${w}" height="${w * 1.2}" viewBox="0 0 200 240"><path d="M150 10 V50 Q150 70 130 70 H95" fill="none" stroke="#e6f1f6" stroke-width="10"/><path d="M60 64 H124 L112 88 H72Z" fill="#9dbccd"/>${[0, 1, 2, 3, 4].map(i => `<line x1="${74 + i * 9}" y1="100" x2="${70 + i * 10}" y2="180" stroke="#7fd6ff" stroke-width="4" stroke-dasharray="10 12"/>`).join('')}<rect x="20" y="196" width="160" height="34" fill="#1b3447"/><ellipse cx="100" cy="212" rx="34" ry="10" fill="#000" stroke="#ff6b3d" stroke-width="4"/></svg>`,
+  watch: (w = 240) => `<svg width="${w}" height="${w * 1.25}" viewBox="0 0 240 300"><rect x="80" y="0" width="80" height="90" rx="10" fill="#1b3447"/><rect x="80" y="210" width="80" height="90" rx="10" fill="#1b3447"/><circle cx="120" cy="150" r="82" fill="#132a3b" stroke="#e6f1f6" stroke-width="8"/><circle cx="120" cy="150" r="64" fill="#06131f"/>${[...Array(12)].map((_, i) => `<line x1="120" y1="92" x2="120" y2="${i % 3 ? 100 : 106}" stroke="#9dbccd" stroke-width="4" transform="rotate(${i * 30} 120 150)"/>`).join('')}<line x1="120" y1="150" x2="120" y2="112" stroke="#e6f1f6" stroke-width="6"/><line x1="120" y1="150" x2="150" y2="160" stroke="#e6f1f6" stroke-width="5"/><path d="M120 158 a16 16 0 0 1 16 16 c0 13 -16 28 -16 28 c0 0 -16 -15 -16 -28 a16 16 0 0 1 16 -16z" fill="#ff6b3d"/><circle cx="120" cy="174" r="6" fill="#06131f"/><rect x="202" y="140" width="12" height="20" rx="3" fill="#9dbccd"/></svg>`,
+  moto: (w = 300) => `<svg width="${w}" height="${w * .5}" viewBox="0 0 300 150"><line x1="0" y1="142" x2="300" y2="142" stroke="#9dbccd" stroke-width="6"/>${[...Array(8)].map((_, i) => `<rect x="${8 + i * 38}" y="136" width="18" height="12" fill="#5d7486"/>`).join('')}<circle cx="70" cy="108" r="28" fill="none" stroke="#e6f1f6" stroke-width="9"/><circle cx="215" cy="108" r="28" fill="none" stroke="#e6f1f6" stroke-width="9"/><path d="M70 108 L118 68 H182 L215 108" fill="none" stroke="#ff6b3d" stroke-width="11" stroke-linejoin="round"/><rect x="118" y="54" width="62" height="15" rx="7" fill="#e6f1f6"/><path d="M182 68 L196 36 H220" fill="none" stroke="#e6f1f6" stroke-width="7"/><rect x="130" y="76" width="44" height="26" rx="5" fill="#9dbccd"/></svg>`,
+  ladder: (h = 300) => `<svg width="${h * .4}" height="${h}" viewBox="0 0 120 300"><line x1="20" y1="0" x2="20" y2="300" stroke="#c98a4b" stroke-width="10"/><line x1="100" y1="0" x2="100" y2="300" stroke="#c98a4b" stroke-width="10"/>${[...Array(9)].map((_, i) => `<line x1="20" y1="${20 + i * 33}" x2="100" y2="${20 + i * 33}" stroke="#c98a4b" stroke-width="8"/>`).join('')}</svg>`,
+  tv: (w = 240) => `<svg width="${w}" height="${w * .8}" viewBox="0 0 240 192"><line x1="90" y1="4" x2="120" y2="30" stroke="#9dbccd" stroke-width="5"/><line x1="150" y1="4" x2="120" y2="30" stroke="#9dbccd" stroke-width="5"/><rect x="10" y="30" width="220" height="140" rx="14" fill="#132a3b" stroke="#e6f1f6" stroke-width="6"/><rect x="28" y="46" width="184" height="108" rx="6" fill="#7fd6ff" opacity=".35"/><rect x="40" y="60" width="70" height="12" fill="#e6f1f6" opacity=".7"/><rect x="40" y="82" width="120" height="10" fill="#e6f1f6" opacity=".5"/><rect x="80" y="172" width="80" height="14" fill="#9dbccd"/></svg>`,
+  radio: (w = 160) => `<svg width="${w}" height="${w * 1.9}" viewBox="0 0 160 304"><rect x="34" y="0" width="16" height="96" rx="6" fill="#9dbccd"/><rect x="15" y="84" width="130" height="214" rx="18" fill="#132a3b" stroke="#e6f1f6" stroke-width="6"/><rect x="35" y="108" width="90" height="46" rx="6" fill="#ff6b3d"/>${[0, 1, 2, 3, 4].map(i => `<line x1="38" y1="${186 + i * 20}" x2="122" y2="${186 + i * 20}" stroke="#9dbccd" stroke-width="6" stroke-linecap="round"/>`).join('')}</svg>`,
+  house: (w = 300) => `<svg width="${w}" height="${w * .66}" viewBox="0 0 300 200"><rect x="20" y="60" width="260" height="132" fill="#4a5963" stroke="#e6f1f6" stroke-width="5"/>${[0, 1, 2, 3, 4].map(r => `<line x1="20" y1="${82 + r * 22}" x2="280" y2="${82 + r * 22}" stroke="#2b3840" stroke-width="3"/>` + [...Array(6)].map((_, c) => `<line x1="${(r % 2 ? 42 : 64) + c * 44}" y1="${60 + r * 22}" x2="${(r % 2 ? 42 : 64) + c * 44}" y2="${82 + r * 22}" stroke="#2b3840" stroke-width="3"/>`).join('')).join('')}${[40, 100, 160, 220, 266].map(x => `<line x1="${x}" y1="60" x2="${x}" y2="24" stroke="#c98a4b" stroke-width="5"/>`).join('')}<rect x="120" y="118" width="60" height="74" fill="#06131f"/></svg>`,
+  cart: (w = 260) => `<svg width="${w}" height="${w * .77}" viewBox="0 0 260 200"><path d="M30 46 Q60 14 96 40 Q130 8 166 38 Q204 12 232 44" fill="#e6f1f6"/><path d="M20 40 H240 L220 152 H40 Z" fill="#9dbccd" stroke="#e6f1f6" stroke-width="5"/>${[0, 1, 2, 3].map(i => `<line x1="${70 + i * 40}" y1="52" x2="${66 + i * 40}" y2="140" stroke="#5d7486" stroke-width="4"/>`).join('')}<circle cx="62" cy="176" r="18" fill="#132a3b" stroke="#e6f1f6" stroke-width="5"/><circle cx="198" cy="176" r="18" fill="#132a3b" stroke="#e6f1f6" stroke-width="5"/></svg>`,
+  car: (w = 260) => `<svg width="${w}" height="${w * .5}" viewBox="0 0 260 130"><path d="M16 92 L48 50 H170 L212 84 H246 V108 H16Z" fill="#e6f1f6"/><path d="M60 58 H112 V82 H42Z M122 58 H166 L194 82 H122Z" fill="#7fd6ff" opacity=".8"/><circle cx="66" cy="108" r="19" fill="#06131f" stroke="#9dbccd" stroke-width="6"/><circle cx="196" cy="108" r="19" fill="#06131f" stroke="#9dbccd" stroke-width="6"/></svg>`,
+  gen: (w = 220) => `<svg width="${w}" height="${w * .73}" viewBox="0 0 220 160"><rect x="10" y="30" width="200" height="110" rx="10" fill="#c98a4b" stroke="#e6f1f6" stroke-width="5"/>${[0, 1, 2, 3, 4].map(i => `<line x1="30" y1="${50 + i * 16}" x2="100" y2="${50 + i * 16}" stroke="#7a5236" stroke-width="5"/>`).join('')}<path d="M150 46 L128 92 H148 L138 124 L170 74 H150 L160 46Z" fill="#ffcf3d"/><rect x="20" y="140" width="30" height="14" fill="#5d7486"/><rect x="170" y="140" width="30" height="14" fill="#5d7486"/></svg>`,
+  drain: (w = 220) => `<svg width="${w}" height="${w}" viewBox="0 0 220 220"><circle cx="110" cy="110" r="100" fill="#2b4558" stroke="#e6f1f6" stroke-width="6"/><circle cx="110" cy="110" r="78" fill="none" stroke="#9dbccd" stroke-width="4"/>${[-2, -1, 0, 1, 2].map(i => `<line x1="${110 + i * 26}" y1="40" x2="${110 + i * 26}" y2="180" stroke="#5d7486" stroke-width="7"/>`).join('')}<circle cx="110" cy="110" r="20" fill="#06131f"/></svg>`,
+  pin: (w = 120) => `<svg width="${w}" height="${w * 1.33}" viewBox="0 0 120 160"><path d="M60 8 a50 50 0 0 1 50 50 c0 40 -50 94 -50 94 c0 0 -50 -54 -50 -94 a50 50 0 0 1 50 -50z" fill="#ff6b3d"/><circle cx="60" cy="58" r="18" fill="#06131f"/></svg>`,
+});
+const PL = (id, x, y, w, h, lab, val, col = '#e6f1f6', fs = 120) => P(id, x, y, w, h, `<div class="lbl26" style="position:absolute;left:36px;top:24px">${lab}</div><div class="abs anton" id="${id}n" style="left:36px;top:62px;font-size:${fs}px;color:${col};line-height:1">${val}</div>`);
+// ---- The stolen Mona Lisa (1911) · all drawn by code (stylized painting, no photos)
+const OR = s => `<span style="color:#ff6b3d">${s}</span>`;
+const lerp = (a, b, k) => a + (b - a) * k;
+Object.assign(I, {
+  mona: (w = 300, fr = true) => `<svg width="${w}" height="${w * 1.4}" viewBox="0 0 300 420">${fr ? `<rect x="0" y="0" width="300" height="420" rx="6" fill="#b8862e"/><rect x="12" y="12" width="276" height="396" fill="#8a6220"/>` : ''}<rect x="${fr ? 22 : 0}" y="${fr ? 22 : 0}" width="${fr ? 256 : 300}" height="${fr ? 376 : 420}" fill="#4d5a3e"/><path d="M${fr ? 22 : 0} 150 Q80 120 120 160 T${fr ? 278 : 300} 140 V210 H${fr ? 22 : 0}Z" fill="#6f7d55" opacity=".7"/><path d="M40 260 Q80 228 120 246" stroke="#a7a07a" stroke-width="5" fill="none" opacity=".6"/><path d="M95 165 Q95 80 150 75 Q205 80 205 165 L215 300 H85Z" fill="#2a1d14"/><ellipse cx="150" cy="150" rx="40" ry="52" fill="#d9a86c"/><path d="M134 174 Q150 181 166 174" stroke="#7a4a2a" stroke-width="3" fill="none"/><ellipse cx="135" cy="142" rx="6" ry="3" fill="#3a2416"/><ellipse cx="165" cy="142" rx="6" ry="3" fill="#3a2416"/><path d="M${fr ? 60 : 50} ${fr ? 398 : 420} Q75 250 150 225 Q225 250 ${fr ? 240 : 250} ${fr ? 398 : 420}Z" fill="#2e2a22"/><path d="M122 232 Q150 258 178 232" fill="#c99a62"/><ellipse cx="135" cy="345" rx="45" ry="20" fill="#d9a86c"/><ellipse cx="170" cy="356" rx="42" ry="18" fill="#cf9d62"/></svg>`,
+  back: (w = 300) => `<svg width="${w}" height="${w * 1.4}" viewBox="0 0 300 420"><rect x="0" y="0" width="300" height="420" rx="6" fill="#c2a477"/>${[...Array(14)].map((_, i) => `<line x1="0" y1="${20 + i * 29}" x2="300" y2="${26 + i * 29}" stroke="#a88a5e" stroke-width="3"/>`).join('')}<circle cx="150" cy="150" r="54" fill="none" stroke="#3a2c1a" stroke-width="6"/><circle cx="150" cy="150" r="40" fill="none" stroke="#3a2c1a" stroke-width="3"/><rect x="70" y="260" width="160" height="40" fill="none" stroke="#3a2c1a" stroke-width="5"/><rect x="90" y="276" width="120" height="8" fill="#3a2c1a"/></svg>`,
+  frame: (w = 260) => `<svg width="${w}" height="${w * 1.3}" viewBox="0 0 260 338"><rect x="13" y="13" width="234" height="312" rx="4" fill="none" stroke="#c99a3a" stroke-width="26"/><rect x="30" y="30" width="200" height="278" fill="none" stroke="#8a6220" stroke-width="6"/>${[[13, 13], [247, 13], [13, 325], [247, 325]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="16" fill="#e0b450"/>`).join('')}</svg>`,
+  glass: (w = 260) => `<svg width="${w}" height="${w * 1.3}" viewBox="0 0 260 338"><rect x="8" y="8" width="244" height="322" rx="6" fill="rgba(127,214,255,.12)" stroke="#7fd6ff" stroke-width="7"/><path d="M40 70 L100 20 M40 140 L170 26 M40 210 L226 40" stroke="#7fd6ff" stroke-width="6" opacity=".55"/></svg>`,
+  smock: (w = 240) => `<svg width="${w}" height="${w * 1.08}" viewBox="0 0 240 260"><path d="M80 20 L120 50 L160 20 L215 50 L235 150 L200 160 L190 110 L190 250 H50 L50 110 L40 160 L5 150 L25 50Z" fill="#e6f1f6" stroke="#9dbccd" stroke-width="5" stroke-linejoin="round"/><path d="M120 50 V250" stroke="#9dbccd" stroke-width="4"/><rect x="64" y="150" width="42" height="36" fill="none" stroke="#9dbccd" stroke-width="4"/>${[90, 130, 170, 210].map(y => `<circle cx="132" cy="${y}" r="5" fill="#9dbccd"/>`).join('')}</svg>`,
+  trunk: (w = 320, open = false) => `<svg width="${w}" height="${w * .75}" viewBox="0 0 320 240"><rect x="20" y="80" width="280" height="150" rx="10" fill="#8a5a2b" stroke="#e6f1f6" stroke-width="5"/>${open ? `<path d="M20 80 L44 12 H276 L300 80" fill="#6b4420" stroke="#e6f1f6" stroke-width="5"/><rect x="34" y="178" width="252" height="14" fill="#ff6b3d"/><rect x="60" y="120" width="200" height="46" rx="4" fill="#b3242b"/>` : `<rect x="14" y="56" width="292" height="42" rx="10" fill="#6b4420" stroke="#e6f1f6" stroke-width="5"/><rect x="145" y="88" width="30" height="30" rx="4" fill="#ffcf5a"/>`}${[70, 250].map(x => `<rect x="${x - 8}" y="${open ? 80 : 56}" width="16" height="${open ? 150 : 174}" fill="#c98a4b"/>`).join('')}</svg>`,
+  wrench: (w = 200) => `<svg width="${w}" height="${w}" viewBox="0 0 200 200"><g transform="rotate(-40 100 100)"><rect x="86" y="70" width="28" height="122" rx="12" fill="#9dbccd"/><circle cx="100" cy="52" r="42" fill="#e6f1f6"/><rect x="84" y="4" width="32" height="44" fill="#06131f"/></g></svg>`,
+  louvre: (w = 600) => `<svg width="${w}" height="${w * .4}" viewBox="0 0 600 240"><rect x="10" y="90" width="580" height="140" fill="#132a3b" stroke="#e6f1f6" stroke-width="5"/><rect x="230" y="44" width="140" height="186" fill="#1b3447" stroke="#e6f1f6" stroke-width="5"/><path d="M230 44 Q300 -8 370 44Z" fill="#5d7486" stroke="#e6f1f6" stroke-width="5"/>${[...Array(8)].map((_, i) => [120, 175].map(y => `<rect x="${28 + i * 24}" y="${y}" width="12" height="30" fill="#7fd6ff" opacity=".5"/><rect x="${388 + i * 24}" y="${y}" width="12" height="30" fill="#7fd6ff" opacity=".5"/>`).join('')).join('')}<rect x="280" y="150" width="40" height="80" fill="#06131f"/></svg>`,
+  fprint: (w = 220, col = '#7fd6ff') => `<svg width="${w}" height="${w * 1.25}" viewBox="0 0 220 275">${[...Array(9)].map((_, i) => `<ellipse cx="110" cy="150" rx="${12 + i * 11}" ry="${16 + i * 14}" fill="none" stroke="${col}" stroke-width="5" stroke-dasharray="${40 + i * 9} ${10 + (i % 3) * 6}"/>`).join('')}</svg>`,
+  book: (w = 200, c = '#a3242b') => `<svg width="${w}" height="${w * 1.3}" viewBox="0 0 200 260"><rect x="20" y="10" width="160" height="240" rx="8" fill="${c}" stroke="#e6f1f6" stroke-width="5"/><rect x="20" y="10" width="22" height="240" fill="#000" opacity=".25"/><rect x="62" y="60" width="96" height="10" fill="#ffcf5a"/><rect x="62" y="84" width="76" height="8" fill="#ffcf5a"/></svg>`,
+  quill: (w = 200) => `<svg width="${w}" height="${w}" viewBox="0 0 200 200"><path d="M40 182 Q60 90 172 18 Q150 112 62 160Z" fill="#e6f1f6" stroke="#9dbccd" stroke-width="4"/><line x1="40" y1="182" x2="124" y2="78" stroke="#9dbccd" stroke-width="4"/><rect x="20" y="186" width="80" height="8" rx="4" fill="#ff6b3d"/></svg>`,
+  statue: (w = 140) => `<svg width="${w}" height="${w * 1.6}" viewBox="0 0 140 224"><circle cx="70" cy="40" r="26" fill="#c9b28a"/><path d="M40 70 H100 L92 180 H48Z" fill="#c9b28a"/><rect x="30" y="180" width="80" height="34" fill="#8f7a58"/></svg>`,
+  train: (w = 300) => `<svg width="${w}" height="${w * .5}" viewBox="0 0 300 150"><rect x="20" y="40" width="200" height="80" rx="10" fill="#1b3447" stroke="#e6f1f6" stroke-width="5"/><rect x="220" y="60" width="60" height="60" rx="8" fill="#132a3b" stroke="#e6f1f6" stroke-width="5"/>${[40, 100, 160].map(x => `<rect x="${x}" y="56" width="40" height="30" fill="#7fd6ff" opacity=".6"/>`).join('')}<rect x="236" y="20" width="22" height="40" fill="#5d7486"/>${[60, 120, 180, 250].map(x => `<circle cx="${x}" cy="126" r="16" fill="#06131f" stroke="#e6f1f6" stroke-width="5"/>`).join('')}</svg>`,
+  camera: (w = 220) => `<svg width="${w}" height="${w * .8}" viewBox="0 0 220 176"><rect x="30" y="40" width="160" height="104" rx="8" fill="#5d4630" stroke="#e6f1f6" stroke-width="5"/><circle cx="110" cy="92" r="34" fill="#06131f" stroke="#e6f1f6" stroke-width="5"/><circle cx="110" cy="92" r="14" fill="#7fd6ff" opacity=".5"/><rect x="40" y="18" width="40" height="22" fill="#ffcf5a"/><rect x="60" y="144" width="10" height="30" fill="#9dbccd"/><rect x="150" y="144" width="10" height="30" fill="#9dbccd"/></svg>`,
+  helmet: (w = 220) => `<svg width="${w}" height="${w * .6}" viewBox="0 0 220 132"><path d="M30 100 Q30 20 110 20 Q190 20 190 100Z" fill="#5d6b4a" stroke="#e6f1f6" stroke-width="5"/><rect x="10" y="96" width="200" height="18" rx="9" fill="#46523a" stroke="#e6f1f6" stroke-width="4"/></svg>`,
+  brush: (w = 200) => `<svg width="${w}" height="${w}" viewBox="0 0 200 200"><g transform="rotate(35 100 100)"><rect x="88" y="10" width="24" height="110" rx="8" fill="#c98a4b"/><rect x="84" y="116" width="32" height="24" fill="#9dbccd"/><path d="M84 140 H116 L110 190 H90Z" fill="#ff6b3d"/></g></svg>`,
+  cake: (w = 200) => `<svg width="${w}" height="${w}" viewBox="0 0 200 200"><rect x="30" y="100" width="140" height="80" rx="8" fill="#e6f1f6"/><rect x="30" y="126" width="140" height="12" fill="#ff6b3d"/>${[70, 100, 130].map(x => `<rect x="${x - 4}" y="66" width="8" height="34" fill="#7fd6ff"/><path d="M${x} 50 Q${x + 8} 60 ${x} 66 Q${x - 8} 60 ${x} 50Z" fill="#ffcf5a"/>`).join('')}</svg>`,
+});
+const HOOK = (id, x, y) => `<circle id="${id}" cx="${x}" cy="${y}" r="13" fill="#5d7486" stroke="#e6f1f6" stroke-width="4"/>`;
+function hooks(q, t, a) { for (let i = 0; i < 4; i++) { const k = p(t, a + i * .12, .2); const el = $(q + i); el.style.opacity = k; el.setAttribute('r', 13 * eb(k)); } sfx(q, { t: a, fx: 'tick' }); }
+const PEOPLE = (q, x, y, n, w = 200, gap = 210) => [...Array(n)].map((_, i) => ICO(q + i, x + i * gap, y, I.people(w))).join('');
+function crowd(q, t, a, n, step = .12) { for (let i = 0; i < n; i++) pop(q + i, t, a + i * step, .3, 40); }
+function flip(f, b, t, a) { const k = p(t, a, .5); const sx = Math.max(.02, Math.abs(Math.cos(k * Math.PI))); $(f).style.transform = `scaleX(${sx})`; $(b).style.transform = `scaleX(${sx})`; $(f).style.opacity = k < .5 ? 1 : 0; $(b).style.opacity = k < .5 ? 0 : 1; if (t > a) sfx(f + 'fl', { t: a, fx: 'whoosh', g: .5 }); }
+
+// 0 cold open
+scene(TX('a0', 160, 190, 112, 'Monday · Aug 21, 1911') + ICO('a1', 160, 360, I.louvre(640)) + ST('a2', 300, 520, 'Closed', 80) + ICO('a3', 940, 330, I.smock(280)) + ICO('a4', 1320, 260, I.mona(260)) + TX('a5', 940, 860, 100, 'Out the ' + OR('door')),
+  (t, w, s) => {
+    glt('a0', t, s + .03); pop('a1', t, w('louvre') - .3, .35, 60); stp('a2', t, w('closed') + .1); pop('a3', t, w('smock') - .3, .35, 60); pop('a4', t, w('painting') - .3, .35, 60);
+    const k = eo(p(t, w('walks'), 1)); $('a4').style.transform += ` translate(${k * 260}px,${-k * 30}px)`; if (t > w('walks')) $('a4').style.opacity = 1 - p(t, w('walks') + .5, .6);
+    glt('a5', t, w('walks') - .2);
+  });
+// 1 unnoticed, police visit, not famous
+scene(CLK('b0', 160, 190) + MO('b1', 160, 360, 26, 'BEFORE ANYONE NOTICES', 'color:#9dbccd') + TILE('b2', 160, 440, 520, 440, I.trunk(260), 'Police visit', 'THE PAINTING: FEET AWAY') +
+  ICO('b3', 760, 200, I.mona(320)) + TX('b4', 1170, 250, 116, 'Mona Lisa') + TX('b5', 1170, 420, 70, 'Before 1911:', 'color:#9dbccd') + TX('b6', 1170, 510, 100, 'Not ' + OR('#1')),
+  (t, w, s) => {
+    pop('b0', t, s + .05, .3); const h = Math.floor(24 * eo(p(t, w('nobody'), 2.2))); $('b0t').textContent = (h >= 24 ? '24+' : h) + ' HRS'; sfx('b0', { t: w('nobody'), fx: 'rattle', d: 2.2 }); pop('b1', t, w('day') - .2, .3, 10);
+    pop('b2', t, w('police') - .3, .35, 60); pop('b3', t, w('mona') - .5, .4, 60); glt('b4', t, w('mona') - .2); glt('b5', t, w('before') - .2); glt('b6', t, w('famous') - .3); sfx('b6', { t: w('famous'), fx: 'thump' });
+  });
+// 2 title
+scene(CH('c0', 160, 170, '// This is the case of') + TX('c1', 150, 210, 170, 'The stolen ' + OR('Mona Lisa')) + ROW('c2', 'A handyman walks out', 160, 470) + ROW('c3', 'A poet is arrested', 160, 600) + ROW('c4', 'Picasso is questioned', 160, 730) + ICO('c5', 1360, 460, I.frame(300)),
+  (t, w, s) => {
+    pop('c0', t, s + .03); glt('c1', t, s + .15); rgb('c1', t - s < .6 ? 6 : 0); tk('c2', t, w('handyman')); tk('c3', t, w('poet')); tk('c4', t, w('picasso')); pop('c5', t, w('immortal') - .5, .4, 60);
+  });
+// 3 the painting
+scene(DOC('d0', 160, 190, 940, 430, 'THE PAINTING', 'RECONSTRUCTION', [['ARTIST ', 'd0a', 1], ['BEGUN  ', 'd0b', 1], ['ON     ', 'd0c', 1], ['HEIGHT ', 'd0d', 1]]) + ICO('d1', 1260, 180, I.mona(320)) +
+  TX('d2', 160, 720, 90, 'Italy → ' + OR('France') + ' → the Louvre') + MO('d3', 160, 850, 26, 'BROUGHT TO FRANCE BY LEONARDO HIMSELF', 'color:#9dbccd'),
+  (t, w, s) => {
+    pop('d0', t, s + .03, .35, 60); pop('d1', t, s + .25, .4, 60); ty('d0a', t, w('leonardo'), w('leonardo') + .7, 'LEONARDO DA VINCI'); ty('d0b', t, w('early'), w('early') + .6, 'EARLY 1500s');
+    ty('d0c', t, w('poplar'), w('poplar') + .6, 'POPLAR WOOD'); ty('d0d', t, w('thirty'), w('thirty') + .8, '≈ 30 IN (77 CM)'); glt('d2', t, w('france') - .3); pop('d3', t, w('acquired') - .2, .3, 10);
+  });
+// 4 Baedeker
+scene(ICO('e0', 160, 210, I.book(220, '#a3242b')) + ICO('e1', 440, 250, I.book(220, '#7a2a6a')) + PL('e3', 780, 190, 980, 250, 'BAEDEKER PARIS GUIDE · 1878', '1 paragraph', '#9dbccd', 100) +
+  PL('e4', 780, 470, 980, 250, 'BAEDEKER PARIS GUIDE · 1907', '2 sentences', '#ff6b3d', 100) + TX('e5', 160, 800, 96, 'One of many · ' + OR('1,000+ rooms')),
+  (t, w, s) => {
+    pop('e0', t, s + .05, .35, 60); pop('e3', t, w('paragraph') - .4, .35, 40); pop('e1', t, w('1907') - .3, .35, 60); pop('e4', t, w('two') - .3, .35, 40); sfx('e4', { t: w('sentences'), fx: 'thump' }); glt('e5', t, w('thousand') - .4);
+  });
+// 5 guards and glass
+scene(BIGN('f0', 160, 190, 'GUARDS · FEWER THAN', '#ff6b3d', 150, 660) + BIGN('f1', 880, 190, 'OBJECTS · ROUGHLY', '#7fd6ff', 150, 880) + MO('f2', 160, 480, 26, 'SOURCE: SMITHSONIAN MAGAZINE', 'color:#9dbccd') +
+  ICO('f3', 160, 600, I.mail(240)) + TX('f4', 480, 640, 100, '1910: behind ' + OR('glass')) + ICO('f5', 1480, 560, I.glass(230)),
+  (t, w, s) => {
+    pop('f0', t, s + .05, .3); cnt('f0n', t, w('hundred'), 1, 0, 150); pop('f1', t, w('quarter') - .4, .3); cnt('f1n', t, w('quarter'), 1.2, 0, 250000); pop('f2', t, w('smithsonian') - .2, .3, 10);
+    pop('f3', t, w('letter') - .3, .35, 50); glt('f4', t, w('glass') - .5); pop('f5', t, w('glass') - .2, .35, 60);
+  });
+// 6 Peruggia
+scene(DOC('g0', 160, 190, 1040, 560, 'WORKER FILE', 'RECONSTRUCTION', [['NAME   ', 'g0a', 1], ['BORN   ', 'g0b', 1], ['HEIGHT ', 'g0c', 1], ['JOB    ', 'g0d', 1]]) + ICO('g1', 1340, 190, I.person(300)) +
+  ICO('g2', 1400, 560, I.glass(170)) + TX('g3', 160, 830, 100, 'He built the ' + OR('glass case')),
+  (t, w, s) => {
+    pop('g0', t, s + .03, .35, 60); ty('g0a', t, w('vincenzo'), w('vincenzo') + .8, 'VINCENZO PERUGGIA'); ty('g0b', t, w('born'), w('born') + .8, '1881 · NORTH OF MILAN');
+    ty('g0c', t, w('five'), w('five') + .6, '≈ 5 FT 3 IN'); ty('g0d', t, w('paris'), w('paris') + .6, 'GLAZING CREW'); pop('g1', t, w('italian') - .3, .35, 60); pop('g2', t, w('glass') - .3, .35, 50); glt('g3', t, w('case') - .4);
+  });
+// 7 he knew
+scene(ROW('h0', 'How it was mounted', 160, 190) + ROW('h1', 'How the case came off', 160, 320) + ROW('h2', 'How the staff dressed', 160, 450) + ICO('h3', 1240, 200, I.smock(400)) +
+  TX('h4', 160, 690, 110, 'Nobody looks ' + OR('twice')),
+  (t, w, s) => { tk('h0', t, w('mounted')); tk('h1', t, w('case')); tk('h2', t, w('dressed')); pop('h3', t, w('smocks') - .3, .35, 60); glt('h4', t, w('twice') - .5); });
+// 8 the morning: accounts differ
+scene(CH('i0', 160, 170, '// Monday · closed for cleaning') + CLK('i1', 160, 230) + TILE('i2', 160, 450, 520, 450, I.door(150), 'His account', 'WALKED IN ≈ 7 AM') +
+  TILE('i3', 720, 450, 520, 450, I.lock(140), 'Other accounts', 'HID OVERNIGHT') + TILE('i4', 1280, 450, 480, 450, I.people(220), 'Helpers?', 'SOME HISTORIANS') + ST('i5', 1290, 250, 'Disputed', 84),
+  (t, w, s) => {
+    pop('i0', t, s + .03); pop('i1', t, w('seven') - .4, .3); const m = 55 + Math.floor(5 * p(t, w('seven') - .4, 1)); $('i1t').textContent = m < 60 ? '06:' + m : '07:00'; sfx('i1', { t: w('seven'), fx: 'tick' });
+    pop('i2', t, w('account') - .3, .35, 60); pop('i3', t, w('storeroom') - .3, .35, 60); pop('i4', t, w('workmen') - .3, .35, 60); stp('i5', t, w('argued') + .1, -7);
+  });
+// 9 Salon Carré
+scene(CH('j0', 160, 170, '// The Salon Carré') + SVG(`<rect x="760" y="190" width="940" height="780" fill="#0e2232" stroke="#1b3447" stroke-width="4"/><rect x="760" y="900" width="940" height="70" fill="#132a3b"/>` + HOOK('j1h0', 1060, 262) + HOOK('j1h1', 1380, 262) + HOOK('j1h2', 1060, 686) + HOOK('j1h3', 1380, 686)) +
+  ICO('j2', 1060, 250, I.mona(320)) + TX('j3', 160, 260, 96, '4 iron pegs') + TX('j4', 160, 400, 96, 'Empty ' + OR('gallery')) + TX('j5', 160, 540, 110, 'Lifted. ' + OR('Gone.')),
+  (t, w, s) => {
+    pop('j0', t, s + .03); hooks('j1h', t, w('four') - .2); glt('j3', t, w('four') - .2); glt('j4', t, w('empty') - .3);
+    pop('j2', t, s + .1, .35, 40); const k = eo(p(t, w('lifted'), .8)); $('j2').style.transform = `translateY(${-70 * k}px)`; if (t > w('lifted')) $('j2').style.opacity = 1 - p(t, w('walked') - .2, .5);
+    glt('j5', t, w('lifted') - .2); sfx('j5', { t: w('walked'), fx: 'whoosh', g: .6 });
+  });
+// 10 staircase: glass and frame left behind
+scene(CH('k0', 160, 170, '// A service staircase') + SVG(`<path d="M160 960 H360 V900 H560 V840 H760 V780 H960" fill="none" stroke="#1b3447" stroke-width="10"/>`) + ICO('k1', 160, 230, I.glass(210)) + ICO('k2', 430, 230, I.frame(210)) +
+  ST('k6', 190, 470, 'Left behind', 64) + ICO('k3', 1360, 210, I.mona(300, false)) + TX('k4', 160, 640, 100, 'Just a ' + OR('wooden panel')) + MO('k5', 160, 780, 30, '≈ 77 × 53 CM · SMALL ENOUGH TO CARRY', 'color:#9dbccd'),
+  (t, w, s) => {
+    pop('k0', t, s + .03); pop('k1', t, w('glass') - .3, .35, 60); pop('k2', t, w('frame') - .3, .35, 60); stp('k6', t, w('behind') + .05, -6); pop('k3', t, w('without') - .2, .4, 60);
+    $('k3').style.transform += ` rotate(${Math.sin(t * 1.5) * 2}deg)`; glt('k4', t, w('wooden') - .3); pop('k5', t, w('wrap') - .3, .3, 10);
+  });
+// 11 the plumber
+scene(ICO('l0', 160, 210, I.door(320)) + ST('l1', 170, 620, 'Locked', 90) + TX('l3', 720, 210, 100, 'No key<div class="strike" id="l3s"></div>', 'color:#9dbccd') + ICO('l4', 1340, 190, I.wrench(340)) +
+  TX('l5', 720, 560, 110, 'A ' + OR('plumber')) + TX('l6', 720, 700, 100, 'Opened it for him'),
+  (t, w, s) => {
+    pop('l0', t, s + .03, .35, 50); stp('l1', t, w('locked') + .1, -6); glt('l3', t, w('key') - .3); strike('l3s', t, w('key') + .2); pop('l4', t, w('plumber') - .3, .35, 60);
+    glt('l5', t, w('plumber') - .2); glt('l6', t, w('opened') - .3); const d = eo(p(t, w('opened'), .6)); $('l0').style.transform += ` perspective(900px) rotateY(${-55 * d}deg)`; $('l0').style.transformOrigin = '0 50%'; sfx('l0', { t: w('opened'), fx: 'thump', g: .6 });
+  });
+// 12 out into Paris
+scene(ICO('m0', 160, 220, I.louvre(560)) + ARW('m1', 780, 330, 1260, 330, '#ff6b3d') + ICO('m2', 1300, 210, I.house(400)) + LBL('m3', 1300, 500, '10TH ARRONDISSEMENT', 30) +
+  ROW('m4', 'No alarm', 160, 620, true) + ROW('m5', 'No chase', 160, 750, true) + TX('m6', 900, 690, 110, 'He went ' + OR('home')),
+  (t, w, s) => {
+    pop('m0', t, s + .03, .35, 50); draw('m1', t, w('streets'), .8); pop('m2', t, w('home') - .4, .35, 60); pop('m3', t, w('tenth') - .2, .3, 10); tk('m4', t, w('alarm'), true); tk('m5', t, w('chase'), true); glt('m6', t, w('home') - .3);
+  });
+// 13 nobody noticed
+scene(CH('n0', 160, 170, '// Inside the museum') + ICO('n1', 160, 240, I.camera(320)) + MO('n2', 160, 530, 34, 'ASSUMED: AT THE PHOTOGRAPHERS', 'color:#ff6b3d') +
+  CLK('n3', 1120, 240) + LBL('n5', 1120, 420, 'NOBODY CHECKS', 30) + TX('n4', 160, 680, 110, 'Hours go by. ' + OR('Nothing.')),
+  (t, w, s) => {
+    pop('n0', t, s + .03); pop('n1', t, w('photographed') - .3, .35, 60); pop('n2', t, w('assumed') - .2, .3, 10); pop('n3', t, w('afternoon') - .4, .3);
+    $('n3t').textContent = t < w('night') - .1 ? 'MON 15:00' : t < w('tuesday') - .1 ? 'MON 23:00' : 'TUE 09:00'; sfx('n3a', { t: w('night') - .1, fx: 'tick' }); sfx('n3b', { t: w('tuesday') - .1, fx: 'tick' });
+    pop('n5', t, w('night'), .3, 10); glt('n4', t, w('tuesday') + .3);
+  });
+// 14 discovery
+scene(CLK('o0', 160, 190) + TILE('o1', 160, 400, 480, 480, I.brush(170), 'A visiting painter', 'ASKS A GUARD') + TILE('o2', 690, 400, 480, 480, I.camera(200), 'Photographers', "\"WE DON'T HAVE IT\"") +
+  TILE('o3', 1220, 400, 540, 480, I.glass(150), 'Empty glass case', 'IN THE STAIRWELL') + ST('o4', 1260, 230, 'Missing', 84),
+  (t, w, s) => {
+    pop('o0', t, s + .03, .3); $('o0t').textContent = 'TUE 12:00'; pop('o1', t, w('painter') - .3, .35, 60); pop('o2', t, w('photographers') - .3, .35, 60); pop('o3', t, w('empty') - .3, .35, 60); stp('o4', t, w('stairwell') + .1, -7);
+  });
+// 15 official + manhunt
+scene(TX('p0', 160, 190, 120, 'Official: ' + OR('gone')) + RING('p1', 160, 400, '#ff6b3d', 'DAYS CLOSED') + BIGN('p2', 560, 400, 'DETECTIVES · AROUND', '#7fd6ff', 150, 600) +
+  ROW('p3', 'Cars checked', 1230, 400, false, 58) + ROW('p4', 'Ship passengers', 1230, 530, false, 58),
+  (t, w, s) => {
+    glt('p0', t, s + .03); pop('p1', t, w('week') - .4, .3); ringSet('p1', t, w('week') - .3, .8, 7, 7); pop('p2', t, w('sixty') - .4, .3); cnt('p2n', t, w('sixty'), 1, 0, 60); tk('p3', t, w('cars')); tk('p4', t, w('ship'));
+  });
+// 16 newspapers + theories
+scene(ICO('q0', 160, 200, I.news(380)) + Q('q1', 620, 190, 1140, 300, 'THE NEW YORK TIMES · 1911') + ROW('q2', 'A rich American collector', 160, 590, false, 56) + ROW('q3', 'A German plot', 160, 710, false, 56) +
+  ROW('q4', 'A museum hoax', 160, 830, false, 56) + ST('q5', 1220, 690, 'Theories', 84),
+  (t, w, s) => {
+    pop('q0', t, s + .03, .35, 60); pop('q1', t, w('new') - .3, .35, 40); ty('q1t', t, w('amateur') - .1, w('amateur') + 1.4, '"...amateur Sherlock Holmeses"');
+    tk('q2', t, w('american')); tk('q3', t, w('german')); tk('q4', t, w('hoax')); stp('q5', t, w('hoax') + .4, -6);
+  });
+// 17 the poet
+scene(CH('r0', 160, 170, '// September 7, 1911') + ST('r1', 170, 240, 'Arrested', 100) + TX('r3', 160, 450, 130, 'Not a thief.') + TX('r4', 160, 610, 150, 'A ' + OR('poet')) +
+  ICO('r2', 1300, 220, I.quill(400)) + MO('r5', 160, 820, 34, 'GUILLAUME APOLLINAIRE', 'color:#e6f1f6') + MO('r6', 160, 880, 28, 'HAD ONCE CALLED FOR THE LOUVRE TO BE BURNED', 'color:#9dbccd'),
+  (t, w, s) => {
+    pop('r0', t, s + .03); stp('r1', t, w('suspect') - .2, -6); glt('r3', t, w('thief') - .3); glt('r4', t, w('poet') - .3); pop('r2', t, w('poet') - .2, .35, 60); pop('r5', t, w('guillaume') - .2, .3, 10); pop('r6', t, w('burned') - .5, .3, 10);
+  });
+// 18 statuettes, Picasso
+scene(ICO('u0', 160, 220, I.statue(170)) + ICO('u1', 370, 260, I.statue(140)) + LBL('u6', 160, 540, 'STOLEN STATUETTES', 30) + ARW('u2', 600, 400, 880, 400, '#ff6b3d') +
+  TILE('u3', 920, 190, 500, 440, I.person(200), 'Pablo Picasso', 'QUESTIONED') + TX('u4', 160, 720, 100, 'Nothing to do with it') + ST('u5', 1260, 700, 'Released', 90),
+  (t, w, s) => {
+    pop('u0', t, w('statues') - .4, .35, 60); pop('u1', t, w('statues') - .2, .35, 60); pop('u6', t, w('statues'), .3, 10); draw('u2', t, w('sold')); pop('u3', t, w('picasso') - .3, .35, 60);
+    glt('u4', t, w('neither') - .2); stp('u5', t, w('released') + .1, -6);
+  });
+// 19 the fingerprint
+scene(ICO('v0', 160, 200, I.glass(300)) + ICO('v1', 230, 300, I.fprint(160, '#ff6b3d')) + ARW('v2', 520, 480, 860, 480) +
+  DOC('v3', 900, 190, 860, 480, 'POLICE RECORD', 'PARIS · 1908–09', [['NAME   ', 'v3a', 1], ['PRINTS ', 'v3b', 1], ['PHOTO  ', 'v3c', 1]]) + TX('v4', 160, 760, 100, 'Evidence in ' + OR('plain sight')),
+  (t, w, s) => {
+    pop('v0', t, s + .03, .35, 60); pop('v1', t, w('fingerprint') - .2, .35, 20); draw('v2', t, w('prints') - .3); pop('v3', t, w('prints') - .2, .35, 50);
+    ty('v3a', t, w('peruggia'), w('peruggia') + .6, 'PERUGGIA, V.'); ty('v3b', t, w('file'), w('file') + .5, 'ON FILE'); ty('v3c', t, w('arrest'), w('arrest') + .5, 'ON FILE'); glt('v4', t, w('plain') - .4);
+  });
+// 20 never matched
+scene(PL('x0', 160, 190, 820, 270, 'FILED MAINLY BY', 'Body measurements', '#ff6b3d', 80) + PL('x1', 160, 500, 820, 270, 'NOT BY', 'Fingerprints', '#9dbccd', 80) + ICO('x2', 1120, 210, I.ruler(320)) +
+  ICO('x3', 1460, 190, I.fprint(200)) + ST('x4', 1120, 560, 'No match', 100) + MO('x5', 160, 840, 26, 'THE BERTILLON SYSTEM · PARIS POLICE IDENTIFICATION', 'color:#9dbccd'),
+  (t, w, s) => {
+    pop('x2', t, w('bertillon') - .3, .35, 60); pop('x5', t, w('bertillon'), .3, 10); pop('x0', t, w('measurements') - .5, .35, 40); pop('x1', t, w('fingerprints') - .5, .35, 40); pop('x3', t, w('print') - .3, .35, 40); stp('x4', t, w('nowhere') - .1, -7);
+  });
+// 21 police at his door
+scene(ICO('y0', 160, 210, I.door(240)) + Q('y1', 520, 190, 1240, 260, 'HIS STORY · AS REPORTED') + TX('y3', 160, 620, 100, 'They ' + OR('believed') + ' him') + ICO('y2', 1240, 560, I.trunk(460)) +
+  MO('y4', 160, 780, 32, 'THE PAINTING: IN THAT ROOM', 'color:#ff6b3d') + SVG(`<circle id="y5" cx="1470" cy="740" r="0" fill="none" stroke="#ff6b3d" stroke-width="6"/>`),
+  (t, w, s) => {
+    pop('y0', t, s + .03, .35, 60); pop('y1', t, w('overslept') - .5, .35, 30); ty('y1t', t, w('overslept') - .2, w('overslept') + 1, 'Overslept, after a night of drinking');
+    glt('y3', t, w('believed') - .3); pop('y2', t, w('painting') - .4, .35, 60); pop('y4', t, w('whole') - .4, .3, 10); pulse('y5', t, w('painting'), 30, 260);
+  });
+// 22 crowds at the empty wall
+scene(CH('z0', 160, 170, '// The Louvre reopens') + SVG(`<rect x="760" y="190" width="940" height="560" fill="#0e2232" stroke="#1b3447" stroke-width="4"/><rect id="z1" x="1070" y="250" width="320" height="440" fill="#132a3b" stroke="#9dbccd" stroke-width="4" stroke-dasharray="16 12"/>` + HOOK('z1h0', 1084, 264) + HOOK('z1h1', 1376, 264) + HOOK('z1h2', 1084, 676) + HOOK('z1h3', 1376, 676)) +
+  PEOPLE('z2', 760, 770, 4, 220, 240) + TX('z3', 160, 250, 100, 'Thousands') + TX('z4', 160, 370, 100, 'came to see') + TX('z5', 160, 490, 120, OR('nothing')) + LBL('z6', 160, 680, 'IN THE CROWD: FRANZ KAFKA', 28),
+  (t, w, s) => {
+    pop('z0', t, s + .03); glt('z3', t, w('thousands') - .2); crowd('z2', t, w('lined') - .2, 4); glt('z4', t, w('stare') - .3); glt('z5', t, w('empty') - .3); hooks('z1h', t, w('hooks') - .4); pop('z6', t, w('kafka') - .3, .3, 10);
+  });
+// 23 everywhere
+scene(TILE('aa0', 160, 200, 370, 380, I.mail(170), 'Postcards') + TILE('aa1', 570, 200, 370, 380, I.news(190), 'Front pages') + TILE('aa2', 980, 200, 370, 380, I.mic(130), 'Cabaret songs') +
+  TILE('aa3', 1390, 200, 370, 380, I.film(190), 'A short film') + TX('aa4', 160, 690, 100, 'Everyone knew ' + OR('her face')) + MO('aa5', 160, 830, 30, 'AND MOST HAD NEVER SEEN HER', 'color:#9dbccd'),
+  (t, w, s) => {
+    pop('aa0', t, w('postcards') - .3, .35, 60); pop('aa1', t, w('front') - .3, .35, 60); pop('aa2', t, w('cabaret') - .3, .35, 60); pop('aa3', t, w('film') - .3, .35, 60); glt('aa4', t, w('exactly') - .4); pop('aa5', t, w('never') - .2, .3, 10);
+  });
+// 24 28 months in a trunk, the letter
+scene(RING('ab0', 160, 230, '#ff6b3d', 'MONTHS HIDDEN') + ICO('ab1', 540, 200, I.trunk(520, true)) + LBL('ab6', 600, 610, 'FALSE BOTTOM', 30, 'color:#ff6b3d') + TX('ab3', 1200, 200, 90, 'Late 1913') +
+  ICO('ab2', 1200, 340, I.mail(260)) + LBL('ab4', 1200, 540, 'TO: ALFREDO GERI · FLORENCE', 26) + TX('ab5', 160, 760, 110, 'Signed: ' + OR('"Leonardo"')),
+  (t, w, s) => {
+    pop('ab0', t, s + .05, .3); ringSet('ab0', t, w('twenty') - .2, 1.2, 28, 28); pop('ab1', t, w('trunk') - .3, .35, 60); pop('ab6', t, w('false') - .2, .3, 10); glt('ab3', t, w('late') - .2);
+    pop('ab2', t, w('wrote') - .3, .35, 50); pop('ab4', t, w('geri') - .3, .3, 10); glt('ab5', t, w('signed') - .2); sfx('ab5', { t: w('leonardo'), fx: 'thump' });
+  });
+// 25 Florence hotel room
+scene(SVG(`<path d="M520 560 L580 470 L640 560Z M590 560 L660 440 L730 560Z M670 560 L730 480 L790 560Z" fill="#1b3447"/>` + LINE('ac0', 'M330 330 C 480 420, 700 640, 880 820', '#ff6b3d', 8) + DOT('ac1', [330, 330]) + DOT('ac2', [880, 820])) +
+  LBL('ac3', 190, 250, 'PARIS', 34) + LBL('ac4', 800, 860, 'FLORENCE', 34) + ICO('ac5', 300, 300, I.train(180)) + MO('ac9', 470, 580, 24, 'ALPS', 'color:#5d7486') +
+  TILE('ac6', 1150, 190, 610, 380, I.trunk(240, true), 'A hotel room', 'FLORENCE · DEC 10, 1913') + TILE('ac7', 1150, 610, 610, 300, I.people(200), 'Geri + Poggi', 'DEALER + UFFIZI DIRECTOR') + MO('ac8', 1150, 950, 30, 'UNWRAPPED FROM RED SILK', 'color:#ff3b47'),
+  (t, w, s) => {
+    pop('ac1', t, s + .03, .3, 0); pop('ac3', t, s + .05, .3, 10); drawP('ac0', t, w('arrived') - .4, 1.4); const k = eo(p(t, w('arrived') - .4, 1.4)); $('ac5').style.left = lerp(300, 820, k) + 'px'; $('ac5').style.top = lerp(270, 740, k) + 'px';
+    pop('ac5', t, w('arrived') - .5, .3, 0); if (t > w('arrived') - .4 && t < w('arrived') + 1) sfx('ac5', { t: w('arrived') - .4, fx: 'rattle', d: 1.4 }); pop('ac2', t, w('florence') - .2, .3, 0); pop('ac4', t, w('florence'), .3, 10);
+    pop('ac9', t, s + .2, .3, 0); pop('ac6', t, w('hotel') - .3, .35, 60); pop('ac7', t, w('geri') - .3, .35, 60); pop('ac8', t, w('silk') - .4, .3, 10);
+  });
+// 26 authenticated, price, arrest
+scene(ICO('ad0', 160, 200, I.mona(280)) + ICO('ad1', 160, 200, I.back(280)) + ST('ad7', 190, 440, 'Real', 80) + BIGN('ad2', 560, 190, 'ASKING PRICE · LIRE', '#ff6b3d', 150, 760) +
+  ROW('ad3', 'Taken to the Uffizi', 560, 500, false, 56) + ROW('ad4', 'Police called', 560, 620, false, 56) + CH('ad5', 560, 770, '// December 11, 1913') + ST('ad6', 560, 820, 'Arrested', 100) + MO('ad8', 160, 620, 24, "THE LOUVRE'S MARKS", 'color:#9dbccd'),
+  (t, w, s) => {
+    $('ad0').style.opacity = 1; flip('ad0', 'ad1', t, w('turned')); pop('ad8', t, w('markings') - .2, .3, 10); stp('ad7', t, w('real') + .05, -9); pop('ad2', t, w('asked') - .3, .3); cnt('ad2n', t, w('five'), 1.2, 0, 500000);
+    tk('ad3', t, w('uffizi')); tk('ad4', t, w('police')); pop('ad5', t, w('december') - .2, .3, 10); stp('ad6', t, w('arrested') + .1, -6);
+  });
+// 27 the motive vs the record
+scene(TX('ae0', 160, 190, 100, 'His claim: for ' + OR('Italy')) + ROW('ae1', '"Napoleon looted it"', 160, 340, true, 64) + TX('ae2', 160, 520, 90, 'The record:', 'color:#9dbccd') +
+  ROW('ae3', 'Leonardo brought it to France', 160, 640, false, 60) + ROW('ae4', 'The French king acquired it', 160, 770, false, 60) + ICO('ae6', 1420, 220, I.mona(300)),
+  (t, w, s) => {
+    glt('ae0', t, w('italy') - .5); pop('ae6', t, s + .2, .4, 60); tk('ae1', t, w('looted'), true); glt('ae2', t, w('never') - .3); tk('ae3', t, w('brought')); tk('ae4', t, w('acquired'));
+  });
+// 28 money, the sentence
+scene(ICO('af1', 1300, 190, I.mail(220)) + LBL('af2', 1270, 360, 'LETTERS TO HIS FATHER', 28) + MO('af3', 1270, 430, 28, 'HE HOPED FOR MONEY', 'color:#ff6b3d') + ICO('af5', 1300, 560, I.people(300)) + LBL('af6', 1290, 760, 'MANY ITALIANS CHEERED', 28) +
+  DOC('af0', 160, 190, 1020, 500, 'TRIBUNAL · FLORENCE', '1914 · RECONSTRUCTION', [['SENTENCE ', 'af0a', 1], ['APPEAL   ', 'af0b', 1], ['RESULT   ', 'af0c', 1]]) + TX('af4', 160, 800, 110, 'He walked ' + OR('free')),
+  (t, w, s) => {
+    pop('af1', t, w('letters') - .3, .35, 50); pop('af2', t, w('father') - .2, .3, 10); pop('af3', t, w('rich') - .3, .3, 10); pop('af5', t, w('cheered') - .3, .35, 50); pop('af6', t, w('cheered'), .3, 10);
+    pop('af0', t, w('sentenced') - .5, .35, 50); ty('af0a', t, w('sentenced'), w('sentenced') + .9, '1 YEAR 15 DAYS'); ty('af0b', t, w('appeal'), w('appeal') + .7, '≈ 7 MONTHS'); ty('af0c', t, w('already'), w('already') + .6, 'RELEASED');
+    glt('af4', t, w('free') - .5);
+  });
+// 29 the Valfierno myth
+scene(CH('ag0', 160, 170, '// 1932 · an American magazine story') + [...Array(6)].map((_, i) => ICO('ag' + (10 + i), 160 + i * 170, 240, I.mona(130))).join('') + MO('ag1', 160, 470, 34, '"THE MARQUÉS DE VALFIERNO" · 6 FAKES', 'color:#9dbccd') +
+  ST('ag2', 1240, 300, 'No evidence', 84) + TX('ag4', 160, 580, 100, 'A great ' + OR('story')) + ROW('ag3', 'Copies ever found: 0', 160, 740, true, 64),
+  (t, w, s) => {
+    pop('ag0', t, s + .03); for (let i = 0; i < 6; i++) { pop('ag' + (10 + i), t, w('six') + i * .12, .3, 40); } sfx('ag10', { t: w('six'), fx: 'tick' }); pop('ag1', t, w('marqu') - .2, .3, 10);
+    glt('ag4', t, w('great') - .3); stp('ag2', t, w('evidence') + .05, -7); tk('ag3', t, w('none'), true); if (t > w('none')) dim(['ag10', 'ag11', 'ag12', 'ag13', 'ag14', 'ag15'], t, w('none'), .2);
+  });
+// 30 back to the Louvre
+scene(CH('ah0', 160, 170, '// Florence · Rome · Milan') + ICO('ah1', 160, 260, I.louvre(580)) + LBL('ah2', 160, 520, 'BACK: JANUARY 1914', 34) + BIGN('ah3', 820, 190, 'VISITORS · FIRST 2 DAYS', '#ff6b3d', 150, 940) +
+  TX('ah4', 820, 540, 90, 'Today: ' + OR('millions') + ' a year') + PEOPLE('ah5', 820, 700, 4, 200, 230),
+  (t, w, s) => {
+    pop('ah0', t, s + .03); pop('ah1', t, w('returned') - .3, .35, 60); pop('ah2', t, w('january') - .2, .3, 10); pop('ah3', t, w('first') - .4, .3); cnt('ah3n', t, w('hundred'), 1.2, 0, 100000, v => num(v) + '+');
+    glt('ah4', t, w('today') - .2); crowd('ah5', t, w('line') - .3, 4);
+  });
+// 31 what became of him, what is unknown
+scene(TILE('ai0', 160, 200, 460, 420, I.helmet(220), 'World War I', 'ITALIAN ARMY') + TILE('ai1', 680, 200, 460, 420, I.brush(170), 'Painter-decorator', 'BACK IN FRANCE') +
+  TILE('ai2', 1200, 200, 560, 420, I.cake(180), 'Died 1925', 'ON HIS 44TH BIRTHDAY') + TX('ai3', 160, 700, 100, 'Alone? And why?') + ICO('ai4', 1480, 660, I.qmark(240)) + MO('ai5', 160, 850, 30, 'NEVER FULLY SETTLED', 'color:#ff6b3d'),
+  (t, w, s) => {
+    pop('ai0', t, w('war') - .4, .35, 60); pop('ai1', t, w('decorator') - .4, .35, 60); pop('ai2', t, w('died') - .3, .35, 60); glt('ai3', t, w('alone') - .3); pop('ai4', t, w('planned') - .3, .35, 40); pop('ai5', t, w('settled') - .3, .3, 10);
+  });
+// 32 the twist
+scene(TX('aj0', 160, 190, 90, 'He wanted to take her home', 'color:#9dbccd') + TX('aj1', 160, 320, 130, 'He gave her to') + TX('aj2', 160, 470, 180, OR('the world')) + ICO('aj3', 1330, 190, I.mona(360)) +
+  TX('aj4', 160, 780, 100, 'The most famous painting on ' + OR('Earth')),
+  (t, w, s) => {
+    glt('aj0', t, s + .03); glt('aj1', t, w('instead') - .2); glt('aj2', t, w('world') - .3); pop('aj3', t, w('world') - .2, .4, 60); $('aj3').style.filter = `drop-shadow(0 0 ${20 + 20 * Math.sin(t * 3)}px rgba(255,107,61,.5))`;
+    glt('aj4', t, w('famous') - .4); sfx('aj4', { t: w('earth'), fx: 'thump' });
+  });
+// 33 CTA
+scene(TILE('ak0', 160, 200, 500, 500, I.wrench(190), 'The plumber<br>at the door') + TILE('ak1', 710, 200, 500, 500, I.quill(200), 'The poet<br>arrested') + TILE('ak2', 1260, 200, 500, 500, I.trunk(260), 'The trunk<br>in the room') +
+  TX('ak3', 160, 780, 110, 'Tell me in the ' + OR('comments')) + MO('ak4', 160, 930, 30, 'SOURCES IN THE DESCRIPTION', 'color:#9dbccd'),
+  (t, w, s) => {
+    pop('ak0', t, s + .05, .35, 70); pop('ak1', t, w('poet') - .3, .35, 70); pop('ak2', t, w('trunk') - .3, .35, 70); glt('ak3', t, w('comments') - .4); pop('ak4', t, w('sources') - .2, .3, 10);
+  });
+// ---- build DOM
+if (SC.length !== B.length) console.error('SCENES ' + SC.length + ' vs BLOCKS ' + B.length);
+const host = $('scenes');
+SC.forEach((sc, i) => { const d = document.createElement('div'); d.className = 'scene'; d.id = 's' + i; d.innerHTML = sc.html; host.appendChild(d); sc.el = d; });
+const SCT = SC.map((_, i) => i === 0 ? 0 : S[i]).concat([DUR]);
+
+const gc = $('grain'), gx = gc.getContext('2d'); const gimg = gx.createImageData(640, 360);
+function grain(f) { let s = f * 9301 + 49297; const d = gimg.data; for (let i = 0; i < d.length; i += 4) { s = (s * 1103515245 + 12345) & 0x7fffffff; const v = s >> 23; d[i] = d[i + 1] = d[i + 2] = v; d[i + 3] = 255; } gx.putImageData(gimg, 0, 0); }
+
+function render(t) {
+  const f = Math.round(t * 30);
+  let gl = 0;
+  $('flash').style.opacity = 0; $('scenes').style.transform = '';
+  for (let i = 0; i < SC.length; i++) {
+    const a = SCT[i], b = SCT[i + 1];
+    const vis = t >= a - 0.001 && t < b;
+    const el = SC[i].el;
+    el.style.display = vis ? 'block' : 'none';
+    if (!vis) continue;
+    const k = (t - a) / (b - a);
+    const sinceCut = t - a;
+    let jx = 0; if (i > 0 && sinceCut < .22) { gl = 1 - sinceCut / .22; jx = (rnd(f) - .5) * 60 * gl; }
+    el.style.opacity = i === 0 ? p(t, 0, .3) : 1;
+    el.style.transform = `translateX(${jx}px) scale(${1 + k * .035})`;
+    const bi = i; SC[i].run(t, (pre, n = 0) => W(bi, pre, n), S[i]);
+  }
+  if (gl > 0) $('flash').style.opacity = Math.max(+$('flash').style.opacity, gl * .5);
+  $('stage').style.filter = gl > 0 ? `hue-rotate(${(rnd(f + 3) - .5) * 40 * gl}deg)` : 'none';
+  grain(f % 12);
+  $('grain').style.transform = `translate(${rnd(f) * 40}px,${rnd(f + 1) * 40}px)`;
+  $('hud').style.opacity = p(t, .3, .4);
+}
+window.seek = t => render(t);
+window.collectSFX = () => { for (let i = 0; i < SC.length; i++) { render(S[i] + B[i].dur * .5); } const ev = Object.values(SFX); for (let i = 1; i < SC.length; i++) { ev.push({ t: S[i], fx: 'whoosh' }, { t: S[i], fx: 'glitch' }); } return ev.sort((a, b) => a.t - b.t); };
+render(0);
+</script>
+</body></html>

@@ -196,3 +196,9 @@ AI line, 3 hashtags (#Shorts #TrueCrime #<Topic>).
   First voice pass came out at 7:30: extended blocks + 1 new block to reach 8:03 (aim for ~1,330 words with this voice). Long render 8:03 ≈ 35 min
   with 3 native Shorts rendering in parallel. Cross-section tunnel helper `TUN()` and cell camera `FEED()` are in `episodes/2026-12-06-el-chapo-tunnel/scenes_long.js`.
   Question comment posted and pinned on the Anna Delvey long.
+- 2026-12-07 (Mona Lisa 1911 run): all 5 scheduled. The long's first gcPrep failed with "title did not stick" because the page had not been
+  clicked first: always click an empty spot (e.g. 400,560) after each navigate, before pasting. In the hidden pane, gcFinish does not see the
+  "Ainda estamos verificando" popup (its innerText is empty): click its Ok by screenshot (≈ 536,389), then a small watcher clicks Programar once
+  "Verificações concluídas" appears. Uploaded the last two Shorts in parallel in a second tab. Switching channel in one tab did NOT switch the
+  other tab: switch every open Studio tab back to You Were There POV (or close the extra tab). The El Chapo watch page stayed a grey skeleton in
+  the pane (twice), so no question comment was posted today. Voice 34 blocks in 4 workers (`vw.py a b`) ≈ 1 min; long render 8:17 ≈ 22 min.

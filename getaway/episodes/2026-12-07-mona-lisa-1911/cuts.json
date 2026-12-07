@@ -1,0 +1,8 @@
+[
+ {
+  "slug": "plumber",
+  "hook": ["A LOCKED", "*DOOR*"],
+  "intro": "The man who stole the Mona Lisa hit a locked door on his way out. Here's who opened it.",
+  "segments": [[152.5, 179.3]]
+ }
+]
