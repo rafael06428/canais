@@ -49,6 +49,7 @@ Read `getaway/state.json` → stop quietly if today's long video was already mad
 (`mcp__remote-devices__Claude_Browser__tabs_context`); if not, notify the owner (PushNotification, Portuguese) and stop.
 
 ### 1. Topic and research
+**Weekly analyst input:** before choosing the topic, the cuts and the titles, read `getaway/insights.md` and follow its "Rules for next week" (the owner's rules in this file always win).
 Take the next topic from `getaway/topics.json`. Do **6+ searches/fetches** on reliable sources (court records, FBI vault, major newspapers,
 museum sites, books, Wikipedia only as a map to primary sources). Write down names, dates, numbers, quotes (short) and **what is disputed**.
 Find the **twist** (the myth vs the record, the detail nobody remembers, the open question). That twist is the title, the thumbnail and the last line.

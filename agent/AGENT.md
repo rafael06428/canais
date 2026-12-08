@@ -107,6 +107,7 @@ and `edge-tts --proxy "$HTTPS_PROXY" --text test --write-media /tmp/t.mp3`.
 If either is refused by the proxy, stop. Send the owner one PushNotification saying which domain must be allowed in Claude Settings > Capabilities (`image.pollinations.ai`, `speech.platform.bing.com`).
 
 ### 1. Pick today's topic (automatic)
+**Weekly analyst input:** before choosing the topic and the Shorts, read `agent/insights.md` and follow its "Rules for next week" (the owner's rules in this file always win).
 - If `agent/topics_done.json` already has an entry with today's date (America/Sao_Paulo), a video was already published today: stop quietly (no notification).
 - Read `agent/topics_done.json` and never repeat a topic.
 - **Topic chosen by the owner:** if `agent/topic_queue.json` exists, take the first item whose `date` is today or earlier (or that has no `date`) and isn't in `topics_done.json`. Use it as today's topic, follow its `notes`, still do the 6+ research calls, and remove it from the queue in the wrap-up commit. If the queue is empty, choose the topic automatically as below.

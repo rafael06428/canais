@@ -24,5 +24,18 @@
   "topic_queue": "getaway/topics.json (queue)",
   "daily_agent_time": "08:07 Brasília",
   "since": "2026-11-27"
+ },
+ {
+  "name": "RAFAEL BARROS",
+  "handle": "@rafaelbarros3493",
+  "channel_id": "UCSaPV51Mn7DWdOtc_gcilNw",
+  "language": null,
+  "niche": "personal channel of the Google account, no content (found 2026-11-29 in 'Mudar de conta')",
+  "agent_dir": null,
+  "agent_file": null,
+  "topics_done": null,
+  "topic_queue": null,
+  "daily_agent_time": null,
+  "since": null
  }
 ]

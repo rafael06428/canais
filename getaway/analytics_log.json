@@ -1,0 +1,52 @@
+[
+ {
+  "week_ending": "2026-11-28",
+  "channel": {
+   "views": 42,
+   "watch_hours": 0.2,
+   "subs_total": 0,
+   "impressions": 1058,
+   "ctr_pct": 0.6
+  }
+ },
+ {
+  "week_ending": "2026-12-05",
+  "channel": {
+   "views_week": 457,
+   "watch_hours_week": 1.3,
+   "impressions_week": 3215,
+   "subs_total": 0,
+   "lifetime_ctr_pct": 0.5,
+   "lifetime_avg_pct_viewed": 21.2,
+   "traffic": {
+    "shorts_feed": 73.5,
+    "yt_search": 11.6,
+    "browse": 6.4,
+    "suggested": 3.5
+   }
+  },
+  "best": [
+   [
+    "\"There Is No Innocent Explanation\": Madoff's Arrest (short)",
+    102
+   ],
+   [
+    "5 MH370 Facts That Sound Made Up (short)",
+    48
+   ],
+   [
+    "POV: You're the Alcatraz Guard Who Found the Fake Heads (short)",
+    47
+   ]
+  ],
+  "longs_avg_pct": {
+   "Theranos": 1.9,
+   "Fyre": 3.5,
+   "Alcatraz": 5.0,
+   "Madoff": 5.2,
+   "MH370": 20.6,
+   "DB Cooper": 20.0
+  },
+  "note": "condensed from the 2026-12-07 analyst run"
+ }
+]
