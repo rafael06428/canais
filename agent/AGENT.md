@@ -372,6 +372,21 @@ In the **built-in browser** (`mcp__remote-devices__Claude_Browser__*`), tab on `
   For every Short, taking 2 screenshots right after `__shot = true` let gcSchedule find the calendar on the first try.
 - Related-video picker sometimes opens empty: wait 7 s and screenshot before clicking the first tile; reload the edit page to confirm it saved.
 
+**Notes from 2026-12-08 (Krakatoa 1883, first volcano cartoon episode, everything worked end to end in ~3 h):**
+- New 1883 cartoon pieces (engine.js): background `strait` (Sunda Strait: sea + far hills; `coast`/`coastY` sandy shore in front, `palms: [x...]`,
+  `huts: [[x, y, s]...]` stilt houses, `ashsky` 0-1 darkens the sky); items `volcano` (3-peak island; `plume` 0-3 ash column + umbrella,
+  `at` burst, `bolts` lightning in the plume, `half: true` = Rakata's broken cliff after the collapse, `rock: true` = black new island),
+  `swell` (tsunami wall rising from the horizon: `at`, `dur`, `y`, `h`, `down`), `surge` (pyroclastic cloud rolling over the sea: `at`, `dur`,
+  `y`, `x0`/`x1`). Town/map/globe/pumice/jungle/Munch-frame raw helpers are in `episodes/2026-12-08-krakatoa-1883.build.py`; standalone
+  Shorts live in a separate `*-standalones.py` the builder execs (inserted at positions 1 and 3).
+- Don't use the `blast` item for a volcano: its white mushroom reads as a nuclear bomb. A 0.25 s white flash raw rect + `shake` works.
+- Choice bubbles side by side (x 380 / 900) get cut in the 9:16 crop: stack them (x 540, y 150 and x 750, y 300). In coast scenes put
+  ships first, then the town raw at y offset +120 so houses sit on the beach, not on the water.
+- Shorts list (12-08): winners 3-10 days old with 500+: only "The Sherlock Holmes Writer..." (861); copied as "The Frankenstein Writer Who
+  Was Trapped Indoors by a Volcano". The Shorts list's "next page" button did nothing (same 30 rows).
+- Publish flow exactly as 12-03/12-07 (upload.js + helpers pasted once, long, then 6 Shorts with runJob/finishShort, then subtitles via
+  `__pickedEl`, pinned comment, related video): no drafts, no retries. Long render 2 workers + Shorts in parallel took ~65 min.
+
 The thumbnail upload is skipped automatically until the channel is phone-verified. Once it is verified, the custom thumbnail goes up with the long video.
 
 ### 5. Wrap up

@@ -1,0 +1,3546 @@
+{
+ "slug": "krakatoa-1883",
+ "title": "24 Hours at Krakatoa, 1883",
+ "title_yt": "24 Hours at Krakatoa, 1883: Would You Have Survived?",
+ "description": "August 26 to 28, 1883. You're a 24-year-old clerk on the steamship Loudon, crossing the Sunda Strait between Java and Sumatra, when Krakatoa begins its final eruption. Hour by hour: the stop at Anjer, a night at anchor off Telok Betong, the giant wave at 7 AM, the loudest sound in recorded history at 10:02, and a darkness at noon thick with falling ash. Would you have survived Krakatoa?\n\n{CHAPTERS}\n\nSources: Wikipedia, 1883 eruption of Krakatoa and Gouverneur Generaal Loudon (ship); NOAA NCEI, On this day: the historic Krakatau eruption of 1883; Scientific American, August 27, 1883: Krakatoa (Charles Bal and Loudon logs); Scholastic, Krakatoa eyewitness accounts (Mrs. Beyerinck, Merak); Futility Closet, the Berouw; Mental Floss, 10 facts about Krakatoa's 1883 eruption; History Hit, 10 facts about the eruption of Krakatoa. Where accounts disagree on exact times and numbers, the narration says \"about\".\n\nAnimated story based on historical accounts. Narration is AI-generated.\n\n#History #POV #Krakatoa #Volcano",
+ "tags": [
+  "krakatoa",
+  "krakatoa 1883",
+  "krakatau",
+  "volcano",
+  "tsunami",
+  "loudest sound in history",
+  "sunda strait",
+  "anak krakatau",
+  "berouw",
+  "volcanic eruption",
+  "would you survive",
+  "history",
+  "pov history",
+  "animated history",
+  "true story"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "thumb_text": "THE LOUDEST\nSOUND EVER",
+ "thumb_scene": 0,
+ "thumb_t": 3.0,
+ "thumb_dx": 300,
+ "title_card": {
+  "after_scene": 4,
+  "lines": [
+   "24 HOURS AT KRAKATOA",
+   "WOULD YOU HAVE SURVIVED?"
+  ]
+ },
+ "style": "cartoon",
+ "chapters": [
+  {
+   "title": "",
+   "yt_chapter": "Intro",
+   "scenes": [
+    {
+     "text": "Twenty-four hours from now, you'll hear the loudest sound in recorded history. And waves as tall as an eight-story building will sweep the coast around you.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "volcano",
+        "x": 640,
+        "y": 440,
+        "s": 0.9,
+        "plume": 3,
+        "bolts": true
+       },
+       {
+        "k": "ship",
+        "cargo": true,
+        "name": "LOUDON",
+        "hullc": "#2a2a2e",
+        "funnelc": "#1a1a1a",
+        "band": "#e8c14a",
+        "x": 980,
+        "y": 520,
+        "s": 0.5
+       }
+      ],
+      "time": "dusk",
+      "horizon": 440,
+      "ashsky": 0.4,
+      "badge": [
+       "AUG 26, 1883",
+       "SUNDA STRAIT"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "It's August, 1883, in the Dutch East Indies. You're twenty-four, a clerk from Batavia, on a steamship crossing the strait between Java and Sumatra.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "coat": "#efe9da",
+         "hatc": "#cdb98a",
+         "beard": 0,
+         "scarf": "#2f5d8c",
+         "hair": "#6b4a2a"
+        },
+        "face": "calm"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "AUG 26, 1883",
+       "SUNDA STRAIT"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Remember one order, given by a ship's captain the next morning: turn the bow into the wave. It's the reason some people lived to tell this story.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "ship",
+        "cargo": true,
+        "name": "LOUDON",
+        "hullc": "#2a2a2e",
+        "funnelc": "#1a1a1a",
+        "band": "#e8c14a",
+        "x": 640,
+        "y": 520,
+        "s": 0.75
+       },
+       {
+        "k": "text",
+        "text": "INTO THE WAVE",
+        "fs": 56,
+        "y": 160,
+        "c": "#e8c14a",
+        "at": "@turn"
+       }
+      ],
+      "time": "dawn",
+      "horizon": 440,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Hour by hour, you'll face the choices people faced around Krakatoa. And by the end, you'll know whether you would have survived.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "volcano",
+        "x": 640,
+        "y": 440,
+        "s": 0.9,
+        "plume": 2
+       }
+      ],
+      "time": "dusk",
+      "horizon": 440,
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "MAY 1883  ·  THE MOUNTAIN WAKES",
+   "yt_chapter": "May 1883: The mountain wakes",
+   "scenes": [
+    {
+     "text": "Three months earlier, Krakatoa is a green island in the middle of the strait, with three volcanic peaks. It hasn't erupted in two hundred years.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "volcano",
+        "x": 640,
+        "y": 450,
+        "s": 1.1
+       }
+      ],
+      "time": "day",
+      "horizon": 450,
+      "badge": [
+       "MAY 1883",
+       "KRAKATOA"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Here it is on the map. Sumatra to the north, Java to the east, and busy shipping lanes all around.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#2f6f8f\"/><path d=\"M-20 -20 L700 -20 Q620 80 560 160 Q480 230 380 260 Q250 300 120 360 L-20 400Z\" fill=\"#c9b88a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M700 360 Q760 330 820 360 Q900 420 1000 440 Q1140 460 1300 470 L1300 740 L640 740 Q660 560 700 360Z\" fill=\"#c9b88a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><circle cx=\"560\" cy=\"420\" r=\"26\" fill=\"#6a5a4e\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><text x=\"560\" y=\"480\" text-anchor=\"middle\" font-size=\"28\" font-weight=\"bold\" fill=\"#f3efe6\">KRAKATOA</text><text x=\"200\" y=\"120\" font-size=\"36\" font-weight=\"bold\" fill=\"#2a2018\">SUMATRA</text><text x=\"980\" y=\"600\" font-size=\"36\" font-weight=\"bold\" fill=\"#2a2018\">JAVA</text><circle cx=\"610\" cy=\"80\" r=\"12\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><text x=\"630\" y=\"70\" font-size=\"26\" font-weight=\"bold\" fill=\"#2a2018\">TELOK BETONG</text><circle cx=\"770\" cy=\"400\" r=\"12\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><text x=\"790\" y=\"390\" font-size=\"26\" font-weight=\"bold\" fill=\"#2a2018\">ANJER</text><circle cx=\"820\" cy=\"350\" r=\"10\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><text x=\"830\" y=\"330\" font-size=\"24\" font-weight=\"bold\" fill=\"#2a2018\">MERAK</text><circle cx=\"420\" cy=\"250\" r=\"10\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><text x=\"300\" y=\"225\" font-size=\"24\" font-weight=\"bold\" fill=\"#2a2018\">KETIMBANG</text><circle cx=\"1180\" cy=\"440\" r=\"12\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><text x=\"1080\" y=\"510\" font-size=\"26\" font-weight=\"bold\" fill=\"#2a2018\">BATAVIA</text></g>"
+       }
+      ],
+      "color": "#2f6f8f",
+      "focus": 600
+     }
+    },
+    {
+     "text": "On May twentieth, it wakes up. The captain of a German warship sees a cloud of ash rising miles into the sky.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "volcano",
+        "x": 760,
+        "y": 450,
+        "s": 0.7,
+        "plume": 1,
+        "at": 0
+       },
+       {
+        "k": "ship",
+        "x": 300,
+        "y": 520,
+        "s": 0.45,
+        "cargo": true,
+        "hullc": "#3a3a3a",
+        "name": "ELISABETH"
+       }
+      ],
+      "time": "day",
+      "horizon": 450,
+      "badge": [
+       "MAY 20, 1883",
+       null
+      ],
+      "focus": 520
+     }
+    },
+    {
+     "text": "People in Batavia, more than a hundred kilometers away, hear booms like cannon fire.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,40) scale(1)\"><rect y=\"560\" width=\"1280\" height=\"200\" fill=\"#c8b48a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"60\" y=\"470\" width=\"140\" height=\"90\" fill=\"#e9e2d0\"/><path d=\"M50 470 L130.0 430 L210 470Z\" fill=\"#9a4a3a\"/><rect x=\"240\" y=\"480\" width=\"120\" height=\"80\" fill=\"#d8c8a0\"/><path d=\"M230 480 L300.0 440 L370 480Z\" fill=\"#9a4a3a\"/><rect x=\"400\" y=\"465\" width=\"160\" height=\"95\" fill=\"#efe9da\"/><path d=\"M390 465 L480.0 425 L570 465Z\" fill=\"#9a4a3a\"/><rect x=\"860\" y=\"475\" width=\"130\" height=\"85\" fill=\"#e9e2d0\"/><path d=\"M850 475 L925.0 435 L1000 475Z\" fill=\"#9a4a3a\"/><rect x=\"1030\" y=\"468\" width=\"170\" height=\"92\" fill=\"#d8c8a0\"/><path d=\"M1020 468 L1115.0 428 L1210 468Z\" fill=\"#9a4a3a\"/></g><path d=\"M600 560 L600 470 L640 440 L680 470 L680 560Z\" fill=\"#efe9da\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"560\" y=\"560\" width=\"160\" height=\"14\" fill=\"#6b4226\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g>"
+       },
+       {
+        "k": "p",
+        "role": "kaw",
+        "x": 380,
+        "y": 660,
+        "s": 0.9,
+        "look": {
+         "fur": 0,
+         "coat": "#3a5a7a",
+         "hair": "#1f1a14"
+        },
+        "face": "look"
+       },
+       {
+        "k": "p",
+        "role": "kawwoman",
+        "x": 880,
+        "y": 660,
+        "s": 0.9,
+        "look": {
+         "fur": 0,
+         "dress": "#8a3a3a"
+        },
+        "face": "worry",
+        "flip": true
+       },
+       {
+        "k": "text",
+        "text": "BOOM",
+        "fs": 64,
+        "y": 160,
+        "c": "#b8322a",
+        "at": 1.0
+       }
+      ],
+      "color": "#bfe3f2",
+      "focus": 640
+     }
+    },
+    {
+     "text": "A week later, curious tourists pay for a steamer trip to see it up close. They climb the slopes, through white dust, while the crater roars every few minutes.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "volcano",
+        "x": 640,
+        "y": 470,
+        "s": 1.3,
+        "plume": 1
+       },
+       {
+        "k": "ship",
+        "x": 1080,
+        "y": 560,
+        "s": 0.35,
+        "steamer": true
+       }
+      ],
+      "time": "day",
+      "horizon": 470,
+      "bubble": {
+       "text": "AMAZING!",
+       "x": 300,
+       "y": 200,
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Then, for three months, it smokes and rumbles. Ships sail past. Life on the coast goes on.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "volcano",
+        "x": 640,
+        "y": 440,
+        "s": 0.7,
+        "plume": 1
+       },
+       {
+        "k": "ship",
+        "sails": "set",
+        "x": 300,
+        "y": 500,
+        "s": 0.45
+       },
+       {
+        "k": "boat",
+        "x": 1000,
+        "y": 600,
+        "s": 0.6
+       }
+      ],
+      "time": "day",
+      "horizon": 440,
+      "coast": true,
+      "coastY": 640,
+      "palms": [
+       60
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "AUG 26, 1 PM  ·  THE ROAR",
+   "yt_chapter": "Aug 26, 1 PM: The roar",
+   "scenes": [
+    {
+     "text": "Sunday, August twenty-sixth. That morning you boarded the steamer Loudon in Batavia, bound for the port of Telok Betong, on Sumatra.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "ship",
+        "cargo": true,
+        "name": "LOUDON",
+        "hullc": "#2a2a2e",
+        "funnelc": "#1a1a1a",
+        "band": "#e8c14a",
+        "x": 640,
+        "y": 520,
+        "s": 0.8
+       }
+      ],
+      "time": "day",
+      "horizon": 440,
+      "badge": [
+       "AUG 26, 1883",
+       "BATAVIA"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Her captain is Johan Lindemann. Passengers and cargo crowd her decks.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "johnsen",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "coat": "#f3f3ee",
+         "hatc": "#1d2f4f",
+         "hair": "#8a7a5a"
+        },
+        "face": "stern"
+       },
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 330,
+        "y": 660,
+        "s": 0.95,
+        "look": {
+         "coat": "#f3f3ee",
+         "capc": "#1d2f4f",
+         "beard": 0
+        }
+       },
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 960,
+        "y": 660,
+        "s": 0.95,
+        "look": {
+         "coat": "#efe9da",
+         "hatc": "#cdb98a",
+         "beard": 0,
+         "scarf": "#2f5d8c",
+         "hair": "#6b4a2a"
+        },
+        "flip": true
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "At about one in the afternoon, Krakatoa begins its final eruption. Within an hour, a black cloud is rising more than twenty-five kilometers into the sky.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "volcano",
+        "x": 640,
+        "y": 450,
+        "s": 0.8,
+        "plume": 2,
+        "at": 0.5
+       },
+       {
+        "k": "count",
+        "to": 27,
+        "at": 2.5,
+        "dur": 1.2,
+        "fs": 80,
+        "y": 590,
+        "post": " KM HIGH"
+       }
+      ],
+      "time": "day",
+      "horizon": 450,
+      "ashsky": 0.2,
+      "badge": [
+       "AUG 26, 1883",
+       "1 PM"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "At two, the Loudon stops at Anjer, a busy little port on Java's west coast, with a lighthouse, a hotel and a telegraph office.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "ship",
+        "cargo": true,
+        "name": "LOUDON",
+        "hullc": "#2a2a2e",
+        "funnelc": "#1a1a1a",
+        "band": "#e8c14a",
+        "x": 860,
+        "y": 560,
+        "s": 0.45
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,120) scale(1)\"><rect y=\"560\" width=\"1280\" height=\"200\" fill=\"#c8b48a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"60\" y=\"470\" width=\"140\" height=\"90\" fill=\"#e9e2d0\"/><path d=\"M50 470 L130.0 430 L210 470Z\" fill=\"#9a4a3a\"/><rect x=\"240\" y=\"480\" width=\"120\" height=\"80\" fill=\"#d8c8a0\"/><path d=\"M230 480 L300.0 440 L370 480Z\" fill=\"#9a4a3a\"/><rect x=\"400\" y=\"465\" width=\"160\" height=\"95\" fill=\"#efe9da\"/><path d=\"M390 465 L480.0 425 L570 465Z\" fill=\"#9a4a3a\"/></g><path d=\"M600 560 L600 470 L640 440 L680 470 L680 560Z\" fill=\"#efe9da\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"560\" y=\"560\" width=\"160\" height=\"14\" fill=\"#6b4226\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g>"
+       },
+       {
+        "k": "lighthouse",
+        "x": 1120,
+        "y": 650,
+        "s": 0.7
+       }
+      ],
+      "time": "day",
+      "horizon": 440,
+      "coast": true,
+      "coastY": 600,
+      "palms": [
+       40
+      ],
+      "badge": [
+       "AUG 26, 1883",
+       "ANJER, 2 PM"
+      ],
+      "focus": 600
+     }
+    },
+    {
+     "text": "Here's your first choice. Anjer feels safe. The volcano is fifty kilometers away. Get off and wait it out in town, or stay aboard the Loudon?",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 640,
+        "y": 650,
+        "s": 1.15,
+        "look": {
+         "coat": "#efe9da",
+         "hatc": "#cdb98a",
+         "beard": 0,
+         "scarf": "#2f5d8c",
+         "hair": "#6b4a2a"
+        },
+        "face": "look"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "GET OFF?",
+       "x": 540,
+       "y": 150,
+       "tail": "right"
+      },
+      "bubble2": {
+       "text": "STAY?",
+       "x": 750,
+       "y": 300,
+       "at": 2.5,
+       "tail": "left"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "You stay aboard. At two forty-five, the Loudon sails on toward Sumatra. Remember Anjer. By tomorrow morning, it will be gone.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "ship",
+        "cargo": true,
+        "name": "LOUDON",
+        "hullc": "#2a2a2e",
+        "funnelc": "#1a1a1a",
+        "band": "#e8c14a",
+        "x": 1000,
+        "y": 560,
+        "s": 0.45,
+        "dx": -300,
+        "dxDur": 8,
+        "flip": true
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,120) scale(1)\"><rect y=\"560\" width=\"1280\" height=\"200\" fill=\"#c8b48a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"60\" y=\"470\" width=\"140\" height=\"90\" fill=\"#e9e2d0\"/><path d=\"M50 470 L130.0 430 L210 470Z\" fill=\"#9a4a3a\"/><rect x=\"240\" y=\"480\" width=\"120\" height=\"80\" fill=\"#d8c8a0\"/><path d=\"M230 480 L300.0 440 L370 480Z\" fill=\"#9a4a3a\"/><rect x=\"400\" y=\"465\" width=\"160\" height=\"95\" fill=\"#efe9da\"/><path d=\"M390 465 L480.0 425 L570 465Z\" fill=\"#9a4a3a\"/></g><path d=\"M600 560 L600 470 L640 440 L680 470 L680 560Z\" fill=\"#efe9da\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"560\" y=\"560\" width=\"160\" height=\"14\" fill=\"#6b4226\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g>"
+       },
+       {
+        "k": "lighthouse",
+        "x": 1120,
+        "y": 650,
+        "s": 0.7
+       }
+      ],
+      "time": "day",
+      "horizon": 440,
+      "coast": true,
+      "coastY": 600,
+      "palms": [
+       40
+      ],
+      "focus": 600
+     }
+    }
+   ]
+  },
+  {
+   "title": "AUG 26, 3 PM  ·  A CRACKLING SKY",
+   "yt_chapter": "Aug 26, 3 PM: A crackling sky",
+   "scenes": [
+    {
+     "text": "Out in the strait, Captain William Watson of the British sailing ship Charles Bal hears it too.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "ship",
+        "sails": "set",
+        "x": 640,
+        "y": 500,
+        "s": 0.8
+       },
+       {
+        "k": "volcano",
+        "x": 160,
+        "y": 440,
+        "s": 0.5,
+        "plume": 2
+       }
+      ],
+      "time": "day",
+      "horizon": 440,
+      "ashsky": 0.3,
+      "badge": [
+       "AUG 26, 1883",
+       "3:30 PM"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "He writes in his log: a strange sound, as of a mighty, crackling fire.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "p",
+        "role": "herndon",
+        "x": 380,
+        "y": 660,
+        "s": 1.1,
+        "pose": "write",
+        "face": "worry"
+       },
+       {
+        "k": "paper",
+        "title": "CHARLES BAL - LOG",
+        "sub": "a mighty, crackling fire",
+        "at": 0.6,
+        "rot": -3
+       }
+      ],
+      "color": "#8a6a4a",
+      "focus": 520
+     }
+    },
+    {
+     "text": "By five o'clock, the explosions can be heard all across Java.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,40) scale(1)\"><rect y=\"560\" width=\"1280\" height=\"200\" fill=\"#c8b48a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"60\" y=\"470\" width=\"140\" height=\"90\" fill=\"#e9e2d0\"/><path d=\"M50 470 L130.0 430 L210 470Z\" fill=\"#9a4a3a\"/><rect x=\"240\" y=\"480\" width=\"120\" height=\"80\" fill=\"#d8c8a0\"/><path d=\"M230 480 L300.0 440 L370 480Z\" fill=\"#9a4a3a\"/><rect x=\"400\" y=\"465\" width=\"160\" height=\"95\" fill=\"#efe9da\"/><path d=\"M390 465 L480.0 425 L570 465Z\" fill=\"#9a4a3a\"/><rect x=\"860\" y=\"475\" width=\"130\" height=\"85\" fill=\"#e9e2d0\"/><path d=\"M850 475 L925.0 435 L1000 475Z\" fill=\"#9a4a3a\"/><rect x=\"1030\" y=\"468\" width=\"170\" height=\"92\" fill=\"#d8c8a0\"/><path d=\"M1020 468 L1115.0 428 L1210 468Z\" fill=\"#9a4a3a\"/></g><path d=\"M600 560 L600 470 L640 440 L680 470 L680 560Z\" fill=\"#efe9da\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"560\" y=\"560\" width=\"160\" height=\"14\" fill=\"#6b4226\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g>"
+       },
+       {
+        "k": "p",
+        "role": "kaw",
+        "x": 640,
+        "y": 660,
+        "s": 1,
+        "look": {
+         "fur": 0,
+         "coat": "#3a5a7a",
+         "hair": "#1f1a14"
+        },
+        "face": "shock",
+        "pose": "cover"
+       },
+       {
+        "k": "text",
+        "text": "BOOM",
+        "fs": 64,
+        "y": 160,
+        "c": "#b8322a",
+        "at": 0.6
+       },
+       {
+        "k": "text",
+        "text": "BOOM",
+        "fs": 50,
+        "y": 260,
+        "c": "#b8322a",
+        "at": 1.6
+       }
+      ],
+      "color": "#9aa3a8",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Ash and small stones start falling on your deck. Warm pumice, light as a sponge, rattles on the planks.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "coat": "#efe9da",
+         "hatc": "#cdb98a",
+         "beard": 0,
+         "scarf": "#2f5d8c",
+         "hair": "#6b4a2a"
+        },
+        "face": "worry",
+        "pose": "cover"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,60) scale(1)\"><ellipse cx=\"200\" cy=\"520\" rx=\"26\" ry=\"14\" fill=\"#d8d2c4\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"330\" cy=\"560\" rx=\"18\" ry=\"10\" fill=\"#d8d2c4\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"460\" cy=\"530\" rx=\"30\" ry=\"16\" fill=\"#d8d2c4\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"610\" cy=\"575\" rx=\"22\" ry=\"12\" fill=\"#d8d2c4\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"760\" cy=\"540\" rx=\"28\" ry=\"15\" fill=\"#d8d2c4\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"900\" cy=\"580\" rx=\"20\" ry=\"11\" fill=\"#d8d2c4\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"1040\" cy=\"530\" rx=\"24\" ry=\"13\" fill=\"#d8d2c4\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"1160\" cy=\"570\" rx=\"30\" ry=\"16\" fill=\"#d8d2c4\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"260\" cy=\"610\" rx=\"22\" ry=\"12\" fill=\"#d8d2c4\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"560\" cy=\"640\" rx=\"26\" ry=\"14\" fill=\"#d8d2c4\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"840\" cy=\"630\" rx=\"30\" ry=\"16\" fill=\"#d8d2c4\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"1100\" cy=\"640\" rx=\"24\" ry=\"13\" fill=\"#d8d2c4\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g>"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "ash"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "At about five thirty, the first waves come. Only a meter or so high. They wash into the coastal villages, then pull back.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "p",
+        "role": "kaw",
+        "x": 640,
+        "y": 660,
+        "s": 0.9,
+        "look": {
+         "fur": 0,
+         "coat": "#3a5a7a",
+         "hair": "#1f1a14"
+        },
+        "face": "look"
+       }
+      ],
+      "time": "grey",
+      "horizon": 440,
+      "coast": true,
+      "coastY": 620,
+      "huts": [
+       [
+        300,
+        600,
+        1
+       ],
+       [
+        520,
+        590,
+        0.9
+       ],
+       [
+        980,
+        600,
+        1
+       ]
+      ],
+      "storm": 1,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Fishermen drag their boats higher up the beach. Most people stay in their homes. Nobody knows what's coming.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "boat",
+        "x": 500,
+        "y": 640,
+        "s": 0.7
+       },
+       {
+        "k": "p",
+        "role": "kaw",
+        "x": 760,
+        "y": 660,
+        "s": 0.9,
+        "look": {
+         "fur": 0,
+         "coat": "#3a5a7a",
+         "hair": "#1f1a14"
+        },
+        "pose": "hold"
+       },
+       {
+        "k": "p",
+        "role": "kaw",
+        "x": 320,
+        "y": 660,
+        "s": 0.9,
+        "look": {
+         "fur": 0,
+         "coat": "#7a5a3a",
+         "hair": "#1f1a14"
+        },
+        "flip": true
+       }
+      ],
+      "time": "grey",
+      "horizon": 440,
+      "coast": true,
+      "coastY": 620,
+      "huts": [
+       [
+        1040,
+        610,
+        0.9
+       ]
+      ],
+      "focus": 600
+     }
+    },
+    {
+     "text": "Night falls, but it doesn't get quiet. Lightning flickers inside the ash cloud.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "volcano",
+        "x": 640,
+        "y": 440,
+        "s": 0.9,
+        "plume": 3,
+        "bolts": true
+       }
+      ],
+      "time": "night",
+      "horizon": 440,
+      "fx": [
+       "lightning"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "One captain writes that the sky is one second intensely black, the next a blaze of light.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "volcano",
+        "x": 640,
+        "y": 440,
+        "s": 0.7,
+        "plume": 3,
+        "bolts": true
+       },
+       {
+        "k": "ship",
+        "sails": "set",
+        "x": 1000,
+        "y": 520,
+        "s": 0.5
+       }
+      ],
+      "time": "night",
+      "horizon": 440,
+      "fx": [
+       "lightning"
+      ],
+      "bubble": {
+       "text": "BLACK... LIGHT!",
+       "x": 330,
+       "y": 180,
+       "tail": "right"
+      },
+      "focus": 700
+     }
+    }
+   ]
+  },
+  {
+   "title": "AUG 26, 7 PM  ·  TELOK BETONG",
+   "yt_chapter": "Aug 26, 7 PM: Telok Betong",
+   "scenes": [
+    {
+     "text": "In the evening, the Loudon reaches Telok Betong, a port town at the head of a bay on Sumatra.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "ship",
+        "cargo": true,
+        "name": "LOUDON",
+        "hullc": "#2a2a2e",
+        "funnelc": "#1a1a1a",
+        "band": "#e8c14a",
+        "x": 900,
+        "y": 560,
+        "s": 0.5,
+        "lights": true
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,120) scale(1)\"><rect y=\"560\" width=\"1280\" height=\"200\" fill=\"#c8b48a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"60\" y=\"470\" width=\"140\" height=\"90\" fill=\"#e9e2d0\"/><path d=\"M50 470 L130.0 430 L210 470Z\" fill=\"#9a4a3a\"/><rect x=\"240\" y=\"480\" width=\"120\" height=\"80\" fill=\"#d8c8a0\"/><path d=\"M230 480 L300.0 440 L370 480Z\" fill=\"#9a4a3a\"/><rect x=\"400\" y=\"465\" width=\"160\" height=\"95\" fill=\"#efe9da\"/><path d=\"M390 465 L480.0 425 L570 465Z\" fill=\"#9a4a3a\"/></g><path d=\"M600 560 L600 470 L640 440 L680 470 L680 560Z\" fill=\"#efe9da\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"560\" y=\"560\" width=\"160\" height=\"14\" fill=\"#6b4226\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g>"
+       }
+      ],
+      "time": "night",
+      "horizon": 440,
+      "coast": true,
+      "coastY": 600,
+      "palms": [
+       1200
+      ],
+      "badge": [
+       "AUG 26, 1883",
+       "TELOK BETONG"
+      ],
+      "focus": 700
+     }
+    },
+    {
+     "text": "But the sea is too rough to land. No boat comes out to meet you. Captain Lindemann drops anchor and waits for morning.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "ship",
+        "cargo": true,
+        "name": "LOUDON",
+        "hullc": "#2a2a2e",
+        "funnelc": "#1a1a1a",
+        "band": "#e8c14a",
+        "x": 640,
+        "y": 540,
+        "s": 0.75,
+        "lights": true
+       }
+      ],
+      "time": "night",
+      "horizon": 440,
+      "storm": 1,
+      "bubble": {
+       "text": "WE WAIT.",
+       "x": 300,
+       "y": 200,
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Anchored nearby is a small Dutch gunboat, the Berouw. Remember her name. She has about twenty-eight men aboard.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "ship",
+        "cargo": true,
+        "name": "BEROUW",
+        "hullc": "#5e666c",
+        "funnelc": "#3a3a3a",
+        "x": 640,
+        "y": 540,
+        "s": 0.7,
+        "lights": true
+       },
+       {
+        "k": "count",
+        "to": 28,
+        "at": 1.8,
+        "dur": 1,
+        "fs": 80,
+        "y": 170,
+        "post": " MEN"
+       }
+      ],
+      "time": "night",
+      "horizon": 440,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Here's your second choice. If a boatman could row you ashore tonight, would you go? A bed in town, on solid ground. Or a night on a rolling ship?",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 640,
+        "y": 650,
+        "s": 1.15,
+        "look": {
+         "coat": "#efe9da",
+         "hatc": "#cdb98a",
+         "beard": 0,
+         "scarf": "#2f5d8c",
+         "hair": "#6b4a2a"
+        },
+        "face": "look"
+       }
+      ],
+      "time": "night",
+      "bubble": {
+       "text": "TOWN?",
+       "x": 540,
+       "y": 150,
+       "tail": "right"
+      },
+      "bubble2": {
+       "text": "SHIP?",
+       "x": 750,
+       "y": 300,
+       "at": 3.0,
+       "tail": "left"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "You stay on the ship. It rolls all night, and nobody aboard sleeps much.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#4a3a2a\"/><path d=\"M80 0 L80 720\" stroke=\"#3a2a1c\" stroke-width=\"18\"/><path d=\"M300 0 L300 720\" stroke=\"#3a2a1c\" stroke-width=\"18\"/><path d=\"M520 0 L520 720\" stroke=\"#3a2a1c\" stroke-width=\"18\"/><path d=\"M740 0 L740 720\" stroke=\"#3a2a1c\" stroke-width=\"18\"/><path d=\"M960 0 L960 720\" stroke=\"#3a2a1c\" stroke-width=\"18\"/><path d=\"M1180 0 L1180 720\" stroke=\"#3a2a1c\" stroke-width=\"18\"/><path d=\"M0 90 L1280 90\" stroke=\"#3a2a1c\" stroke-width=\"26\"/><rect y=\"600\" width=\"1280\" height=\"120\" fill=\"#5a4630\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><rect x=\"60\" y=\"520\" width=\"110\" height=\"80\" fill=\"#8a6a44\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"180\" y=\"520\" width=\"110\" height=\"80\" fill=\"#8a6a44\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"120\" y=\"440\" width=\"110\" height=\"80\" fill=\"#8a6a44\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"1060\" y=\"520\" width=\"110\" height=\"80\" fill=\"#8a6a44\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"1120\" y=\"440\" width=\"110\" height=\"80\" fill=\"#8a6a44\" stroke=\"#1a1a1a\" stroke-width=\"4\"/></g>"
+       },
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 640,
+        "y": 640,
+        "s": 1,
+        "look": {
+         "coat": "#efe9da",
+         "hatc": "#cdb98a",
+         "beard": 0,
+         "scarf": "#2f5d8c",
+         "hair": "#6b4a2a"
+        },
+        "face": "worry",
+        "pose": "sit"
+       },
+       {
+        "k": "lantern",
+        "x": 900,
+        "y": 300,
+        "s": 1.2
+       }
+      ],
+      "color": "#4a3a2a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Sometime before dawn, a wave picks up the little Berouw and drops her at the mouth of a river. Her crew is still aboard.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "ship",
+        "cargo": true,
+        "name": "BEROUW",
+        "hullc": "#5e666c",
+        "funnelc": "#3a3a3a",
+        "x": 640,
+        "y": 560,
+        "s": 0.6,
+        "tilt": 12,
+        "tiltDur": 1.5,
+        "lights": true
+       },
+       {
+        "k": "wave",
+        "at": 0.2,
+        "dur": 2.5
+       }
+      ],
+      "time": "night",
+      "horizon": 440,
+      "coast": true,
+      "coastY": 640,
+      "palms": [
+       100,
+       1180
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "AUG 27, 5:30 AM  ·  THE FIRST BLAST",
+   "yt_chapter": "Aug 27, 5:30 AM: The first blast",
+   "scenes": [
+    {
+     "text": "Monday, August twenty-seventh. Five thirty in the morning. Krakatoa explodes.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "volcano",
+        "x": 640,
+        "y": 450,
+        "s": 1,
+        "plume": 3,
+        "at": 1.5,
+        "bolts": true
+       }
+      ],
+      "time": "dawn",
+      "horizon": 450,
+      "ashsky": 0.3,
+      "shakeAt": 1.5,
+      "fx": [
+       "shake"
+      ],
+      "badge": [
+       "AUG 27, 1883",
+       "5:30 AM"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "The blast sends a wave racing out across the strait, toward Anjer, and toward Telok Betong.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#2f6f8f\"/><path d=\"M-20 -20 L700 -20 Q620 80 560 160 Q480 230 380 260 Q250 300 120 360 L-20 400Z\" fill=\"#c9b88a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M700 360 Q760 330 820 360 Q900 420 1000 440 Q1140 460 1300 470 L1300 740 L640 740 Q660 560 700 360Z\" fill=\"#c9b88a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><circle cx=\"560\" cy=\"420\" r=\"26\" fill=\"#6a5a4e\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><text x=\"560\" y=\"480\" text-anchor=\"middle\" font-size=\"28\" font-weight=\"bold\" fill=\"#f3efe6\">KRAKATOA</text><text x=\"200\" y=\"120\" font-size=\"36\" font-weight=\"bold\" fill=\"#2a2018\">SUMATRA</text><text x=\"980\" y=\"600\" font-size=\"36\" font-weight=\"bold\" fill=\"#2a2018\">JAVA</text><circle cx=\"610\" cy=\"80\" r=\"12\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><text x=\"630\" y=\"70\" font-size=\"26\" font-weight=\"bold\" fill=\"#2a2018\">TELOK BETONG</text><circle cx=\"770\" cy=\"400\" r=\"12\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><text x=\"790\" y=\"390\" font-size=\"26\" font-weight=\"bold\" fill=\"#2a2018\">ANJER</text><circle cx=\"820\" cy=\"350\" r=\"10\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><text x=\"830\" y=\"330\" font-size=\"24\" font-weight=\"bold\" fill=\"#2a2018\">MERAK</text><circle cx=\"420\" cy=\"250\" r=\"10\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><text x=\"300\" y=\"225\" font-size=\"24\" font-weight=\"bold\" fill=\"#2a2018\">KETIMBANG</text><circle cx=\"1180\" cy=\"440\" r=\"12\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><text x=\"1080\" y=\"510\" font-size=\"26\" font-weight=\"bold\" fill=\"#2a2018\">BATAVIA</text></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(-200,-10) scale(1)\"><circle cx=\"760\" cy=\"430\" r=\"60\" fill=\"none\" stroke=\"#fff6c0\" stroke-width=\"6\" opacity=\"0.9\"/><circle cx=\"760\" cy=\"430\" r=\"130\" fill=\"none\" stroke=\"#fff6c0\" stroke-width=\"6\" opacity=\"0.7\"/><circle cx=\"760\" cy=\"430\" r=\"210\" fill=\"none\" stroke=\"#fff6c0\" stroke-width=\"6\" opacity=\"0.5\"/><circle cx=\"760\" cy=\"430\" r=\"290\" fill=\"none\" stroke=\"#fff6c0\" stroke-width=\"6\" opacity=\"0.3\"/></g>"
+       }
+      ],
+      "color": "#2f6f8f",
+      "focus": 600
+     }
+    },
+    {
+     "text": "At Anjer, people are just waking up. The water in the harbor suddenly drains away, leaving fish flapping on the mud.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><path d=\"M-20 560 Q320 540 640 556 Q960 572 1300 548 L1300 740 L-20 740Z\" fill=\"#7a6a4e\" stroke=\"#1a1a1a\" stroke-width=\"5\"/></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><g transform=\"translate(300,640) rotate(10)\"><ellipse rx=\"26\" ry=\"10\" fill=\"#b8c4cc\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><path d=\"M24 0 L42 -12 L42 12Z\" fill=\"#b8c4cc\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g><g transform=\"translate(520,662) rotate(-14)\"><ellipse rx=\"26\" ry=\"10\" fill=\"#b8c4cc\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><path d=\"M24 0 L42 -12 L42 12Z\" fill=\"#b8c4cc\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g><g transform=\"translate(760,648) rotate(20)\"><ellipse rx=\"26\" ry=\"10\" fill=\"#b8c4cc\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><path d=\"M24 0 L42 -12 L42 12Z\" fill=\"#b8c4cc\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g><g transform=\"translate(980,668) rotate(-6)\"><ellipse rx=\"26\" ry=\"10\" fill=\"#b8c4cc\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><path d=\"M24 0 L42 -12 L42 12Z\" fill=\"#b8c4cc\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g><g transform=\"translate(1140,646) rotate(8)\"><ellipse rx=\"26\" ry=\"10\" fill=\"#b8c4cc\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><path d=\"M24 0 L42 -12 L42 12Z\" fill=\"#b8c4cc\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "kaw",
+        "x": 640,
+        "y": 640,
+        "s": 1,
+        "look": {
+         "fur": 0,
+         "coat": "#3a5a7a",
+         "hair": "#1f1a14"
+        },
+        "face": "shock"
+       }
+      ],
+      "color": "#c9b6c9",
+      "badge": [
+       "AUG 27, 1883",
+       "ANJER"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Here's your third choice, if you're on that beach. Walk out and pick up the fish, or run for the hills?",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><path d=\"M-20 560 Q320 540 640 556 Q960 572 1300 548 L1300 740 L-20 740Z\" fill=\"#7a6a4e\" stroke=\"#1a1a1a\" stroke-width=\"5\"/></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><g transform=\"translate(300,640) rotate(10)\"><ellipse rx=\"26\" ry=\"10\" fill=\"#b8c4cc\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><path d=\"M24 0 L42 -12 L42 12Z\" fill=\"#b8c4cc\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g><g transform=\"translate(520,662) rotate(-14)\"><ellipse rx=\"26\" ry=\"10\" fill=\"#b8c4cc\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><path d=\"M24 0 L42 -12 L42 12Z\" fill=\"#b8c4cc\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g><g transform=\"translate(760,648) rotate(20)\"><ellipse rx=\"26\" ry=\"10\" fill=\"#b8c4cc\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><path d=\"M24 0 L42 -12 L42 12Z\" fill=\"#b8c4cc\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g><g transform=\"translate(980,668) rotate(-6)\"><ellipse rx=\"26\" ry=\"10\" fill=\"#b8c4cc\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><path d=\"M24 0 L42 -12 L42 12Z\" fill=\"#b8c4cc\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g><g transform=\"translate(1140,646) rotate(8)\"><ellipse rx=\"26\" ry=\"10\" fill=\"#b8c4cc\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><path d=\"M24 0 L42 -12 L42 12Z\" fill=\"#b8c4cc\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "coat": "#efe9da",
+         "hatc": "#cdb98a",
+         "beard": 0,
+         "scarf": "#2f5d8c",
+         "hair": "#6b4a2a"
+        },
+        "face": "look"
+       }
+      ],
+      "color": "#c9b6c9",
+      "bubble": {
+       "text": "THE FISH?",
+       "x": 540,
+       "y": 150,
+       "tail": "right"
+      },
+      "bubble2": {
+       "text": "THE HILLS?",
+       "x": 750,
+       "y": 300,
+       "at": 2.2,
+       "tail": "left"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Then the sea comes back.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,120) scale(1)\"><rect y=\"560\" width=\"1280\" height=\"200\" fill=\"#c8b48a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"60\" y=\"470\" width=\"140\" height=\"90\" fill=\"#e9e2d0\"/><path d=\"M50 470 L130.0 430 L210 470Z\" fill=\"#9a4a3a\"/><rect x=\"240\" y=\"480\" width=\"120\" height=\"80\" fill=\"#d8c8a0\"/><path d=\"M230 480 L300.0 440 L370 480Z\" fill=\"#9a4a3a\"/><rect x=\"400\" y=\"465\" width=\"160\" height=\"95\" fill=\"#efe9da\"/><path d=\"M390 465 L480.0 425 L570 465Z\" fill=\"#9a4a3a\"/><rect x=\"860\" y=\"475\" width=\"130\" height=\"85\" fill=\"#e9e2d0\"/><path d=\"M850 475 L925.0 435 L1000 475Z\" fill=\"#9a4a3a\"/><rect x=\"1030\" y=\"468\" width=\"170\" height=\"92\" fill=\"#d8c8a0\"/><path d=\"M1020 468 L1115.0 428 L1210 468Z\" fill=\"#9a4a3a\"/></g><path d=\"M600 560 L600 470 L640 440 L680 470 L680 560Z\" fill=\"#efe9da\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"560\" y=\"560\" width=\"160\" height=\"14\" fill=\"#6b4226\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g>"
+       },
+       {
+        "k": "lighthouse",
+        "x": 1120,
+        "y": 650,
+        "s": 0.7
+       },
+       {
+        "k": "swell",
+        "at": 0.3,
+        "dur": 2.5,
+        "y": 440,
+        "h": 300,
+        "down": 180
+       }
+      ],
+      "time": "dawn",
+      "horizon": 440,
+      "coast": true,
+      "coastY": 600,
+      "palms": [
+       40
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Near Merak, a worker in the fields sees what he later calls a great black thing, a long way off, coming towards us.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "p",
+        "role": "kaw",
+        "x": 640,
+        "y": 690,
+        "s": 1.1,
+        "look": {
+         "fur": 0,
+         "coat": "#5a6a3a",
+         "hair": "#1f1a14"
+        },
+        "face": "shock"
+       },
+       {
+        "k": "swell",
+        "at": 1,
+        "dur": 6,
+        "y": 440,
+        "h": 120,
+        "down": 40
+       }
+      ],
+      "time": "dawn",
+      "horizon": 440,
+      "bubble": {
+       "text": "A BLACK THING!",
+       "x": 360,
+       "y": 180,
+       "tail": "right"
+      },
+      "badge": [
+       "AUG 27, 1883",
+       "MERAK"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Many people who run for higher ground are caught anyway. The waves almost completely destroy Merak.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "wave",
+        "at": 0.8,
+        "dur": 3
+       }
+      ],
+      "time": "dawn",
+      "horizon": 440,
+      "coast": true,
+      "coastY": 620,
+      "huts": [
+       [
+        300,
+        600,
+        1
+       ],
+       [
+        520,
+        590,
+        0.9
+       ],
+       [
+        980,
+        600,
+        1
+       ]
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "At eight, Captain Watson's Charles Bal sails past the lighthouse near Anjer, and signals with flags. Nobody answers.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "ship",
+        "sails": "set",
+        "x": 500,
+        "y": 500,
+        "s": 0.55,
+        "dx": 200,
+        "dxDur": 8
+       },
+       {
+        "k": "flag",
+        "x": 760,
+        "y": 420,
+        "c": "#e8c14a"
+       },
+       {
+        "k": "text",
+        "text": "NO REPLY",
+        "fs": 56,
+        "y": 160,
+        "c": "#fff",
+        "at": "@answers"
+       }
+      ],
+      "time": "grey",
+      "horizon": 440,
+      "ashsky": 0.4,
+      "badge": [
+       "AUG 27, 1883",
+       "8 AM"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "AUG 27, 7 AM  ·  THE WAVE",
+   "yt_chapter": "Aug 27, 7 AM: The wave",
+   "scenes": [
+    {
+     "text": "Back at Telok Betong, it's about seven in the morning. From the Loudon's deck, you watch the shore. The sea is pulling away from the town.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,120) scale(1)\"><rect y=\"560\" width=\"1280\" height=\"200\" fill=\"#c8b48a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"60\" y=\"470\" width=\"140\" height=\"90\" fill=\"#e9e2d0\"/><path d=\"M50 470 L130.0 430 L210 470Z\" fill=\"#9a4a3a\"/><rect x=\"240\" y=\"480\" width=\"120\" height=\"80\" fill=\"#d8c8a0\"/><path d=\"M230 480 L300.0 440 L370 480Z\" fill=\"#9a4a3a\"/><rect x=\"400\" y=\"465\" width=\"160\" height=\"95\" fill=\"#efe9da\"/><path d=\"M390 465 L480.0 425 L570 465Z\" fill=\"#9a4a3a\"/><rect x=\"860\" y=\"475\" width=\"130\" height=\"85\" fill=\"#e9e2d0\"/><path d=\"M850 475 L925.0 435 L1000 475Z\" fill=\"#9a4a3a\"/><rect x=\"1030\" y=\"468\" width=\"170\" height=\"92\" fill=\"#d8c8a0\"/><path d=\"M1020 468 L1115.0 428 L1210 468Z\" fill=\"#9a4a3a\"/></g><path d=\"M600 560 L600 470 L640 440 L680 470 L680 560Z\" fill=\"#efe9da\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"560\" y=\"560\" width=\"160\" height=\"14\" fill=\"#6b4226\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g>"
+       },
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 1060,
+        "y": 700,
+        "s": 1,
+        "look": {
+         "coat": "#efe9da",
+         "hatc": "#cdb98a",
+         "beard": 0,
+         "scarf": "#2f5d8c",
+         "hair": "#6b4a2a"
+        },
+        "face": "worry",
+        "flip": true
+       }
+      ],
+      "time": "dawn",
+      "horizon": 440,
+      "coast": true,
+      "coastY": 600,
+      "palms": [
+       100
+      ],
+      "badge": [
+       "AUG 27, 1883",
+       "TELOK BETONG"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Then you see it. A man aboard later writes: a gigantic wave of prodigious height, advancing toward the seashore with considerable speed.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "swell",
+        "at": 0.5,
+        "dur": 7,
+        "y": 440,
+        "h": 260,
+        "down": 60
+       },
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 640,
+        "y": 700,
+        "s": 1.1,
+        "look": {
+         "coat": "#efe9da",
+         "hatc": "#cdb98a",
+         "beard": 0,
+         "scarf": "#2f5d8c",
+         "hair": "#6b4a2a"
+        },
+        "face": "shock"
+       }
+      ],
+      "time": "dawn",
+      "horizon": 440,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Your ship is at anchor. Captain Lindemann has seconds to decide: run for open water, or turn and face it?",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "johnsen",
+        "x": 640,
+        "y": 650,
+        "s": 1.15,
+        "look": {
+         "coat": "#f3f3ee",
+         "hatc": "#1d2f4f",
+         "hair": "#8a7a5a"
+        },
+        "face": "stern"
+       }
+      ],
+      "time": "dawn",
+      "bubble": {
+       "text": "RUN?",
+       "x": 540,
+       "y": 150,
+       "tail": "right"
+      },
+      "bubble2": {
+       "text": "FACE IT?",
+       "x": 750,
+       "y": 300,
+       "at": 2.6,
+       "tail": "left"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "He turns the bow into the wave. The engines strain, and the Loudon swings around to meet it.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "ship",
+        "cargo": true,
+        "name": "LOUDON",
+        "hullc": "#2a2a2e",
+        "funnelc": "#1a1a1a",
+        "band": "#e8c14a",
+        "x": 640,
+        "y": 540,
+        "s": 0.8,
+        "flip": true,
+        "tilt": -6,
+        "tiltDur": 3
+       },
+       {
+        "k": "p",
+        "role": "johnsen",
+        "x": 1040,
+        "y": 700,
+        "s": 0.8,
+        "look": {
+         "coat": "#f3f3ee",
+         "hatc": "#1d2f4f",
+         "hair": "#8a7a5a"
+        },
+        "pose": "point",
+        "face": "stern",
+        "flip": true
+       }
+      ],
+      "time": "dawn",
+      "horizon": 440,
+      "storm": 1,
+      "focus": 640
+     }
+    },
+    {
+     "text": "The wave hits. The bow climbs, higher and higher, until all you can see is sky. Then the ship slides down the other side.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "swell",
+        "at": 0,
+        "dur": 2,
+        "y": 440,
+        "h": 200,
+        "down": 80
+       },
+       {
+        "k": "ship",
+        "cargo": true,
+        "name": "LOUDON",
+        "hullc": "#2a2a2e",
+        "funnelc": "#1a1a1a",
+        "band": "#e8c14a",
+        "x": 640,
+        "y": 470,
+        "s": 0.8,
+        "tilt": -22,
+        "tiltDur": 1.8,
+        "heel": 10,
+        "heelAt": 2.5,
+        "heelDur": 3
+       }
+      ],
+      "time": "dawn",
+      "horizon": 440,
+      "storm": 2,
+      "focus": 640
+     }
+    },
+    {
+     "text": "You made it. But behind you, the wave keeps going, straight into Telok Betong.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,120) scale(1)\"><rect y=\"560\" width=\"1280\" height=\"200\" fill=\"#c8b48a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"60\" y=\"470\" width=\"140\" height=\"90\" fill=\"#e9e2d0\"/><path d=\"M50 470 L130.0 430 L210 470Z\" fill=\"#9a4a3a\"/><rect x=\"240\" y=\"480\" width=\"120\" height=\"80\" fill=\"#d8c8a0\"/><path d=\"M230 480 L300.0 440 L370 480Z\" fill=\"#9a4a3a\"/><rect x=\"400\" y=\"465\" width=\"160\" height=\"95\" fill=\"#efe9da\"/><path d=\"M390 465 L480.0 425 L570 465Z\" fill=\"#9a4a3a\"/><rect x=\"860\" y=\"475\" width=\"130\" height=\"85\" fill=\"#e9e2d0\"/><path d=\"M850 475 L925.0 435 L1000 475Z\" fill=\"#9a4a3a\"/><rect x=\"1030\" y=\"468\" width=\"170\" height=\"92\" fill=\"#d8c8a0\"/><path d=\"M1020 468 L1115.0 428 L1210 468Z\" fill=\"#9a4a3a\"/></g><path d=\"M600 560 L600 470 L640 440 L680 470 L680 560Z\" fill=\"#efe9da\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"560\" y=\"560\" width=\"160\" height=\"14\" fill=\"#6b4226\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g>"
+       },
+       {
+        "k": "wave",
+        "at": 1.2,
+        "dur": 3
+       }
+      ],
+      "time": "dawn",
+      "horizon": 440,
+      "coast": true,
+      "coastY": 600,
+      "palms": [
+       100
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "In a few seconds, the pier, the houses and the market are under water.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,120) scale(1)\"><rect y=\"560\" width=\"1280\" height=\"200\" fill=\"#c8b48a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"60\" y=\"470\" width=\"140\" height=\"90\" fill=\"#e9e2d0\"/><path d=\"M50 470 L130.0 430 L210 470Z\" fill=\"#9a4a3a\"/><rect x=\"240\" y=\"480\" width=\"120\" height=\"80\" fill=\"#d8c8a0\"/><path d=\"M230 480 L300.0 440 L370 480Z\" fill=\"#9a4a3a\"/><rect x=\"400\" y=\"465\" width=\"160\" height=\"95\" fill=\"#efe9da\"/><path d=\"M390 465 L480.0 425 L570 465Z\" fill=\"#9a4a3a\"/><rect x=\"860\" y=\"475\" width=\"130\" height=\"85\" fill=\"#e9e2d0\"/><path d=\"M850 475 L925.0 435 L1000 475Z\" fill=\"#9a4a3a\"/><rect x=\"1030\" y=\"468\" width=\"170\" height=\"92\" fill=\"#d8c8a0\"/><path d=\"M1020 468 L1115.0 428 L1210 468Z\" fill=\"#9a4a3a\"/></g><path d=\"M600 560 L600 470 L640 440 L680 470 L680 560Z\" fill=\"#efe9da\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"560\" y=\"560\" width=\"160\" height=\"14\" fill=\"#6b4226\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g>",
+        "until": 1.0
+       },
+       {
+        "k": "swell",
+        "at": 0,
+        "dur": 1.4,
+        "y": 600,
+        "h": 260,
+        "down": 40
+       }
+      ],
+      "time": "dawn",
+      "horizon": 440,
+      "coast": true,
+      "coastY": 600,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Where a town stood a minute ago, there's only churning sea.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 640,
+        "y": 700,
+        "s": 1.1,
+        "look": {
+         "coat": "#efe9da",
+         "hatc": "#cdb98a",
+         "beard": 0,
+         "scarf": "#2f5d8c",
+         "hair": "#6b4a2a"
+        },
+        "face": "sad"
+       }
+      ],
+      "time": "grey",
+      "horizon": 440,
+      "storm": 2,
+      "focus": 640
+     }
+    },
+    {
+     "text": "And the little gunboat Berouw is gone from the river mouth.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "text",
+        "text": "BEROUW?",
+        "fs": 64,
+        "y": 200,
+        "c": "#fff",
+        "at": 0.8
+       }
+      ],
+      "time": "grey",
+      "horizon": 440,
+      "coast": true,
+      "coastY": 640,
+      "palms": [
+       100,
+       1180
+      ],
+      "storm": 1,
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "AUG 27, 10:02 AM  ·  THE LOUDEST SOUND",
+   "yt_chapter": "10:02 AM: The loudest sound",
+   "scenes": [
+    {
+     "text": "There's nothing anyone can do here. Lindemann tries to take the Loudon back out into the strait.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "ship",
+        "cargo": true,
+        "name": "LOUDON",
+        "hullc": "#2a2a2e",
+        "funnelc": "#1a1a1a",
+        "band": "#e8c14a",
+        "x": 500,
+        "y": 540,
+        "s": 0.6,
+        "dx": 300,
+        "dxDur": 8
+       }
+      ],
+      "time": "grey",
+      "horizon": 440,
+      "ashsky": 0.5,
+      "focus": 640
+     }
+    },
+    {
+     "text": "At two minutes past ten, Krakatoa explodes for the third time. It's the biggest explosion of all.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "volcano",
+        "x": 640,
+        "y": 450,
+        "s": 1,
+        "plume": 3,
+        "at": 1.2,
+        "bolts": true
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#fffbe8\" opacity=\".85\"/></g>",
+        "until": 1.45,
+        "from": 1.2
+       }
+      ],
+      "time": "grey",
+      "horizon": 450,
+      "shakeAt": 1.2,
+      "fx": [
+       "shake"
+      ],
+      "badge": [
+       "AUG 27, 1883",
+       "10:02 AM"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "It's the loudest sound in recorded history. On a British ship nearby, the Norham Castle, sailors' eardrums burst.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 640,
+        "y": 650,
+        "s": 1.15,
+        "look": {
+         "coat": "#2a3440",
+         "capc": "#2a3440",
+         "beard": 0
+        },
+        "face": "shock",
+        "pose": "cover"
+       }
+      ],
+      "time": "grey",
+      "shakeAt": 0.4,
+      "fx": [
+       "shake"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "The blast tears the volcano apart. About two thirds of the island collapse into the sea.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "volcano",
+        "x": 640,
+        "y": 450,
+        "s": 1,
+        "half": true,
+        "plume": 2
+       }
+      ],
+      "time": "grey",
+      "horizon": 450,
+      "ashsky": 0.4,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Clouds of scorching gas and ash pour out across the water, riding on steam, faster than a galloping horse.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "surge",
+        "at": 0.2,
+        "dur": 5,
+        "y": 520
+       }
+      ],
+      "time": "grey",
+      "horizon": 440,
+      "ashsky": 0.5,
+      "focus": 640
+     }
+    },
+    {
+     "text": "And the biggest waves of all spread across the strait. On the coasts of Java and Sumatra, some reach more than thirty meters high.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "swell",
+        "at": 0.5,
+        "dur": 4,
+        "y": 440,
+        "h": 320,
+        "down": 140
+       },
+       {
+        "k": "count",
+        "to": 30,
+        "at": 1.5,
+        "dur": 1.2,
+        "fs": 80,
+        "y": 150,
+        "pre": "+",
+        "post": " METERS"
+       }
+      ],
+      "time": "grey",
+      "horizon": 440,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Four hours later, on Rodrigues, a small island in the Indian Ocean, four thousand eight hundred kilometers away, police chief James Wallis hears what sounds like the distant roar of heavy guns.",
+     "v": {
+      "bg": "tropic",
+      "items": [
+       {
+        "k": "p",
+        "role": "easton",
+        "x": 640,
+        "y": 660,
+        "s": 1.1,
+        "look": {
+         "coat": "#1d2f4f",
+         "hat": "peak",
+         "hatc": "#1d2f4f"
+        },
+        "face": "look"
+       },
+       {
+        "k": "text",
+        "text": "BOOM...",
+        "fs": 48,
+        "y": 160,
+        "c": "#3a3a3a",
+        "at": "@roar"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "AUG 27, 1883",
+       "RODRIGUES"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "There's no battle. It's Krakatoa. No sound has ever been heard so far away.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><circle cx=\"640\" cy=\"360\" r=\"250\" fill=\"#3a7fae\" stroke=\"#1a1a1a\" stroke-width=\"6\"/><path d=\"M520 170 Q600 210 580 300 Q540 380 600 460 Q560 540 470 520 Q420 440 450 360 Q430 260 520 170Z M720 200 Q820 220 860 300 Q840 380 760 400 Q700 340 720 200Z M700 470 Q780 450 820 520 Q760 580 690 550Z\" fill=\"#7aa86a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(-120,-70) scale(1)\"><circle cx=\"760\" cy=\"430\" r=\"60\" fill=\"none\" stroke=\"#fff6c0\" stroke-width=\"6\" opacity=\"0.9\"/><circle cx=\"760\" cy=\"430\" r=\"130\" fill=\"none\" stroke=\"#fff6c0\" stroke-width=\"6\" opacity=\"0.7\"/><circle cx=\"760\" cy=\"430\" r=\"210\" fill=\"none\" stroke=\"#fff6c0\" stroke-width=\"6\" opacity=\"0.5\"/><circle cx=\"760\" cy=\"430\" r=\"290\" fill=\"none\" stroke=\"#fff6c0\" stroke-width=\"6\" opacity=\"0.3\"/></g>"
+       },
+       {
+        "k": "count",
+        "to": 4800,
+        "at": 1.0,
+        "dur": 1.5,
+        "fs": 52,
+        "y": 200,
+        "post": " KM"
+       }
+      ],
+      "color": "#1d2f4f",
+      "focus": 640
+     }
+    },
+    {
+     "text": "In Batavia, the needle of a pressure gauge at the gasworks shoots right off the scale.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#5a5048\"/><rect x=\"0\" y=\"560\" width=\"1280\" height=\"160\" fill=\"#3a3430\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M180 560 L180 120\" stroke=\"#2a2420\" stroke-width=\"30\"/><path d=\"M1100 560 L1100 120\" stroke=\"#2a2420\" stroke-width=\"30\"/></g>"
+       },
+       {
+        "k": "gauge",
+        "x": 640,
+        "y": 340,
+        "s": 1.5,
+        "from": 0.3,
+        "to": 1
+       }
+      ],
+      "color": "#5a5048",
+      "badge": [
+       "AUG 27, 1883",
+       "BATAVIA"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Barometers all over the world will record the pressure wave, seven times, over five days, as it circles the planet.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><circle cx=\"640\" cy=\"360\" r=\"250\" fill=\"#3a7fae\" stroke=\"#1a1a1a\" stroke-width=\"6\"/><path d=\"M520 170 Q600 210 580 300 Q540 380 600 460 Q560 540 470 520 Q420 440 450 360 Q430 260 520 170Z M720 200 Q820 220 860 300 Q840 380 760 400 Q700 340 720 200Z M700 470 Q780 450 820 520 Q760 580 690 550Z\" fill=\"#7aa86a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(-120,-70) scale(1)\"><circle cx=\"760\" cy=\"430\" r=\"60\" fill=\"none\" stroke=\"#fff6c0\" stroke-width=\"6\" opacity=\"0.9\"/><circle cx=\"760\" cy=\"430\" r=\"130\" fill=\"none\" stroke=\"#fff6c0\" stroke-width=\"6\" opacity=\"0.7\"/><circle cx=\"760\" cy=\"430\" r=\"210\" fill=\"none\" stroke=\"#fff6c0\" stroke-width=\"6\" opacity=\"0.5\"/><circle cx=\"760\" cy=\"430\" r=\"290\" fill=\"none\" stroke=\"#fff6c0\" stroke-width=\"6\" opacity=\"0.3\"/></g>"
+       },
+       {
+        "k": "count",
+        "to": 7,
+        "at": 1.5,
+        "dur": 1,
+        "fs": 60,
+        "y": 200,
+        "post": " TIMES"
+       }
+      ],
+      "color": "#1d2f4f",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "AUG 27, 10:30 AM  ·  DARKNESS",
+   "yt_chapter": "10:30 AM: Darkness",
+   "scenes": [
+    {
+     "text": "On the Loudon, it's ten thirty in the morning, and it's dark. Lindemann writes: total darkness, just the same as on a very dark night.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "johnsen",
+        "x": 520,
+        "y": 650,
+        "s": 1.05,
+        "look": {
+         "coat": "#f3f3ee",
+         "hatc": "#1d2f4f",
+         "hair": "#8a7a5a"
+        },
+        "face": "worry"
+       },
+       {
+        "k": "lantern",
+        "x": 860,
+        "y": 360,
+        "s": 1.3
+       }
+      ],
+      "time": "night",
+      "fx": [
+       "ash",
+       "dark"
+      ],
+      "badge": [
+       "AUG 27, 1883",
+       "10:30 AM"
+      ],
+      "focus": 600
+     }
+    },
+    {
+     "text": "The wind rises to a hurricane. Rain pours down, but it isn't water. It's mud, thick with ash.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "coat": "#efe9da",
+         "hatc": "#cdb98a",
+         "beard": 0,
+         "scarf": "#2f5d8c",
+         "hair": "#6b4a2a"
+        },
+        "face": "shock",
+        "pose": "cover"
+       }
+      ],
+      "time": "night",
+      "storm": 3,
+      "fx": [
+       "rain",
+       "wind"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Ash piles up on deck. If it gets deep enough, its weight could make the ship top-heavy, and roll her over.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><path d=\"M-20 640 Q200 600 420 625 Q700 590 980 620 Q1150 600 1300 615 L1300 740 L-20 740Z\" fill=\"#8a8480\" stroke=\"#1a1a1a\" stroke-width=\"5\"/></g>"
+       },
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 640,
+        "y": 650,
+        "s": 1.05,
+        "look": {
+         "coat": "#efe9da",
+         "hatc": "#cdb98a",
+         "beard": 0,
+         "scarf": "#2f5d8c",
+         "hair": "#6b4a2a"
+        },
+        "face": "worry"
+       },
+       {
+        "k": "text",
+        "text": "TOO HEAVY",
+        "fs": 56,
+        "y": 160,
+        "c": "#e8c14a",
+        "at": "@roll"
+       }
+      ],
+      "time": "night",
+      "fx": [
+       "ash"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Here's your fourth choice. The crew needs hands to shovel ash over the side, in the dark, while stones rain down. Grab a shovel, or go below?",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><path d=\"M-20 640 Q200 600 420 625 Q700 590 980 620 Q1150 600 1300 615 L1300 740 L-20 740Z\" fill=\"#8a8480\" stroke=\"#1a1a1a\" stroke-width=\"5\"/></g>"
+       },
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 640,
+        "y": 650,
+        "s": 1.15,
+        "look": {
+         "coat": "#efe9da",
+         "hatc": "#cdb98a",
+         "beard": 0,
+         "scarf": "#2f5d8c",
+         "hair": "#6b4a2a"
+        },
+        "face": "look"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(860,640) scale(1.2)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M0 0 L0 -170\" stroke=\"#7a5a3a\" stroke-width=\"12\"/><path d=\"M-30 -10 L30 -10 L24 50 Q0 66 -24 50Z\" fill=\"#9aa0a8\"/></g></g>"
+       }
+      ],
+      "time": "night",
+      "fx": [
+       "ash"
+      ],
+      "bubble": {
+       "text": "SHOVEL?",
+       "x": 540,
+       "y": 150,
+       "tail": "right"
+      },
+      "bubble2": {
+       "text": "GO BELOW?",
+       "x": 750,
+       "y": 300,
+       "at": 3.2,
+       "tail": "left"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Lindemann sends the passengers down into the hold, low in the ship, to keep her steady. The crew keeps shoveling.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#4a3a2a\"/><path d=\"M80 0 L80 720\" stroke=\"#3a2a1c\" stroke-width=\"18\"/><path d=\"M300 0 L300 720\" stroke=\"#3a2a1c\" stroke-width=\"18\"/><path d=\"M520 0 L520 720\" stroke=\"#3a2a1c\" stroke-width=\"18\"/><path d=\"M740 0 L740 720\" stroke=\"#3a2a1c\" stroke-width=\"18\"/><path d=\"M960 0 L960 720\" stroke=\"#3a2a1c\" stroke-width=\"18\"/><path d=\"M1180 0 L1180 720\" stroke=\"#3a2a1c\" stroke-width=\"18\"/><path d=\"M0 90 L1280 90\" stroke=\"#3a2a1c\" stroke-width=\"26\"/><rect y=\"600\" width=\"1280\" height=\"120\" fill=\"#5a4630\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><rect x=\"60\" y=\"520\" width=\"110\" height=\"80\" fill=\"#8a6a44\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"180\" y=\"520\" width=\"110\" height=\"80\" fill=\"#8a6a44\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"120\" y=\"440\" width=\"110\" height=\"80\" fill=\"#8a6a44\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"1060\" y=\"520\" width=\"110\" height=\"80\" fill=\"#8a6a44\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"1120\" y=\"440\" width=\"110\" height=\"80\" fill=\"#8a6a44\" stroke=\"#1a1a1a\" stroke-width=\"4\"/></g>"
+       },
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 500,
+        "y": 640,
+        "s": 1,
+        "look": {
+         "coat": "#efe9da",
+         "hatc": "#cdb98a",
+         "beard": 0,
+         "scarf": "#2f5d8c",
+         "hair": "#6b4a2a"
+        },
+        "face": "worry",
+        "pose": "sit"
+       },
+       {
+        "k": "p",
+        "role": "kawwoman",
+        "x": 760,
+        "y": 640,
+        "s": 0.95,
+        "look": {
+         "fur": 0,
+         "dress": "#8a3a3a"
+        },
+        "pose": "sit",
+        "face": "worry"
+       },
+       {
+        "k": "lantern",
+        "x": 640,
+        "y": 260,
+        "s": 1.2
+       }
+      ],
+      "color": "#4a3a2a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Lightning cracks overhead. Nobody knows where the ship is, or what's left of the coast.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "ship",
+        "cargo": true,
+        "name": "LOUDON",
+        "hullc": "#2a2a2e",
+        "funnelc": "#1a1a1a",
+        "band": "#e8c14a",
+        "x": 640,
+        "y": 540,
+        "s": 0.7,
+        "lights": true
+       }
+      ],
+      "time": "night",
+      "horizon": 440,
+      "storm": 2,
+      "fx": [
+       "lightning",
+       "ash"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "LATE MORNING  ·  KETIMBANG",
+   "yt_chapter": "Late morning: Ketimbang",
+   "scenes": [
+    {
+     "text": "Across the strait, at Ketimbang on the Sumatra coast, the wife of the local Dutch official, Mrs. Beyerinck, has fled with her family to a hut in the hills.",
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"820\" y=\"420\" width=\"220\" height=\"140\" fill=\"#b08a5a\"/><path d=\"M800 425 L930 340 L1060 425Z\" fill=\"#8a6a3a\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "woman57",
+        "x": 480,
+        "y": 640,
+        "s": 1,
+        "look": {
+         "dress": "#e9e2d0",
+         "bonnet": "#cdb98a"
+        },
+        "face": "worry"
+       },
+       {
+        "k": "p",
+        "role": "child57",
+        "x": 620,
+        "y": 640,
+        "s": 0.7,
+        "look": {
+         "dress": "#e9e2d0",
+         "bonnet": null
+        }
+       },
+       {
+        "k": "p",
+        "role": "thompson",
+        "x": 330,
+        "y": 640,
+        "s": 1,
+        "look": {
+         "coat": "#efe9da",
+         "glasses": 0
+        },
+        "face": "worry"
+       }
+      ],
+      "time": "grey",
+      "badge": [
+       "AUG 27, 1883",
+       "KETIMBANG"
+      ],
+      "focus": 560
+     }
+    },
+    {
+     "text": "She thinks the hills are safe from the sea. She's right. But the sea isn't the only danger.",
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "p",
+        "role": "woman57",
+        "x": 640,
+        "y": 640,
+        "s": 1.1,
+        "look": {
+         "dress": "#e9e2d0",
+         "bonnet": "#cdb98a"
+        },
+        "face": "look"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "ash"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Late that morning, a hot cloud of ash rolls across forty kilometers of open water and reaches the shore.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "surge",
+        "at": 0.3,
+        "dur": 5.5,
+        "y": 540,
+        "x0": -300,
+        "x1": 1500
+       }
+      ],
+      "time": "grey",
+      "horizon": 440,
+      "coast": true,
+      "coastY": 640,
+      "palms": [
+       1150
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "She remembers: suddenly, it became pitch dark. The hot ash pricked like needles.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "p",
+        "role": "woman57",
+        "x": 640,
+        "y": 640,
+        "s": 1.1,
+        "look": {
+         "dress": "#e9e2d0",
+         "bonnet": "#cdb98a"
+        },
+        "face": "shock",
+        "pose": "cover"
+       }
+      ],
+      "color": "#2a2426",
+      "fx": [
+       "ash"
+      ],
+      "bubble": {
+       "text": "PITCH DARK",
+       "x": 960,
+       "y": 200,
+       "tail": "left"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "She and her husband survive, badly burned. Around Ketimbang, about a thousand people do not.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "count",
+        "to": 1000,
+        "at": 0.8,
+        "dur": 1.5,
+        "fs": 90,
+        "y": 380
+       }
+      ],
+      "color": "#3a3430",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "AUG 28  ·  THE MORNING AFTER",
+   "yt_chapter": "Aug 28: The morning after",
+   "scenes": [
+    {
+     "text": "The darkness lasts for hours. In some places, the sun won't come back for more than a day.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "lantern",
+        "x": 640,
+        "y": 420,
+        "s": 1.3
+       }
+      ],
+      "time": "night",
+      "horizon": 440,
+      "ashsky": 0.6,
+      "fx": [
+       "ash"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "When the Loudon finally creeps back out into the strait, the sea is covered with floating pumice, so thick in places it looks like dry land.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect x=\"-20\" y=\"470\" width=\"1320\" height=\"270\" fill=\"#cfc6b2\" opacity=\".85\"/><ellipse cx=\"120\" cy=\"520\" rx=\"40\" ry=\"20\" fill=\"#e2dccd\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"330\" cy=\"560\" rx=\"30\" ry=\"15\" fill=\"#e2dccd\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"520\" cy=\"510\" rx=\"46\" ry=\"23\" fill=\"#e2dccd\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"700\" cy=\"580\" rx=\"36\" ry=\"18\" fill=\"#e2dccd\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"900\" cy=\"530\" rx=\"42\" ry=\"21\" fill=\"#e2dccd\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"1120\" cy=\"570\" rx=\"38\" ry=\"19\" fill=\"#e2dccd\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"220\" cy=\"650\" rx=\"44\" ry=\"22\" fill=\"#e2dccd\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"620\" cy=\"670\" rx=\"50\" ry=\"25\" fill=\"#e2dccd\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"1000\" cy=\"660\" rx=\"46\" ry=\"23\" fill=\"#e2dccd\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g>"
+       },
+       {
+        "k": "ship",
+        "cargo": true,
+        "name": "LOUDON",
+        "hullc": "#2a2a2e",
+        "funnelc": "#1a1a1a",
+        "band": "#e8c14a",
+        "x": 640,
+        "y": 520,
+        "s": 0.6
+       }
+      ],
+      "time": "grey",
+      "horizon": 440,
+      "badge": [
+       "AUG 28, 1883",
+       "SUNDA STRAIT"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "When ships reach Anjer, there is no Anjer. The town, the hotel, the telegraph office, the lighthouse: all gone. Only foundations are left.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><g fill=\"#9a9080\" stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"80\" y=\"540\" width=\"140\" height=\"20\"/><rect x=\"260\" y=\"545\" width=\"110\" height=\"18\"/><rect x=\"420\" y=\"538\" width=\"150\" height=\"22\"/><rect x=\"900\" y=\"542\" width=\"160\" height=\"20\"/></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "ANJER",
+        "fs": 60,
+        "y": 180,
+        "c": "#fff",
+        "at": 0.5
+       }
+      ],
+      "time": "grey",
+      "horizon": 440,
+      "coast": true,
+      "coastY": 600,
+      "palms": [],
+      "badge": [
+       "AUG 28, 1883",
+       "ANJER"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "The telegraph line from Anjer went silent on Monday morning. The news reaches Batavia, and then, by cable, the whole world.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#c8b28a\"/><rect y=\"560\" width=\"1280\" height=\"160\" fill=\"#6b4226\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><rect x=\"840\" y=\"120\" width=\"300\" height=\"220\" fill=\"#9fc3e0\" stroke=\"#1a1a1a\" stroke-width=\"6\"/><path d=\"M990 120 L990 340 M840 230 L1140 230\" stroke=\"#1a1a1a\" stroke-width=\"6\"/></g>"
+       },
+       {
+        "k": "key",
+        "x": 640,
+        "y": 520,
+        "s": 1.2,
+        "at": 0.5
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,240) scale(0.8)\"><g transform=\"rotate(-8)\"><rect x=\"-210\" y=\"-50\" width=\"420\" height=\"100\" fill=\"none\" stroke=\"#b8322a\" stroke-width=\"10\"/><text x=\"0\" y=\"22\" text-anchor=\"middle\" font-size=\"60\" font-weight=\"bold\" fill=\"#b8322a\">JAVA DISASTER</text></g></g>",
+        "from": 2.5
+       }
+      ],
+      "color": "#c8b28a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Officially, thirty-six thousand, four hundred and seventeen people are dead. Most were killed not by the volcano, but by the sea.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "count",
+        "to": 36417,
+        "at": 0.5,
+        "dur": 2.2,
+        "fs": 90,
+        "y": 380
+       }
+      ],
+      "color": "#1d2f4f",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Some historians think the real number was higher. At least a hundred and sixty-five towns and villages were wiped out.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#2f6f8f\"/><path d=\"M-20 -20 L700 -20 Q620 80 560 160 Q480 230 380 260 Q250 300 120 360 L-20 400Z\" fill=\"#c9b88a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M700 360 Q760 330 820 360 Q900 420 1000 440 Q1140 460 1300 470 L1300 740 L640 740 Q660 560 700 360Z\" fill=\"#c9b88a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><circle cx=\"560\" cy=\"420\" r=\"26\" fill=\"#6a5a4e\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><text x=\"560\" y=\"480\" text-anchor=\"middle\" font-size=\"28\" font-weight=\"bold\" fill=\"#f3efe6\">KRAKATOA</text><text x=\"200\" y=\"120\" font-size=\"36\" font-weight=\"bold\" fill=\"#2a2018\">SUMATRA</text><text x=\"980\" y=\"600\" font-size=\"36\" font-weight=\"bold\" fill=\"#2a2018\">JAVA</text><circle cx=\"610\" cy=\"80\" r=\"12\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><text x=\"630\" y=\"70\" font-size=\"26\" font-weight=\"bold\" fill=\"#2a2018\">TELOK BETONG</text><circle cx=\"770\" cy=\"400\" r=\"12\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><text x=\"790\" y=\"390\" font-size=\"26\" font-weight=\"bold\" fill=\"#2a2018\">ANJER</text><circle cx=\"820\" cy=\"350\" r=\"10\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><text x=\"830\" y=\"330\" font-size=\"24\" font-weight=\"bold\" fill=\"#2a2018\">MERAK</text><circle cx=\"420\" cy=\"250\" r=\"10\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><text x=\"300\" y=\"225\" font-size=\"24\" font-weight=\"bold\" fill=\"#2a2018\">KETIMBANG</text><circle cx=\"1180\" cy=\"440\" r=\"12\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><text x=\"1080\" y=\"510\" font-size=\"26\" font-weight=\"bold\" fill=\"#2a2018\">BATAVIA</text></g>"
+       },
+       {
+        "k": "count",
+        "to": 165,
+        "at": 1.5,
+        "dur": 1.2,
+        "fs": 80,
+        "y": 560,
+        "post": " VILLAGES"
+       }
+      ],
+      "color": "#2f6f8f",
+      "focus": 600
+     }
+    }
+   ]
+  },
+  {
+   "title": "SEPTEMBER  ·  THE BEROUW",
+   "yt_chapter": "September: The Berouw",
+   "scenes": [
+    {
+     "text": "Weeks later, a search party goes looking for the gunboat Berouw.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#5a8a4a\"/><circle cx=\"100\" cy=\"200\" r=\"160\" fill=\"#3e7a3a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"380\" cy=\"120\" r=\"180\" fill=\"#4e8a4a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"700\" cy=\"160\" r=\"170\" fill=\"#3e7a3a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"1000\" cy=\"120\" r=\"190\" fill=\"#4e8a4a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"1220\" cy=\"220\" r=\"150\" fill=\"#3e7a3a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M-20 560 Q400 520 800 560 Q1100 580 1300 540 L1300 740 L-20 740Z\" fill=\"#6a5a3a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M180 560 Q210 420 190 300\" stroke=\"#2e5a2a\" stroke-width=\"12\" fill=\"none\"/><path d=\"M1080 560 Q1110 420 1090 300\" stroke=\"#2e5a2a\" stroke-width=\"12\" fill=\"none\"/></g>"
+       },
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 420,
+        "y": 640,
+        "s": 1,
+        "look": {
+         "coat": "#f3f3ee",
+         "capc": "#1d2f4f",
+         "beard": 0
+        },
+        "pose": "walk"
+       },
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 640,
+        "y": 640,
+        "s": 1,
+        "look": {
+         "coat": "#f3f3ee",
+         "capc": "#1d2f4f",
+         "beard": 0
+        },
+        "pose": "walk"
+       },
+       {
+        "k": "p",
+        "role": "kaw",
+        "x": 860,
+        "y": 640,
+        "s": 1,
+        "look": {
+         "fur": 0,
+         "coat": "#3a5a7a",
+         "hair": "#1f1a14"
+        },
+        "pose": "walk"
+       }
+      ],
+      "color": "#5a8a4a",
+      "badge": [
+       "SEP 1883",
+       "SUMATRA"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "They find her almost three kilometers inland, up a river valley, sitting upright in the jungle, about eighteen meters above the sea.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#5a8a4a\"/><circle cx=\"100\" cy=\"200\" r=\"160\" fill=\"#3e7a3a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"380\" cy=\"120\" r=\"180\" fill=\"#4e8a4a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"700\" cy=\"160\" r=\"170\" fill=\"#3e7a3a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"1000\" cy=\"120\" r=\"190\" fill=\"#4e8a4a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"1220\" cy=\"220\" r=\"150\" fill=\"#3e7a3a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M-20 560 Q400 520 800 560 Q1100 580 1300 540 L1300 740 L-20 740Z\" fill=\"#6a5a3a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M180 560 Q210 420 190 300\" stroke=\"#2e5a2a\" stroke-width=\"12\" fill=\"none\"/><path d=\"M1080 560 Q1110 420 1090 300\" stroke=\"#2e5a2a\" stroke-width=\"12\" fill=\"none\"/></g>"
+       },
+       {
+        "k": "ship",
+        "cargo": true,
+        "name": "BEROUW",
+        "hullc": "#5e666c",
+        "funnelc": "#3a3a3a",
+        "x": 640,
+        "y": 520,
+        "s": 0.9
+       },
+       {
+        "k": "text",
+        "text": "3 KM INLAND",
+        "fs": 56,
+        "y": 140,
+        "c": "#fff",
+        "at": "@inland"
+       }
+      ],
+      "color": "#5a8a4a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "A wave had carried her there. None of her crew survived.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#5a8a4a\"/><circle cx=\"100\" cy=\"200\" r=\"160\" fill=\"#3e7a3a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"380\" cy=\"120\" r=\"180\" fill=\"#4e8a4a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"700\" cy=\"160\" r=\"170\" fill=\"#3e7a3a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"1000\" cy=\"120\" r=\"190\" fill=\"#4e8a4a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"1220\" cy=\"220\" r=\"150\" fill=\"#3e7a3a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M-20 560 Q400 520 800 560 Q1100 580 1300 540 L1300 740 L-20 740Z\" fill=\"#6a5a3a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M180 560 Q210 420 190 300\" stroke=\"#2e5a2a\" stroke-width=\"12\" fill=\"none\"/><path d=\"M1080 560 Q1110 420 1090 300\" stroke=\"#2e5a2a\" stroke-width=\"12\" fill=\"none\"/></g>"
+       },
+       {
+        "k": "ship",
+        "cargo": true,
+        "name": "BEROUW",
+        "hullc": "#5e666c",
+        "funnelc": "#3a3a3a",
+        "x": 640,
+        "y": 520,
+        "s": 0.9
+       }
+      ],
+      "color": "#5a8a4a",
+      "fx": [
+       "sepia"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Her name, Berouw, is a Dutch word. It means remorse.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "text",
+        "text": "BEROUW",
+        "sub": "= REMORSE",
+        "fs": 80,
+        "y": 360,
+        "c": "#f3efe6",
+        "at": 0.3
+       }
+      ],
+      "color": "#2a2426",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Decades later, her rusting hull was still there, under the vines, full of monkeys.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#5a8a4a\"/><circle cx=\"100\" cy=\"200\" r=\"160\" fill=\"#3e7a3a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"380\" cy=\"120\" r=\"180\" fill=\"#4e8a4a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"700\" cy=\"160\" r=\"170\" fill=\"#3e7a3a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"1000\" cy=\"120\" r=\"190\" fill=\"#4e8a4a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"1220\" cy=\"220\" r=\"150\" fill=\"#3e7a3a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M-20 560 Q400 520 800 560 Q1100 580 1300 540 L1300 740 L-20 740Z\" fill=\"#6a5a3a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M180 560 Q210 420 190 300\" stroke=\"#2e5a2a\" stroke-width=\"12\" fill=\"none\"/><path d=\"M1080 560 Q1110 420 1090 300\" stroke=\"#2e5a2a\" stroke-width=\"12\" fill=\"none\"/></g>"
+       },
+       {
+        "k": "ship",
+        "cargo": true,
+        "name": "BEROUW",
+        "hullc": "#8a5a3a",
+        "funnelc": "#3a3a3a",
+        "x": 640,
+        "y": 520,
+        "s": 0.9
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><path d=\"M420 300 Q440 380 410 470\" stroke=\"#3e7a3a\" stroke-width=\"10\" fill=\"none\"/><circle cx=\"410\" cy=\"470\" r=\"14\" fill=\"#4e8a4a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><path d=\"M520 300 Q540 380 510 470\" stroke=\"#3e7a3a\" stroke-width=\"10\" fill=\"none\"/><circle cx=\"510\" cy=\"470\" r=\"14\" fill=\"#4e8a4a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><path d=\"M640 300 Q660 380 630 470\" stroke=\"#3e7a3a\" stroke-width=\"10\" fill=\"none\"/><circle cx=\"630\" cy=\"470\" r=\"14\" fill=\"#4e8a4a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><path d=\"M760 300 Q780 380 750 470\" stroke=\"#3e7a3a\" stroke-width=\"10\" fill=\"none\"/><circle cx=\"750\" cy=\"470\" r=\"14\" fill=\"#4e8a4a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><path d=\"M860 300 Q880 380 850 470\" stroke=\"#3e7a3a\" stroke-width=\"10\" fill=\"none\"/><circle cx=\"850\" cy=\"470\" r=\"14\" fill=\"#4e8a4a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(560,400) scale(0.9)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><ellipse cx=\"0\" cy=\"0\" rx=\"30\" ry=\"24\" fill=\"#8a6a44\"/><circle cx=\"0\" cy=\"-36\" r=\"22\" fill=\"#8a6a44\"/><ellipse cx=\"0\" cy=\"-32\" rx=\"13\" ry=\"11\" fill=\"#e6cfa0\"/><circle cx=\"-5\" cy=\"-37\" r=\"3\" fill=\"#1a1a1a\"/><circle cx=\"5\" cy=\"-37\" r=\"3\" fill=\"#1a1a1a\"/><path d=\"M28 6 Q70 0 66 -40\" stroke=\"#8a6a44\" stroke-width=\"8\" fill=\"none\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(760,420) scale(0.8)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><ellipse cx=\"0\" cy=\"0\" rx=\"30\" ry=\"24\" fill=\"#8a6a44\"/><circle cx=\"0\" cy=\"-36\" r=\"22\" fill=\"#8a6a44\"/><ellipse cx=\"0\" cy=\"-32\" rx=\"13\" ry=\"11\" fill=\"#e6cfa0\"/><circle cx=\"-5\" cy=\"-37\" r=\"3\" fill=\"#1a1a1a\"/><circle cx=\"5\" cy=\"-37\" r=\"3\" fill=\"#1a1a1a\"/><path d=\"M28 6 Q70 0 66 -40\" stroke=\"#8a6a44\" stroke-width=\"8\" fill=\"none\"/></g></g>"
+       }
+      ],
+      "color": "#5a8a4a",
+      "badge": [
+       "1939",
+       null
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "AFTERMATH  ·  A RED SKY",
+   "yt_chapter": "Aftermath: A red sky",
+   "scenes": [
+    {
+     "text": "The ash goes higher than any storm cloud, and the winds carry it around the world.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><circle cx=\"640\" cy=\"360\" r=\"250\" fill=\"#3a7fae\" stroke=\"#1a1a1a\" stroke-width=\"6\"/><path d=\"M520 170 Q600 210 580 300 Q540 380 600 460 Q560 540 470 520 Q420 440 450 360 Q430 260 520 170Z M720 200 Q820 220 860 300 Q840 380 760 400 Q700 340 720 200Z M700 470 Q780 450 820 520 Q760 580 690 550Z\" fill=\"#7aa86a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><ellipse cx=\"640\" cy=\"360\" rx=\"300\" ry=\"60\" fill=\"none\" stroke=\"#7a6a5e\" stroke-width=\"26\" opacity=\".7\"/></g>"
+       }
+      ],
+      "color": "#1d2f4f",
+      "badge": [
+       "AUG 1883",
+       "WORLDWIDE"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "For months, sunsets glow blood red. In New York, people see the sky burning and call out the fire engines.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><g fill=\"#3a2a2a\" stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"0\" y=\"420\" width=\"160\" height=\"300\"/><rect x=\"180\" y=\"360\" width=\"120\" height=\"360\"/><rect x=\"320\" y=\"440\" width=\"180\" height=\"280\"/><rect x=\"520\" y=\"380\" width=\"140\" height=\"340\"/><rect x=\"680\" y=\"460\" width=\"200\" height=\"260\"/><rect x=\"900\" y=\"400\" width=\"150\" height=\"320\"/><rect x=\"1070\" y=\"430\" width=\"220\" height=\"290\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,660) scale(0.9)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-200\" y=\"-110\" width=\"300\" height=\"90\" fill=\"#b8322a\"/><rect x=\"100\" y=\"-150\" width=\"80\" height=\"130\" fill=\"#b8322a\"/><path d=\"M-160 -150 L80 -150\" stroke=\"#c9a54a\" stroke-width=\"12\"/><circle cx=\"-140\" cy=\"0\" r=\"40\" fill=\"#5a3a22\"/><circle cx=\"120\" cy=\"0\" r=\"40\" fill=\"#5a3a22\"/><rect x=\"-60\" y=\"-170\" width=\"40\" height=\"60\" fill=\"#c9a54a\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "gent",
+        "x": 300,
+        "y": 660,
+        "s": 0.9,
+        "pose": "point"
+       }
+      ],
+      "color": "#d8322a",
+      "badge": [
+       "NOV 1883",
+       "NEW YORK"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "The next year, the whole planet is a little colder.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><circle cx=\"640\" cy=\"360\" r=\"250\" fill=\"#3a7fae\" stroke=\"#1a1a1a\" stroke-width=\"6\"/><path d=\"M520 170 Q600 210 580 300 Q540 380 600 460 Q560 540 470 520 Q420 440 450 360 Q430 260 520 170Z M720 200 Q820 220 860 300 Q840 380 760 400 Q700 340 720 200Z M700 470 Q780 450 820 520 Q760 580 690 550Z\" fill=\"#7aa86a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/></g>"
+       },
+       {
+        "k": "text",
+        "text": "COLDER",
+        "fs": 60,
+        "y": 120,
+        "c": "#9fd0e8",
+        "at": 0.6
+       }
+      ],
+      "color": "#1d2f4f",
+      "fx": [
+       "snow"
+      ],
+      "badge": [
+       "1884",
+       "WORLDWIDE"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Some researchers think a sunset like this gave Edvard Munch the blood-red sky in his painting, The Scream. Others disagree.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect x=\"340\" y=\"80\" width=\"600\" height=\"520\" fill=\"#2a2018\" stroke=\"#1a1a1a\" stroke-width=\"8\"/><rect x=\"370\" y=\"110\" width=\"540\" height=\"460\" fill=\"#e88a3a\"/><path d=\"M370 300 Q500 260 640 320 Q780 380 910 300 L910 570 L370 570Z\" fill=\"#2f5d8c\"/><path d=\"M370 200 Q560 160 910 230\" stroke=\"#d8322a\" stroke-width=\"40\" fill=\"none\"/><path d=\"M520 570 L600 330 L640 330\" stroke=\"#6b4a2a\" stroke-width=\"18\" fill=\"none\"/><ellipse cx=\"640\" cy=\"470\" rx=\"40\" ry=\"60\" fill=\"#d8c8a0\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><ellipse cx=\"628\" cy=\"460\" rx=\"7\" ry=\"11\" fill=\"#1a1a1a\"/><ellipse cx=\"652\" cy=\"460\" rx=\"7\" ry=\"11\" fill=\"#1a1a1a\"/><ellipse cx=\"640\" cy=\"495\" rx=\"8\" ry=\"14\" fill=\"#1a1a1a\"/></g>"
+       }
+      ],
+      "color": "#3a2a2a",
+      "badge": [
+       "1893",
+       "OSLO"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "And in 1927, fishermen see something new rising from the sea where Krakatoa stood. They call it Anak Krakatau: child of Krakatoa.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "volcano",
+        "x": 640,
+        "y": 470,
+        "s": 0.45,
+        "plume": 1
+       }
+      ],
+      "time": "day",
+      "horizon": 470,
+      "badge": [
+       "DECEMBER 1927",
+       "ANAK KRAKATAU"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "It's still erupting today. In 2018, part of it collapsed into the sea, and sent a deadly tsunami onto the same coasts.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "volcano",
+        "x": 640,
+        "y": 470,
+        "s": 0.6,
+        "plume": 2
+       },
+       {
+        "k": "wave",
+        "at": 1.5,
+        "dur": 2.5
+       }
+      ],
+      "time": "dusk",
+      "horizon": 470,
+      "badge": [
+       "DEC 22, 2018",
+       "SUNDA STRAIT"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "THE ANSWER",
+   "yt_chapter": "The answer",
+   "scenes": [
+    {
+     "text": "So, would you have survived Krakatoa? More than anything, it depended on where you were when the waves came.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "volcano",
+        "x": 640,
+        "y": 440,
+        "s": 0.8,
+        "plume": 3
+       }
+      ],
+      "time": "dusk",
+      "horizon": 440,
+      "ashsky": 0.3,
+      "badge": [
+       "AUG 27, 1883",
+       "WHO SURVIVED"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "If you got off at Anjer, or slept ashore by the water, your chances were poor.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,120) scale(1)\"><rect y=\"560\" width=\"1280\" height=\"200\" fill=\"#c8b48a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"60\" y=\"470\" width=\"140\" height=\"90\" fill=\"#e9e2d0\"/><path d=\"M50 470 L130.0 430 L210 470Z\" fill=\"#9a4a3a\"/><rect x=\"240\" y=\"480\" width=\"120\" height=\"80\" fill=\"#d8c8a0\"/><path d=\"M230 480 L300.0 440 L370 480Z\" fill=\"#9a4a3a\"/><rect x=\"400\" y=\"465\" width=\"160\" height=\"95\" fill=\"#efe9da\"/><path d=\"M390 465 L480.0 425 L570 465Z\" fill=\"#9a4a3a\"/><rect x=\"860\" y=\"475\" width=\"130\" height=\"85\" fill=\"#e9e2d0\"/><path d=\"M850 475 L925.0 435 L1000 475Z\" fill=\"#9a4a3a\"/><rect x=\"1030\" y=\"468\" width=\"170\" height=\"92\" fill=\"#d8c8a0\"/><path d=\"M1020 468 L1115.0 428 L1210 468Z\" fill=\"#9a4a3a\"/></g><path d=\"M600 560 L600 470 L640 440 L680 470 L680 560Z\" fill=\"#efe9da\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"560\" y=\"560\" width=\"160\" height=\"14\" fill=\"#6b4226\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g>"
+       }
+      ],
+      "time": "grey",
+      "horizon": 440,
+      "coast": true,
+      "coastY": 600,
+      "palms": [
+       40
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "If you lived high in the hills, the sea couldn't reach you. But at Ketimbang, even the hills weren't safe.",
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "p",
+        "role": "woman57",
+        "x": 640,
+        "y": 640,
+        "s": 1,
+        "look": {
+         "dress": "#e9e2d0",
+         "bonnet": "#cdb98a"
+        },
+        "face": "sad"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "ash"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "And if you stayed aboard the Loudon, you lived. Everyone aboard survived, because of one order: turn the bow into the wave.",
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "ship",
+        "cargo": true,
+        "name": "LOUDON",
+        "hullc": "#2a2a2e",
+        "funnelc": "#1a1a1a",
+        "band": "#e8c14a",
+        "x": 640,
+        "y": 500,
+        "s": 0.8,
+        "tilt": -16,
+        "tiltDur": 2
+       },
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 1060,
+        "y": 700,
+        "s": 0.8,
+        "look": {
+         "coat": "#efe9da",
+         "hatc": "#cdb98a",
+         "beard": 0,
+         "scarf": "#2f5d8c",
+         "hair": "#6b4a2a"
+        },
+        "face": "calm",
+        "flip": true
+       }
+      ],
+      "time": "dawn",
+      "horizon": 440,
+      "storm": 1,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Which choice would you have made? Get off at Anjer, or stay aboard? Tell me in the comments. And subscribe, for a new true story every day.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 640,
+        "y": 650,
+        "s": 1.15,
+        "look": {
+         "coat": "#efe9da",
+         "hatc": "#cdb98a",
+         "beard": 0,
+         "scarf": "#2f5d8c",
+         "hair": "#6b4a2a"
+        },
+        "face": "look"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "GET OFF?",
+       "x": 540,
+       "y": 150,
+       "tail": "right"
+      },
+      "bubble2": {
+       "text": "STAY?",
+       "x": 750,
+       "y": 300,
+       "at": 2.2,
+       "tail": "left"
+      },
+      "badge": [
+       "AUG 26, 1883",
+       "YOUR CHOICE"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "label": "1 MINUTE",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+10%",
+   "title": "You Have 1 Minute Before a Giant Wave Hits Your Ship #Shorts",
+   "description": "Krakatoa, August 27, 1883, 7 AM: a gigantic wave is coming at your anchored steamship. Run for open water, or turn and face it? Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #POV #Krakatoa #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "into the wave.",
+     "prompt": null,
+     "offset": 1.0,
+     "src": 41
+    },
+    {
+     "text": "1883. You're on a steamship anchored off Sumatra. A volcano called Krakatoa has been exploding all night.",
+     "prompt": null,
+     "src": 25
+    },
+    {
+     "text": "At seven in the morning, the sea pulls away from the shore. Then a gigantic wave rises.",
+     "prompt": null,
+     "src": 39
+    },
+    {
+     "text": "Your ship is sideways to it. Run for open water, or turn and face it?",
+     "prompt": null,
+     "src": 40
+    },
+    {
+     "text": "The bow climbs the wave until all you can see is sky.",
+     "prompt": null,
+     "src": 42
+    },
+    {
+     "text": "Behind you, the town on shore disappears. Everyone aboard lives, because the captain steered",
+     "prompt": null,
+     "src": 43
+    }
+   ]
+  },
+  {
+   "label": "FRANKENSTEIN",
+   "title": "The Frankenstein Writer Who Was Trapped Indoors by a Volcano #Shorts",
+   "footer": "Subscribe: a new true story every day",
+   "standalone": true,
+   "style": "cartoon",
+   "rate": "+10%",
+   "copied_formula": "The Sherlock Holmes Writer Who Invented a Ghost Ship Survivor (861)",
+   "description": "1815: Mount Tambora erupts in Indonesia. 1816: Europe gets a year without a summer, and an 18-year-old named Mary is stuck indoors on Lake Geneva with Lord Byron. That's how Frankenstein was born. Newest full story: {LONG_URL}\n\nAnimated story based on historical accounts. Sources: National Geographic, How a Teenage Girl Became the Mother of Horror; Mental Floss, How a Chilling Summer Gave Birth to Frankenstein.\n\n#History #Frankenstein #Volcano #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "a volcano on the other side of the world.",
+     "prompt": null,
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "volcano",
+        "x": 640,
+        "y": 450,
+        "s": 1,
+        "rock": true,
+        "plume": 3,
+        "bolts": true
+       }
+      ],
+      "time": "dusk",
+      "horizon": 450,
+      "ashsky": 0.3,
+      "focus": 640
+     }
+    },
+    {
+     "text": "1815, Indonesia. Mount Tambora explodes, and throws a giant cloud of ash and sulfur into the sky.",
+     "prompt": null,
+     "v": {
+      "bg": "strait",
+      "items": [
+       {
+        "k": "volcano",
+        "x": 640,
+        "y": 450,
+        "s": 0.9,
+        "rock": true,
+        "plume": 3,
+        "at": 0.4,
+        "bolts": true
+       }
+      ],
+      "time": "grey",
+      "horizon": 450,
+      "ashsky": 0.4,
+      "badge": [
+       "APRIL 1815",
+       "TAMBORA"
+      ],
+      "fx": [
+       "shake"
+      ],
+      "shakeAt": 0.4,
+      "focus": 640
+     }
+    },
+    {
+     "text": "The next year, Europe gets a summer with no sun. Frost, storms, and rain, for weeks.",
+     "prompt": null,
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "tree",
+        "x": 900,
+        "y": 600,
+        "s": 1
+       }
+      ],
+      "time": "grey",
+      "storm": 2,
+      "fx": [
+       "rain",
+       "wind"
+      ],
+      "badge": [
+       "SUMMER 1816",
+       "EUROPE"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "At a house on Lake Geneva, eighteen-year-old Mary is stuck indoors with Lord Byron.",
+     "prompt": null,
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "table",
+        "x": 640,
+        "y": 540,
+        "w": 200
+       },
+       {
+        "k": "candle",
+        "x": 640,
+        "y": 525,
+        "s": 1
+       },
+       {
+        "k": "p",
+        "role": "woman57",
+        "x": 545,
+        "y": 640,
+        "s": 0.9,
+        "look": {
+         "dress": "#2a2a3a",
+         "bonnet": null,
+         "hair": "#7a4a2a"
+        },
+        "face": "calm"
+       },
+       {
+        "k": "p",
+        "role": "easton",
+        "x": 745,
+        "y": 640,
+        "s": 0.9,
+        "look": {
+         "hat": null,
+         "hair": "#2a1e14",
+         "coat": "#3a2a3a"
+        },
+        "face": "calm",
+        "flip": true
+       }
+      ],
+      "time": "night",
+      "storm": 2,
+      "badge": [
+       "JUNE 1816",
+       "LAKE GENEVA"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Byron says: let's each write a ghost story. Mary can't sleep. Then she has a waking nightmare.",
+     "prompt": null,
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "table",
+        "x": 640,
+        "y": 540,
+        "w": 200
+       },
+       {
+        "k": "candle",
+        "x": 640,
+        "y": 525,
+        "s": 1
+       },
+       {
+        "k": "p",
+        "role": "easton",
+        "x": 745,
+        "y": 640,
+        "s": 0.9,
+        "look": {
+         "hat": null,
+         "hair": "#2a1e14",
+         "coat": "#3a2a3a"
+        },
+        "face": "happy",
+        "pose": "point",
+        "flip": true
+       },
+       {
+        "k": "p",
+        "role": "woman57",
+        "x": 545,
+        "y": 640,
+        "s": 0.9,
+        "look": {
+         "dress": "#2a2a3a",
+         "bonnet": null,
+         "hair": "#7a4a2a"
+        },
+        "face": "worry"
+       }
+      ],
+      "time": "night",
+      "storm": 2,
+      "fx": [
+       "lightning"
+      ],
+      "bubble": {
+       "text": "GHOST STORIES!",
+       "x": 640,
+       "y": 170,
+       "tail": "center"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "It becomes Frankenstein. The most famous monster story ever was born because of",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,360) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"6\"><rect x=\"-150\" y=\"-200\" width=\"300\" height=\"400\" rx=\"10\" fill=\"#6b2a2a\"/><rect x=\"-130\" y=\"-180\" width=\"260\" height=\"360\" fill=\"none\" stroke=\"#c9a54a\" stroke-width=\"4\"/></g><text x=\"0\" y=\"-60\" text-anchor=\"middle\" font-size=\"34\" font-weight=\"bold\" fill=\"#e8c14a\">FRANKEN-</text><text x=\"0\" y=\"-20\" text-anchor=\"middle\" font-size=\"34\" font-weight=\"bold\" fill=\"#e8c14a\">STEIN</text><text x=\"0\" y=\"60\" text-anchor=\"middle\" font-size=\"24\" fill=\"#e8c14a\">1818</text></g>"
+       }
+      ],
+      "color": "#2a2426",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "label": "BEROUW",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+10%",
+   "title": "A Wave Carried This Warship 3 Kilometers Into the Jungle #Shorts",
+   "description": "Krakatoa, 1883: the Dutch gunboat Berouw was anchored in a bay on Sumatra. Weeks later, searchers found her upright in the jungle, 18 meters above the sea. Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #Krakatoa #Shipwreck #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "three kilometers into the jungle.",
+     "prompt": null,
+     "src": 75
+    },
+    {
+     "text": "1883, Sumatra. A small Dutch gunboat, the Berouw, is anchored in a bay with twenty-eight men aboard.",
+     "prompt": null,
+     "src": 26
+    },
+    {
+     "text": "Nearby, the volcano Krakatoa is exploding. And it sends huge waves across the sea.",
+     "prompt": null,
+     "src": 31
+    },
+    {
+     "text": "A wave lifts the gunboat over the beach, over the trees, and up a river valley.",
+     "prompt": null,
+     "src": 29
+    },
+    {
+     "text": "Weeks later, searchers find her sitting upright, eighteen meters above the sea. Nobody aboard survived.",
+     "prompt": null,
+     "src": 76
+    },
+    {
+     "text": "Her name means remorse in Dutch. And a wave had carried her",
+     "prompt": null,
+     "src": 77
+    }
+   ]
+  },
+  {
+   "label": "SURTSEY",
+   "title": "Found by Fishermen: An Island That Wasn't There Yesterday #Shorts",
+   "footer": "Subscribe: a new true story every day",
+   "standalone": true,
+   "style": "cartoon",
+   "rate": "+10%",
+   "copied_formula": "Found Melting Out of a Glacier: A Plane Lost for 51 Years (447) / Found With a Homemade Tube (722)",
+   "description": "November 14, 1963, off Iceland: the cook on the fishing boat Isleifur II saw black smoke rising from the sea. The captain thought a boat was on fire. It was a volcano building a brand-new island: Surtsey. Newest full story: {LONG_URL}\n\nAnimated story based on historical accounts. Sources: EarthSky, Surtsey and the birth of new islands; Wikipedia, Surtsey; NASA Earth Observatory, The infant island of Surtsey.\n\n#History #Iceland #Volcano #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "an island that wasn't there yesterday.",
+     "prompt": null,
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "volcano",
+        "x": 640,
+        "y": 500,
+        "s": 0.6,
+        "rock": true,
+        "plume": 2
+       }
+      ],
+      "time": "grey",
+      "horizon": 470,
+      "focus": 640
+     }
+    },
+    {
+     "text": "1963, off Iceland. Early one morning, a fishing boat's cook sees black smoke rising from the sea.",
+     "prompt": null,
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "coat": "#f3f3ee",
+         "capc": "#2a4a6a",
+         "beard": 0
+        },
+        "face": "shock",
+        "pose": "point"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><g><circle cx=\"980\" cy=\"300\" r=\"30\" fill=\"#3a3638\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><circle cx=\"988\" cy=\"260\" r=\"38\" fill=\"#3a3638\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><circle cx=\"996\" cy=\"220\" r=\"46\" fill=\"#3a3638\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><circle cx=\"1004\" cy=\"180\" r=\"54\" fill=\"#3a3638\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><circle cx=\"1012\" cy=\"140\" r=\"62\" fill=\"#3a3638\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><circle cx=\"1020\" cy=\"100\" r=\"70\" fill=\"#3a3638\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g></g>"
+       }
+      ],
+      "time": "dawn",
+      "badge": [
+       "NOV 14, 1963",
+       "ICELAND"
+      ],
+      "focus": 700
+     }
+    },
+    {
+     "text": "The captain thinks another boat is on fire, and turns to help.",
+     "prompt": null,
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "cargo": true,
+        "hullc": "#2a4a6a",
+        "funnelc": "#b8322a",
+        "name": "ISLEIFUR II",
+        "x": 400,
+        "y": 520,
+        "s": 0.5,
+        "lights": true,
+        "dx": 200,
+        "dxDur": 6
+       }
+      ],
+      "time": "dawn",
+      "horizon": 470,
+      "bubble": {
+       "text": "A FIRE?",
+       "x": 900,
+       "y": 200,
+       "tail": "left"
+      },
+      "focus": 560
+     }
+    },
+    {
+     "text": "But there's no boat. A volcano is erupting under the sea, blasting out ash and steam.",
+     "prompt": null,
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "volcano",
+        "x": 640,
+        "y": 520,
+        "s": 0.35,
+        "rock": true,
+        "plume": 3,
+        "bolts": true
+       },
+       {
+        "k": "ship",
+        "cargo": true,
+        "hullc": "#2a4a6a",
+        "funnelc": "#b8322a",
+        "name": "ISLEIFUR II",
+        "x": 1080,
+        "y": 560,
+        "s": 0.3,
+        "lights": true
+       }
+      ],
+      "time": "grey",
+      "horizon": 470,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Within days, a new island rises out of the waves. It keeps erupting for three and a half years.",
+     "prompt": null,
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "volcano",
+        "x": 640,
+        "y": 500,
+        "s": 0.7,
+        "rock": true,
+        "plume": 2
+       },
+       {
+        "k": "text",
+        "text": "NEW ISLAND",
+        "fs": 40,
+        "y": 150,
+        "c": "#e8c14a",
+        "at": 1.0
+       }
+      ],
+      "time": "day",
+      "horizon": 470,
+      "focus": 640
+     }
+    },
+    {
+     "text": "They name it Surtsey, after a fire giant. Today, only scientists may land there, to watch life arrive on",
+     "prompt": null,
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "volcano",
+        "x": 640,
+        "y": 500,
+        "s": 0.7,
+        "rock": true
+       },
+       {
+        "k": "pigeon",
+        "x": 420,
+        "y": 300,
+        "c": "#f3f3ee",
+        "hc": "#f3f3ee",
+        "wc": "#d8d8d8"
+       }
+      ],
+      "time": "day",
+      "horizon": 470,
+      "badge": [
+       "TODAY",
+       "SURTSEY"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "label": "4,800 KM",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+10%",
+   "title": "The Loudest Sound in History Was Heard 4,800 km Away #Shorts",
+   "description": "August 27, 1883: on Rodrigues, an island in the Indian Ocean, the police chief heard what sounded like distant heavy guns. It was Krakatoa, 4,800 km away. Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #Krakatoa #Science #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "the distant roar of heavy guns.",
+     "prompt": null,
+     "offset": 4.0,
+     "src": 53
+    },
+    {
+     "text": "But there's no battle. The sound comes from a volcano called Krakatoa, four thousand eight hundred kilometers away.",
+     "prompt": null,
+     "src": 54
+    },
+    {
+     "text": "At two minutes past ten that morning, Krakatoa blew itself apart.",
+     "prompt": null,
+     "src": 48
+    },
+    {
+     "text": "Sailors nearby had their eardrums burst. The pressure wave circled the planet for five days.",
+     "prompt": null,
+     "src": 49
+    },
+    {
+     "text": "Four hours after the blast, on the island of Rodrigues, police chief James Wallis heard it. He wrote that it sounded like",
+     "prompt": null,
+     "src": 53
+    }
+   ]
+  },
+  {
+   "label": "PITCH DARK",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+10%",
+   "title": "1 Foot of Ash Can Roll Your Ship Over. You Have a Shovel #Shorts",
+   "description": "August 27, 1883, 10:30 AM, near Krakatoa: it's pitch dark, mud is raining down and ash is piling up on your steamship's deck. Grab a shovel, or go below? Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #POV #Krakatoa #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "and it's pitch dark.",
+     "prompt": null,
+     "src": 57
+    },
+    {
+     "text": "1883. You're on a steamship near Krakatoa, the volcano that just blew itself apart.",
+     "prompt": null,
+     "src": 48
+    },
+    {
+     "text": "It's raining mud. Stones are falling. Ash piles up on the deck.",
+     "prompt": null,
+     "src": 58
+    },
+    {
+     "text": "A foot of it could make the ship top-heavy, and roll her over.",
+     "prompt": null,
+     "src": 59
+    },
+    {
+     "text": "The crew needs hands with shovels, in the dark. Grab a shovel, or go below?",
+     "prompt": null,
+     "src": 60
+    },
+    {
+     "text": "The captain sends the passengers below to keep her steady. Everyone survives. But for now, it's ten in the morning,",
+     "prompt": null,
+     "src": 61
+    }
+   ]
+  }
+ ]
+}

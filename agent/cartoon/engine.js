@@ -565,6 +565,42 @@ function wreck(it, t, lt) {   // a wooden hull resting on the seabed, with its n
    ${it.name ? `<text x="0" y="0" text-anchor="middle" font-size="40" font-weight="bold" fill="#d9c27a" letter-spacing="8" opacity="${lt2}">${esc(it.name)}</text>` : ''}</g>`;
 }
 
+
+// ---------- 1883 Krakatoa pieces ----------
+function volcano(it, t, lt) {   // Krakatoa island: 3 peaks (or half: true = Rakata's broken cliff after 1883); plume 0-3 ash column, at = burst time, glow, bolts
+  const x = it.x || 640, y = it.y || 440, s = it.s || 1, pl = it.plume || 0, burst = it.at != null ? clamp((lt - it.at) / 1.2) : 1;
+  let o = `<g transform="translate(${x},${y}) scale(${s})">`;
+  const H = pl * (45 + 45 * ease(burst));
+  if (pl > 0) {
+    const n = 10 + pl * 4;
+    o += Array.from({ length: n }, (_, i) => { const k = (t * (.10 + pl * .04) + i / n) % 1, h = k * H, spread = 30 + k * (60 + pl * 30);
+      return `<circle cx="${(rnd(i) - .5) * spread + Math.sin(t * .7 + i) * 10}" cy="${-150 - h}" r="${(30 + k * 60) * (.7 + pl * .2)}" fill="${i % 3 ? '#3a3638' : '#5a5456'}" stroke="${K}" stroke-width="3" opacity="${.95 - k * .2}"/>`; }).join('');
+    if (pl >= 2) o += Array.from({ length: 9 }, (_, i) => { const a = (i - 4) / 4, w = 180 + pl * 90; return `<ellipse cx="${a * w + Math.sin(t * .5 + i) * 14}" cy="${-150 - H - 20 + Math.abs(a) * 40}" rx="${90 + pl * 20}" ry="${50 + pl * 8}" fill="${i % 2 ? '#3a3638' : '#4a4446'}" stroke="${K}" stroke-width="3"/>`; }).join('');
+    if (it.bolts) { const f = Math.sin(t * 9) + Math.sin(t * 5.3) > 1.2; if (f) o += `<path d="M${-60 + rnd(Math.floor(t * 3)) * 120} ${-150 - H * .8} l30 60 l-24 10 l40 80" stroke="#fff6b0" stroke-width="7" fill="none"/>`; }
+    if (it.glow !== false) o += `<circle cx="0" cy="-160" r="${70 + Math.sin(t * 8) * 8}" fill="url(#glow)" opacity="${.5 + pl * .12}"/>`;
+  }
+  if (it.half) o += `<path d="M-330 0 L-260 -40 L-160 -150 L-60 -260 L-30 -260 L-34 -120 L-10 -60 L0 0Z" fill="#5a5048" stroke="${K}" stroke-width="${SW}" stroke-linejoin="round"/><path d="M-30 -260 L-34 -120 L-10 -60 L0 0" stroke="#8a6a4a" stroke-width="10" fill="none"/>`;
+  else o += `<path d="M-360 0 L-300 -40 L-200 -130 L-120 -170 L-60 -120 L0 -150 L40 -175 L80 -150 L150 -90 L230 -110 L270 -80 L330 -30 L380 0Z" fill="${it.rock ? '#3a3430' : '#4e7a42'}" stroke="${K}" stroke-width="${SW}" stroke-linejoin="round"/>`
+    + `<path d="M-200 -130 L-120 -170 L-60 -120" fill="none" stroke="#8a7a5a" stroke-width="8"/>` + (pl > 0 ? `<path d="M-40 -140 L0 -150 L40 -175 L70 -150 Q0 -120 -40 -140Z" fill="#7a7068"/>` : '');
+  return o + '</g>';
+}
+function swell(it, t, lt) {   // a tsunami seen from the shore/sea: a dark wall rising on the horizon and coming closer (at, dur, y = horizon, h = final height)
+  const k = ease(clamp((lt - (it.at || 0)) / (it.dur || 4))); if (k <= 0) return '';
+  const y = it.y || 440, h = (it.h || 260) * k, yb = y + k * (it.down || 120);
+  let d = `M-20 ${yb + 40} L-20 ${yb - h}`;
+  for (let x = -20; x <= 1300; x += 40) d += ` Q${x + 20} ${yb - h - 14 - 10 * Math.sin(t * 3 + x * .03)} ${x + 40} ${yb - h}`;
+  const foam = Array.from({ length: 16 }, (_, i) => `<circle cx="${i * 86 + Math.sin(t * 2 + i) * 10}" cy="${yb - h - 6}" r="${14 + rnd(i) * 12}" fill="#f4f8fa" stroke="${K}" stroke-width="2"/>`).join('');
+  return `<path d="${d} L1300 ${yb + 40} L1300 760 L-20 760Z" fill="${it.c || '#22465a'}" stroke="${K}" stroke-width="5"/><path d="M-20 ${yb - h + 40} L1300 ${yb - h + 40}" stroke="#4a7a92" stroke-width="10" opacity=".6"/>${k > .15 ? foam : ''}`;
+}
+function surge(it, t, lt) {   // pyroclastic surge rolling over the sea: billowing grey-brown cloud from x0 to x1 (at, dur), y = ground line
+  const k = ease(clamp((lt - (it.at || 0)) / (it.dur || 5))); if (k <= 0) return '';
+  const x0 = it.x0 ?? -300, x1 = it.x1 ?? 1500, y = it.y || 520, front = x0 + (x1 - x0) * k, dir = x1 > x0 ? 1 : -1, s = it.s || 1;
+  let o = '';
+  for (let i = 0; i < 26; i++) { const f = i / 26, cx = front - dir * f * 1400, r = (60 + rnd(i) * 70) * s * (1 - f * .3), cy = y - rnd(i + 4) * 180 * s - f * 60;
+    o += `<circle cx="${cx + Math.sin(t * 2 + i) * 12}" cy="${cy + Math.cos(t * 1.7 + i) * 8}" r="${r}" fill="${i % 3 ? '#7a6a5e' : '#9a8a7a'}" stroke="${K}" stroke-width="3"/>`; }
+  return `<rect x="${dir > 0 ? -20 : front}" y="${y - 260 * s}" width="${dir > 0 ? front + 20 : 1300 - front}" height="${740 - y + 260 * s}" fill="#6a5a50"/>` + o;
+}
+
 // ---------- backgrounds ----------
 function waves(t, y0, storm, col, n = 8) {
   const amp = 4 + storm * 9;
@@ -939,6 +975,20 @@ const BG = {
     o += `<rect y="560" width="1280" height="160" fill="#6b4a2e" stroke="${K}" stroke-width="${SW}"/>`;
     return o;
   },
+  strait(v, t) {   // Sunda Strait 1883: sea, far hills of Sumatra/Java; v.coast = sandy Java shore in front with palms; v.huts = stilt houses; v.ashsky 0-1 darkens the sky
+    const key = skyKey(v), hz = v.horizon || 440;
+    let o = skyBg(v, t, hz);
+    o += `<path d="M-20 ${hz} L-20 ${hz - 26} Q120 ${hz - 50} 260 ${hz - 30} Q360 ${hz - 44} 460 ${hz - 22} L460 ${hz}Z M900 ${hz} L900 ${hz - 18} Q1040 ${hz - 50} 1160 ${hz - 34} Q1240 ${hz - 44} 1300 ${hz - 30} L1300 ${hz}Z" fill="${key === 'night' ? '#2a3a4e' : '#7a9a8a'}" opacity=".9"/>`;
+    o += `<rect y="${hz}" width="1280" height="${720 - hz}" fill="${SEA[key]}"/>` + waves(t, hz + 40, v.storm || 0, '#d6eef8', 6);
+    if (v.ashsky) o += `<rect width="1280" height="${hz}" fill="#2a2426" opacity="${v.ashsky}"/>`;
+    if (v.coast) { const cy = v.coastY || 600;
+      o += `<path d="M-20 ${cy} Q300 ${cy - 16} 640 ${cy - 4} Q960 ${cy + 8} 1300 ${cy - 10} L1300 740 L-20 740Z" fill="#d8c48e" stroke="${K}" stroke-width="${SW}"/>`;
+      (v.palms || [80, 1190]).forEach((x, i) => { const tx = x + (i % 2 ? -10 : 10);
+        o += `<path d="M${x} ${cy + 10} Q${x + 20} ${cy - 150} ${tx} ${cy - 300}" stroke="#7a5a3a" stroke-width="16" fill="none"/>` + [-60, -20, 20, 60].map(a => `<path d="M${tx} ${cy - 300} q${a * 1.6} ${-30 + Math.abs(a) * .3 + Math.sin(t * 2 + a) * 4} ${a * 2.4} ${30 + Math.abs(a) * .6}" stroke="#3e7a3a" stroke-width="18" fill="none" stroke-linecap="round"/>`).join(''); });
+    }
+    if (v.huts) v.huts.forEach(([hx, hy, hs]) => { o += `<g transform="translate(${hx},${hy}) scale(${hs || 1})" stroke="${K}" stroke-width="4"><path d="M-60 0 L-60 -50 M60 0 L60 -50 M0 0 L0 -50" stroke-width="7"/><rect x="-80" y="-110" width="160" height="60" fill="#b08a5a"/><path d="M-100 -106 L0 -170 L100 -106Z" fill="#8a6a3a"/><rect x="-20" y="-96" width="34" height="46" fill="#5a3a22"/></g>`; });
+    return o;
+  },
   black(v, t) { return `<rect width="1280" height="720" fill="${v.color || '#0c0f14'}"/>`; },
   plain(v, t) { return `<rect width="1280" height="720" fill="${v.color || '#e9e2d0'}"/>`; },
 };
@@ -1042,6 +1092,9 @@ function items(v, t, lt) {
         if (k >= 0 && k < 1.6) o += Array.from({ length: 22 }, (_, i) => { const a = rnd(i) * Math.PI * 2, d = ease(clamp(k / 1.2)) * (300 + rnd(i + 3) * 500); return `<path d="M0 -14 L10 10 L-8 6Z" transform="translate(${x + Math.cos(a) * d * .9 + (rnd(i + 8) - .5) * 300 * s2},${y + Math.sin(a) * d * .6 + (rnd(i + 9) - .5) * 200 * s2}) scale(${1 + k * 3}) rotate(${k * 400 + i * 40})" fill="#dff3fb" stroke="#6a8a9a" stroke-width="1.5" opacity="${clamp(1.4 - k)}"/>`; }).join('');
         return o; }
       case 'raw': return it.svg || '';
+      case 'volcano': return volcano(it, t, ilt);
+      case 'swell': return swell(it, t, ilt);
+      case 'surge': return surge(it, t, ilt);
       case 'bship': return bship(it, t, ilt);
       case 'bbfront': return bbfront(it, t, ilt);
       case 'hull': return hull(it, t, ilt);

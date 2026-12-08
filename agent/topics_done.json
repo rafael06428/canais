@@ -675,5 +675,59 @@
    }
   ],
   "pending": []
+ },
+ {
+  "date": "2026-12-08",
+  "slug": "krakatoa-1883",
+  "title": "24 Hours at Krakatoa, 1883: Would You Have Survived?",
+  "long_url": "https://youtu.be/_UWTjJ_DG6c",
+  "shorts": [
+   {
+    "title": "You Have 1 Minute Before a Giant Wave Hits Your Ship",
+    "url": "https://youtube.com/shorts/Y_oN2c2gXu0",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-08 14:30"
+   },
+   {
+    "title": "The Frankenstein Writer Who Was Trapped Indoors by a Volcano",
+    "url": "https://youtube.com/shorts/RmVC6_CLtJk",
+    "style": "cartoon",
+    "kind": "standalone",
+    "publish_at": "2026-12-08 18:00",
+    "copied_formula": "The Sherlock Holmes Writer Who Invented a Ghost Ship Survivor (861)"
+   },
+   {
+    "title": "A Wave Carried This Warship 3 Kilometers Into the Jungle",
+    "url": "https://youtube.com/shorts/TX5idQU9Xls",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-08 21:30"
+   },
+   {
+    "title": "Found by Fishermen: An Island That Wasn't There Yesterday",
+    "url": "https://youtube.com/shorts/hvLGTRtdY84",
+    "style": "cartoon",
+    "kind": "standalone",
+    "publish_at": "2026-12-09 01:00",
+    "copied_formula": "Found Melting Out of a Glacier: A Plane Lost for 51 Years (447) / Found With a Homemade Tube (722)"
+   },
+   {
+    "title": "The Loudest Sound in History Was Heard 4,800 km Away",
+    "url": "https://youtube.com/shorts/NJYyjvlYVlU",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-09 04:30"
+   },
+   {
+    "title": "1 Foot of Ash Can Roll Your Ship Over. You Have a Shovel",
+    "url": "https://youtube.com/shorts/X-fOZs5LJDg",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-09 08:00"
+   }
+  ],
+  "pending": [],
+  "copied_formula": "The Sherlock Holmes Writer Who Invented a Ghost Ship Survivor (861) -> Frankenstein writer; Found ... (447/722) -> Surtsey"
  }
 ]
