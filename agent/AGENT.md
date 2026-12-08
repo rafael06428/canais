@@ -1,9 +1,10 @@
 # You Were There POV: daily production agent
 
-Every day this agent makes and publishes, with no human review:
-- **1 long video** (10 to 13 min, 16:9, English) in the format *"24 Hours in X: Would You Have Survived?"*
-- **4 Shorts** (30 to 45 s, 9:16), each with its own **looping narration**
-- **English subtitles (SRT)** on the long video, uploaded every time
+This agent runs every day and publishes, with no human review (cadence owner-approved 2026-12-08, see "Posting cadence" below;
+it replaces "1 long video every day" in the scheduled-task prompt):
+- **4 long videos per week** (10 to 13 min, 16:9, English) in the format *"24 Hours in X: Would You Have Survived?"*
+- **6 Shorts every day** (25 to 35 s, 9:16), each with its own **looping narration**
+- **English subtitles (SRT)** on every long video, uploaded every time
 
 Channel: **You Were There POV**, @youwereintime, ID `UCqNclACz0xvuvrYg3RP6BkQ`.
 Reference episode: https://youtu.be/wCn41oG4bnA (24 Hours in Pompeii).
@@ -19,20 +20,30 @@ Reference episode: https://youtu.be/wCn41oG4bnA (24 Hours in Pompeii).
 - Be historically accurate. Where historians disagree, say so in the narration ("most historians think…").
 - Nothing graphic: describe danger and death with restraint, as in the Pompeii episode. No gore in prompts.
 
-## Posting cadence and Shorts plan (owner's decision, 2026-11-27): FOCUS ON VIRAL SHORTS
-Shorts are the growth engine (28 days to 2026-11-27: Shorts brought almost all of the 6.5k views; long videos 2-40 views each).
-The long video stays daily: it is where Shorts send people and what builds watch hours for monetization.
+## Posting cadence and Shorts plan (owner's decision, updated 2026-12-08)
+Shorts are the growth engine; long videos build watch hours for monetization. **Why 4 longs a week (owner, 2026-12-08):** since July 2026
+YouTube demonetizes channels that mass-produce templated or low-variation videos. Fewer, better-researched and more varied long videos
+protect monetization; the free days go into deeper research and better thumbnails/titles.
 
-**Every daily run makes 1 long video + 6 Shorts:**
-- **4 cut Shorts** from today's long video (blocks use `"src"`: long scene indexes).
-- **2 standalone Shorts** on other short, strange, true stories (any era/region), each with its own research (at least 2 sources),
+**Long days: Monday, Wednesday, Friday and Sunday** (America/Sao_Paulo). Exception: if a `topic_queue.json` item has `date` = today,
+today is a long day, and the next regular long day of that week becomes a Shorts day, so the week stays at 4 long videos.
+
+**Long day = 1 long video + 6 Shorts:** 5 cut Shorts from today's long + 1 standalone Short.
+**Shorts day = 6 Shorts, no long video:** 5 cut Shorts from the most recent long video, on moments and angles not used by any cut already
+published from it (check that long's `"shorts"` list in topics_done.json; never re-publish the same moment), + 1 standalone Short.
+Use the rest of a Shorts day to research the next long topic (6+ sources) and save the notes to `agent/research/<slug>.md` (commit them);
+the next long day starts from those notes. Log a Shorts day in topics_done.json as an entry with today's `date`, `"kind": "shorts_day"`,
+`"cuts_from"` (the long's title) and its `"shorts"` list, so the "already published today" check works; shorts days never count as topics.
+
+- **Cut Shorts** (blocks use `"src"`: scene indexes of the long they come from).
+- **1 standalone Short** on another short, strange, true story (any era/region), each with its own research (at least 2 sources),
   and their own visuals: in the cartoon pipeline give every block its own `"v"` object instead of `"src"` (see agent/cartoon/README.md),
   and set `"footer": "Follow for a new story every day"`. Their description has the hook line and the channel's newest long video link.
   Never repeat a story already in topics_done.json (log standalone Short titles there too, in the day's `"shorts"` list).
 
 **Schedule (one post every ~3.5 h):** publish the long video right away (Public). Upload the 6 Shorts in the same run but choose
 **Programar (Schedule)** in the Visibility step, at long-publish time **+3.5 h, +7 h, +10.5 h, +14 h, +17.5 h, +21 h** (Brasília; round to :00/:30),
-alternating cut / standalone. The PC only needs to be on during the upload. `ytUpload` does not schedule yet: when the dialog reaches the
+with the standalone in the 3rd or 4th slot. On a Shorts day, post the first Short at 12:00 (Brasília) and the rest every ~2.5 h. The PC only needs to be on during the upload. `ytUpload` does not schedule yet: when the dialog reaches the
 Visibility step, expand "Programar", set date and time with real clicks/typing (find + computer tools), click "Programar", and check on
 Conteúdo > Shorts that each one shows "Programado" at the right time. If scheduling fails twice for a Short, publish it as Público right away
 (never leave a private draft) and say so in the push. The first run that gets this working must write the exact working steps here
@@ -47,9 +58,9 @@ Subtitles on the long video and the audio loop on every Short stay mandatory.
 2. **25-35 s, hard limit 35 s** (70-95 words), the hook question or shocking fact in the **first second**, loop at the end (as always).
 3. Each Short stands alone (no "as we saw"); its description starts with the hook line, then the long video link.
 4. After publishing, set the long video as the Short's **Vídeo relacionado / Related video** in its details if the option exists (best effort).
-5. The 4 cuts: 2 "you must choose" POV, 1 strange object/animal/number, 1 parallel person.
+5. The 5 cuts: 2 "you must choose" POV, 1 strange object/animal/number, 1 parallel person, 1 "famous anchor" (a name or object every American knows tied to the story).
 6. **Repeat winners:** at the start of the publish step, open Conteúdo > Shorts sorted by views. Every Short published 3-10 days ago with
-   **500+ views** is a winning formula: one of today's 2 standalone Shorts must copy its formula (same title pattern and hook type, different
+   **500+ views** is a winning formula: today's standalone Short (or one of the cuts, if no true standalone story fits) must copy its formula (same title pattern and hook type, different
    true story), e.g. the whale → "The [animal] that changed [event]"; the ticket → "Your [object] decided if you survived [event]".
    Note the formula you copied in the day's topics_done entry (`"copied_formula"`).
 
@@ -61,7 +72,7 @@ Great Storm 546, Lisbon 260, White Ship 244, Pompeii 248, Chernobyl ~230, Hirosh
 1. **Topics (when the owner's queue has nothing for today):** prefer the sea and ships (shipwrecks, castaways, whaling, polar ice),
    animals that changed events, and mysteries or discoveries ("found after N years"). Avoid very famous, very heavy tragedies
    (atomic bombs, nuclear accidents, mass atrocities); they did worst. Owner-queued topics (e.g. Pearl Harbor on 12/07) still come first.
-   The same rule applies to the 2 standalone Shorts.
+   The same rule applies to the standalone Short.
 2. **Titles:** every Short title uses one of the 4 winning patterns, never a generic question, a vague "They…" or a job title:
    - an animal or object doing something: "The Whale That Sank a Ship on Purpose" (864)
    - a discovery: "Found in Tsunami Debris: A Young Man and His Dog" (712)
@@ -109,6 +120,7 @@ If either is refused by the proxy, stop. Send the owner one PushNotification say
 ### 1. Pick today's topic (automatic)
 **Weekly analyst input:** before choosing the topic and the Shorts, read `agent/insights.md` and follow its "Rules for next week" (the owner's rules in this file always win).
 - If `agent/topics_done.json` already has an entry with today's date (America/Sao_Paulo), a video was already published today: stop quietly (no notification).
+- **Long day or Shorts day?** Apply the cadence above (Mon/Wed/Fri/Sun or a dated queue item due today). On a Shorts day skip the topic choice and the long-video build: make the 5 new cuts from the most recent long (its episode files are in `episodes/`; rebuild only the Shorts) + 1 standalone, publish them, research the next long topic into `agent/research/<slug>.md`, and do the wrap-up.
 - Read `agent/topics_done.json` and never repeat a topic.
 - **Topic chosen by the owner:** if `agent/topic_queue.json` exists, take the first item whose `date` is today or earlier (or that has no `date`) and isn't in `topics_done.json`. Use it as today's topic, follow its `notes`, still do the 6+ research calls, and remove it from the queue in the wrap-up commit. If the queue is empty, choose the topic automatically as below.
 - Do 3 to 5 WebSearches for what's being searched now: history anniversaries this week, recent discoveries, trending documentaries or films, viral history topics. Pick the most clickable topic that fits **"you are there, hour by hour, would you survive?"** Good fits: disasters, sieges, famous last days, escapes, expeditions, plagues, shipwrecks, eruptions, heists, battles seen from a soldier or civilian.

@@ -98,6 +98,12 @@ Every day, 4 different formats (rotate the wording, never copy a script structur
 | D+1 09:00 | **5 facts that sound made up** (rapid-fire, each fact 1 scene, last line "And not one of these is made up.") | native vertical |
 | D+1 12:00 | **POV** ("POV: you are the FBI agent on Dec 11, 2008…") or **open question** (alternate days; never accuse living people) | native vertical |
 
+**Style test (owner, 2026-12-08): from 2026-12-09 to 2026-12-15, the D+1 12:00 slot is a POV Short in the You Were There POV cartoon style.**
+Build it with the sister channel's cartoon pipeline (`agent/cartoon/`: read `agent/cartoon/README.md`; a Short-only episode where every block has its own
+`"v"` object, "you" as the main character, same 25-35 s, hook in the first second and audio loop). Title starts with "POV:" or "You…" and names the famous
+case. Same facts, sources and hard rules as the long (no graphic violence, accuse no living unconvicted person, Altered/synthetic = Yes).
+Log `"style": "cartoon"` on that Short and `"style": "motion"` on the other 3 in state.json. The analyst compares views on 2026-12-20; after 12-15 go back to the normal POV/open-question slot unless the owner says otherwise.
+
 **Native vertical Short** (built from scratch, 1080x1920, 20-40 s, 60-110 words, 5-8 blocks of 1-2 sentences, 1 block = 1 scene):
 ```
 mkdir -p /home/claude/gc/shorts/<slug> && cd /home/claude/gc/shorts/<slug>
