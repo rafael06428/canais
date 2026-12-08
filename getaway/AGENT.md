@@ -202,3 +202,9 @@ AI line, 3 hashtags (#Shorts #TrueCrime #<Topic>).
   "Verificações concluídas" appears. Uploaded the last two Shorts in parallel in a second tab. Switching channel in one tab did NOT switch the
   other tab: switch every open Studio tab back to You Were There POV (or close the extra tab). The El Chapo watch page stayed a grey skeleton in
   the pane (twice), so no question comment was posted today. Voice 34 blocks in 4 workers (`vw.py a b`) ≈ 1 min; long render 8:17 ≈ 22 min.
+- 2026-12-08 (Gardner heist run): all 5 scheduled on the first try (gcPrep -> screenshot -> gcFinish; upload.json fetched in-page from
+  the media-getaway raw URL, `{LONG_URL}` replaced in-page). Studio was on You Were There POV at start (the Getaway upload URL gave a 403
+  "Ops" page): switch first. Fact-check lesson: the FBI said in 2015 both suspects were dead but never officially named them (Smithsonian's
+  summary says "named"): re-voiced one block after render had started, then re-rendered only the changed range with `render_range.cjs`
+  (FA/FB frames) and spliced with `assemble.sh` (ffmpeg trim+concat), no full re-render. Careful: `pkill -f "node render.cjs"` also kills
+  the Shorts renders. Question comment posted and pinned on the Mona Lisa long (confirm dialog "Fixar no topo" needs a real click).
