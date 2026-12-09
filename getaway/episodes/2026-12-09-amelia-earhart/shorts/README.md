@@ -1,0 +1,2 @@
+Native Shorts: scenes.js = ../../2026-12-08-gardner-heist/shorts/shortcommon.js + CY + the helper/icon block of ../scenes_long.js (from 'const M = window.MAP;' to '// 0 cold open') + I.ship from the head + scenes_own.js; template gets <script src="map.js"></script> after timing.js.
+pov/: cartoon Short-only episode for agent/cartoon/cartoon.py (dummy voice.json {dur:1,blocks:[]}, run steps 'data' then 'shorts'). In Shorts, item 'at' times must be numbers (seconds from block start + 0.12): '@word' does not resolve there.

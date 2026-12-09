@@ -215,3 +215,9 @@ AI line, 3 hashtags (#Shorts #TrueCrime #<Topic>).
   summary says "named"): re-voiced one block after render had started, then re-rendered only the changed range with `render_range.cjs`
   (FA/FB frames) and spliced with `assemble.sh` (ffmpeg trim+concat), no full re-render. Careful: `pkill -f "node render.cjs"` also kills
   the Shorts renders. Question comment posted and pinned on the Mona Lisa long (confirm dialog "Fixar no topo" needs a real click).
+- 2026-12-09 (Amelia Earhart run): all 5 scheduled on the first try (gcPrep -> screenshot -> gcFinish, upload.json kept in localStorage('gcU') and
+  `{LONG_URL}` replaced in-page). First cartoon POV Short (style test): a Short-only cartoon episode in `episodes/2026-12-09-amelia-earhart/shorts/pov/`
+  (build.py writes episode.json + a dummy voice.json `{"dur":1,"blocks":[]}`; run `cartoon.py <dir> data` then `cartoon.py <dir> shorts`; needs
+  `pip install soundfile scipy`). In cartoon Shorts, `"at": "@word"` does not resolve (it looks in the long's voice): use seconds from block start + 0.12;
+  big text fs ≤ 46 (the 405 px crop magnifies 2.7x). Pacific map across the antimeridian: d3 `geoMercator().rotate([-165,0])` (`mapgen/map_gen.mjs`).
+  Long 8:55 rendered in ~32 min with the Shorts in parallel. Uploads were done at ~9:00, before the You Were There POV agent's run.

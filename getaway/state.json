@@ -1,5 +1,5 @@
 {
- "last_long": "2026-12-08",
+ "last_long": "2026-12-09",
  "keep_media": [],
  "videos": [
   {
@@ -433,6 +433,51 @@
    "title": "Why Did the Gardner Thieves Leave the Titian Behind? #Shorts",
    "url": "https://youtube.com/shorts/GDP9BH0wwtc",
    "publish_at": "2026-12-09 12:00"
+  },
+  {
+   "date": "2026-12-09",
+   "slug": "amelia-earhart",
+   "kind": "long",
+   "title": "Amelia Earhart's Last Words Were a Line on a Map",
+   "url": "https://youtu.be/XqepFTeM5xc",
+   "publish_at": "2026-12-09 15:00",
+   "thumb_ok": true
+  },
+  {
+   "date": "2026-12-09",
+   "slug": "amelia-earhart",
+   "kind": "short-native",
+   "title": "Amelia Earhart's Last Words Weren't a Mayday #Shorts",
+   "url": "https://youtube.com/shorts/Cnk6rfWiJYA",
+   "publish_at": "2026-12-09 18:00",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-09",
+   "slug": "amelia-earhart",
+   "kind": "cut",
+   "title": "\"We Must Be on You but Cannot See You\": Earhart #Shorts",
+   "url": "https://youtube.com/shorts/KMFdv5Lfj9E",
+   "publish_at": "2026-12-09 21:00",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-10",
+   "slug": "amelia-earhart",
+   "kind": "short-native",
+   "title": "5 Amelia Earhart Facts That Sound Made Up #Shorts",
+   "url": "https://youtube.com/shorts/YZIlhO3nseM",
+   "publish_at": "2026-12-10 09:00",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-10",
+   "slug": "amelia-earhart",
+   "kind": "short-native",
+   "title": "POV: You Hear Amelia Earhart's Last Radio Call #Shorts",
+   "url": "https://youtube.com/shorts/W_NEHGhanVM",
+   "publish_at": "2026-12-10 12:00",
+   "style": "cartoon"
   }
  ]
 }
