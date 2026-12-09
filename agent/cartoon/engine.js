@@ -601,6 +601,46 @@ function surge(it, t, lt) {   // pyroclastic surge rolling over the sea: billowi
   return `<rect x="${dir > 0 ? -20 : front}" y="${y - 260 * s}" width="${dir > 0 ? front + 20 : 1300 - front}" height="${740 - y + 260 * s}" fill="#6a5a50"/>` + o;
 }
 
+
+// ---------- 1944 Gulf of Maine pieces ----------
+function uboat(it, t, lt) {   // WWII U-boat (Type IX), side view, nose right. men: heads on the tower; peri: periscope up; dive/diveAt/diveDur; waterY clips; dx/dxDur; flip
+  const s = it.s || 1, c = it.c || '#5e666c', c2 = '#454c52';
+  const dv = (it.dive || 0) * ease(clamp((lt - (it.diveAt || 0)) / (it.diveDur || 3)));
+  const x = (it.x || 640) + (it.dx || 0) * ease(clamp(lt / (it.dxDur || 6))), y = (it.y || 500) + dv * 170 + Math.sin(t * 1.4 + (it.x || 0)) * 3;
+  let g = `<path d="M-340 -4 L-300 -24 L280 -30 Q340 -24 360 -6 Q330 18 270 24 L-290 22 Q-330 14 -340 -4Z" fill="${c}" stroke="${K}" stroke-width="${SW}" stroke-linejoin="round"/>
+    <path d="M-280 6 L270 4 Q320 2 340 -4" stroke="${c2}" stroke-width="14" fill="none"/>
+    <path d="M-300 -24 L280 -30" stroke="#8a9096" stroke-width="5"/>
+    <path d="M280 -30 L350 -66" stroke="${K}" stroke-width="4"/><path d="M-300 -24 L-360 -50" stroke="${K}" stroke-width="3"/>
+    <path d="M-60 -28 L-44 -112 L70 -112 L96 -30Z" fill="${c}" stroke="${K}" stroke-width="${SW}" stroke-linejoin="round"/>
+    <path d="M-44 -112 L-110 -96 L-118 -30 L-60 -28" fill="none" stroke="${K}" stroke-width="4"/><path d="M-110 -96 L-114 -62 M-90 -100 L-92 -60" stroke="${K}" stroke-width="3"/>
+    <path d="M-40 -92 L76 -92" stroke="#8a9096" stroke-width="5"/>`;
+  if (it.peri !== false) g += `<path d="M30 -112 L30 -176" stroke="${K}" stroke-width="7"/><rect x="24" y="-184" width="22" height="12" fill="${c}" stroke="${K}" stroke-width="3"/>`;
+  const men = it.men || 0;
+  for (let i = 0; i < men; i++) { const mx = -20 + i * 30; g += `<circle cx="${mx}" cy="-126" r="15" fill="#f0c9a0" stroke="${K}" stroke-width="3"/><path d="M${mx - 16} -132 Q${mx} -152 ${mx + 16} -132Z" fill="${i % 2 ? '#2a2a30' : '#f3f3ee'}" stroke="${K}" stroke-width="3"/>`; }
+  if (it.foam !== false && !dv) g += `<path d="M330 10 q30 -10 60 4 M-340 4 q-30 -8 -60 4" stroke="#e8f4f8" stroke-width="5" fill="none" opacity=".8"/>`;
+  g = `<g transform="translate(${x},${y}) scale(${(it.flip ? -1 : 1) * s},${s})">${g}</g>`;
+  if (it.waterY != null) {
+    const id = `ub${Math.round(it.x || 640)}_${Math.round(it.waterY)}`;
+    g = `<clipPath id="${id}"><rect x="-500" y="-1000" width="2300" height="${it.waterY + 1000}"/></clipPath><g clip-path="url(#${id})">${g}</g>` +
+      `<path d="M${x - 360 * s} ${it.waterY} Q${x} ${it.waterY + 6 + Math.sin(t * 3) * 3} ${x + 360 * s} ${it.waterY}" stroke="#e8f4f8" stroke-width="6" fill="none" opacity=".8"/>`;
+  }
+  return g;
+}
+function raft(it, t, lt) {   // rubber dinghy (default) or Carley life raft (carley: true) with n people; row: oars move; dx/dxDur
+  const s = it.s || 1, n = it.n ?? 2, x = (it.x || 640) + (it.dx || 0) * ease(clamp(lt / (it.dxDur || 6))), y = (it.y || 600) + Math.sin(t * 2 + (it.x || 0)) * 5;
+  const cols = it.cols || ['#3a3a42', '#5a4636', '#3b4a5a', '#7a5a3a', '#2a3440'];
+  let ppl = '';
+  for (let i = 0; i < n; i++) { const px = (i - (n - 1) / 2) * (it.carley ? 70 : 80), hc = cols[i % cols.length];
+    ppl += `<path d="M${px - 26} -20 Q${px - 24} -78 ${px} -80 Q${px + 24} -78 ${px + 26} -20Z" fill="${hc}" stroke="${K}" stroke-width="3"/><circle cx="${px}" cy="-100" r="22" fill="#f0c9a0" stroke="${K}" stroke-width="3"/><circle cx="${px - 7}" cy="-102" r="3" fill="${K}"/><circle cx="${px + 7}" cy="-102" r="3" fill="${K}"/>`
+      + (it.hats === false ? `<path d="M${px - 22} -106 Q${px} -128 ${px + 22} -106" stroke="${it.hair || '#3a2a1c'}" stroke-width="8" fill="none"/>` : `<path d="M${px - 22} -108 Q${px} -134 ${px + 22} -108Z" fill="${i % 2 ? '#2a2a30' : '#3b4a5a'}" stroke="${K}" stroke-width="3"/>`); }
+  let boat;
+  if (it.carley) boat = `<rect x="-170" y="-36" width="340" height="44" rx="18" fill="${it.c || '#e0662a'}" stroke="${K}" stroke-width="${SW}"/>${Array.from({ length: 8 }, (_, i) => `<path d="M${-150 + i * 42} -14 q21 22 42 0" stroke="#d8c8a0" stroke-width="4" fill="none"/>`).join('')}`;
+  else boat = `<rect x="-150" y="-40" width="300" height="50" rx="25" fill="${it.c || '#3a3a3e'}" stroke="${K}" stroke-width="${SW}"/><path d="M-130 -26 L130 -26" stroke="#6a6a70" stroke-width="6"/>`;
+  let oars = '';
+  if (it.row) { const a = Math.sin(t * 2.4) * 20; oars = `<path d="M-60 -50 L${-200 + a} 20" stroke="#8a6a44" stroke-width="8"/><path d="M60 -50 L${200 - a} 20" stroke="#8a6a44" stroke-width="8"/>`; }
+  return `<g transform="translate(${x},${y}) scale(${(it.flip ? -1 : 1) * s},${s})">${oars}${ppl}${boat}</g>`;
+}
+
 // ---------- backgrounds ----------
 function waves(t, y0, storm, col, n = 8) {
   const amp = 4 + storm * 9;
@@ -989,6 +1029,26 @@ const BG = {
     if (v.huts) v.huts.forEach(([hx, hy, hs]) => { o += `<g transform="translate(${hx},${hy}) scale(${hs || 1})" stroke="${K}" stroke-width="4"><path d="M-60 0 L-60 -50 M60 0 L60 -50 M0 0 L0 -50" stroke-width="7"/><rect x="-80" y="-110" width="160" height="60" fill="#b08a5a"/><path d="M-100 -106 L0 -170 L100 -106Z" fill="#8a6a3a"/><rect x="-20" y="-96" width="34" height="46" fill="#5a3a22"/></g>`; });
     return o;
   },
+  maine(v, t) {   // Maine coast in winter, 1944: far island hills, bay, snowy rocky shore with pines. road: snowy road in front (no bay); prints: [x0,y0,x1,y1] footprints (printsAt); house: x of a lit farmhouse
+    const key = skyKey(v), hz = v.horizon || 360, night = key === 'night' || key === 'stormnight';
+    let o = skyBg(v, t, hz);
+    o += `<path d="M-20 ${hz} L-20 ${hz - 30} Q160 ${hz - 120} 330 ${hz - 70} Q480 ${hz - 140} 640 ${hz - 60} Q820 ${hz - 100} 960 ${hz - 40} Q1120 ${hz - 70} 1300 ${hz - 30} L1300 ${hz}Z" fill="${night ? '#24324a' : '#6f7f8f'}" stroke="${K}" stroke-width="4"/>`;
+    if (v.road) {
+      o += `<rect y="${hz}" width="1280" height="${720 - hz}" fill="${night ? '#c8d0dc' : '#eef2f4'}"/>`;
+      o += Array.from({ length: 11 }, (_, i) => { const px = -40 + i * 132 + (i % 2) * 30, ph = 170 + rnd(i) * 90, py = hz + 70; return `<path d="M${px} ${py - ph} L${px - 52} ${py} L${px + 52} ${py}Z" fill="${night ? '#1e3a2e' : '#2f5a44'}" stroke="${K}" stroke-width="4"/><path d="M${px - 30} ${py - ph * .45} L${px} ${py - ph * .62} L${px + 30} ${py - ph * .45}" stroke="#f3f6f8" stroke-width="7" fill="none"/>`; }).join('');
+      o += `<path d="M-20 560 L1300 540 L1300 660 L-20 680Z" fill="${night ? '#9aa4b0' : '#d6dde2'}" stroke="${K}" stroke-width="${SW}"/><path d="M-20 600 L1300 582 M-20 640 L1300 622" stroke="${night ? '#7a8490' : '#b8c0c8'}" stroke-width="6" stroke-dasharray="30 20"/>`;
+    } else {
+      o += `<rect y="${hz}" width="1280" height="${720 - hz}" fill="${SEA[key]}"/>` + waves(t, hz + 40, v.storm || 0, '#d6eef8', 5);
+      const sy = v.shoreY || 560;
+      o += `<path d="M-20 ${sy} Q200 ${sy - 30} 420 ${sy - 10} Q560 ${sy - 60} 760 ${sy - 90} Q980 ${sy - 130} 1300 ${sy - 140} L1300 740 L-20 740Z" fill="${night ? '#c8d0dc' : '#eef2f4'}" stroke="${K}" stroke-width="${SW}"/>`;
+      o += [[380, sy - 4, 60], [560, sy - 40, 46], [250, sy - 14, 40]].map(([rx, ry, rr]) => `<path d="M${rx - rr} ${ry + 10} Q${rx - rr * .7} ${ry - rr * .8} ${rx} ${ry - rr * .7} Q${rx + rr * .8} ${ry - rr * .6} ${rx + rr} ${ry + 10}Z" fill="#6a6a70" stroke="${K}" stroke-width="4"/><path d="M${rx - rr * .5} ${ry - rr * .55} Q${rx} ${ry - rr * .8} ${rx + rr * .5} ${ry - rr * .5}" stroke="#f3f6f8" stroke-width="8" fill="none"/>`).join('');
+      if (v.pines !== false) o += Array.from({ length: 6 }, (_, i) => { const px = 840 + i * 80 + (i % 2) * 20, py = sy - 100 - i * 8, ph = 160 + rnd(i + 4) * 80; return `<path d="M${px} ${py - ph} L${px - 46} ${py} L${px + 46} ${py}Z" fill="${night ? '#1e3a2e' : '#2f5a44'}" stroke="${K}" stroke-width="4"/><path d="M${px - 26} ${py - ph * .45} L${px} ${py - ph * .62} L${px + 26} ${py - ph * .45}" stroke="#f3f6f8" stroke-width="7" fill="none"/>`; }).join('');
+    }
+    if (v.house != null) { const hx = v.house, hy = v.road ? hz + 80 : (v.shoreY || 560) - 110; o += `<g stroke="${K}" stroke-width="4"><rect x="${hx - 70}" y="${hy - 80}" width="140" height="80" fill="#e6dcc4"/><path d="M${hx - 86} ${hy - 80} L${hx} ${hy - 140} L${hx + 86} ${hy - 80}Z" fill="#f3f6f8"/><rect x="${hx - 46}" y="${hy - 60}" width="30" height="28" fill="${night ? '#ffd27a' : '#bfe3f2'}"/><rect x="${hx + 16}" y="${hy - 60}" width="30" height="28" fill="${night ? '#ffd27a' : '#bfe3f2'}"/></g>`; }
+    if (v.prints) { const [x0, y0, x1, y1] = v.prints, k = v.printsAt == null ? 1 : ease(clamp(((v._lt ?? t) - v.printsAt) / 3)), n = 16;
+      for (let i = 0; i < n * k; i++) { const q = i / (n - 1), px = x0 + (x1 - x0) * q + (i % 2 ? 10 : -10), py = y0 + (y1 - y0) * q; o += `<ellipse cx="${px}" cy="${py}" rx="${9 + q * 5}" ry="${5 + q * 3}" fill="#7a8a9a" opacity=".85"/>`; } }
+    return o;
+  },
   black(v, t) { return `<rect width="1280" height="720" fill="${v.color || '#0c0f14'}"/>`; },
   plain(v, t) { return `<rect width="1280" height="720" fill="${v.color || '#e9e2d0'}"/>`; },
 };
@@ -1101,6 +1161,8 @@ function items(v, t, lt) {
       case 'wake': return wake(it, t, ilt);
       case 'scope': return scope(it, t, ilt);
       case 'msub': return msub(it, t, ilt);
+      case 'uboat': return uboat(it, t, ilt);
+      case 'raft': return raft(it, t, ilt);
       case 'oilfire': return oilfire(it, t, ilt);
       case 'plane': return plane(it, t, ilt, st);
       case 'compass': { const x = it.x || 640, y = it.y || 360, s2 = it.s || 1, a = it.dead ? (40 * Math.sin(t * 1.7) + 90 * Math.sin(t * .6) + 20 * Math.sin(t * 5.3)) : (it.a || 0);

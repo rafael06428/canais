@@ -387,6 +387,20 @@ In the **built-in browser** (`mcp__remote-devices__Claude_Browser__*`), tab on `
 - Publish flow exactly as 12-03/12-07 (upload.js + helpers pasted once, long, then 6 Shorts with runJob/finishShort, then subtitles via
   `__pickedEl`, pinned comment, related video): no drafts, no retries. Long render 2 workers + Shorts in parallel took ~65 min.
 
+**Notes from 2026-12-09 (SS Cornwallis + U-1230 spies in Maine 1944, owner-queued topic):**
+- New 1944 pieces (engine.js): item `uboat` (Type IX U-boat side view, nose right: `men` heads on the tower, `peri` (default on), `dive`/`diveAt`/
+  `diveDur`, `waterY` clip, `dx`/`dxDur`, `flip`, `c`), item `raft` (rubber dinghy, or `carley: true` = orange Carley life raft; `n` people,
+  `hats: false`, `row: true` oars, `dx`/`dxDur`); background `maine` (winter Maine coast: far island hills, bay, snowy rocky shore with pines;
+  `road: true` = snowy road through pines (no bay), `shoreY`, `house: x` lit farmhouse, `prints: [x0,y0,x1,y1]` footprint trail + `printsAt`).
+  Raw helpers (Gulf of Maine `MAP(dots)`, periscope view `PERI()`, side-scan `SONAR`, `BLUEPRINT`, suitcase, cash, `GEMS`, sugar sacks, Times
+  Square + newsstand, courtroom, life jacket, crew bunks) are in `episodes/2026-12-09-cornwallis-u1230-1944.build.py`.
+- `count` items must not use `from`: the engine reads `from` as the item's appear time. Use a `text` item for a fixed number.
+- Pose `hold` draws a lantern; don't use it for people carrying suitcases (use `idle` + a raw suitcase).
+- The thumbnail can be re-made in a scratch copy (episode.json with a bigger subject + voice.json, `cartoon.py <dir> data`, then `thumb`)
+  while the long render runs, so the render doesn't need to restart.
+- Style test result (first run after 12-08): cartoon standalones keep winning (avg ~90 views vs ~30 for AI-image standalones, 3+ days old;
+  AI ones: Christmas trees 0, black box 31, Old Tom 3). **Standalones stay cartoon; the AI-image Short is retired.**
+
 The thumbnail upload is skipped automatically until the channel is phone-verified. Once it is verified, the custom thumbnail goes up with the long video.
 
 ### 5. Wrap up
