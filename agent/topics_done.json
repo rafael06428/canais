@@ -786,5 +786,60 @@
   "pending": [],
   "copied_formula": "Sherlock Holmes writer (862) -> Julia Child; 10 Tons of Gold (682) -> $60,000 and 99 Diamonds",
   "source": "topic_queue (analyst 2026-12-07)"
+ },
+ {
+  "date": "2026-12-10",
+  "kind": "shorts_day",
+  "cuts_from": "24 Hours With a Nazi U-Boat in Maine, 1944: Would You Have Survived?",
+  "long_url": "https://youtu.be/2D8g_v0a5GM",
+  "shorts": [
+   {
+    "title": "You're 1 Day From Home for Christmas. A U-Boat Is Watching",
+    "url": "https://youtube.com/shorts/1cDREML8Pp0",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-10 12:00"
+   },
+   {
+    "title": "5 of 48 Men Reached the Rafts. You're in the December Sea",
+    "url": "https://youtube.com/shorts/fwuVAwlAfwo",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-10 14:30"
+   },
+   {
+    "title": "You Have 12 Days to Find the Titanic",
+    "url": "https://youtube.com/shorts/vwPC90nGP_U",
+    "style": "cartoon",
+    "kind": "standalone",
+    "publish_at": "2026-12-10 17:00",
+    "story": "Robert Ballard's 1985 Titanic search, allowed only after a secret Navy survey of the sunken nuclear submarines Thresher and Scorpion",
+    "copied_formula": "You Have 30 Hours on a Ship Carrying 10 Tons of Gold (682): you + exact amount of time; famous anchor Titanic"
+   },
+   {
+    "title": "This Torpedo Hunted Ships by the Sound of Their Propellers",
+    "url": "https://youtube.com/shorts/b6s2oKh48eM",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-10 19:30"
+   },
+   {
+    "title": "A Former US Navy Man Came Home on a Nazi U-Boat",
+    "url": "https://youtube.com/shorts/WpESb6m4QKY",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-10 22:00"
+   },
+   {
+    "title": "Found After 81 Years: Divers Sailed Over This Wreck Twice",
+    "url": "https://youtube.com/shorts/cll8pdAI8sQ",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-11 00:30"
+   }
+  ],
+  "pending": [],
+  "copied_formula": "10 Tons of Gold (682) -> You Have 12 Days to Find the Titanic; Homemade Tube 'Found' (723) -> Found After 81 Years: Divers Sailed Over This Wreck Twice",
+  "research_next": "agent/research/franklin-expedition.md"
  }
 ]

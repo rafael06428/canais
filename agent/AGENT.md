@@ -401,6 +401,18 @@ In the **built-in browser** (`mcp__remote-devices__Claude_Browser__*`), tab on `
 - Style test result (first run after 12-08): cartoon standalones keep winning (avg ~90 views vs ~30 for AI-image standalones, 3+ days old;
   AI ones: Christmas trees 0, black box 31, Old Tom 3). **Standalones stay cartoon; the AI-image Short is retired.**
 
+**Notes from 2026-12-10 (first Shorts day: 5 new Cornwallis cuts + Titanic standalone, everything worked in ~1.5 h):**
+- Builder pattern for a Shorts day: `episodes/2026-12-10-cornwallis-shorts-day.py` loads the last long's builder with `runpy.run_path(..., run_name="lib")`
+  (scenes, helpers, `B(text, key)` finds the src scene by text) and only replaces `EP["shorts"]`. The long's real voice.json isn't kept anywhere:
+  a fake long voice.json (0.36 s/word, from `fake_voice.py`) in the ep dir is enough for `cartoon.py <ep> data` / `shorts` (Short voices are real).
+- The last block of a Short always shows block 0's picture (the loop): a `"v"` given to the last block is ignored. Put the payoff visual in the block before.
+- publish.py needs long.mp4/subs.srt/thumb.jpg: a publish dir with tiny dummy files + symlinks `shorts/K/short.mp4` works; only `upload.shorts` is used.
+- Rendering Shorts 5 and 4 in a second process (render.cjs + ffmpeg, as cartoon.py does) while cartoon.py rendered 0-3 took ~14 min for all 6.
+- Shorts 4-6 again ended as **Rascunho** (finishShort said "no dialog"); the 12-06 fix worked for all three (Editar rascunho → next ×3, check the
+  dialog is on Visibilidade → screenshot → `gcSchedule` in the background + 2 screenshots → `#done-button` → finishShort).
+- Related video: the picker is no longer "newest long first" (it lists Shorts too); use `find "24 Hours With..."` and click that ref, then save.
+  If the edit page wasn't loaded yet, the (683,325) click hits the preview player: scroll "Vídeo relacionado" into view first and screenshot.
+
 The thumbnail upload is skipped automatically until the channel is phone-verified. Once it is verified, the custom thumbnail goes up with the long video.
 
 ### 5. Wrap up
