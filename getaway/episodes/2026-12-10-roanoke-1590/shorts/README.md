@@ -1,0 +1,2 @@
+Native Shorts: scenes.js = ../../2026-12-08-gardner-heist/shorts/shortcommon.js + the helper/icon block of ../scenes_long.js (from the top to '// 0 cold open', minus its `const OR` line, which shortcommon already defines) + vmap.js (vertical crop of the schematic map RMAP) + scenes_own.js.
+pov/: cartoon Short-only episode (style test), built with agent/cartoon/cartoon.py <dir> data, then shorts. "you" = role captain28 (Elizabethan hat + ruff). The last block automatically shows block 0's picture (loop).

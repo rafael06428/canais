@@ -1,0 +1,210 @@
+{
+ "slug": "roanoke-pov",
+ "title": "The Getaway Case",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "chapters": [],
+ "style": "cartoon",
+ "shorts": [
+  {
+   "label": "NO CROSS",
+   "footer": "Full story: The Lost Colony of Roanoke",
+   "standalone": true,
+   "style": "cartoon",
+   "rate": "+10%",
+   "blocks": [
+    {
+     "text": "but there is no cross.",
+     "prompt": null,
+     "v": {
+      "bg": "sands",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(600,640) scale(0.85)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"-70\" y=\"-560\" width=\"140\" height=\"560\" fill=\"#6b4a2e\"/><rect x=\"-52\" y=\"-470\" width=\"104\" height=\"400\" rx=\"20\" fill=\"#ecd9ae\"/><text x=\"0\" y=\"-330\" transform=\"rotate(-90 0 -330)\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Anton\" font-size=\"50\" letter-spacing=\"3\" fill=\"#3a2414\" stroke=\"none\">CROATOAN</text></g>"
+       },
+       {
+        "k": "p",
+        "role": "captain28",
+        "x": 760,
+        "y": 650,
+        "s": 1.15,
+        "face": "look",
+        "pose": "idle",
+        "flip": true
+       },
+       {
+        "k": "text",
+        "text": "NO CROSS",
+        "fs": 46,
+        "y": 140,
+        "c": "#ff6a4a",
+        "at": 0
+       }
+      ],
+      "focus": 640,
+      "time": "day",
+      "badge": [
+       "AUG 18, 1590",
+       "ROANOKE ISLAND"
+      ]
+     }
+    },
+    {
+     "text": "POV: It's 1590. You're John White, governor of the Lost Colony, and you've been gone for three years.",
+     "prompt": null,
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "x": 640,
+        "y": 470,
+        "s": 0.9,
+        "sails": "set"
+       },
+       {
+        "k": "count",
+        "to": 3,
+        "post": " YEARS",
+        "at": 4.6,
+        "dur": 1.0,
+        "y": 150,
+        "fs": 46
+       }
+      ],
+      "focus": 640,
+      "time": "dawn",
+      "badge": [
+       "AUGUST 1590",
+       "OFF ROANOKE"
+      ]
+     }
+    },
+    {
+     "text": "Your daughter and your baby granddaughter are on that island. You promised you'd be back in months.",
+     "prompt": null,
+     "v": {
+      "bg": "sands",
+      "items": [
+       {
+        "k": "p",
+        "role": "captain28",
+        "x": 640,
+        "y": 650,
+        "s": 1.15,
+        "face": "worry",
+        "pose": "walk"
+       }
+      ],
+      "focus": 640,
+      "time": "day",
+      "bubble": {
+       "text": "Eleanor?",
+       "x": 760,
+       "y": 300,
+       "at": 2.6,
+       "tail": "left"
+      }
+     }
+    },
+    {
+     "text": "The houses are gone. In their place, a wall of tree trunks. And total silence.",
+     "prompt": null,
+     "v": {
+      "bg": "sands",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<path d=\"M200 640 V330 L226 300 L252 330 V640Z\" fill=\"#6e4b2e\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M252 640 V367 L278 337 L304 367 V640Z\" fill=\"#8a6440\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M304 640 V354 L330 324 L356 354 V640Z\" fill=\"#6e4b2e\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M356 640 V341 L382 311 L408 341 V640Z\" fill=\"#8a6440\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M408 640 V378 L434 348 L460 378 V640Z\" fill=\"#6e4b2e\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M460 640 V365 L486 335 L512 365 V640Z\" fill=\"#8a6440\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M512 640 V352 L538 322 L564 352 V640Z\" fill=\"#6e4b2e\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M564 640 V339 L590 309 L616 339 V640Z\" fill=\"#8a6440\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M616 640 V376 L642 346 L668 376 V640Z\" fill=\"#6e4b2e\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M668 640 V363 L694 333 L720 363 V640Z\" fill=\"#8a6440\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M720 640 V350 L746 320 L772 350 V640Z\" fill=\"#6e4b2e\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M772 640 V337 L798 307 L824 337 V640Z\" fill=\"#8a6440\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M824 640 V374 L850 344 L876 374 V640Z\" fill=\"#6e4b2e\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M876 640 V361 L902 331 L928 361 V640Z\" fill=\"#8a6440\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M928 640 V348 L954 318 L980 348 V640Z\" fill=\"#6e4b2e\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M980 640 V335 L1006 305 L1032 335 V640Z\" fill=\"#8a6440\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M1032 640 V372 L1058 342 L1084 372 V640Z\" fill=\"#6e4b2e\" stroke=\"#1a1a1a\" stroke-width=\"4\"/>"
+       },
+       {
+        "k": "p",
+        "role": "captain28",
+        "x": 640,
+        "y": 650,
+        "s": 1.0,
+        "face": "shock",
+        "pose": "idle"
+       },
+       {
+        "k": "text",
+        "text": "SILENCE",
+        "fs": 46,
+        "y": 150,
+        "c": "#ffffff",
+        "at": 4.0
+       }
+      ],
+      "focus": 640,
+      "time": "day"
+     }
+    },
+    {
+     "text": "On the gatepost, someone carved one word: CROATOAN.",
+     "prompt": null,
+     "v": {
+      "bg": "sands",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(600,640) scale(0.85)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"-70\" y=\"-560\" width=\"140\" height=\"560\" fill=\"#6b4a2e\"/><rect x=\"-52\" y=\"-470\" width=\"104\" height=\"400\" rx=\"20\" fill=\"#ecd9ae\"/><text x=\"0\" y=\"-330\" transform=\"rotate(-90 0 -330)\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Anton\" font-size=\"50\" letter-spacing=\"3\" fill=\"#3a2414\" stroke=\"none\">CROATOAN</text></g>"
+       },
+       {
+        "k": "p",
+        "role": "captain28",
+        "x": 760,
+        "y": 650,
+        "s": 1.15,
+        "face": "shock",
+        "pose": "point",
+        "flip": true
+       }
+      ],
+      "focus": 640,
+      "time": "day",
+      "bubble": {
+       "text": "CROATOAN?",
+       "x": 800,
+       "y": 250,
+       "at": 2.4,
+       "tail": "left"
+      }
+     }
+    },
+    {
+     "text": "Before you left, you all agreed: if they were in danger, they'd carve a cross above it. So you look, again and again,",
+     "prompt": null,
+     "v": {
+      "bg": "sands",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(600,640) scale(0.85)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"-70\" y=\"-560\" width=\"140\" height=\"560\" fill=\"#6b4a2e\"/><rect x=\"-52\" y=\"-470\" width=\"104\" height=\"400\" rx=\"20\" fill=\"#ecd9ae\"/><text x=\"0\" y=\"-330\" transform=\"rotate(-90 0 -330)\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Anton\" font-size=\"50\" letter-spacing=\"3\" fill=\"#3a2414\" stroke=\"none\">CROATOAN</text></g>"
+       },
+       {
+        "k": "p",
+        "role": "captain28",
+        "x": 760,
+        "y": 650,
+        "s": 1.15,
+        "face": "worry",
+        "pose": "idle",
+        "flip": true
+       },
+       {
+        "k": "text",
+        "text": "CROSS = DANGER",
+        "fs": 44,
+        "y": 140,
+        "c": "#ff6a4a",
+        "at": 2.4
+       }
+      ],
+      "focus": 640,
+      "time": "day"
+     }
+    }
+   ]
+  }
+ ]
+}

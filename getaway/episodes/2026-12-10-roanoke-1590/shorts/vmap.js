@@ -1,0 +1,1 @@
+const RMAPV = (ex = '') => RMAP(ex).replace('<svg class="abs" style="left:0;top:0;', '<svg class="abs" viewBox="560 0 1000 1080" style="left:0;top:220px;').replace('width="1920" height="1080"', 'width="1080" height="1166"');

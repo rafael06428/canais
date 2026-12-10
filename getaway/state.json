@@ -1,5 +1,5 @@
 {
- "last_long": "2026-12-09",
+ "last_long": "2026-12-10",
  "keep_media": [],
  "videos": [
   {
@@ -477,6 +477,51 @@
    "title": "POV: You Hear Amelia Earhart's Last Radio Call #Shorts",
    "url": "https://youtube.com/shorts/W_NEHGhanVM",
    "publish_at": "2026-12-10 12:00",
+   "style": "cartoon"
+  },
+  {
+   "date": "2026-12-10",
+   "slug": "roanoke-1590",
+   "kind": "long",
+   "title": "The Lost Colony Carved Where They Went. Then the Ship Turned Back",
+   "url": "https://youtu.be/qB3HAGGw8lo",
+   "publish_at": "2026-12-10 15:00",
+   "thumb_ok": true
+  },
+  {
+   "date": "2026-12-10",
+   "slug": "roanoke-1590",
+   "kind": "short-native",
+   "title": "The Lost Colony Didn't Vanish Without a Trace #Shorts",
+   "url": "https://youtube.com/shorts/rdtByAZnujg",
+   "publish_at": "2026-12-10 18:00",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-10",
+   "slug": "roanoke-1590",
+   "kind": "cut",
+   "title": "\"CROATOAN\": What the Lost Colony Carved at the Gate #Shorts",
+   "url": "https://youtube.com/shorts/huUMMAZ4094",
+   "publish_at": "2026-12-10 21:00",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-11",
+   "slug": "roanoke-1590",
+   "kind": "short-native",
+   "title": "5 Lost Colony Facts That Sound Made Up #Shorts",
+   "url": "https://youtube.com/shorts/JwfQ0kdsMmU",
+   "publish_at": "2026-12-11 09:00",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-11",
+   "slug": "roanoke-1590",
+   "kind": "short-native",
+   "title": "POV: You Come Home to the Lost Colony of Roanoke #Shorts",
+   "url": "https://youtube.com/shorts/CGlpshGLpVw",
+   "publish_at": "2026-12-11 12:00",
    "style": "cartoon"
   }
  ]

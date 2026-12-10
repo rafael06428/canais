@@ -221,3 +221,10 @@ AI line, 3 hashtags (#Shorts #TrueCrime #<Topic>).
   `pip install soundfile scipy`). In cartoon Shorts, `"at": "@word"` does not resolve (it looks in the long's voice): use seconds from block start + 0.12;
   big text fs ≤ 46 (the 405 px crop magnifies 2.7x). Pacific map across the antimeridian: d3 `geoMercator().rotate([-165,0])` (`mapgen/map_gen.mjs`).
   Long 8:55 rendered in ~32 min with the Shorts in parallel. Uploads were done at ~9:00, before the You Were There POV agent's run.
+- 2026-12-10 (Roanoke Lost Colony run): all 5 scheduled on the first try (gcPrep -> screenshot -> gcFinish; every item in the same tab after
+  navigate ?d=ud + click + paste; gcPrep without the Criar-menu fallback since ?d=ud already opens the picker). Skipped "The Tell-Tale Heart"
+  (murder/dismemberment vs the no-graphic-violence rule; note left in topics.json for the owner). Schematic coast map `RMAP()` (hand-drawn SVG,
+  "not to scale") + vertical crop `RMAPV()` in `episodes/2026-12-10-roanoke-1590/` (no d3 needed for small regions). `finish.sh` takes > 2 min:
+  run it with nohup (a tool timeout killed it once and left a truncated long.mp4). Long 8:04 rendered in ~20 min with the 3 Shorts in parallel.
+  Question comment posted and pinned on the Amelia Earhart long. Lesson: a scene whose first element waits for a word 4 s into the block looks
+  empty (scene 10): put something on screen at the block start.
