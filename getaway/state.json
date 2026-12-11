@@ -1,5 +1,5 @@
 {
- "last_long": "2026-12-10",
+ "last_long": "2026-12-11",
  "keep_media": [],
  "videos": [
   {
@@ -522,6 +522,51 @@
    "title": "POV: You Come Home to the Lost Colony of Roanoke #Shorts",
    "url": "https://youtube.com/shorts/CGlpshGLpVw",
    "publish_at": "2026-12-11 12:00",
+   "style": "cartoon"
+  },
+  {
+   "date": "2026-12-11",
+   "slug": "antwerp-diamond-heist",
+   "kind": "long",
+   "title": "$100M in Diamonds Vanished. The Thieves Left a Half-Eaten Sandwich",
+   "url": "https://youtu.be/dxS8V_Uz8X0",
+   "publish_at": "2026-12-11 15:00",
+   "thumb_ok": true
+  },
+  {
+   "date": "2026-12-11",
+   "slug": "antwerp-diamond-heist",
+   "kind": "short-native",
+   "title": "$100M Diamond Heist, Undone by a Bag of Trash #Shorts",
+   "url": "https://youtube.com/shorts/R4cGrEXHFqY",
+   "publish_at": "2026-12-11 18:00",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-11",
+   "slug": "antwerp-diamond-heist",
+   "kind": "cut",
+   "title": "The Diamond Thieves' Trash, Found in the Woods #Shorts",
+   "url": "https://youtube.com/shorts/wug9ZU7x8H4",
+   "publish_at": "2026-12-11 21:00",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-12",
+   "slug": "antwerp-diamond-heist",
+   "kind": "short-native",
+   "title": "\"Not One Detail Can Be Confirmed\": Diamond Thief #Shorts",
+   "url": "https://youtube.com/shorts/_MH4HoO2rYE",
+   "publish_at": "2026-12-12 09:00",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-12",
+   "slug": "antwerp-diamond-heist",
+   "kind": "short-native",
+   "title": "POV: You Open the Vault After a $100M Diamond Heist #Shorts",
+   "url": "https://youtube.com/shorts/tT5DfG4leO8",
+   "publish_at": "2026-12-12 12:00",
    "style": "cartoon"
   }
  ]

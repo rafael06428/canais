@@ -228,3 +228,10 @@ AI line, 3 hashtags (#Shorts #TrueCrime #<Topic>).
   run it with nohup (a tool timeout killed it once and left a truncated long.mp4). Long 8:04 rendered in ~20 min with the 3 Shorts in parallel.
   Question comment posted and pinned on the Amelia Earhart long. Lesson: a scene whose first element waits for a word 4 s into the block looks
   empty (scene 10): put something on screen at the block start.
+- 2026-12-11 (Antwerp diamond heist run): all 5 scheduled on the first try (gcPrep -> screenshot -> gcFinish, every item in the same tab after
+  navigate ?d=ud + click + paste; a `gcRun(k)` helper reads upload.json from localStorage('gcU') and swaps `{LONG_URL}`). Skipped "5 facts" (analyst
+  rule 3: mysteries only) and used a native "real quote" Short in the D+1 09:00 slot. Question comment posted and pinned on the Roanoke long
+  (switched to The Getaway Case at ~8:35, before the uploads; scroll with `computer` scroll, JS scrollBy did not move the watch page).
+  Diamond-heist icons (vault door, sensors, hairspray, sandwich, receipts, boxes grid) and a schematic Antwerp-E19-Brussels map `BMAP(ex, id)`
+  are in `episodes/2026-12-11-antwerp-diamond-heist/scenes_long.js`. Long render 8:38 at 2 workers took ~25 min with the Shorts in parallel.
+  Lesson: give each `BMAP`/SVG path its own id when a builder is used in two scenes (duplicate ids made the second scene's line invisible).
