@@ -841,5 +841,64 @@
   "pending": [],
   "copied_formula": "10 Tons of Gold (682) -> You Have 12 Days to Find the Titanic; Homemade Tube 'Found' (723) -> Found After 81 Years: Divers Sailed Over This Wreck Twice",
   "research_next": "agent/research/franklin-expedition.md"
+ },
+ {
+  "date": "2026-12-11",
+  "slug": "franklin-1845",
+  "title": "Trapped With the Franklin Expedition: Would You Have Survived?",
+  "long_url": "https://youtu.be/J5wR5C_a7FY",
+  "thumb_test": true,
+  "thumb_text": "129 MEN VANISHED",
+  "shorts": [
+   {
+    "title": "Your Ship Has Been Frozen in the Ice for 19 Months. Do You Walk?",
+    "url": "https://youtube.com/shorts/GTl2qrMJ1L8",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-11 14:00"
+   },
+   {
+    "title": "Found on a Sledge in the Arctic: A Boat Full of Silver Forks",
+    "url": "https://youtube.com/shorts/Sgf1BJpRyFI",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-11 17:30"
+   },
+   {
+    "title": "Charles Dickens Called These Arctic Hunters Liars. They Were Right",
+    "url": "https://youtube.com/shorts/RyqEoMUpnj0",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-11 21:00",
+    "copied_formula": "The Sherlock Holmes Writer Who Invented a Ghost Ship Survivor (862): famous writer tied to the story"
+   },
+   {
+    "title": "Mark Twain Got His First Big Scoop From 15 Starving Sailors",
+    "url": "https://youtube.com/shorts/weFPY3Fdvb0",
+    "style": "cartoon",
+    "kind": "standalone",
+    "publish_at": "2026-12-12 00:30",
+    "story": "Clipper Hornet burned May 1866; 15 survivors reached Hawaii after 43 days; Mark Twain, carried on a stretcher, wrote the scoop overnight",
+    "copied_formula": "The Sherlock Holmes Writer Who Invented a Ghost Ship Survivor (862): famous writer secretly tied to a sea story"
+   },
+   {
+    "title": "Found Thanks to a Lost Camera: A Ship Missing for 168 Years",
+    "url": "https://youtube.com/shorts/uTsbbasPL88",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-12 04:00",
+    "copied_formula": "Found With a Homemade Tube (723): found by an ordinary object"
+   },
+   {
+    "title": "Divers Found This Ship's Bell 169 Years After Its Crew Vanished",
+    "url": "https://youtube.com/shorts/uMfxSssZWvE",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-12 07:30"
+   }
+  ],
+  "pending": [],
+  "copied_formula": "Sherlock Holmes writer (862) -> Mark Twain standalone + Charles Dickens cut; Homemade Tube 'Found' (723) -> Lost Camera",
+  "source": "topic_queue (analyst 2026-12-07) + agent/research/franklin-expedition.md"
  }
 ]

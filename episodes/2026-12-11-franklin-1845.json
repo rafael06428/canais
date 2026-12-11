@@ -1,0 +1,3595 @@
+{
+ "slug": "franklin-1845",
+ "title": "24 Hours With the Franklin Expedition",
+ "title_yt": "Trapped With the Franklin Expedition: Would You Have Survived?",
+ "description": "1845: 129 men sail with Sir John Franklin on HMS Erebus and HMS Terror to find the Northwest Passage. By 1848 the ships have been frozen in the ice off King William Island for 19 months, and 105 survivors start walking south. Not one comes home. Hour by hour, from the Thames to the ice, the cairn note and the wrecks found in 2014 and 2016: what would you have done, and would you have survived?\n\n{CHAPTERS}\n\nSources: Royal Museums Greenwich, \"What happened to the Erebus and Terror crew?\" and the Franklin expedition 1845 pages; Parks Canada, \"Finding HMS Erebus\" and HMS Terror statements (2016); Encyclopaedia Britannica, \"Franklin expedition\"; the Victory Point record (1847-48), transcript via PBS NOVA; Smithsonian Magazine on Inuit oral history and the wrecks; National Geographic (2016) on the discovery of HMS Terror; Millar, Bowman & Battersby, Polar Record, on lead poisoning; University of Waterloo on DNA identifications.\n\nHistorians still debate what killed the crew (lead, scurvy, disease, cold and starvation), whether some men went back to the ships, and how the last survivors died. The main character is fictional; the ships and the named people are real. Animated story, with AI-assisted narration, based on historical accounts.\n\n#History #POV #FranklinExpedition",
+ "tags": [
+  "franklin expedition",
+  "hms erebus",
+  "hms terror",
+  "northwest passage",
+  "arctic",
+  "1845",
+  "king william island",
+  "shipwreck",
+  "inuit",
+  "survival story",
+  "would you survive",
+  "history",
+  "pov history",
+  "animated history",
+  "true story"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "thumb_text": "129 MEN\nVANISHED",
+ "thumb_scene": 27,
+ "thumb_t": 2.5,
+ "thumb_dx": 300,
+ "title_card": {
+  "after_scene": 4,
+  "lines": [
+   "TRAPPED WITH THE FRANKLIN EXPEDITION",
+   "WOULD YOU HAVE SURVIVED?"
+  ]
+ },
+ "style": "cartoon",
+ "chapters": [
+  {
+   "title": "",
+   "yt_chapter": "Intro",
+   "scenes": [
+    {
+     "text": "Three years from now, a hundred and five men will walk away from two ships frozen in the Arctic ice. Not one of them will come home.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "ship",
+        "x": 420,
+        "y": 470,
+        "s": 0.7,
+        "funnel": true,
+        "name": "EREBUS",
+        "sails": "furled",
+        "waterY": 498.0
+       },
+       {
+        "k": "ship",
+        "x": 900,
+        "y": 470,
+        "s": 0.6,
+        "funnel": true,
+        "name": "TERROR",
+        "sails": "furled",
+        "waterY": 494.0
+       },
+       {
+        "k": "ridge",
+        "x": 640,
+        "y": 580,
+        "s": 0.7,
+        "n": 10
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "badge": [
+       "APRIL 1848",
+       "KING WILLIAM I."
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "You're nineteen, an able seaman on one of those ships. And it's the most famous disaster in the history of polar exploration.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 640,
+        "y": 650,
+        "s": 1.15,
+        "look": {
+         "beard": 0,
+         "coat": "#24324a",
+         "capc": "#b8322a"
+        },
+        "face": "happy"
+       }
+      ],
+      "time": "day",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Remember one thing. A single sheet of paper, hidden under a pile of stones. It's the only message these men ever left.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,610) scale(1.3)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><ellipse cx=\"-70\" cy=\"0\" rx=\"60\" ry=\"34\" fill=\"#7a7468\"/><ellipse cx=\"40\" cy=\"4\" rx=\"66\" ry=\"34\" fill=\"#8a8578\"/><ellipse cx=\"-20\" cy=\"-50\" rx=\"62\" ry=\"32\" fill=\"#6a655c\"/><ellipse cx=\"60\" cy=\"-48\" rx=\"44\" ry=\"28\" fill=\"#7a7468\"/><ellipse cx=\"10\" cy=\"-96\" rx=\"52\" ry=\"30\" fill=\"#8a8578\"/><ellipse cx=\"-40\" cy=\"-92\" rx=\"34\" ry=\"24\" fill=\"#6a655c\"/><ellipse cx=\"20\" cy=\"-134\" rx=\"38\" ry=\"24\" fill=\"#7a7468\"/></g></g>"
+       },
+       {
+        "k": "paper",
+        "x": 640,
+        "y": 260,
+        "title": "?",
+        "sub": "",
+        "fs": 80,
+        "at": 1.2,
+        "s": 0.6
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Hour by hour, you'll face the choices they faced. And by the end, you'll know whether you would have survived.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 520,
+        "y": 650,
+        "s": 1.05,
+        "look": {
+         "beard": 0,
+         "coat": "#24324a",
+         "capc": "#b8322a"
+        },
+        "face": "stern"
+       },
+       {
+        "k": "ship",
+        "x": 980,
+        "y": 470,
+        "s": 0.5,
+        "funnel": true,
+        "name": "TERROR",
+        "sails": "furled",
+        "waterY": 490.0
+       }
+      ],
+      "time": "dusk",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "MAY 19, 1845  ·  THE THAMES",
+   "yt_chapter": "May 1845: Departure",
+   "scenes": [
+    {
+     "text": "May nineteenth, 1845. Greenhithe, on the River Thames, east of London. A cheering crowd lines the shore.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "ship",
+        "x": 480,
+        "y": 520,
+        "s": 0.7,
+        "funnel": true,
+        "name": "EREBUS",
+        "waterY": 550.8,
+        "sails": "set"
+       },
+       {
+        "k": "ship",
+        "x": 900,
+        "y": 530,
+        "s": 0.6,
+        "funnel": true,
+        "name": "TERROR",
+        "waterY": 556.4,
+        "sails": "set"
+       }
+      ],
+      "time": "day",
+      "castle": false,
+      "badge": [
+       "MAY 19, 1845",
+       "GREENHITHE"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Two Royal Navy ships, Erebus and Terror, are leaving to find the Northwest Passage. A sea route over the top of North America, to Asia.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#2f4a6a\"/><g stroke=\"#1a1a1a\" stroke-width=\"5\" fill=\"#e9f1f4\"><path d=\"M1060 -20 L1300 -20 L1300 520 Q1200 480 1150 380 Q1080 250 1060 -20Z\"/><path d=\"M560 -20 L960 -20 Q980 120 900 200 L600 210 Q560 150 560 -20Z\"/><path d=\"M880 300 Q1000 260 1050 400 Q1060 560 900 620 Q780 560 800 420Z\"/><path d=\"M600 270 L760 260 Q800 360 720 470 L620 460 Q600 380 600 270Z\"/><path d=\"M380 260 L540 270 Q560 360 520 420 L400 400 Q360 330 380 260Z\"/><path d=\"M380 470 Q460 440 520 480 Q540 540 480 580 Q400 590 370 540Z\"/><path d=\"M-20 720 L-20 640 Q200 600 360 640 Q500 620 600 650 Q800 660 900 700 L900 720Z\"/><path d=\"M-20 200 L300 220 Q330 400 260 500 L-20 520Z\"/></g><g font-weight=\"bold\" fill=\"#f3efe6\" font-size=\"26\" stroke=\"#1a1a1a\" stroke-width=\"6\" paint-order=\"stroke\"><text x=\"1040\" y=\"250\" text-anchor=\"end\">BAFFIN BAY</text><text x=\"660\" y=\"250\">BEECHEY I.</text><text x=\"600\" y=\"545\">KING WILLIAM I.</text><text x=\"610\" y=\"700\">BACK RIVER</text></g><circle cx=\"640\" cy=\"232\" r=\"9\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<path d=\"M1180 160 Q900 200 640 236 Q300 280 -20 300\" stroke=\"#e8c14a\" stroke-width=\"7\" fill=\"none\" stroke-dasharray=\"18 12\"/><text x=\"40\" y=\"270\" font-size=\"34\" font-weight=\"bold\" fill=\"#e8c14a\">TO ASIA?</text>",
+        "from": 1.2
+       }
+      ],
+      "color": "#2f4a6a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "For three hundred years, explorers have tried to sail through it. Every one of them has failed.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "count",
+        "to": 300,
+        "post": " YEARS",
+        "at": 0.4,
+        "dur": 1.6,
+        "fs": 110,
+        "y": 330
+       },
+       {
+        "k": "text",
+        "text": "NO ONE MADE IT",
+        "fs": 54,
+        "y": 470,
+        "c": "#e8c14a",
+        "at": "@failed"
+       }
+      ],
+      "color": "#2f4a6a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Your commander is Sir John Franklin. He's fifty-nine, a hero of the Arctic, famous across Britain.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "franklin",
+        "x": 640,
+        "y": 650,
+        "s": 1.2,
+        "face": "happy"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "SIR JOHN",
+       "x": 640,
+       "y": 200
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "You serve on HMS Terror, under Captain Francis Crozier, an Irishman who has spent more years in the ice than almost anyone alive.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "herndon",
+        "x": 500,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "beard": 0,
+         "hair": "#4a3626"
+        },
+        "face": "stern"
+       },
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 800,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "beard": 0,
+         "coat": "#24324a",
+         "capc": "#b8322a"
+        },
+        "face": "calm"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "CAPTAIN CROZIER",
+       "x": 500,
+       "y": 200
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "In all, a hundred and twenty-nine men will sail into the ice. It's the best-equipped Arctic expedition Britain has ever sent.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "count",
+        "to": 129,
+        "post": " MEN",
+        "at": 0.5,
+        "dur": 1.8,
+        "fs": 120,
+        "y": 360
+       }
+      ],
+      "color": "#22385c",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Each ship has a steam engine, taken from a railway locomotive, to drive a propeller through the ice.",
+     "v": {
+      "bg": "engine",
+      "items": [
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 640,
+        "y": 640,
+        "s": 1.05,
+        "look": {
+         "beard": 0,
+         "coat": "#24324a",
+         "capc": "#b8322a"
+        },
+        "face": "shock"
+       }
+      ],
+      "bubble": {
+       "text": "A TRAIN ENGINE?",
+       "x": 640,
+       "y": 190
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Thousands of tins of preserved meat, soup and vegetables. Lemon juice against scurvy. Live cattle, pigs and hens.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,520) scale(1)\"><g transform=\"translate(-330,40) scale(0.95)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"-44\" y=\"-110\" width=\"88\" height=\"110\" fill=\"#b8b8b0\"/><ellipse cx=\"0\" cy=\"-110\" rx=\"44\" ry=\"12\" fill=\"#d8d8d0\"/><rect x=\"-44\" y=\"-80\" width=\"88\" height=\"46\" fill=\"#e8dcb8\"/><text x=\"0\" y=\"-62\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">PRESERVED</text><text x=\"0\" y=\"-42\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">MEAT</text></g></g><g transform=\"translate(-220,40) scale(0.95)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"-44\" y=\"-110\" width=\"88\" height=\"110\" fill=\"#b8b8b0\"/><ellipse cx=\"0\" cy=\"-110\" rx=\"44\" ry=\"12\" fill=\"#d8d8d0\"/><rect x=\"-44\" y=\"-80\" width=\"88\" height=\"46\" fill=\"#e8dcb8\"/><text x=\"0\" y=\"-62\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">PRESERVED</text><text x=\"0\" y=\"-42\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">MEAT</text></g></g><g transform=\"translate(-110,40) scale(0.95)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"-44\" y=\"-110\" width=\"88\" height=\"110\" fill=\"#b8b8b0\"/><ellipse cx=\"0\" cy=\"-110\" rx=\"44\" ry=\"12\" fill=\"#d8d8d0\"/><rect x=\"-44\" y=\"-80\" width=\"88\" height=\"46\" fill=\"#e8dcb8\"/><text x=\"0\" y=\"-62\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">PRESERVED</text><text x=\"0\" y=\"-42\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">MEAT</text></g></g><g transform=\"translate(0,40) scale(0.95)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"-44\" y=\"-110\" width=\"88\" height=\"110\" fill=\"#b8b8b0\"/><ellipse cx=\"0\" cy=\"-110\" rx=\"44\" ry=\"12\" fill=\"#d8d8d0\"/><rect x=\"-44\" y=\"-80\" width=\"88\" height=\"46\" fill=\"#e8dcb8\"/><text x=\"0\" y=\"-62\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">PRESERVED</text><text x=\"0\" y=\"-42\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">MEAT</text></g></g><g transform=\"translate(110,40) scale(0.95)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"-44\" y=\"-110\" width=\"88\" height=\"110\" fill=\"#b8b8b0\"/><ellipse cx=\"0\" cy=\"-110\" rx=\"44\" ry=\"12\" fill=\"#d8d8d0\"/><rect x=\"-44\" y=\"-80\" width=\"88\" height=\"46\" fill=\"#e8dcb8\"/><text x=\"0\" y=\"-62\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">PRESERVED</text><text x=\"0\" y=\"-42\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">MEAT</text></g></g><g transform=\"translate(220,40) scale(0.95)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"-44\" y=\"-110\" width=\"88\" height=\"110\" fill=\"#b8b8b0\"/><ellipse cx=\"0\" cy=\"-110\" rx=\"44\" ry=\"12\" fill=\"#d8d8d0\"/><rect x=\"-44\" y=\"-80\" width=\"88\" height=\"46\" fill=\"#e8dcb8\"/><text x=\"0\" y=\"-62\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">PRESERVED</text><text x=\"0\" y=\"-42\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">MEAT</text></g></g><g transform=\"translate(330,40) scale(0.95)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"-44\" y=\"-110\" width=\"88\" height=\"110\" fill=\"#b8b8b0\"/><ellipse cx=\"0\" cy=\"-110\" rx=\"44\" ry=\"12\" fill=\"#d8d8d0\"/><rect x=\"-44\" y=\"-80\" width=\"88\" height=\"46\" fill=\"#e8dcb8\"/><text x=\"0\" y=\"-62\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">PRESERVED</text><text x=\"0\" y=\"-42\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">MEAT</text></g></g><g transform=\"translate(-330,-80) scale(0.95)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"-44\" y=\"-110\" width=\"88\" height=\"110\" fill=\"#b8b8b0\"/><ellipse cx=\"0\" cy=\"-110\" rx=\"44\" ry=\"12\" fill=\"#d8d8d0\"/><rect x=\"-44\" y=\"-80\" width=\"88\" height=\"46\" fill=\"#e8dcb8\"/><text x=\"0\" y=\"-62\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">PRESERVED</text><text x=\"0\" y=\"-42\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">MEAT</text></g></g><g transform=\"translate(-220,-80) scale(0.95)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"-44\" y=\"-110\" width=\"88\" height=\"110\" fill=\"#b8b8b0\"/><ellipse cx=\"0\" cy=\"-110\" rx=\"44\" ry=\"12\" fill=\"#d8d8d0\"/><rect x=\"-44\" y=\"-80\" width=\"88\" height=\"46\" fill=\"#e8dcb8\"/><text x=\"0\" y=\"-62\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">PRESERVED</text><text x=\"0\" y=\"-42\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">MEAT</text></g></g><g transform=\"translate(-110,-80) scale(0.95)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"-44\" y=\"-110\" width=\"88\" height=\"110\" fill=\"#b8b8b0\"/><ellipse cx=\"0\" cy=\"-110\" rx=\"44\" ry=\"12\" fill=\"#d8d8d0\"/><rect x=\"-44\" y=\"-80\" width=\"88\" height=\"46\" fill=\"#e8dcb8\"/><text x=\"0\" y=\"-62\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">PRESERVED</text><text x=\"0\" y=\"-42\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">MEAT</text></g></g><g transform=\"translate(0,-80) scale(0.95)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"-44\" y=\"-110\" width=\"88\" height=\"110\" fill=\"#b8b8b0\"/><ellipse cx=\"0\" cy=\"-110\" rx=\"44\" ry=\"12\" fill=\"#d8d8d0\"/><rect x=\"-44\" y=\"-80\" width=\"88\" height=\"46\" fill=\"#e8dcb8\"/><text x=\"0\" y=\"-62\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">PRESERVED</text><text x=\"0\" y=\"-42\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">MEAT</text></g></g><g transform=\"translate(110,-80) scale(0.95)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"-44\" y=\"-110\" width=\"88\" height=\"110\" fill=\"#b8b8b0\"/><ellipse cx=\"0\" cy=\"-110\" rx=\"44\" ry=\"12\" fill=\"#d8d8d0\"/><rect x=\"-44\" y=\"-80\" width=\"88\" height=\"46\" fill=\"#e8dcb8\"/><text x=\"0\" y=\"-62\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">PRESERVED</text><text x=\"0\" y=\"-42\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">MEAT</text></g></g><g transform=\"translate(220,-80) scale(0.95)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"-44\" y=\"-110\" width=\"88\" height=\"110\" fill=\"#b8b8b0\"/><ellipse cx=\"0\" cy=\"-110\" rx=\"44\" ry=\"12\" fill=\"#d8d8d0\"/><rect x=\"-44\" y=\"-80\" width=\"88\" height=\"46\" fill=\"#e8dcb8\"/><text x=\"0\" y=\"-62\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">PRESERVED</text><text x=\"0\" y=\"-42\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">MEAT</text></g></g><g transform=\"translate(330,-80) scale(0.95)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"-44\" y=\"-110\" width=\"88\" height=\"110\" fill=\"#b8b8b0\"/><ellipse cx=\"0\" cy=\"-110\" rx=\"44\" ry=\"12\" fill=\"#d8d8d0\"/><rect x=\"-44\" y=\"-80\" width=\"88\" height=\"46\" fill=\"#e8dcb8\"/><text x=\"0\" y=\"-62\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">PRESERVED</text><text x=\"0\" y=\"-42\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">MEAT</text></g></g><g transform=\"translate(-330,-200) scale(0.95)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"-44\" y=\"-110\" width=\"88\" height=\"110\" fill=\"#b8b8b0\"/><ellipse cx=\"0\" cy=\"-110\" rx=\"44\" ry=\"12\" fill=\"#d8d8d0\"/><rect x=\"-44\" y=\"-80\" width=\"88\" height=\"46\" fill=\"#e8dcb8\"/><text x=\"0\" y=\"-62\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">PRESERVED</text><text x=\"0\" y=\"-42\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">MEAT</text></g></g><g transform=\"translate(-220,-200) scale(0.95)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"-44\" y=\"-110\" width=\"88\" height=\"110\" fill=\"#b8b8b0\"/><ellipse cx=\"0\" cy=\"-110\" rx=\"44\" ry=\"12\" fill=\"#d8d8d0\"/><rect x=\"-44\" y=\"-80\" width=\"88\" height=\"46\" fill=\"#e8dcb8\"/><text x=\"0\" y=\"-62\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">PRESERVED</text><text x=\"0\" y=\"-42\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">MEAT</text></g></g><g transform=\"translate(-110,-200) scale(0.95)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"-44\" y=\"-110\" width=\"88\" height=\"110\" fill=\"#b8b8b0\"/><ellipse cx=\"0\" cy=\"-110\" rx=\"44\" ry=\"12\" fill=\"#d8d8d0\"/><rect x=\"-44\" y=\"-80\" width=\"88\" height=\"46\" fill=\"#e8dcb8\"/><text x=\"0\" y=\"-62\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">PRESERVED</text><text x=\"0\" y=\"-42\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">MEAT</text></g></g><g transform=\"translate(0,-200) scale(0.95)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"-44\" y=\"-110\" width=\"88\" height=\"110\" fill=\"#b8b8b0\"/><ellipse cx=\"0\" cy=\"-110\" rx=\"44\" ry=\"12\" fill=\"#d8d8d0\"/><rect x=\"-44\" y=\"-80\" width=\"88\" height=\"46\" fill=\"#e8dcb8\"/><text x=\"0\" y=\"-62\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">PRESERVED</text><text x=\"0\" y=\"-42\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">MEAT</text></g></g><g transform=\"translate(110,-200) scale(0.95)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"-44\" y=\"-110\" width=\"88\" height=\"110\" fill=\"#b8b8b0\"/><ellipse cx=\"0\" cy=\"-110\" rx=\"44\" ry=\"12\" fill=\"#d8d8d0\"/><rect x=\"-44\" y=\"-80\" width=\"88\" height=\"46\" fill=\"#e8dcb8\"/><text x=\"0\" y=\"-62\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">PRESERVED</text><text x=\"0\" y=\"-42\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">MEAT</text></g></g><g transform=\"translate(220,-200) scale(0.95)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"-44\" y=\"-110\" width=\"88\" height=\"110\" fill=\"#b8b8b0\"/><ellipse cx=\"0\" cy=\"-110\" rx=\"44\" ry=\"12\" fill=\"#d8d8d0\"/><rect x=\"-44\" y=\"-80\" width=\"88\" height=\"46\" fill=\"#e8dcb8\"/><text x=\"0\" y=\"-62\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">PRESERVED</text><text x=\"0\" y=\"-42\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">MEAT</text></g></g><g transform=\"translate(330,-200) scale(0.95)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"-44\" y=\"-110\" width=\"88\" height=\"110\" fill=\"#b8b8b0\"/><ellipse cx=\"0\" cy=\"-110\" rx=\"44\" ry=\"12\" fill=\"#d8d8d0\"/><rect x=\"-44\" y=\"-80\" width=\"88\" height=\"46\" fill=\"#e8dcb8\"/><text x=\"0\" y=\"-62\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">PRESERVED</text><text x=\"0\" y=\"-42\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">MEAT</text></g></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "3 YEARS OF FOOD",
+        "fs": 64,
+        "y": 160,
+        "at": 0.8
+       }
+      ],
+      "color": "#3a4a5a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "And on board, a Newfoundland dog named Neptune, a cat, and a monkey, a gift from Lady Franklin.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "dog",
+        "x": 480,
+        "y": 650,
+        "s": 0.9,
+        "c": "#2a2420"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(800,640) scale(1.1)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M40 -20 Q110 -40 90 -110\" fill=\"none\" stroke=\"#6a4a2a\" stroke-width=\"9\"/><ellipse cx=\"0\" cy=\"-30\" rx=\"40\" ry=\"46\" fill=\"#7a5232\"/><circle cx=\"0\" cy=\"-100\" r=\"38\" fill=\"#7a5232\"/><circle cx=\"-36\" cy=\"-106\" r=\"14\" fill=\"#c9a07a\"/><circle cx=\"36\" cy=\"-106\" r=\"14\" fill=\"#c9a07a\"/><ellipse cx=\"0\" cy=\"-92\" rx=\"26\" ry=\"22\" fill=\"#e0bf98\"/><circle cx=\"-10\" cy=\"-100\" r=\"4\" fill=\"#1a1a1a\"/><circle cx=\"10\" cy=\"-100\" r=\"4\" fill=\"#1a1a1a\"/><path d=\"M-8 -82 Q0 -76 8 -82\" fill=\"none\" stroke-width=\"3\"/></g></g>"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "NEPTUNE",
+       "x": 480,
+       "y": 260
+      },
+      "bubble2": {
+       "text": "A MONKEY?!",
+       "x": 820,
+       "y": 300,
+       "at": "@monkey"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Your first choice. Sign on for three years in the ice, or stay home? Glory waits. You sign.",
+     "v": {
+      "bg": "harbor",
+      "items": [
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "beard": 0,
+         "coat": "#24324a",
+         "capc": "#b8322a"
+        },
+        "face": "worry"
+       }
+      ],
+      "time": "day",
+      "castle": false,
+      "bubble": {
+       "text": "SIGN ON?",
+       "x": 420,
+       "y": 200
+      },
+      "bubble2": {
+       "text": "STAY HOME?",
+       "x": 860,
+       "y": 230,
+       "at": "@stay",
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "JULY 1845  ·  BAFFIN BAY",
+   "yt_chapter": "July 1845: Last sighting",
+   "scenes": [
+    {
+     "text": "July 1845. Baffin Bay, between Greenland and Canada. Icebergs the size of churches drift past the ships.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(300,470) scale(1.4)\"><path d=\"M-160 0 L-120 -120 L-50 -170 L20 -140 L80 -230 L170 0Z\" fill=\"#f4fafc\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M80 -230 L60 -60 L170 0\" fill=\"#cfe3ec\" stroke=\"none\"/></g>"
+       },
+       {
+        "k": "ship",
+        "x": 820,
+        "y": 470,
+        "s": 0.65,
+        "funnel": true,
+        "name": "TERROR",
+        "waterY": 498.6,
+        "sails": "set"
+       }
+      ],
+      "time": "day",
+      "horizon": 440,
+      "badge": [
+       "JULY 1845",
+       "BAFFIN BAY"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "At a Greenland harbour, a few sick men were sent home. They are the luckiest people in this story.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "longboat",
+        "x": 640,
+        "y": 560,
+        "s": 1.1,
+        "n": 4,
+        "sail": false
+       }
+      ],
+      "time": "day",
+      "horizon": 440,
+      "bubble": {
+       "text": "LUCKY!",
+       "x": 640,
+       "y": 230
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Late July. Two whaling ships find Erebus and Terror moored to an iceberg, waiting for the ice to clear.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,470) scale(1.5)\"><path d=\"M-160 0 L-120 -120 L-50 -170 L20 -140 L80 -230 L170 0Z\" fill=\"#f4fafc\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M80 -230 L60 -60 L170 0\" fill=\"#cfe3ec\" stroke=\"none\"/></g>"
+       },
+       {
+        "k": "ship",
+        "x": 400,
+        "y": 480,
+        "s": 0.5,
+        "funnel": true,
+        "name": "EREBUS",
+        "waterY": 502.0
+       },
+       {
+        "k": "ship",
+        "x": 880,
+        "y": 480,
+        "s": 0.45,
+        "funnel": true,
+        "name": "TERROR",
+        "waterY": 499.8
+       },
+       {
+        "k": "p",
+        "role": "cummins",
+        "x": 1100,
+        "y": 690,
+        "s": 0.7,
+        "face": "happy",
+        "pose": "wave"
+       }
+      ],
+      "time": "day",
+      "horizon": 440,
+      "focus": 640
+     }
+    },
+    {
+     "text": "No European will ever see these men alive again.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "text",
+        "text": "LAST SEEN",
+        "fs": 110,
+        "y": 330,
+        "at": 0.4
+       },
+       {
+        "k": "text",
+        "text": "JULY 1845",
+        "fs": 56,
+        "y": 450,
+        "c": "#e8c14a",
+        "at": 1.2
+       }
+      ],
+      "color": "#1e1e22",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "WINTER 1845  ·  BEECHEY ISLAND",
+   "yt_chapter": "Winter 1845: Beechey Island",
+   "scenes": [
+    {
+     "text": "They don't get far that first year. The ships freeze in for the winter beside a tiny, bare island called Beechey.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#2f4a6a\"/><g stroke=\"#1a1a1a\" stroke-width=\"5\" fill=\"#e9f1f4\"><path d=\"M1060 -20 L1300 -20 L1300 520 Q1200 480 1150 380 Q1080 250 1060 -20Z\"/><path d=\"M560 -20 L960 -20 Q980 120 900 200 L600 210 Q560 150 560 -20Z\"/><path d=\"M880 300 Q1000 260 1050 400 Q1060 560 900 620 Q780 560 800 420Z\"/><path d=\"M600 270 L760 260 Q800 360 720 470 L620 460 Q600 380 600 270Z\"/><path d=\"M380 260 L540 270 Q560 360 520 420 L400 400 Q360 330 380 260Z\"/><path d=\"M380 470 Q460 440 520 480 Q540 540 480 580 Q400 590 370 540Z\"/><path d=\"M-20 720 L-20 640 Q200 600 360 640 Q500 620 600 650 Q800 660 900 700 L900 720Z\"/><path d=\"M-20 200 L300 220 Q330 400 260 500 L-20 520Z\"/></g><g font-weight=\"bold\" fill=\"#f3efe6\" font-size=\"26\" stroke=\"#1a1a1a\" stroke-width=\"6\" paint-order=\"stroke\"><text x=\"1040\" y=\"250\" text-anchor=\"end\">BAFFIN BAY</text><text x=\"660\" y=\"250\">BEECHEY I.</text><text x=\"600\" y=\"545\">KING WILLIAM I.</text><text x=\"610\" y=\"700\">BACK RIVER</text></g><circle cx=\"640\" cy=\"232\" r=\"9\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><path d=\"M1180 160 Q1000 220 820 236 Q700 240 640 236\" stroke=\"#b8322a\" stroke-width=\"7\" fill=\"none\" stroke-dasharray=\"18 12\"/></g>"
+       }
+      ],
+      "color": "#2f4a6a",
+      "badge": [
+       "SEPT 1845",
+       "BEECHEY ISLAND"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "In October, the sun sets, and doesn't rise again for three months. Total darkness, all day long.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "ship",
+        "x": 640,
+        "y": 470,
+        "s": 0.8,
+        "funnel": true,
+        "name": "TERROR",
+        "sails": "furled",
+        "waterY": 502.0,
+        "lights": true
+       }
+      ],
+      "time": "night",
+      "fx": [
+       "snow"
+      ],
+      "badge": [
+       "NOV 1845",
+       "THE DARK"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Then, on New Year's Day, 1846, a young stoker from your own ship dies. John Torrington. He was twenty.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 640,
+        "y": 640,
+        "s": 1.1,
+        "look": {
+         "beard": 0,
+         "coat": "#24324a",
+         "capc": "#b8322a"
+        },
+        "face": "sad"
+       }
+      ],
+      "fx": [
+       "dark"
+      ],
+      "badge": [
+       "JAN 1, 1846",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Three days later, John Hartnell from Erebus. In April, a Royal Marine, William Braine. Remember those three names.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "text",
+        "text": "TORRINGTON",
+        "fs": 64,
+        "y": 240,
+        "at": 0.3
+       },
+       {
+        "k": "text",
+        "text": "HARTNELL",
+        "fs": 64,
+        "y": 350,
+        "at": "@Hartnell"
+       },
+       {
+        "k": "text",
+        "text": "BRAINE",
+        "fs": 64,
+        "y": 460,
+        "at": "@Braine"
+       }
+      ],
+      "color": "#2a2a30",
+      "focus": 640
+     }
+    },
+    {
+     "text": "They're buried in the frozen gravel of Beechey Island, under three wooden headboards facing the sea.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,560) scale(1.1)\"><path d=\"M-420 60 Q0 20 420 60 L420 90 L-420 90Z\" fill=\"#8a8578\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><g transform=\"translate(-250,0)\"><path d=\"M-48 60 L-48 -110 Q0 -150 48 -110 L48 60Z\" fill=\"#e6dcc4\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M-30 -80 L30 -80 M-30 -50 L30 -50 M-30 -20 L20 -20\" stroke=\"#5a4a3a\" stroke-width=\"5\"/></g><g transform=\"translate(0,0)\"><path d=\"M-48 60 L-48 -110 Q0 -150 48 -110 L48 60Z\" fill=\"#e6dcc4\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M-30 -80 L30 -80 M-30 -50 L30 -50 M-30 -20 L20 -20\" stroke=\"#5a4a3a\" stroke-width=\"5\"/></g><g transform=\"translate(250,0)\"><path d=\"M-48 60 L-48 -110 Q0 -150 48 -110 L48 60Z\" fill=\"#e6dcc4\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M-30 -80 L30 -80 M-30 -50 L30 -50 M-30 -20 L20 -20\" stroke=\"#5a4a3a\" stroke-width=\"5\"/></g></g>"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Why did three healthy young men die so fast? You'll hear what scientists found, a hundred and forty years later.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 640,
+        "y": 650,
+        "s": 1.05,
+        "look": {
+         "beard": 0,
+         "coat": "#24324a",
+         "capc": "#b8322a"
+        },
+        "face": "worry"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "bubble": {
+       "text": "WHY?",
+       "x": 640,
+       "y": 210
+      },
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "SEPT 12, 1846  ·  BESET",
+   "yt_chapter": "Sept 1846: Beset in the ice",
+   "scenes": [
+    {
+     "text": "Summer 1846. The ice breaks up, and Franklin sails south, through channels no ship has ever entered.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#2f4a6a\"/><g stroke=\"#1a1a1a\" stroke-width=\"5\" fill=\"#e9f1f4\"><path d=\"M1060 -20 L1300 -20 L1300 520 Q1200 480 1150 380 Q1080 250 1060 -20Z\"/><path d=\"M560 -20 L960 -20 Q980 120 900 200 L600 210 Q560 150 560 -20Z\"/><path d=\"M880 300 Q1000 260 1050 400 Q1060 560 900 620 Q780 560 800 420Z\"/><path d=\"M600 270 L760 260 Q800 360 720 470 L620 460 Q600 380 600 270Z\"/><path d=\"M380 260 L540 270 Q560 360 520 420 L400 400 Q360 330 380 260Z\"/><path d=\"M380 470 Q460 440 520 480 Q540 540 480 580 Q400 590 370 540Z\"/><path d=\"M-20 720 L-20 640 Q200 600 360 640 Q500 620 600 650 Q800 660 900 700 L900 720Z\"/><path d=\"M-20 200 L300 220 Q330 400 260 500 L-20 520Z\"/></g><g font-weight=\"bold\" fill=\"#f3efe6\" font-size=\"26\" stroke=\"#1a1a1a\" stroke-width=\"6\" paint-order=\"stroke\"><text x=\"1040\" y=\"250\" text-anchor=\"end\">BAFFIN BAY</text><text x=\"660\" y=\"250\">BEECHEY I.</text><text x=\"600\" y=\"545\">KING WILLIAM I.</text><text x=\"610\" y=\"700\">BACK RIVER</text></g><circle cx=\"640\" cy=\"232\" r=\"9\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><path d=\"M1180 160 Q1000 220 820 236 Q700 240 640 236\" stroke=\"#b8322a\" stroke-width=\"7\" fill=\"none\" stroke-dasharray=\"18 12\"/><path d=\"M640 236 Q580 260 570 300 Q560 360 470 420 Q440 435 410 440\" stroke=\"#b8322a\" stroke-width=\"7\" fill=\"none\" stroke-dasharray=\"18 12\"/><text x=\"300\" y=\"440\" font-size=\"40\" fill=\"#e8c14a\" font-weight=\"bold\">X</text></g>"
+       }
+      ],
+      "color": "#2f4a6a",
+      "badge": [
+       "SUMMER 1846",
+       null
+      ],
+      "focus": 600
+     }
+    },
+    {
+     "text": "Ahead lies King William Island. Franklin chooses to pass on its west side. It's the wrong side.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "franklin",
+        "x": 520,
+        "y": 650,
+        "s": 1.1,
+        "face": "stern",
+        "pose": "point"
+       },
+       {
+        "k": "p",
+        "role": "herndon",
+        "x": 820,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "beard": 0,
+         "hair": "#4a3626"
+        },
+        "face": "worry"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "WEST!",
+       "x": 520,
+       "y": 200
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "From the north, a river of old, thick ice grinds down the channel every year, and jams against the island.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "ridge",
+        "x": 420,
+        "y": 620,
+        "s": 0.8,
+        "n": 6,
+        "grow": true,
+        "growDur": 3
+       },
+       {
+        "k": "ridge",
+        "x": 900,
+        "y": 630,
+        "s": 0.8,
+        "n": 5,
+        "grow": true,
+        "growAt": 1,
+        "growDur": 3
+       }
+      ],
+      "time": "grey",
+      "shakeAt": 1.5,
+      "focus": 640
+     }
+    },
+    {
+     "text": "September twelfth, 1846. The ice closes around both ships, and freezes solid.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "ship",
+        "x": 420,
+        "y": 470,
+        "s": 0.7,
+        "funnel": true,
+        "name": "EREBUS",
+        "sails": "furled",
+        "waterY": 498.0
+       },
+       {
+        "k": "ship",
+        "x": 900,
+        "y": 470,
+        "s": 0.6,
+        "funnel": true,
+        "name": "TERROR",
+        "sails": "furled",
+        "waterY": 494.0
+       },
+       {
+        "k": "ridge",
+        "x": 640,
+        "y": 580,
+        "s": 0.7,
+        "n": 10,
+        "grow": true,
+        "growDur": 3
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "cam": "zoom",
+      "zoomAt": 0.5,
+      "cx": 640,
+      "cy": 450,
+      "badge": [
+       "SEPT 12, 1846",
+       "BESET"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Your next choice. Trust the tins, or hunt? Game is scarce here, and there are a hundred and twenty-nine mouths.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 480,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "beard": 0,
+         "coat": "#24324a",
+         "capc": "#b8322a"
+        },
+        "face": "worry",
+        "pose": "idle"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(820,640) scale(1.2)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"-44\" y=\"-110\" width=\"88\" height=\"110\" fill=\"#b8b8b0\"/><ellipse cx=\"0\" cy=\"-110\" rx=\"44\" ry=\"12\" fill=\"#d8d8d0\"/><rect x=\"-44\" y=\"-80\" width=\"88\" height=\"46\" fill=\"#e8dcb8\"/><text x=\"0\" y=\"-62\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">PRESERVED</text><text x=\"0\" y=\"-42\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">MEAT</text></g></g>"
+       }
+      ],
+      "time": "grey",
+      "bubble": {
+       "text": "THE TINS?",
+       "x": 820,
+       "y": 300
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "You can't know it yet, but the summer melt never comes. Not that year. Not the next.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "ship",
+        "x": 640,
+        "y": 470,
+        "s": 0.8,
+        "funnel": true,
+        "name": "TERROR",
+        "sails": "furled",
+        "waterY": 502.0
+       }
+      ],
+      "time": "dusk",
+      "fx": [
+       "snow"
+      ],
+      "badge": [
+       "1847",
+       null
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "MAY 1847  ·  ALL WELL",
+   "yt_chapter": "May 1847: All well",
+   "scenes": [
+    {
+     "text": "May 1847. Lieutenant Graham Gore leads a party across the ice, to King William Island.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "worsley",
+        "x": 420,
+        "y": 650,
+        "s": 1.05,
+        "look": {
+         "coat": "#22385c",
+         "hair": "#8a6a4a"
+        },
+        "face": "calm",
+        "pose": "walk"
+       },
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 700,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "beard": 0,
+         "coat": "#24324a",
+         "capc": "#b8322a"
+        },
+        "face": "calm",
+        "pose": "walk"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "MAY 28, 1847",
+       "KING WILLIAM I."
+      ],
+      "focus": 560
+     }
+    },
+    {
+     "text": "You're with him. You build a cairn of stones, and leave a note inside, in a metal cylinder.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 440,
+        "y": 650,
+        "s": 1.05,
+        "look": {
+         "beard": 0,
+         "coat": "#24324a",
+         "capc": "#b8322a"
+        },
+        "face": "calm",
+        "pose": "idle"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(800,610) scale(1.1)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><ellipse cx=\"-70\" cy=\"0\" rx=\"60\" ry=\"34\" fill=\"#7a7468\"/><ellipse cx=\"40\" cy=\"4\" rx=\"66\" ry=\"34\" fill=\"#8a8578\"/><ellipse cx=\"-20\" cy=\"-50\" rx=\"62\" ry=\"32\" fill=\"#6a655c\"/><ellipse cx=\"60\" cy=\"-48\" rx=\"44\" ry=\"28\" fill=\"#7a7468\"/><ellipse cx=\"10\" cy=\"-96\" rx=\"52\" ry=\"30\" fill=\"#8a8578\"/><ellipse cx=\"-40\" cy=\"-92\" rx=\"34\" ry=\"24\" fill=\"#6a655c\"/><ellipse cx=\"20\" cy=\"-134\" rx=\"38\" ry=\"24\" fill=\"#7a7468\"/></g></g>"
+       }
+      ],
+      "time": "day",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "The note ends with two words. All well.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "paper",
+        "x": 640,
+        "y": 330,
+        "title": "ALL WELL",
+        "sub": "28 MAY 1847",
+        "fs": 72
+       }
+      ],
+      "color": "#3a3a42",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Two weeks later, on June eleventh, 1847, Sir John Franklin dies on board Erebus. Nobody knows why.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "p",
+        "role": "herndon",
+        "x": 640,
+        "y": 640,
+        "s": 1.1,
+        "look": {
+         "beard": 0,
+         "hair": "#4a3626"
+        },
+        "face": "sad"
+       }
+      ],
+      "fx": [
+       "dark"
+      ],
+      "badge": [
+       "JUNE 11, 1847",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Captain Crozier takes command. Your captain is now in charge of a hundred and twenty men, trapped in the ice.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "herndon",
+        "x": 640,
+        "y": 650,
+        "s": 1.15,
+        "look": {
+         "beard": 0,
+         "hair": "#4a3626"
+        },
+        "face": "stern"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "bubble": {
+       "text": "I COMMAND.",
+       "x": 640,
+       "y": 200
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Then comes the second winter in the same spot. The tins are running low. The lemon juice is losing its power.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "ship",
+        "x": 640,
+        "y": 470,
+        "s": 0.8,
+        "funnel": true,
+        "name": "TERROR",
+        "sails": "furled",
+        "waterY": 502.0,
+        "lights": true
+       }
+      ],
+      "time": "night",
+      "fx": [
+       "snow"
+      ],
+      "badge": [
+       "WINTER 1847",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Men's gums bleed. Old wounds open. Scurvy. And officers are dying faster than anyone would expect.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 480,
+        "y": 640,
+        "s": 1,
+        "look": {
+         "beard": 1,
+         "coat": "#24324a",
+         "capc": "#b8322a",
+         "hair": "#4a2f1c"
+        },
+        "face": "sad",
+        "pose": "sit"
+       },
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 780,
+        "y": 640,
+        "s": 1,
+        "look": {
+         "coat": "#3b4a5a",
+         "capc": "#556b2f"
+        },
+        "face": "sad",
+        "pose": "sit"
+       }
+      ],
+      "fx": [
+       "dark"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "APRIL 22, 1848  ·  ABANDON SHIP",
+   "yt_chapter": "April 1848: Abandon ship",
+   "scenes": [
+    {
+     "text": "April 1848. Nineteen months frozen in. Twenty-four men are dead. The food will be gone this summer.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "count",
+        "to": 19,
+        "post": " MONTHS",
+        "at": 0.3,
+        "dur": 1.4,
+        "fs": 100,
+        "y": 280
+       },
+       {
+        "k": "count",
+        "to": 24,
+        "post": " DEAD",
+        "at": "@Twenty-four",
+        "dur": 1.2,
+        "fs": 80,
+        "y": 430,
+        "c": "#e8c14a"
+       }
+      ],
+      "color": "#1e1e22",
+      "badge": [
+       "APRIL 1848",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Crozier makes a terrible decision. On April twenty-second, the ships are deserted. All hundred and five survivors go onto the ice.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "herndon",
+        "x": 560,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "beard": 0,
+         "hair": "#4a3626"
+        },
+        "face": "stern",
+        "pose": "point"
+       },
+       {
+        "k": "ship",
+        "x": 980,
+        "y": 470,
+        "s": 0.55,
+        "funnel": true,
+        "name": "TERROR",
+        "sails": "furled",
+        "waterY": 492.0
+       }
+      ],
+      "time": "grey",
+      "badge": [
+       "APRIL 22, 1848",
+       null
+      ],
+      "bubble": {
+       "text": "ALL OUT.",
+       "x": 560,
+       "y": 210
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Here's your choice. Stay with the ships, your only shelter, and hope they float free. Or walk.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 640,
+        "y": 650,
+        "s": 1.05,
+        "look": {
+         "beard": 1,
+         "coat": "#24324a",
+         "capc": "#b8322a",
+         "hair": "#4a2f1c"
+        },
+        "face": "worry"
+       },
+       {
+        "k": "ship",
+        "x": 1000,
+        "y": 470,
+        "s": 0.5,
+        "funnel": true,
+        "name": "TERROR",
+        "sails": "furled",
+        "waterY": 490.0
+       }
+      ],
+      "time": "grey",
+      "bubble": {
+       "text": "STAY?",
+       "x": 380,
+       "y": 230
+      },
+      "bubble2": {
+       "text": "WALK?",
+       "x": 900,
+       "y": 200,
+       "at": "@walk",
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Crozier's plan is to walk south, to the mouth of the Back River on the mainland.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#2f4a6a\"/><g stroke=\"#1a1a1a\" stroke-width=\"5\" fill=\"#e9f1f4\"><path d=\"M1060 -20 L1300 -20 L1300 520 Q1200 480 1150 380 Q1080 250 1060 -20Z\"/><path d=\"M560 -20 L960 -20 Q980 120 900 200 L600 210 Q560 150 560 -20Z\"/><path d=\"M880 300 Q1000 260 1050 400 Q1060 560 900 620 Q780 560 800 420Z\"/><path d=\"M600 270 L760 260 Q800 360 720 470 L620 460 Q600 380 600 270Z\"/><path d=\"M380 260 L540 270 Q560 360 520 420 L400 400 Q360 330 380 260Z\"/><path d=\"M380 470 Q460 440 520 480 Q540 540 480 580 Q400 590 370 540Z\"/><path d=\"M-20 720 L-20 640 Q200 600 360 640 Q500 620 600 650 Q800 660 900 700 L900 720Z\"/><path d=\"M-20 200 L300 220 Q330 400 260 500 L-20 520Z\"/></g><g font-weight=\"bold\" fill=\"#f3efe6\" font-size=\"26\" stroke=\"#1a1a1a\" stroke-width=\"6\" paint-order=\"stroke\"><text x=\"1040\" y=\"250\" text-anchor=\"end\">BAFFIN BAY</text><text x=\"660\" y=\"250\">BEECHEY I.</text><text x=\"600\" y=\"545\">KING WILLIAM I.</text><text x=\"610\" y=\"700\">BACK RIVER</text></g><circle cx=\"640\" cy=\"232\" r=\"9\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><path d=\"M1180 160 Q1000 220 820 236 Q700 240 640 236\" stroke=\"#b8322a\" stroke-width=\"7\" fill=\"none\" stroke-dasharray=\"18 12\"/><path d=\"M640 236 Q580 260 570 300 Q560 360 470 420 Q440 435 410 440\" stroke=\"#b8322a\" stroke-width=\"7\" fill=\"none\" stroke-dasharray=\"18 12\"/><text x=\"300\" y=\"440\" font-size=\"40\" fill=\"#e8c14a\" font-weight=\"bold\">X</text><path d=\"M410 448 Q370 500 400 560 Q450 610 560 640\" stroke=\"#e8c14a\" stroke-width=\"7\" fill=\"none\" stroke-dasharray=\"10 10\"/></g>"
+       }
+      ],
+      "color": "#2f4a6a",
+      "focus": 560
+     }
+    },
+    {
+     "text": "From there, up a river full of rapids, for hundreds of miles, to a fur-trading post. On foot. Starving.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "text",
+        "text": "HUNDREDS OF MILES",
+        "fs": 72,
+        "y": 300,
+        "at": 0.3
+       },
+       {
+        "k": "text",
+        "text": "ON FOOT",
+        "fs": 90,
+        "y": 430,
+        "c": "#e8c14a",
+        "at": "@foot"
+       }
+      ],
+      "color": "#2f4a6a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "The men load the ship's boats onto heavy wooden sledges, and pull them across the ice with ropes.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 300,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "beard": 1,
+         "coat": "#24324a",
+         "capc": "#b8322a",
+         "hair": "#4a2f1c"
+        },
+        "face": "stern",
+        "pose": "walk",
+        "lean": 12
+       },
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 470,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#3b4a5a",
+         "capc": "#556b2f"
+        },
+        "face": "stern",
+        "pose": "walk",
+        "lean": 12
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><path d=\"M520 560 Q610.0 620 700 590\" stroke=\"#c8b89a\" stroke-width=\"5\" fill=\"none\"/></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(880,600) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-200 20 L200 20 Q230 20 236 0\" fill=\"none\" stroke=\"#5a3a22\" stroke-width=\"10\"/><path d=\"M-160 20 L-160 -10 M-60 20 L-60 -10 M40 20 L40 -10 M140 20 L140 -10\" stroke=\"#5a3a22\" stroke-width=\"8\"/><path d=\"M-200 -70 Q0 -20 200 -70 L180 -20 Q0 20 -180 -20Z\" fill=\"#7a4e2d\"/><path d=\"M-190 -60 Q0 -16 190 -60\" stroke=\"#c9a06a\" stroke-width=\"4\" fill=\"none\"/></g></g>"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "focus": 600
+     }
+    },
+    {
+     "text": "One boat and its sledge will later be weighed at around six hundred kilos. Six men in harness can barely move it.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,590) scale(1.3)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-200 20 L200 20 Q230 20 236 0\" fill=\"none\" stroke=\"#5a3a22\" stroke-width=\"10\"/><path d=\"M-160 20 L-160 -10 M-60 20 L-60 -10 M40 20 L40 -10 M140 20 L140 -10\" stroke=\"#5a3a22\" stroke-width=\"8\"/><path d=\"M-200 -70 Q0 -20 200 -70 L180 -20 Q0 20 -180 -20Z\" fill=\"#7a4e2d\"/><path d=\"M-190 -60 Q0 -16 190 -60\" stroke=\"#c9a06a\" stroke-width=\"4\" fill=\"none\"/></g></g>"
+       },
+       {
+        "k": "count",
+        "to": 600,
+        "post": " KG",
+        "at": 0.6,
+        "dur": 1.5,
+        "fs": 100,
+        "y": 220
+       }
+      ],
+      "time": "grey",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Three days of hauling bring you to Victory Point, on King William Island. Fifteen miles. That's all.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "beard": 1,
+         "coat": "#24324a",
+         "capc": "#b8322a",
+         "hair": "#4a2f1c"
+        },
+        "face": "sad"
+       }
+      ],
+      "time": "dusk",
+      "fx": [
+       "snow"
+      ],
+      "badge": [
+       "APRIL 25, 1848",
+       "VICTORY POINT"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "APRIL 25, 1848  ·  THE NOTE",
+   "yt_chapter": "April 25, 1848: The note",
+   "scenes": [
+    {
+     "text": "There, someone opens Gore's cairn, and takes out the note from the year before. All well.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(520,610) scale(1.1)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><ellipse cx=\"-70\" cy=\"0\" rx=\"60\" ry=\"34\" fill=\"#7a7468\"/><ellipse cx=\"40\" cy=\"4\" rx=\"66\" ry=\"34\" fill=\"#8a8578\"/><ellipse cx=\"-20\" cy=\"-50\" rx=\"62\" ry=\"32\" fill=\"#6a655c\"/><ellipse cx=\"60\" cy=\"-48\" rx=\"44\" ry=\"28\" fill=\"#7a7468\"/><ellipse cx=\"10\" cy=\"-96\" rx=\"52\" ry=\"30\" fill=\"#8a8578\"/><ellipse cx=\"-40\" cy=\"-92\" rx=\"34\" ry=\"24\" fill=\"#6a655c\"/><ellipse cx=\"20\" cy=\"-134\" rx=\"38\" ry=\"24\" fill=\"#7a7468\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "worsley",
+        "x": 820,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "beard": 0,
+         "hair": "#2a2018"
+        },
+        "face": "sad",
+        "pose": "idle"
+       }
+      ],
+      "time": "dusk",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Captain Fitzjames writes around its edges, in the margins. There's no other paper to spare.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "worsley",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "beard": 0,
+         "hair": "#2a2018"
+        },
+        "face": "sad",
+        "pose": "write"
+       }
+      ],
+      "time": "dusk",
+      "fx": [
+       "snow"
+      ],
+      "bubble": {
+       "text": "THE MARGINS",
+       "x": 640,
+       "y": 200
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Ships deserted on April twenty-second. Sir John Franklin died eleventh June 1847. Nine officers and fifteen men dead.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,360) scale(1.1)\"><g stroke=\"#1a1a1a\" stroke-width=\"6\"><rect x=\"-340\" y=\"-230\" width=\"680\" height=\"460\" fill=\"#f3e9c8\"/></g><text x=\"0\" y=\"-60\" text-anchor=\"middle\" font-size=\"64\" font-weight=\"bold\" fill=\"#1a1a1a\">ALL WELL</text><text x=\"0\" y=\"0\" text-anchor=\"middle\" font-size=\"30\" fill=\"#5a4a3a\">28 MAY 1847</text><g fill=\"#8a2a2a\" font-size=\"24\" font-weight=\"bold\" text-anchor=\"middle\"><text x=\"0\" y=\"-170\">SHIPS DESERTED 22 APRIL 1848 · 105 MEN</text><text x=\"0\" y=\"110\">SIR JOHN FRANKLIN DIED 11 JUNE 1847</text><text x=\"0\" y=\"180\">START TOMORROW FOR BACK'S FISH RIVER</text></g></g>"
+       }
+      ],
+      "color": "#3a3a42",
+      "focus": 640
+     }
+    },
+    {
+     "text": "And the last line. Start on tomorrow, the twenty-sixth, for Back's Fish River. Crozier signs it too.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,360) scale(1.25)\"><g stroke=\"#1a1a1a\" stroke-width=\"6\"><rect x=\"-340\" y=\"-230\" width=\"680\" height=\"460\" fill=\"#f3e9c8\"/></g><text x=\"0\" y=\"-60\" text-anchor=\"middle\" font-size=\"64\" font-weight=\"bold\" fill=\"#1a1a1a\">ALL WELL</text><text x=\"0\" y=\"0\" text-anchor=\"middle\" font-size=\"30\" fill=\"#5a4a3a\">28 MAY 1847</text><g fill=\"#8a2a2a\" font-size=\"24\" font-weight=\"bold\" text-anchor=\"middle\"><text x=\"0\" y=\"-170\">SHIPS DESERTED 22 APRIL 1848 · 105 MEN</text><text x=\"0\" y=\"110\">SIR JOHN FRANKLIN DIED 11 JUNE 1847</text><text x=\"0\" y=\"180\">START TOMORROW FOR BACK'S FISH RIVER</text></g></g>"
+       }
+      ],
+      "color": "#3a3a42",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Back into the cairn it goes. It's the only written word anyone will ever find from these men.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,610) scale(1.3)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><ellipse cx=\"-70\" cy=\"0\" rx=\"60\" ry=\"34\" fill=\"#7a7468\"/><ellipse cx=\"40\" cy=\"4\" rx=\"66\" ry=\"34\" fill=\"#8a8578\"/><ellipse cx=\"-20\" cy=\"-50\" rx=\"62\" ry=\"32\" fill=\"#6a655c\"/><ellipse cx=\"60\" cy=\"-48\" rx=\"44\" ry=\"28\" fill=\"#7a7468\"/><ellipse cx=\"10\" cy=\"-96\" rx=\"52\" ry=\"30\" fill=\"#8a8578\"/><ellipse cx=\"-40\" cy=\"-92\" rx=\"34\" ry=\"24\" fill=\"#6a655c\"/><ellipse cx=\"20\" cy=\"-134\" rx=\"38\" ry=\"24\" fill=\"#7a7468\"/></g></g>"
+       }
+      ],
+      "time": "night",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "So what do you keep? Food? A rifle? Warm socks? Many officers keep their silver forks and spoons, engraved with family crests.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,380) scale(1.3)\"><g transform=\"translate(-160,0) rotate(-12)\" stroke=\"#1a1a1a\" stroke-width=\"3\"><rect x=\"-9\" y=\"-40\" width=\"18\" height=\"150\" rx=\"8\" fill=\"#e6e6ea\"/><path d=\"M-16 -40 L-16 -110 M-5 -40 L-5 -115 M5 -40 L5 -115 M16 -40 L16 -110\" stroke=\"#e6e6ea\" stroke-width=\"7\"/><circle cx=\"0\" cy=\"80\" r=\"12\" fill=\"#c9a54a\"/></g><g transform=\"translate(-60,0) rotate(6)\" stroke=\"#1a1a1a\" stroke-width=\"3\"><rect x=\"-9\" y=\"-40\" width=\"18\" height=\"150\" rx=\"8\" fill=\"#e6e6ea\"/><path d=\"M-16 -40 L-16 -110 M-5 -40 L-5 -115 M5 -40 L5 -115 M16 -40 L16 -110\" stroke=\"#e6e6ea\" stroke-width=\"7\"/><circle cx=\"0\" cy=\"80\" r=\"12\" fill=\"#c9a54a\"/></g><g transform=\"translate(40,0) rotate(-4)\" stroke=\"#1a1a1a\" stroke-width=\"3\"><rect x=\"-9\" y=\"-40\" width=\"18\" height=\"150\" rx=\"8\" fill=\"#e6e6ea\"/><path d=\"M-16 -40 L-16 -110 M-5 -40 L-5 -115 M5 -40 L5 -115 M16 -40 L16 -110\" stroke=\"#e6e6ea\" stroke-width=\"7\"/><circle cx=\"0\" cy=\"80\" r=\"12\" fill=\"#c9a54a\"/></g><g transform=\"translate(140,0) rotate(10)\" stroke=\"#1a1a1a\" stroke-width=\"3\"><rect x=\"-9\" y=\"-40\" width=\"18\" height=\"150\" rx=\"8\" fill=\"#e6e6ea\"/><path d=\"M-16 -40 L-16 -110 M-5 -40 L-5 -115 M5 -40 L5 -115 M16 -40 L16 -110\" stroke=\"#e6e6ea\" stroke-width=\"7\"/><circle cx=\"0\" cy=\"80\" r=\"12\" fill=\"#c9a54a\"/></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "WHAT DO YOU KEEP?",
+        "fs": 54,
+        "y": 150,
+        "at": 0.4
+       }
+      ],
+      "color": "#2a2a30",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "SUMMER 1848  ·  THE MARCH",
+   "yt_chapter": "Summer 1848: The march",
+   "scenes": [
+    {
+     "text": "April twenty-sixth. The march begins, down the west coast of King William Island.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 380,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "beard": 1,
+         "coat": "#24324a",
+         "capc": "#b8322a",
+         "hair": "#4a2f1c"
+        },
+        "face": "stern",
+        "pose": "walk",
+        "lean": 12
+       },
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 540,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#3b4a5a",
+         "capc": "#556b2f"
+        },
+        "face": "stern",
+        "pose": "walk",
+        "lean": 12
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><path d=\"M590 560 Q665.0 620 740 590\" stroke=\"#c8b89a\" stroke-width=\"5\" fill=\"none\"/></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(920,600) scale(0.9)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-200 20 L200 20 Q230 20 236 0\" fill=\"none\" stroke=\"#5a3a22\" stroke-width=\"10\"/><path d=\"M-160 20 L-160 -10 M-60 20 L-60 -10 M40 20 L40 -10 M140 20 L140 -10\" stroke=\"#5a3a22\" stroke-width=\"8\"/><path d=\"M-200 -70 Q0 -20 200 -70 L180 -20 Q0 20 -180 -20Z\" fill=\"#7a4e2d\"/><path d=\"M-190 -60 Q0 -16 190 -60\" stroke=\"#c9a06a\" stroke-width=\"4\" fill=\"none\"/></g></g>"
+       }
+      ],
+      "time": "day",
+      "fx": [
+       "snow"
+      ],
+      "badge": [
+       "APRIL 26, 1848",
+       "THE MARCH"
+      ],
+      "focus": 620
+     }
+    },
+    {
+     "text": "Men begin to fall behind. Some are too sick to walk, and ride in the boats. That makes the boats heavier.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 480,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#3b4a5a",
+         "capc": "#556b2f"
+        },
+        "face": "sad",
+        "pose": "kneel"
+       },
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 780,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "beard": 1,
+         "coat": "#24324a",
+         "capc": "#b8322a",
+         "hair": "#4a2f1c"
+        },
+        "face": "worry",
+        "pose": "point"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "focus": 620
+     }
+    },
+    {
+     "text": "And here's a choice historians still argue about. Some men, it seems, turn back toward the ships.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 640,
+        "y": 650,
+        "s": 1.05,
+        "look": {
+         "beard": 1,
+         "coat": "#24324a",
+         "capc": "#b8322a",
+         "hair": "#4a2f1c"
+        },
+        "face": "worry",
+        "flip": true
+       },
+       {
+        "k": "ship",
+        "x": 1000,
+        "y": 470,
+        "s": 0.45,
+        "funnel": true,
+        "name": "TERROR",
+        "sails": "furled",
+        "waterY": 488.0
+       }
+      ],
+      "time": "grey",
+      "bubble": {
+       "text": "GO BACK?",
+       "x": 640,
+       "y": 210
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Most historians now think a group re-boarded the ships, and that at least one ship drifted, or was sailed, far to the south.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "ship",
+        "x": 640,
+        "y": 470,
+        "s": 0.75,
+        "funnel": true,
+        "name": "EREBUS",
+        "sails": "set",
+        "waterY": 500.0
+       }
+      ],
+      "time": "dusk",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Meanwhile, the others keep walking. One summer evening, they meet a family of Inuit hunters, camped by the shore.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 380,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "beard": 1,
+         "coat": "#24324a",
+         "capc": "#b8322a",
+         "hair": "#4a2f1c"
+        },
+        "face": "shock"
+       },
+       {
+        "k": "p",
+        "role": "inuk",
+        "x": 780,
+        "y": 650,
+        "s": 1,
+        "face": "calm"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(1060,620) scale(0.8)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-130 0 Q-130 -130 0 -130 Q130 -130 130 0Z\" fill=\"#f4fafc\"/><path d=\"M-124 -40 L124 -40 M-108 -80 L108 -80 M-70 -112 L70 -112\" stroke=\"#9cb8c8\" stroke-width=\"3\"/><path d=\"M-40 0 Q-40 -50 0 -50 Q40 -50 40 0Z\" fill=\"#2a3440\"/></g></g>"
+       }
+      ],
+      "time": "dusk",
+      "badge": [
+       "SUMMER 1848",
+       "WASHINGTON BAY"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "The Inuit later remembered a tall white man who could speak a little of their language. They called him Aglooka.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "herndon",
+        "x": 520,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "beard": 1,
+         "hair": "#5a4a3a"
+        },
+        "face": "calm",
+        "pose": "point"
+       },
+       {
+        "k": "p",
+        "role": "inuk",
+        "x": 820,
+        "y": 650,
+        "s": 1,
+        "face": "look"
+       }
+      ],
+      "time": "dusk",
+      "bubble": {
+       "text": "AGLOOKA",
+       "x": 520,
+       "y": 200
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Many think Aglooka was Crozier himself. The hunters share seal meat with the starving sailors.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 480,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "beard": 1,
+         "coat": "#24324a",
+         "capc": "#b8322a",
+         "hair": "#4a2f1c"
+        },
+        "face": "happy",
+        "pose": "idle"
+       },
+       {
+        "k": "seal",
+        "x": 800,
+        "y": 640,
+        "s": 0.9
+       }
+      ],
+      "time": "dusk",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Your choice. Stay with the hunters and learn their ways. Or march on with your officers, in your navy uniform.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 640,
+        "y": 650,
+        "s": 1.05,
+        "look": {
+         "beard": 1,
+         "coat": "#24324a",
+         "capc": "#b8322a",
+         "hair": "#4a2f1c"
+        },
+        "face": "worry"
+       },
+       {
+        "k": "p",
+        "role": "inuk",
+        "x": 960,
+        "y": 650,
+        "s": 0.9,
+        "face": "calm"
+       }
+      ],
+      "time": "dusk",
+      "bubble": {
+       "text": "STAY?",
+       "x": 380,
+       "y": 230
+      },
+      "bubble2": {
+       "text": "MARCH ON?",
+       "x": 760,
+       "y": 180,
+       "at": "@march",
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "The hunters can't feed forty men. After a few days, they move on, and the sailors march south.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "inuk",
+        "x": 380,
+        "y": 650,
+        "s": 0.95,
+        "face": "sad",
+        "pose": "walk",
+        "flip": true
+       },
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 840,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "beard": 1,
+         "coat": "#24324a",
+         "capc": "#b8322a",
+         "hair": "#4a2f1c"
+        },
+        "face": "sad",
+        "pose": "walk"
+       }
+      ],
+      "time": "dusk",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "From here, the story is told only by the bones, the relics, and the Inuit. Men died where they fell, along that coast.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "text",
+        "text": "THE COAST",
+        "fs": 100,
+        "y": 260,
+        "at": 0.4
+       }
+      ],
+      "time": "night",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Inuit elders later spoke of a terrible end, near the Back River. The last survivors may have lived until 1850.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#2f4a6a\"/><g stroke=\"#1a1a1a\" stroke-width=\"5\" fill=\"#e9f1f4\"><path d=\"M1060 -20 L1300 -20 L1300 520 Q1200 480 1150 380 Q1080 250 1060 -20Z\"/><path d=\"M560 -20 L960 -20 Q980 120 900 200 L600 210 Q560 150 560 -20Z\"/><path d=\"M880 300 Q1000 260 1050 400 Q1060 560 900 620 Q780 560 800 420Z\"/><path d=\"M600 270 L760 260 Q800 360 720 470 L620 460 Q600 380 600 270Z\"/><path d=\"M380 260 L540 270 Q560 360 520 420 L400 400 Q360 330 380 260Z\"/><path d=\"M380 470 Q460 440 520 480 Q540 540 480 580 Q400 590 370 540Z\"/><path d=\"M-20 720 L-20 640 Q200 600 360 640 Q500 620 600 650 Q800 660 900 700 L900 720Z\"/><path d=\"M-20 200 L300 220 Q330 400 260 500 L-20 520Z\"/></g><g font-weight=\"bold\" fill=\"#f3efe6\" font-size=\"26\" stroke=\"#1a1a1a\" stroke-width=\"6\" paint-order=\"stroke\"><text x=\"1040\" y=\"250\" text-anchor=\"end\">BAFFIN BAY</text><text x=\"660\" y=\"250\">BEECHEY I.</text><text x=\"600\" y=\"545\">KING WILLIAM I.</text><text x=\"610\" y=\"700\">BACK RIVER</text></g><circle cx=\"640\" cy=\"232\" r=\"9\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><path d=\"M1180 160 Q1000 220 820 236 Q700 240 640 236\" stroke=\"#b8322a\" stroke-width=\"7\" fill=\"none\" stroke-dasharray=\"18 12\"/><path d=\"M640 236 Q580 260 570 300 Q560 360 470 420 Q440 435 410 440\" stroke=\"#b8322a\" stroke-width=\"7\" fill=\"none\" stroke-dasharray=\"18 12\"/><text x=\"300\" y=\"440\" font-size=\"40\" fill=\"#e8c14a\" font-weight=\"bold\">X</text><path d=\"M410 448 Q370 500 400 560 Q450 610 560 640\" stroke=\"#e8c14a\" stroke-width=\"7\" fill=\"none\" stroke-dasharray=\"10 10\"/><circle cx=\"400\" cy=\"500\" r=\"12\" fill=\"#e8c14a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><circle cx=\"420\" cy=\"570\" r=\"12\" fill=\"#e8c14a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><circle cx=\"520\" cy=\"630\" r=\"12\" fill=\"#e8c14a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g>"
+       }
+      ],
+      "color": "#2f4a6a",
+      "focus": 560
+     }
+    },
+    {
+     "text": "Not one of the hundred and twenty-nine men ever reached home.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "count",
+        "to": 129,
+        "post": " MEN",
+        "at": 0.3,
+        "dur": 1.4,
+        "fs": 110,
+        "y": 290
+       },
+       {
+        "k": "text",
+        "text": "0 CAME HOME",
+        "fs": 80,
+        "y": 450,
+        "c": "#e8c14a",
+        "at": "@home"
+       }
+      ],
+      "color": "#1e1e22",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "1848-1854  ·  LADY JANE",
+   "yt_chapter": "1848-1854: Lady Jane Franklin",
+   "scenes": [
+    {
+     "text": "In London, one woman refuses to give up. Lady Jane Franklin, Sir John's wife.",
+     "v": {
+      "bg": "london",
+      "items": [
+       {
+        "k": "p",
+        "role": "addie",
+        "x": 640,
+        "y": 650,
+        "s": 1.15,
+        "look": {
+         "dress": "#2a2a3a"
+        },
+        "face": "stern"
+       }
+      ],
+      "time": "grey",
+      "badge": [
+       "1848",
+       "LONDON"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "She writes to the Navy, to newspapers, even to the President of the United States. She spends her own fortune.",
+     "v": {
+      "bg": "desk",
+      "items": [
+       {
+        "k": "p",
+        "role": "addie",
+        "x": 520,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "dress": "#2a2a3a"
+        },
+        "face": "stern",
+        "pose": "write"
+       },
+       {
+        "k": "paper",
+        "x": 880,
+        "y": 320,
+        "title": "FIND THEM",
+        "sub": "",
+        "fs": 44,
+        "at": 0.8,
+        "s": 0.8
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "The government offers twenty thousand pounds to anyone who helps the lost men. It's one of the biggest searches in history.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "text",
+        "text": "£20,000",
+        "fs": 140,
+        "y": 320,
+        "at": 0.4
+       },
+       {
+        "k": "text",
+        "text": "REWARD",
+        "fs": 60,
+        "y": 450,
+        "c": "#e8c14a",
+        "at": "@twenty"
+       }
+      ],
+      "color": "#22385c",
+      "focus": 640
+     }
+    },
+    {
+     "text": "More than thirty expeditions sail into the Arctic, looking for Franklin. Some of them get trapped too.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "x": 320,
+        "y": 480,
+        "s": 0.45,
+        "funnel": true,
+        "name": "",
+        "waterY": 499.8,
+        "sails": "set"
+       },
+       {
+        "k": "ship",
+        "x": 660,
+        "y": 470,
+        "s": 0.5,
+        "funnel": true,
+        "name": "",
+        "waterY": 492.0,
+        "sails": "set"
+       },
+       {
+        "k": "ship",
+        "x": 1000,
+        "y": 480,
+        "s": 0.42,
+        "funnel": true,
+        "name": "",
+        "waterY": 498.48,
+        "sails": "set"
+       }
+      ],
+      "time": "day",
+      "horizon": 440,
+      "focus": 640
+     }
+    },
+    {
+     "text": "In 1854, a Scottish doctor, John Rae, comes back with news. Rae travels the Arctic like the Inuit. Light, fast, in furs.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "polar",
+        "x": 640,
+        "y": 650,
+        "s": 1.15,
+        "face": "calm"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(980,620) scale(0.8)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-130 0 Q-130 -130 0 -130 Q130 -130 130 0Z\" fill=\"#f4fafc\"/><path d=\"M-124 -40 L124 -40 M-108 -80 L108 -80 M-70 -112 L70 -112\" stroke=\"#9cb8c8\" stroke-width=\"3\"/><path d=\"M-40 0 Q-40 -50 0 -50 Q40 -50 40 0Z\" fill=\"#2a3440\"/></g></g>"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "1854",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Inuit hunters have told him about the dying men, and sold him their silver forks and spoons.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "polar",
+        "x": 460,
+        "y": 650,
+        "s": 1,
+        "face": "worry"
+       },
+       {
+        "k": "p",
+        "role": "inuk",
+        "x": 780,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#8a6a44",
+         "hatc": "#e6dcc4"
+        },
+        "face": "calm",
+        "pose": "idle"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(1040,560) scale(0.4)\"><g transform=\"translate(-160,0) rotate(-12)\" stroke=\"#1a1a1a\" stroke-width=\"3\"><rect x=\"-9\" y=\"-40\" width=\"18\" height=\"150\" rx=\"8\" fill=\"#e6e6ea\"/><path d=\"M-16 -40 L-16 -110 M-5 -40 L-5 -115 M5 -40 L5 -115 M16 -40 L16 -110\" stroke=\"#e6e6ea\" stroke-width=\"7\"/><circle cx=\"0\" cy=\"80\" r=\"12\" fill=\"#c9a54a\"/></g><g transform=\"translate(-60,0) rotate(6)\" stroke=\"#1a1a1a\" stroke-width=\"3\"><rect x=\"-9\" y=\"-40\" width=\"18\" height=\"150\" rx=\"8\" fill=\"#e6e6ea\"/><path d=\"M-16 -40 L-16 -110 M-5 -40 L-5 -115 M5 -40 L5 -115 M16 -40 L16 -110\" stroke=\"#e6e6ea\" stroke-width=\"7\"/><circle cx=\"0\" cy=\"80\" r=\"12\" fill=\"#c9a54a\"/></g><g transform=\"translate(40,0) rotate(-4)\" stroke=\"#1a1a1a\" stroke-width=\"3\"><rect x=\"-9\" y=\"-40\" width=\"18\" height=\"150\" rx=\"8\" fill=\"#e6e6ea\"/><path d=\"M-16 -40 L-16 -110 M-5 -40 L-5 -115 M5 -40 L5 -115 M16 -40 L16 -110\" stroke=\"#e6e6ea\" stroke-width=\"7\"/><circle cx=\"0\" cy=\"80\" r=\"12\" fill=\"#c9a54a\"/></g><g transform=\"translate(140,0) rotate(10)\" stroke=\"#1a1a1a\" stroke-width=\"3\"><rect x=\"-9\" y=\"-40\" width=\"18\" height=\"150\" rx=\"8\" fill=\"#e6e6ea\"/><path d=\"M-16 -40 L-16 -110 M-5 -40 L-5 -115 M5 -40 L5 -115 M16 -40 L16 -110\" stroke=\"#e6e6ea\" stroke-width=\"7\"/><circle cx=\"0\" cy=\"80\" r=\"12\" fill=\"#c9a54a\"/></g></g>"
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "They've also told him that, at the very end, some of the men were driven by hunger to something unthinkable.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "polar",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "face": "sad"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Britain is outraged, at Rae and at the Inuit. Even Charles Dickens writes that the Inuit must be lying.",
+     "v": {
+      "bg": "desk",
+      "items": [
+       {
+        "k": "p",
+        "role": "plimsoll",
+        "x": 640,
+        "y": 650,
+        "s": 1.15,
+        "look": {
+         "hair": "#6b4a2a"
+        },
+        "face": "stern",
+        "pose": "point"
+       }
+      ],
+      "bubble": {
+       "text": "LIES!",
+       "x": 640,
+       "y": 200
+      },
+      "badge": [
+       "1854",
+       "LONDON"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "The Inuit weren't lying. It would take more than a hundred and fifty years for the world to admit how right they were.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "inuk",
+        "x": 520,
+        "y": 650,
+        "s": 1.05,
+        "look": {
+         "coat": "#8a6a44",
+         "hatc": "#e6dcc4"
+        },
+        "face": "calm"
+       },
+       {
+        "k": "p",
+        "role": "inuk",
+        "x": 800,
+        "y": 650,
+        "s": 1,
+        "face": "calm"
+       }
+      ],
+      "time": "dusk",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "MAY 1859  ·  THE CAIRN",
+   "yt_chapter": "May 1859: The note is found",
+   "scenes": [
+    {
+     "text": "1859. Lady Franklin buys a small steam yacht, the Fox, and sends it north under Captain Leopold McClintock.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "x": 640,
+        "y": 480,
+        "s": 0.6,
+        "funnel": true,
+        "name": "FOX",
+        "waterY": 506.4,
+        "sails": "set"
+       }
+      ],
+      "time": "day",
+      "horizon": 440,
+      "badge": [
+       "1859",
+       "THE FOX"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "In May, Lieutenant William Hobson sledges along the coast of King William Island. At Victory Point, he finds a cairn.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "worsley",
+        "x": 420,
+        "y": 650,
+        "s": 1.05,
+        "look": {
+         "coat": "#1d2f4f",
+         "hair": "#3a2a1c",
+         "beard": 1
+        },
+        "face": "shock",
+        "pose": "point"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(800,610) scale(1.1)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><ellipse cx=\"-70\" cy=\"0\" rx=\"60\" ry=\"34\" fill=\"#7a7468\"/><ellipse cx=\"40\" cy=\"4\" rx=\"66\" ry=\"34\" fill=\"#8a8578\"/><ellipse cx=\"-20\" cy=\"-50\" rx=\"62\" ry=\"32\" fill=\"#6a655c\"/><ellipse cx=\"60\" cy=\"-48\" rx=\"44\" ry=\"28\" fill=\"#7a7468\"/><ellipse cx=\"10\" cy=\"-96\" rx=\"52\" ry=\"30\" fill=\"#8a8578\"/><ellipse cx=\"-40\" cy=\"-92\" rx=\"34\" ry=\"24\" fill=\"#6a655c\"/><ellipse cx=\"20\" cy=\"-134\" rx=\"38\" ry=\"24\" fill=\"#7a7468\"/></g></g>"
+       }
+      ],
+      "time": "day",
+      "fx": [
+       "snow"
+      ],
+      "badge": [
+       "MAY 1859",
+       "VICTORY POINT"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "All well, it says. And around the edges, the story of how it all went wrong. The note you helped leave, eleven years before.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,360) scale(1.15)\"><g stroke=\"#1a1a1a\" stroke-width=\"6\"><rect x=\"-340\" y=\"-230\" width=\"680\" height=\"460\" fill=\"#f3e9c8\"/></g><text x=\"0\" y=\"-60\" text-anchor=\"middle\" font-size=\"64\" font-weight=\"bold\" fill=\"#1a1a1a\">ALL WELL</text><text x=\"0\" y=\"0\" text-anchor=\"middle\" font-size=\"30\" fill=\"#5a4a3a\">28 MAY 1847</text><g fill=\"#8a2a2a\" font-size=\"24\" font-weight=\"bold\" text-anchor=\"middle\"><text x=\"0\" y=\"-170\">SHIPS DESERTED 22 APRIL 1848 · 105 MEN</text><text x=\"0\" y=\"110\">SIR JOHN FRANKLIN DIED 11 JUNE 1847</text><text x=\"0\" y=\"180\">START TOMORROW FOR BACK'S FISH RIVER</text></g></g>"
+       }
+      ],
+      "color": "#3a3a42",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Further south, the searchers find one of the boats, still on its sledge. Inside are the remains of two men.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,600) scale(1.2)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-200 20 L200 20 Q230 20 236 0\" fill=\"none\" stroke=\"#5a3a22\" stroke-width=\"10\"/><path d=\"M-160 20 L-160 -10 M-60 20 L-60 -10 M40 20 L40 -10 M140 20 L140 -10\" stroke=\"#5a3a22\" stroke-width=\"8\"/><path d=\"M-200 -70 Q0 -20 200 -70 L180 -20 Q0 20 -180 -20Z\" fill=\"#7a4e2d\"/><path d=\"M-190 -60 Q0 -16 190 -60\" stroke=\"#c9a06a\" stroke-width=\"4\" fill=\"none\"/></g></g>"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "And a strange cargo. Silver forks and spoons. Books. Soap. Slippers. Curtain rods. Things only the desperate, or the confused, would drag across the Arctic.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(420,380) scale(0.9)\"><g transform=\"translate(-160,0) rotate(-12)\" stroke=\"#1a1a1a\" stroke-width=\"3\"><rect x=\"-9\" y=\"-40\" width=\"18\" height=\"150\" rx=\"8\" fill=\"#e6e6ea\"/><path d=\"M-16 -40 L-16 -110 M-5 -40 L-5 -115 M5 -40 L5 -115 M16 -40 L16 -110\" stroke=\"#e6e6ea\" stroke-width=\"7\"/><circle cx=\"0\" cy=\"80\" r=\"12\" fill=\"#c9a54a\"/></g><g transform=\"translate(-60,0) rotate(6)\" stroke=\"#1a1a1a\" stroke-width=\"3\"><rect x=\"-9\" y=\"-40\" width=\"18\" height=\"150\" rx=\"8\" fill=\"#e6e6ea\"/><path d=\"M-16 -40 L-16 -110 M-5 -40 L-5 -115 M5 -40 L5 -115 M16 -40 L16 -110\" stroke=\"#e6e6ea\" stroke-width=\"7\"/><circle cx=\"0\" cy=\"80\" r=\"12\" fill=\"#c9a54a\"/></g><g transform=\"translate(40,0) rotate(-4)\" stroke=\"#1a1a1a\" stroke-width=\"3\"><rect x=\"-9\" y=\"-40\" width=\"18\" height=\"150\" rx=\"8\" fill=\"#e6e6ea\"/><path d=\"M-16 -40 L-16 -110 M-5 -40 L-5 -115 M5 -40 L5 -115 M16 -40 L16 -110\" stroke=\"#e6e6ea\" stroke-width=\"7\"/><circle cx=\"0\" cy=\"80\" r=\"12\" fill=\"#c9a54a\"/></g><g transform=\"translate(140,0) rotate(10)\" stroke=\"#1a1a1a\" stroke-width=\"3\"><rect x=\"-9\" y=\"-40\" width=\"18\" height=\"150\" rx=\"8\" fill=\"#e6e6ea\"/><path d=\"M-16 -40 L-16 -110 M-5 -40 L-5 -115 M5 -40 L5 -115 M16 -40 L16 -110\" stroke=\"#e6e6ea\" stroke-width=\"7\"/><circle cx=\"0\" cy=\"80\" r=\"12\" fill=\"#c9a54a\"/></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "BOOKS",
+        "fs": 60,
+        "y": 220,
+        "x": 900,
+        "at": "@Books"
+       },
+       {
+        "k": "text",
+        "text": "SOAP",
+        "fs": 60,
+        "y": 330,
+        "x": 900,
+        "at": "@Soap"
+       },
+       {
+        "k": "text",
+        "text": "SLIPPERS",
+        "fs": 60,
+        "y": 440,
+        "x": 900,
+        "at": "@Slippers"
+       }
+      ],
+      "color": "#2a2a30",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Strangest of all, the boat was pointing north. Back toward the ships.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,600) scale(1.2)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-200 20 L200 20 Q230 20 236 0\" fill=\"none\" stroke=\"#5a3a22\" stroke-width=\"10\"/><path d=\"M-160 20 L-160 -10 M-60 20 L-60 -10 M40 20 L40 -10 M140 20 L140 -10\" stroke=\"#5a3a22\" stroke-width=\"8\"/><path d=\"M-200 -70 Q0 -20 200 -70 L180 -20 Q0 20 -180 -20Z\" fill=\"#7a4e2d\"/><path d=\"M-190 -60 Q0 -16 190 -60\" stroke=\"#c9a06a\" stroke-width=\"4\" fill=\"none\"/></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "NORTH ↑",
+        "fs": 90,
+        "y": 220,
+        "c": "#e8c14a",
+        "at": "@north"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "1984  ·  BEECHEY ISLAND",
+   "yt_chapter": "1984: The scientists",
+   "scenes": [
+    {
+     "text": "1984. A Canadian scientist, Owen Beattie, gets permission to open the three graves on Beechey Island.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "prof",
+        "x": 480,
+        "y": 650,
+        "s": 1.05,
+        "face": "calm",
+        "look": {
+         "coat": "#e0662a"
+        }
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(900,560) scale(0.6)\"><path d=\"M-420 60 Q0 20 420 60 L420 90 L-420 90Z\" fill=\"#8a8578\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><g transform=\"translate(-250,0)\"><path d=\"M-48 60 L-48 -110 Q0 -150 48 -110 L48 60Z\" fill=\"#e6dcc4\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M-30 -80 L30 -80 M-30 -50 L30 -50 M-30 -20 L20 -20\" stroke=\"#5a4a3a\" stroke-width=\"5\"/></g><g transform=\"translate(0,0)\"><path d=\"M-48 60 L-48 -110 Q0 -150 48 -110 L48 60Z\" fill=\"#e6dcc4\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M-30 -80 L30 -80 M-30 -50 L30 -50 M-30 -20 L20 -20\" stroke=\"#5a4a3a\" stroke-width=\"5\"/></g><g transform=\"translate(250,0)\"><path d=\"M-48 60 L-48 -110 Q0 -150 48 -110 L48 60Z\" fill=\"#e6dcc4\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M-30 -80 L30 -80 M-30 -50 L30 -50 M-30 -20 L20 -20\" stroke=\"#5a4a3a\" stroke-width=\"5\"/></g></g>"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "1984",
+       "BEECHEY ISLAND"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Torrington, Hartnell, Braine. The frozen ground has kept them so well that scientists can study them, almost a hundred and forty years later.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "text",
+        "text": "TORRINGTON",
+        "fs": 56,
+        "y": 240,
+        "at": 0.3
+       },
+       {
+        "k": "text",
+        "text": "HARTNELL",
+        "fs": 56,
+        "y": 340,
+        "at": "@Hartnell"
+       },
+       {
+        "k": "text",
+        "text": "BRAINE",
+        "fs": 56,
+        "y": 440,
+        "at": "@Braine"
+       }
+      ],
+      "color": "#2a2a30",
+      "focus": 640
+     }
+    },
+    {
+     "text": "They find very high levels of lead. Maybe from the solder sealing those food tins, or from the ships' water system.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,520) scale(2)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"-44\" y=\"-110\" width=\"88\" height=\"110\" fill=\"#b8b8b0\"/><ellipse cx=\"0\" cy=\"-110\" rx=\"44\" ry=\"12\" fill=\"#d8d8d0\"/><rect x=\"-44\" y=\"-80\" width=\"88\" height=\"46\" fill=\"#e8dcb8\"/><text x=\"0\" y=\"-62\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">PRESERVED</text><text x=\"0\" y=\"-42\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5a3a22\" stroke=\"none\">MEAT</text></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "LEAD",
+        "fs": 120,
+        "y": 200,
+        "c": "#e8c14a",
+        "at": "@lead"
+       }
+      ],
+      "color": "#3a4a5a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Pneumonia, tuberculosis, scurvy, starvation, and nineteen months in the ice. Historians still argue about what mattered most.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "text",
+        "text": "COLD",
+        "fs": 70,
+        "y": 200,
+        "at": 0.2
+       },
+       {
+        "k": "text",
+        "text": "SCURVY",
+        "fs": 70,
+        "y": 300,
+        "at": "@scurvy"
+       },
+       {
+        "k": "text",
+        "text": "HUNGER",
+        "fs": 70,
+        "y": 400,
+        "at": "@starvation"
+       },
+       {
+        "k": "text",
+        "text": "ICE",
+        "fs": 70,
+        "y": 500,
+        "c": "#e8c14a",
+        "at": "@ice"
+       }
+      ],
+      "color": "#2f4a6a",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "SEPT 2014  ·  FOUND",
+   "yt_chapter": "2014-2016: The ships are found",
+   "scenes": [
+    {
+     "text": "But the ships themselves were never found. For a hundred and sixty years, searchers looked in the wrong places.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<circle cx=\"640\" cy=\"560\" r=\"80\" fill=\"none\" stroke=\"#e8c14a\" stroke-width=\"6\" stroke-dasharray=\"14 10\"/>"
+       }
+      ],
+      "time": "grey",
+      "horizon": 430,
+      "badge": [
+       "1859-2014",
+       "THE SEARCH"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "An Inuk historian, Louie Kamookak, spent decades recording what elders remembered about the ships.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "inuk",
+        "x": 560,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "coat": "#556b2f",
+         "hatc": "#3a3a3a",
+         "glasses": 1
+        },
+        "face": "calm",
+        "pose": "write"
+       },
+       {
+        "k": "p",
+        "role": "inuk",
+        "x": 860,
+        "y": 650,
+        "s": 0.95,
+        "look": {
+         "coat": "#8a6a44",
+         "hatc": "#e6dcc4"
+        },
+        "face": "calm",
+        "pose": "point"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "1980s",
+       "GJOA HAVEN"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "September first, 2014. A helicopter lands on a tiny island in that area. The pilot spots a rusty piece of iron on the rocks.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(420,300) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-160 -96 L160 -96\" stroke-width=\"7\"/><path d=\"M0 -96 L0 -76\" stroke-width=\"7\"/><path d=\"M-90 -76 Q-120 -76 -120 -30 Q-120 10 -60 10 L60 10 Q90 10 90 -30 L90 -76Z\" fill=\"#b8322a\"/><path d=\"M-80 -66 Q-104 -66 -104 -32 L-40 -32 L-40 -66Z\" fill=\"#9cc0d8\"/><path d=\"M90 -50 L260 -60 L260 -40 L90 -20Z\" fill=\"#b8322a\"/><path d=\"M250 -90 L270 -30\" stroke-width=\"6\"/><path d=\"M-80 30 L70 30 M-50 10 L-50 30 M40 10 L40 30\" stroke-width=\"6\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "scientist",
+        "x": 860,
+        "y": 650,
+        "s": 1,
+        "face": "shock",
+        "pose": "point"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(1040,640) scale(0.8)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-90 0 L60 0 L60 -24 L-60 -24 L-60 -90 L-90 -90Z\" fill=\"#8a4a22\"/><circle cx=\"-20\" cy=\"-12\" r=\"6\" fill=\"#5a2a10\"/><circle cx=\"30\" cy=\"-12\" r=\"6\" fill=\"#5a2a10\"/></g></g>"
+       }
+      ],
+      "time": "day",
+      "horizon": 430,
+      "badge": [
+       "SEPT 1, 2014",
+       "QUEEN MAUD GULF"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "It's part of a lifting frame from a Royal Navy ship, stamped with a government mark. The search team moves its boats there.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,420) scale(2.4)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-90 0 L60 0 L60 -24 L-60 -24 L-60 -90 L-90 -90Z\" fill=\"#8a4a22\"/><circle cx=\"-20\" cy=\"-12\" r=\"6\" fill=\"#5a2a10\"/><circle cx=\"30\" cy=\"-12\" r=\"6\" fill=\"#5a2a10\"/></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "ROYAL NAVY",
+        "fs": 60,
+        "y": 560,
+        "c": "#e8c14a",
+        "at": "@Navy"
+       }
+      ],
+      "color": "#3a3a42",
+      "focus": 640
+     }
+    },
+    {
+     "text": "The next morning, within minutes, the sonar screen lights up. A ship, sitting upright on the seabed.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,380) scale(1.1)\"><g stroke=\"#1a1a1a\" stroke-width=\"6\"><rect x=\"-330\" y=\"-230\" width=\"660\" height=\"430\" rx=\"20\" fill=\"#2a2a2e\"/><rect x=\"-300\" y=\"-200\" width=\"600\" height=\"340\" fill=\"#5a3a10\"/></g><path d=\"M-300 -200 L300 -200\" stroke=\"#7a5418\" stroke-width=\"5\" opacity=\".6\"/><path d=\"M-300 -183 L300 -183\" stroke=\"#7a5418\" stroke-width=\"5\" opacity=\".6\"/><path d=\"M-300 -166 L300 -166\" stroke=\"#7a5418\" stroke-width=\"5\" opacity=\".6\"/><path d=\"M-300 -149 L300 -149\" stroke=\"#7a5418\" stroke-width=\"5\" opacity=\".6\"/><path d=\"M-300 -132 L300 -132\" stroke=\"#7a5418\" stroke-width=\"5\" opacity=\".6\"/><path d=\"M-300 -115 L300 -115\" stroke=\"#7a5418\" stroke-width=\"5\" opacity=\".6\"/><path d=\"M-300 -98 L300 -98\" stroke=\"#7a5418\" stroke-width=\"5\" opacity=\".6\"/><path d=\"M-300 -81 L300 -81\" stroke=\"#7a5418\" stroke-width=\"5\" opacity=\".6\"/><path d=\"M-300 -64 L300 -64\" stroke=\"#7a5418\" stroke-width=\"5\" opacity=\".6\"/><path d=\"M-300 -47 L300 -47\" stroke=\"#7a5418\" stroke-width=\"5\" opacity=\".6\"/><path d=\"M-300 -30 L300 -30\" stroke=\"#7a5418\" stroke-width=\"5\" opacity=\".6\"/><path d=\"M-300 -13 L300 -13\" stroke=\"#7a5418\" stroke-width=\"5\" opacity=\".6\"/><path d=\"M-300 4 L300 4\" stroke=\"#7a5418\" stroke-width=\"5\" opacity=\".6\"/><path d=\"M-300 21 L300 21\" stroke=\"#7a5418\" stroke-width=\"5\" opacity=\".6\"/><path d=\"M-300 38 L300 38\" stroke=\"#7a5418\" stroke-width=\"5\" opacity=\".6\"/><path d=\"M-300 55 L300 55\" stroke=\"#7a5418\" stroke-width=\"5\" opacity=\".6\"/><path d=\"M-300 72 L300 72\" stroke=\"#7a5418\" stroke-width=\"5\" opacity=\".6\"/><path d=\"M-300 89 L300 89\" stroke=\"#7a5418\" stroke-width=\"5\" opacity=\".6\"/><path d=\"M-300 106 L300 106\" stroke=\"#7a5418\" stroke-width=\"5\" opacity=\".6\"/><path d=\"M-300 123 L300 123\" stroke=\"#7a5418\" stroke-width=\"5\" opacity=\".6\"/><path d=\"M-220 30 L-170 -20 L170 -30 L220 0 L170 30 L-170 40Z\" fill=\"#ffd27a\" stroke=\"#fff4c4\" stroke-width=\"4\"/><path d=\"M-60 -20 L-60 -110 M30 -24 L30 -130 M110 -26 L110 -100\" stroke=\"#ffd27a\" stroke-width=\"8\"/><path d=\"M-200 48 L200 38 L190 80 L-190 90Z\" fill=\"#2a1a08\" opacity=\".9\"/></g>"
+       }
+      ],
+      "color": "#1c2a44",
+      "badge": [
+       "SEPT 2, 2014",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "It's HMS Erebus. Franklin's own ship. On the first dive, divers find her bell, cast in 1845.",
+     "v": {
+      "bg": "underwater",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><path d=\"M-20 620 Q300 590 640 615 Q960 640 1300 600 L1300 740 L-20 740Z\" fill=\"#4a4a40\" stroke=\"#1a1a1a\" stroke-width=\"5\"/></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,560) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"6\"><path d=\"M-330 0 L330 0 L290 90 L-290 90Z\" fill=\"#3a3a30\"/><path d=\"M-330 0 L-300 -40 L300 -40 L330 0Z\" fill=\"#4a4a3a\"/><path d=\"M-120 -40 L-120 -200 M60 -40 L60 -170\" stroke=\"#3a3a30\" stroke-width=\"16\"/><path d=\"M-290 30 L290 30\" stroke=\"#5a5a48\" stroke-width=\"5\"/><path d=\"M-250 -40 Q-240 -90 -256 -140\" stroke=\"#4a7a3a\" stroke-width=\"6\" fill=\"none\"/><path d=\"M-40 -40 Q-30 -90 -46 -140\" stroke=\"#4a7a3a\" stroke-width=\"6\" fill=\"none\"/><path d=\"M150 -40 Q160 -90 144 -140\" stroke=\"#4a7a3a\" stroke-width=\"6\" fill=\"none\"/><path d=\"M260 -40 Q270 -90 254 -140\" stroke=\"#4a7a3a\" stroke-width=\"6\" fill=\"none\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "diver",
+        "x": 900,
+        "y": 330,
+        "s": 0.8,
+        "face": "shock",
+        "pose": "row"
+       }
+      ],
+      "fx": [
+       "dark"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Two years later, an Inuk hunter, Sammy Kogvik, tells searchers what he once saw from his snowmobile.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "inuk",
+        "x": 640,
+        "y": 650,
+        "s": 1.15,
+        "look": {
+         "coat": "#b8322a",
+         "hatc": "#1f1a14"
+        },
+        "face": "calm"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "SEPT 2016",
+       "GJOA HAVEN"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "A tall wooden pole, sticking up out of the sea ice. He took a photo. Then he lost the camera.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(500,560) scale(1.1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-12\" y=\"-260\" width=\"24\" height=\"270\" fill=\"#6a4a2a\"/><path d=\"M-60 -200 L60 -200\" stroke=\"#6a4a2a\" stroke-width=\"10\"/><path d=\"M-60 10 Q0 -10 60 10\" fill=\"#e9f1f4\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(900,560) scale(0.9)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-80\" y=\"-60\" width=\"160\" height=\"100\" rx=\"12\" fill=\"#2a2a2e\"/><rect x=\"-50\" y=\"-80\" width=\"50\" height=\"22\" fill=\"#3a3a3e\"/><circle cx=\"10\" cy=\"-10\" r=\"34\" fill=\"#5a6a7a\"/><circle cx=\"10\" cy=\"-10\" r=\"18\" fill=\"#9cc0d8\"/><rect x=\"44\" y=\"-50\" width=\"24\" height=\"12\" fill=\"#e8c14a\"/></g></g>"
+       }
+      ],
+      "time": "day",
+      "fx": [
+       "snow"
+      ],
+      "bubble": {
+       "text": "LOST IT!",
+       "x": 900,
+       "y": 300,
+       "at": "@lost"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "They go to look, in a place called Terror Bay. In just a couple of hours, they find HMS Terror. Your ship.",
+     "v": {
+      "bg": "underwater",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><path d=\"M-20 620 Q300 590 640 615 Q960 640 1300 600 L1300 740 L-20 740Z\" fill=\"#4a4a40\" stroke=\"#1a1a1a\" stroke-width=\"5\"/></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,560) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"6\"><path d=\"M-330 0 L330 0 L290 90 L-290 90Z\" fill=\"#3a3a30\"/><path d=\"M-330 0 L-300 -40 L300 -40 L330 0Z\" fill=\"#4a4a3a\"/><path d=\"M-120 -40 L-120 -200 M60 -40 L60 -170\" stroke=\"#3a3a30\" stroke-width=\"16\"/><path d=\"M-290 30 L290 30\" stroke=\"#5a5a48\" stroke-width=\"5\"/><path d=\"M-250 -40 Q-240 -90 -256 -140\" stroke=\"#4a7a3a\" stroke-width=\"6\" fill=\"none\"/><path d=\"M-40 -40 Q-30 -90 -46 -140\" stroke=\"#4a7a3a\" stroke-width=\"6\" fill=\"none\"/><path d=\"M150 -40 Q160 -90 144 -140\" stroke=\"#4a7a3a\" stroke-width=\"6\" fill=\"none\"/><path d=\"M260 -40 Q270 -90 254 -140\" stroke=\"#4a7a3a\" stroke-width=\"6\" fill=\"none\"/></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "HMS TERROR",
+        "fs": 80,
+        "y": 160,
+        "c": "#e8c14a",
+        "at": "@Terror"
+       }
+      ],
+      "badge": [
+       "SEPT 3, 2016",
+       "TERROR BAY"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "She's almost perfect. Glass still in her windows. Plates on the shelves. As if her crew had just stepped out.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#1d4a52\"/><rect x=\"250\" y=\"200\" width=\"150\" height=\"190\" fill=\"#8ab8b8\" stroke=\"#1a1a1a\" stroke-width=\"7\"/><path d=\"M325 200 L325 390 M250 295 L400 295\" stroke=\"#1a1a1a\" stroke-width=\"6\"/><rect x=\"560\" y=\"200\" width=\"150\" height=\"190\" fill=\"#8ab8b8\" stroke=\"#1a1a1a\" stroke-width=\"7\"/><path d=\"M635 200 L635 390 M560 295 L710 295\" stroke=\"#1a1a1a\" stroke-width=\"6\"/><rect x=\"870\" y=\"200\" width=\"150\" height=\"190\" fill=\"#8ab8b8\" stroke=\"#1a1a1a\" stroke-width=\"7\"/><path d=\"M945 200 L945 390 M870 295 L1020 295\" stroke=\"#1a1a1a\" stroke-width=\"6\"/><rect y=\"390\" width=\"1280\" height=\"40\" fill=\"#3a5a4a\"/><rect y=\"430\" width=\"1280\" height=\"290\" fill=\"#2a3a34\"/><ellipse cx=\"380\" cy=\"580\" rx=\"60\" ry=\"14\" fill=\"#d8d4c4\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><ellipse cx=\"520\" cy=\"570\" rx=\"60\" ry=\"14\" fill=\"#d8d4c4\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><ellipse cx=\"760\" cy=\"570\" rx=\"60\" ry=\"14\" fill=\"#d8d4c4\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><ellipse cx=\"900\" cy=\"560\" rx=\"60\" ry=\"14\" fill=\"#d8d4c4\" stroke=\"#1a1a1a\" stroke-width=\"4\"/></g>"
+       }
+      ],
+      "color": "#1d4a52",
+      "fx": [
+       "dark"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Both wrecks were exactly where the Inuit had said, for a hundred and fifty years.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "inuk",
+        "x": 480,
+        "y": 650,
+        "s": 1.05,
+        "look": {
+         "coat": "#556b2f",
+         "hatc": "#3a3a3a",
+         "glasses": 1
+        },
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "inuk",
+        "x": 800,
+        "y": 650,
+        "s": 1.05,
+        "look": {
+         "coat": "#b8322a",
+         "hatc": "#1f1a14"
+        },
+        "face": "happy"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "WE TOLD YOU",
+       "x": 640,
+       "y": 200
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Today, scientists are still matching bones to living relatives with DNA. Six men have their names back, including Captain Fitzjames.",
+     "v": {
+      "bg": "museum",
+      "items": [
+       {
+        "k": "p",
+        "role": "scientist",
+        "x": 640,
+        "y": 660,
+        "s": 1.05,
+        "face": "happy"
+       },
+       {
+        "k": "count",
+        "to": 6,
+        "post": " NAMES",
+        "at": 0.6,
+        "dur": 1.2,
+        "fs": 100,
+        "y": 220
+       }
+      ],
+      "badge": [
+       "2021-2026",
+       "DNA"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "THE ANSWER",
+   "yt_chapter": "The answer: would you have survived?",
+   "scenes": [
+    {
+     "text": "So. Would you have survived the Franklin expedition?",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 640,
+        "y": 650,
+        "s": 1.15,
+        "look": {
+         "beard": 1,
+         "coat": "#24324a",
+         "capc": "#b8322a",
+         "hair": "#4a2f1c"
+        },
+        "face": "worry"
+       }
+      ],
+      "time": "dusk",
+      "fx": [
+       "snow"
+      ],
+      "badge": [
+       "1848",
+       "THE ANSWER"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Probably not. All hundred and twenty-nine men died. The only crew who got home were the sick men sent back from Greenland.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "text",
+        "text": "129 MEN",
+        "fs": 110,
+        "y": 280,
+        "at": 0.2
+       },
+       {
+        "k": "text",
+        "text": "0 CAME HOME",
+        "fs": 80,
+        "y": 420,
+        "c": "#e8c14a",
+        "at": "@Greenland"
+       }
+      ],
+      "color": "#1e1e22",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Stay with the ships, and you'd have run out of food. March south pulling silver forks, and the cold would have taken you.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 480,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "beard": 1,
+         "coat": "#24324a",
+         "capc": "#b8322a",
+         "hair": "#4a2f1c"
+        },
+        "face": "sad",
+        "lean": 12
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(840,600) scale(0.8)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-200 20 L200 20 Q230 20 236 0\" fill=\"none\" stroke=\"#5a3a22\" stroke-width=\"10\"/><path d=\"M-160 20 L-160 -10 M-60 20 L-60 -10 M40 20 L40 -10 M140 20 L140 -10\" stroke=\"#5a3a22\" stroke-width=\"8\"/><path d=\"M-200 -70 Q0 -20 200 -70 L180 -20 Q0 20 -180 -20Z\" fill=\"#7a4e2d\"/><path d=\"M-190 -60 Q0 -16 190 -60\" stroke=\"#c9a06a\" stroke-width=\"4\" fill=\"none\"/></g></g>"
+       }
+      ],
+      "time": "night",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Your best chance? The choice almost nobody made. Stay with the Inuit, travel light, and live the way people had lived there for centuries.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 440,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "beard": 1,
+         "coat": "#8a6a44",
+         "capc": "#e6dcc4",
+         "hair": "#4a2f1c"
+        },
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "inuk",
+        "x": 760,
+        "y": 650,
+        "s": 1,
+        "face": "happy"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(1060,620) scale(0.8)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-130 0 Q-130 -130 0 -130 Q130 -130 130 0Z\" fill=\"#f4fafc\"/><path d=\"M-124 -40 L124 -40 M-108 -80 L108 -80 M-70 -112 L70 -112\" stroke=\"#9cb8c8\" stroke-width=\"3\"/><path d=\"M-40 0 Q-40 -50 0 -50 Q40 -50 40 0Z\" fill=\"#2a3440\"/></g></g>"
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "John Rae did exactly that, and walked the same coast safely. The Arctic didn't kill everyone. It killed the people who wouldn't learn.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "polar",
+        "x": 640,
+        "y": 650,
+        "s": 1.15,
+        "face": "calm",
+        "pose": "walk"
+       }
+      ],
+      "time": "dawn",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "And that sheet of paper under the stones? All well, it says, in the middle. And all around it, the truth, written in the margins.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,360) scale(1.15)\"><g stroke=\"#1a1a1a\" stroke-width=\"6\"><rect x=\"-340\" y=\"-230\" width=\"680\" height=\"460\" fill=\"#f3e9c8\"/></g><text x=\"0\" y=\"-60\" text-anchor=\"middle\" font-size=\"64\" font-weight=\"bold\" fill=\"#1a1a1a\">ALL WELL</text><text x=\"0\" y=\"0\" text-anchor=\"middle\" font-size=\"30\" fill=\"#5a4a3a\">28 MAY 1847</text><g fill=\"#8a2a2a\" font-size=\"24\" font-weight=\"bold\" text-anchor=\"middle\"><text x=\"0\" y=\"-170\">SHIPS DESERTED 22 APRIL 1848 · 105 MEN</text><text x=\"0\" y=\"110\">SIR JOHN FRANKLIN DIED 11 JUNE 1847</text><text x=\"0\" y=\"180\">START TOMORROW FOR BACK'S FISH RIVER</text></g></g>"
+       }
+      ],
+      "color": "#3a3a42",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Which would you choose? The ships, the march, or the Inuit? Tell me in the comments. And subscribe, for a new true story every day.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "beard": 1,
+         "coat": "#24324a",
+         "capc": "#b8322a",
+         "hair": "#4a2f1c"
+        },
+        "face": "look"
+       },
+       {
+        "k": "ship",
+        "x": 1040,
+        "y": 470,
+        "s": 0.4,
+        "funnel": true,
+        "name": "TERROR",
+        "sails": "furled",
+        "waterY": 486.0
+       }
+      ],
+      "time": "dusk",
+      "fx": [
+       "snow"
+      ],
+      "bubble": {
+       "text": "SHIPS?",
+       "x": 380,
+       "y": 160
+      },
+      "bubble2": {
+       "text": "MARCH?",
+       "x": 640,
+       "y": 120,
+       "at": 2.2
+      },
+      "badge": [
+       "1848",
+       "YOUR CHOICE"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "label": "19 MONTHS",
+   "footer": "Subscribe: a new true story every day",
+   "title": "Your Ship Has Been Frozen in the Ice for 19 Months. Do You Walk? #Shorts",
+   "description": "April 1848: Franklin's ships Erebus and Terror have been stuck in the Arctic ice for 19 months. 105 men decide to walk. Would you stay, or go? Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #POV #Franklin #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "Or do you walk?",
+     "prompt": null,
+     "src": 39
+    },
+    {
+     "text": "1848. Your ship has been frozen in the Arctic ice for nineteen months. Twenty-four men are already dead.",
+     "prompt": null,
+     "src": 37
+    },
+    {
+     "text": "The food will run out this summer. Your captain orders all hundred and five survivors onto the ice.",
+     "prompt": null,
+     "src": 38
+    },
+    {
+     "text": "The plan: drag the boats on sledges, hundreds of miles south, toward a river and a fur-trading post.",
+     "prompt": null,
+     "src": 42
+    },
+    {
+     "text": "Not one of them made it home. Their ship was found in 2016, almost perfect. So, do you stay with the ship?",
+     "prompt": null,
+     "src": 91
+    }
+   ]
+  },
+  {
+   "label": "SILVER FORKS",
+   "footer": "Subscribe: a new true story every day",
+   "title": "Found on a Sledge in the Arctic: A Boat Full of Silver Forks #Shorts",
+   "description": "In 1859, searchers for the lost Franklin expedition found a lifeboat on a sledge in the Arctic, full of silver forks, books, soap and slippers. Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #Franklin #Arctic #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "a boat full of silver forks.",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,380) scale(0.95)\"><g transform=\"translate(-160,0) rotate(-12)\" stroke=\"#1a1a1a\" stroke-width=\"3\"><rect x=\"-9\" y=\"-40\" width=\"18\" height=\"150\" rx=\"8\" fill=\"#e6e6ea\"/><path d=\"M-16 -40 L-16 -110 M-5 -40 L-5 -115 M5 -40 L5 -115 M16 -40 L16 -110\" stroke=\"#e6e6ea\" stroke-width=\"7\"/><circle cx=\"0\" cy=\"80\" r=\"12\" fill=\"#c9a54a\"/></g><g transform=\"translate(-60,0) rotate(6)\" stroke=\"#1a1a1a\" stroke-width=\"3\"><rect x=\"-9\" y=\"-40\" width=\"18\" height=\"150\" rx=\"8\" fill=\"#e6e6ea\"/><path d=\"M-16 -40 L-16 -110 M-5 -40 L-5 -115 M5 -40 L5 -115 M16 -40 L16 -110\" stroke=\"#e6e6ea\" stroke-width=\"7\"/><circle cx=\"0\" cy=\"80\" r=\"12\" fill=\"#c9a54a\"/></g><g transform=\"translate(40,0) rotate(-4)\" stroke=\"#1a1a1a\" stroke-width=\"3\"><rect x=\"-9\" y=\"-40\" width=\"18\" height=\"150\" rx=\"8\" fill=\"#e6e6ea\"/><path d=\"M-16 -40 L-16 -110 M-5 -40 L-5 -115 M5 -40 L5 -115 M16 -40 L16 -110\" stroke=\"#e6e6ea\" stroke-width=\"7\"/><circle cx=\"0\" cy=\"80\" r=\"12\" fill=\"#c9a54a\"/></g><g transform=\"translate(140,0) rotate(10)\" stroke=\"#1a1a1a\" stroke-width=\"3\"><rect x=\"-9\" y=\"-40\" width=\"18\" height=\"150\" rx=\"8\" fill=\"#e6e6ea\"/><path d=\"M-16 -40 L-16 -110 M-5 -40 L-5 -115 M5 -40 L5 -115 M16 -40 L16 -110\" stroke=\"#e6e6ea\" stroke-width=\"7\"/><circle cx=\"0\" cy=\"80\" r=\"12\" fill=\"#c9a54a\"/></g></g>"
+       }
+      ],
+      "color": "#2a2a30",
+      "focus": 640
+     }
+    },
+    {
+     "text": "1859. Searchers are combing the Arctic for a hundred and twenty-nine men who vanished with Sir John Franklin.",
+     "prompt": null,
+     "src": 73,
+     "fx": 440
+    },
+    {
+     "text": "On a frozen beach they find a ship's boat, still on its sledge. Boat and sledge, around six hundred kilos.",
+     "prompt": null,
+     "src": 43
+    },
+    {
+     "text": "Inside: books, soap, slippers, curtain rods, and dozens of pieces of silver, engraved with officers' family crests.",
+     "prompt": null,
+     "src": 76,
+     "fx": 800
+    },
+    {
+     "text": "Strangest of all, it was pointing north, back toward the ships they'd abandoned.",
+     "prompt": null,
+     "src": 77
+    },
+    {
+     "text": "Nobody came home. All they left was",
+     "prompt": null,
+     "src": 62
+    }
+   ]
+  },
+  {
+   "label": "DICKENS",
+   "footer": "Subscribe: a new true story every day",
+   "title": "Charles Dickens Called These Arctic Hunters Liars. They Were Right #Shorts",
+   "description": "In 1854, Inuit hunters told explorer John Rae what happened to the lost Franklin expedition. Charles Dickens wrote that they must be lying. 160 years later, the ships turned up exactly where the Inuit said. Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #CharlesDickens #Franklin #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "were telling the truth.",
+     "prompt": null,
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "inuk",
+        "x": 560,
+        "y": 650,
+        "s": 1.05,
+        "look": {
+         "coat": "#8a6a44",
+         "hatc": "#e6dcc4"
+        },
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "inuk",
+        "x": 730,
+        "y": 650,
+        "s": 1,
+        "face": "happy"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "WE TOLD YOU",
+       "x": 640,
+       "y": 220
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "1854. Britain is desperate to know what happened to Sir John Franklin's lost Arctic expedition. A hundred and twenty-nine men, vanished.",
+     "prompt": null,
+     "src": 63
+    },
+    {
+     "text": "A doctor, John Rae, brings back what Inuit hunters told him. The men died starving, on the ice, in a terrible way.",
+     "prompt": null,
+     "src": 68,
+     "fx": 600
+    },
+    {
+     "text": "Britain is furious. Charles Dickens himself writes that the Inuit must be lying.",
+     "prompt": null,
+     "src": 70
+    },
+    {
+     "text": "In 2014 and 2016, both lost ships were found, exactly where the Inuit had said. The hunters Dickens called liars",
+     "prompt": null,
+     "src": 88
+    }
+   ]
+  },
+  {
+   "label": "TWAIN",
+   "footer": "Subscribe: a new true story every day",
+   "standalone": true,
+   "style": "cartoon",
+   "rate": "+12%",
+   "title": "Mark Twain Got His First Big Scoop From 15 Starving Sailors #Shorts",
+   "description": "May 1866: the clipper ship Hornet burns in the Pacific. After 43 days in an open boat, 15 survivors reach Hawaii, where a young reporter who can't walk is carried to them on a stretcher. Newest full story: {LONG_URL}\n\nAnimated story based on historical accounts. Sources: Mark Twain, \"My Debut as a Literary Person\"; Honolulu Magazine; Wikipedia, \"Hornet (clipper)\".\n\n#History #MarkTwain #Shipwreck #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "gave Mark Twain his first big scoop.",
+     "prompt": null,
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "p",
+        "role": "gent2",
+        "x": 640,
+        "y": 650,
+        "s": 1.15,
+        "look": {
+         "hat": null,
+         "hair": "#8a4a2a",
+         "coat": "#5a4636"
+        },
+        "face": "happy",
+        "pose": "write"
+       },
+       {
+        "k": "candle",
+        "x": 930,
+        "y": 520
+       }
+      ],
+      "wall": "#5a3a2a",
+      "time": "night",
+      "bubble": {
+       "text": "SCOOP!",
+       "x": 640,
+       "y": 190
+      },
+      "badge": [
+       "JUNE 1866",
+       "HONOLULU"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "1866. The clipper ship Hornet catches fire in the Pacific. A sailor carried an open flame near the varnish.",
+     "prompt": null,
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "x": 640,
+        "y": 480,
+        "s": 0.75,
+        "sails": "set",
+        "name": "HORNET",
+        "waterY": 513.0
+       },
+       {
+        "k": "campfire",
+        "x": 570,
+        "y": 450,
+        "s": 0.7
+       },
+       {
+        "k": "campfire",
+        "x": 680,
+        "y": 445,
+        "s": 0.9
+       },
+       {
+        "k": "campfire",
+        "x": 760,
+        "y": 453,
+        "s": 0.6
+       }
+      ],
+      "time": "night",
+      "horizon": 440,
+      "fx": [
+       "embers",
+       "glow"
+      ],
+      "badge": [
+       "MAY 3, 1866",
+       "PACIFIC"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Thirty-one men escape in three small boats, with ten days of food.",
+     "prompt": null,
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "longboat",
+        "x": 640,
+        "y": 560,
+        "s": 1.2,
+        "n": 7,
+        "sail": true
+       },
+       {
+        "k": "text",
+        "text": "10 DAYS",
+        "fs": 84,
+        "y": 150,
+        "at": 1.4
+       },
+       {
+        "k": "text",
+        "text": "OF FOOD",
+        "fs": 50,
+        "y": 230,
+        "c": "#fff",
+        "at": 1.8
+       }
+      ],
+      "time": "day",
+      "horizon": 440,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Forty-three days later, one boat reaches Hawaii. Fifteen men alive, after eating their own boots.",
+     "prompt": null,
+     "v": {
+      "bg": "tropic",
+      "items": [
+       {
+        "k": "longboat",
+        "x": 640,
+        "y": 600,
+        "s": 1.1,
+        "n": 7,
+        "sail": true
+       },
+       {
+        "k": "count",
+        "to": 43,
+        "post": " DAYS",
+        "at": 0.4,
+        "dur": 1.4,
+        "fs": 90,
+        "y": 170
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "JUNE 15, 1866",
+       "HAWAII"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "A young reporter in Honolulu can't walk. So a diplomat has him carried to the sailors on a stretcher.",
+     "prompt": null,
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "bed",
+        "x": 560,
+        "y": 620,
+        "s": 0.8
+       },
+       {
+        "k": "p",
+        "role": "gent2",
+        "x": 560,
+        "y": 590,
+        "s": 0.8,
+        "look": {
+         "hat": null,
+         "hair": "#8a4a2a",
+         "coat": "#5a4636"
+        },
+        "face": "worry",
+        "pose": "sleep"
+       },
+       {
+        "k": "p",
+        "role": "easton",
+        "x": 770,
+        "y": 650,
+        "s": 1,
+        "face": "happy",
+        "pose": "point",
+        "flip": true
+       }
+      ],
+      "wall": "#6a5a48",
+      "time": "day",
+      "bubble": {
+       "text": "CARRY HIM!",
+       "x": 700,
+       "y": 210
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "He writes all night. His story beats every rival. His name? Mark Twain. Those fifteen starving sailors",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "text",
+        "text": "MARK TWAIN",
+        "fs": 110,
+        "y": 330,
+        "at": "@Twain"
+       },
+       {
+        "k": "text",
+        "text": "WROTE ALL NIGHT",
+        "fs": 54,
+        "y": 460,
+        "c": "#e8c14a",
+        "at": 0.4
+       }
+      ],
+      "color": "#2a2a30",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "label": "LOST CAMERA",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+8%",
+   "title": "Found Thanks to a Lost Camera: A Ship Missing for 168 Years #Shorts",
+   "description": "HMS Terror vanished in the Arctic in 1848 with Franklin's expedition. In 2016 an Inuk hunter remembered a pole sticking out of the ice he had once photographed, before losing the camera. Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #Shipwreck #Franklin #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "then he lost the camera.",
+     "prompt": null,
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(560,580) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-12\" y=\"-260\" width=\"24\" height=\"270\" fill=\"#6a4a2a\"/><path d=\"M-60 -200 L60 -200\" stroke=\"#6a4a2a\" stroke-width=\"10\"/><path d=\"M-60 10 Q0 -10 60 10\" fill=\"#e9f1f4\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(760,600) scale(0.75)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-80\" y=\"-60\" width=\"160\" height=\"100\" rx=\"12\" fill=\"#2a2a2e\"/><rect x=\"-50\" y=\"-80\" width=\"50\" height=\"22\" fill=\"#3a3a3e\"/><circle cx=\"10\" cy=\"-10\" r=\"34\" fill=\"#5a6a7a\"/><circle cx=\"10\" cy=\"-10\" r=\"18\" fill=\"#9cc0d8\"/><rect x=\"44\" y=\"-50\" width=\"24\" height=\"12\" fill=\"#e8c14a\"/></g></g>"
+       }
+      ],
+      "time": "day",
+      "fx": [
+       "snow"
+      ],
+      "bubble": {
+       "text": "LOST IT!",
+       "x": 700,
+       "y": 280,
+       "at": "@lost"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "1848. HMS Terror is abandoned in the Arctic ice. Her whole crew dies trying to walk to safety. The ship vanishes.",
+     "prompt": null,
+     "src": 38
+    },
+    {
+     "text": "For a hundred and sixty-eight years, search after search fails to find her.",
+     "prompt": null,
+     "src": 82
+    },
+    {
+     "text": "Then, in 2016, an Inuk hunter, Sammy Kogvik, remembers something. Years ago, on his snowmobile, he saw a wooden pole sticking out of the sea ice.",
+     "prompt": null,
+     "src": 88
+    },
+    {
+     "text": "The searchers go there, and within hours, there she is. Glass still in her windows. And all because a man took a photo, and",
+     "prompt": null,
+     "src": 91
+    }
+   ]
+  },
+  {
+   "label": "THE BELL",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+6%",
+   "title": "Divers Found This Ship's Bell 169 Years After Its Crew Vanished #Shorts",
+   "description": "In 2014 divers found HMS Erebus, Sir John Franklin's flagship, lost in the Arctic since 1848. On the first dive they recovered her bronze bell, cast in 1845. Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #Shipwreck #Arctic #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "cast in 1845.",
+     "prompt": null,
+     "v": {
+      "bg": "museum",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,430) scale(1.3)\"><g stroke=\"#1a1a1a\" stroke-width=\"6\"><rect x=\"-26\" y=\"-210\" width=\"52\" height=\"40\" fill=\"#8a6a2a\"/><path d=\"M-110 40 Q-110 -150 0 -175 Q110 -150 110 40 L130 60 L-130 60Z\" fill=\"#c99a3a\"/><path d=\"M-118 20 L118 20\" stroke=\"#8a6a2a\" stroke-width=\"8\"/><text x=\"0\" y=\"-40\" text-anchor=\"middle\" font-size=\"44\" font-weight=\"bold\" fill=\"#5a3a12\" stroke=\"none\">1845</text><path d=\"M0 -120 L-22 -78 M0 -120 L22 -78 M0 -120 L0 -70\" stroke=\"#5a3a12\" stroke-width=\"7\"/><circle cx=\"0\" cy=\"78\" r=\"18\" fill=\"#8a6a2a\"/></g></g>"
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "1845. Two Royal Navy ships sail into the Arctic, to find the Northwest Passage. A hundred and twenty-nine men.",
+     "prompt": null,
+     "src": 4,
+     "fx": 480
+    },
+    {
+     "text": "They're trapped by ice for nineteen months. Every man dies. The ships disappear.",
+     "prompt": null,
+     "src": 37
+    },
+    {
+     "text": "2014. A helicopter pilot spots a rusty piece of iron on a tiny island, stamped with a Royal Navy mark.",
+     "prompt": null,
+     "src": 84,
+     "fx": 560
+    },
+    {
+     "text": "The next morning, the sonar finds a ship sitting upright on the seabed. HMS Erebus.",
+     "prompt": null,
+     "src": 86
+    },
+    {
+     "text": "On the first dive, divers bring up her bronze bell, still marked with the year it was",
+     "prompt": null,
+     "src": 87
+    }
+   ]
+  }
+ ]
+}

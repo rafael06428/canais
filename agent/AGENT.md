@@ -413,6 +413,23 @@ In the **built-in browser** (`mcp__remote-devices__Claude_Browser__*`), tab on `
 - Related video: the picker is no longer "newest long first" (it lists Shorts too); use `find "24 Hours With..."` and click that ref, then save.
   If the edit page wasn't loaded yet, the (683,325) click hits the preview player: scroll "Vídeo relacionado" into view first and screenshot.
 
+**Notes from 2026-12-11 (Franklin Expedition 1845-48, from the 12-10 research notes):**
+- No new engine pieces. Raw helpers in `episodes/2026-12-11-franklin-1845.build.py`: Arctic `MAP(route, march, dots)` (labels with a dark
+  `paint-order="stroke"` outline so white text stays readable on white land), `CAIRN`, `NOTE2` (cairn note with margin lines), `GRAVES`
+  (3 headboards), `TIN`/`TINS`, `MONKEY`, `IGLOO`, `SLEDGE` (boat on runners), `FORKS`, `BELL` (1845), `HELI`, `PINTLE`, `CAMERA`, `MASTICE`
+  (mast in the ice), `WINDOWS` (wreck interior), `WRECK` (upright hull on the seabed). Erebus/Terror = `ship` with `funnel: True` + `name`.
+  Roles: "you" = `tar76` (beard 0, later `YOUB` beard 1), Franklin = `franklin`, Crozier = `herndon` (beard 0), Fitzjames/Gore/Hobson =
+  `worsley` looks, Lady Jane = `addie`, Rae = `polar`, Dickens = `plimsoll`, Inuit = `inuk` looks.
+- Pose `hold` (lantern) slipped into 6 scenes again: use `idle`. `count` items show mid-count values in sheets (normal).
+- First draft was 2,190 words / 114 scenes (≈14.5 min): cut to 1,895 words / 101 scenes before the real voice (749 s). Count words first.
+- Standalone Shorts list check (12-11): only winner 3-10 days old with 500+ = "The Sherlock Holmes Writer..." (862) → standalone
+  "Mark Twain Got His First Big Scoop From 15 Starving Sailors" + the Dickens cut. Shorts at 87-89 words needed rate +8-12% to stay ≤ 35 s.
+- Long render with 6 Shorts in parallel on 2 CPUs took ~55 min (render started 09:28, long.mp4 at 10:22).
+- Publish (long + 6 scheduled Shorts + subtitles + pinned comment + related video on all 6) took ~1 h. Shorts 5-6 again ended as Rascunho
+  (finishShort 'no dialog'); fixed with Editar rascunho → next ×3 → re-paste gcSchedule/finishShort → gcSchedule in the background +
+  screenshots → `#done-button` → finishShort. Related video: JS scrollIntoView of the 'Vídeo relacionado' box, pencil at (754, 334),
+  wait 6 s, `find "Trapped With..."` → click the option → `ytcp-button#save` worked for all 6.
+
 The thumbnail upload is skipped automatically until the channel is phone-verified. Once it is verified, the custom thumbnail goes up with the long video.
 
 ### 5. Wrap up
