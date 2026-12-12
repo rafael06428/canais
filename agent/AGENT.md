@@ -430,6 +430,21 @@ In the **built-in browser** (`mcp__remote-devices__Claude_Browser__*`), tab on `
   screenshots → `#done-button` → finishShort. Related video: JS scrollIntoView of the 'Vídeo relacionado' box, pencil at (754, 334),
   wait 6 s, `find "Trapped With..."` → click the option → `ytcp-button#save` worked for all 6.
 
+**Notes from 2026-12-12 (second Shorts day: 5 new Franklin cuts + JFK coconut standalone, everything worked in ~1 h):**
+- Builder: `episodes/2026-12-12-franklin-shorts-day.py` (same runpy pattern as 12-10). Raw helpers for the standalone: `PT` (PT boat with
+  "109"), `DESTROYER` (dark 1940s destroyer), `ISLET` (small sand/green island), `COCONUT` (carved message); JFK = role `khaki45`,
+  Solomon Islands scouts = `kaw` with `look: {"fur": 0}`. Next long topic researched in `agent/research/atocha-1622.md`.
+- The `add_repo` tool wasn't available, but the plain clone could push (publish.py printed "push negotiation failed; proceeding anyway" and still worked).
+- Workflow that saved time: run `cartoon.py <ep> data` (real Short voices) in the background while a scratch copy with `fake_voice.py` +
+  `render.cjs <dir> sshots k <times>` shows every block's 9:16 frame; then render the 6 Shorts in 2 parallel shell loops (render.cjs + ffmpeg,
+  3 each): ~13 min total. Changing only visuals in episode.json after the voices exist: re-run `cartoon.py <ep> data` (voices are kept).
+- All 6 scheduled Shorts showed "Programado" on the first try (screenshot at need-screenshot → `__shot = true` → 2 more screenshots →
+  wait for `__res` → `finishShort()`); the Criar menu needed a 1 s wait before the click twice. No drafts this time.
+- Related video: the `find "Trapped With"` option ref stayed `ref_400` on every edit page, so one batch per Short (navigate → wait 3 →
+  JS scrollIntoView → screenshot → click (690,330) → wait 6 → find) + one batch (click ref → wait → JS click `ytcp-button#save`) worked for all 6.
+- Shorts list check (12-12): only winner 3-10 days old with 500+ was still the Sherlock Holmes writer (861). The 4 "famous writer" copies
+  since then got 4-31 views, so today's standalone copied the mechanism with a much bigger name + an object (JFK + coconut) instead.
+
 The thumbnail upload is skipped automatically until the channel is phone-verified. Once it is verified, the custom thumbnail goes up with the long video.
 
 ### 5. Wrap up

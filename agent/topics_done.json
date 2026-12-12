@@ -900,5 +900,62 @@
   "pending": [],
   "copied_formula": "Sherlock Holmes writer (862) -> Mark Twain standalone + Charles Dickens cut; Homemade Tube 'Found' (723) -> Lost Camera",
   "source": "topic_queue (analyst 2026-12-07) + agent/research/franklin-expedition.md"
+ },
+ {
+  "date": "2026-12-12",
+  "kind": "shorts_day",
+  "cuts_from": "Trapped With the Franklin Expedition: Would You Have Survived?",
+  "long_url": "https://youtu.be/J5wR5C_a7FY",
+  "shorts": [
+   {
+    "title": "You Have 3 Years of Food in Tins, and the Ice Won't Melt",
+    "url": "https://youtube.com/shorts/A0zc-d_fFZ8",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-12 12:00"
+   },
+   {
+    "title": "You're Starving in the Arctic. Hunters Offer You Seal Meat. Stay?",
+    "url": "https://youtube.com/shorts/6AEajfoSetc",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-12 14:30"
+   },
+   {
+    "title": "A Coconut Saved JFK's Life in World War II",
+    "url": "https://youtube.com/shorts/_TFuTXb754c",
+    "style": "cartoon",
+    "kind": "standalone",
+    "publish_at": "2026-12-12 17:00",
+    "story": "PT-109 (Aug 1943): rammed by the destroyer Amagiri; Kennedy towed a burned crewman to an islet; scouts Biuku Gasa and Eroni Kumana carried his message carved on a coconut husk; all 11 rescued; the coconut sat on his Oval Office desk",
+    "copied_formula": "The Sherlock Holmes Writer Who Invented a Ghost Ship Survivor (861): famous person secretly tied to a sea story + an object that decided fate"
+   },
+   {
+    "title": "A Monkey Sailed With 129 Men to Find the Northwest Passage",
+    "url": "https://youtube.com/shorts/ovBrQUdHiqc",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-12 19:30",
+    "copied_formula": "The Whale That Sank a Ship on Purpose (864): an animal in the story"
+   },
+   {
+    "title": "She Wrote to the US President to Find Her Lost Husband",
+    "url": "https://youtube.com/shorts/plX4ggmzyiU",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-12 22:00"
+   },
+   {
+    "title": "Found Under a Pile of Stones: The Last Note From 129 Lost Men",
+    "url": "https://youtube.com/shorts/bMw7Ymn4H4E",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-13 00:30",
+    "copied_formula": "Found With a Homemade Tube (722): 'Found' + discovery"
+   }
+  ],
+  "pending": [],
+  "copied_formula": "Only 3-10-day winner with 500+: Sherlock Holmes writer (861) -> JFK coconut standalone (famous person + object)",
+  "research_next": "agent/research/atocha-1622.md"
  }
 ]
