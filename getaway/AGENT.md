@@ -235,3 +235,11 @@ AI line, 3 hashtags (#Shorts #TrueCrime #<Topic>).
   Diamond-heist icons (vault door, sensors, hairspray, sandwich, receipts, boxes grid) and a schematic Antwerp-E19-Brussels map `BMAP(ex, id)`
   are in `episodes/2026-12-11-antwerp-diamond-heist/scenes_long.js`. Long render 8:38 at 2 workers took ~25 min with the Shorts in parallel.
   Lesson: give each `BMAP`/SVG path its own id when a builder is used in two scenes (duplicate ids made the second scene's line invisible).
+- 2026-12-12 (Mary Celeste run): all 5 scheduled on the first try (gcPrep -> screenshot -> gcFinish, every item in the same tab after navigate
+  ?d=ud + click + paste; pasted version in `episodes/2026-12-12-mary-celeste/gc_paste.js` also checks Altered content = Yes and accepts the
+  "Vídeo publicado" share dialog, which a scheduled Short showed: the list still said Programado). Took Mary Celeste before Victor Lustig (analyst rule 2).
+  Question comment posted and pinned on the Antwerp long at ~8:35. **Bug found:** `osc`/`spin`/`shake` append to `style.transform` (`+=`), so on an
+  element with no `pop`/`slideX`/`glt` (which reset it) in the same frame the transform grows every frame during `render.cjs` (shot.cjs looks fine
+  because it seeks fresh): the cold-open ship spun wildly. Always start the run with `$(id).style.transform = ''` for such elements (or pop them first);
+  fixed by re-rendering only frames 0-480 with `render_range.cjs` + `assemble.sh`. Same bug in native Shorts hooks (h2/h4/h0). Long render 8:50 at
+  2 workers took ~45 min with 3 Shorts rendering in parallel. Cartoon POV big text: fs 34 still clips 13-letter words in the 405 px crop; keep ≤ 10 letters.

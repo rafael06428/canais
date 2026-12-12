@@ -1,5 +1,5 @@
 {
- "last_long": "2026-12-11",
+ "last_long": "2026-12-12",
  "keep_media": [],
  "videos": [
   {
@@ -567,6 +567,51 @@
    "title": "POV: You Open the Vault After a $100M Diamond Heist #Shorts",
    "url": "https://youtube.com/shorts/tT5DfG4leO8",
    "publish_at": "2026-12-12 12:00",
+   "style": "cartoon"
+  },
+  {
+   "date": "2026-12-12",
+   "slug": "mary-celeste",
+   "kind": "long",
+   "title": "Ghost Ship Mary Celeste: 10 People Left a Ship That Wasn't Sinking",
+   "url": "https://youtu.be/FDaBjhK1ta0",
+   "publish_at": "2026-12-12 15:00",
+   "thumb_ok": true
+  },
+  {
+   "date": "2026-12-12",
+   "slug": "mary-celeste",
+   "kind": "short-native",
+   "title": "Ghost Ship Myth: The Mary Celeste Wasn't Found Perfect #Shorts",
+   "url": "https://youtube.com/shorts/JLV-EkUR4EQ",
+   "publish_at": "2026-12-12 18:00",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-12",
+   "slug": "mary-celeste",
+   "kind": "cut",
+   "title": "The Clue Left on the Mary Celeste's Deck #Shorts",
+   "url": "https://youtube.com/shorts/XFBOhQT_qSY",
+   "publish_at": "2026-12-12 21:00",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-13",
+   "slug": "mary-celeste",
+   "kind": "short-native",
+   "title": "5 Mary Celeste Facts That Sound Made Up #Shorts",
+   "url": "https://youtube.com/shorts/-tyFgKr0BMI",
+   "publish_at": "2026-12-13 09:00",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-13",
+   "slug": "mary-celeste",
+   "kind": "short-native",
+   "title": "POV: You Board the Mary Celeste Ghost Ship #Shorts",
+   "url": "https://youtube.com/shorts/5YoVrn4gaIs",
+   "publish_at": "2026-12-13 12:00",
    "style": "cartoon"
   }
  ]
