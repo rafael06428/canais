@@ -1,0 +1,3499 @@
+{
+ "slug": "atocha-1622",
+ "title": "24 Hours on a Treasure Galleon, 1622",
+ "title_yt": "24 Hours on a Spanish Treasure Galleon, 1622: Would You Have Survived?",
+ "description": "September 1622: the Spanish galleon Nuestra Señora de Atocha leaves Havana six weeks late, in hurricane season, carrying about 24 tons of silver for the King of Spain. Two days later she is on the bottom off the Florida Keys, and only 5 of the 265 people on board are clinging to her last broken mast. Hour by hour, from the treasure docks of Panama to the reef, the enslaved diver who won his freedom with a silver bar, and Mel Fisher's 16-year search that ended in 1985: what would you have done, and would you have survived?\n\n{CHAPTERS}\n\nSources: Mel Fisher's Treasures, \"1622 Galleons\" and \"The Mel Fisher Story\"; Mel Fisher Maritime Museum, \"Freedom for Enslaved Diver Juan Bañon\" and \"Francisco Nuñez Melián, Salvager of the Santa Margarita\"; TIME (1985), \"Sunken Treasure: We Found It! We Found It!\"; MaritimeQuest, \"September 4, 1622: Nuestra Señora de Atocha\"; Wikipedia, \"Nuestra Señora de Atocha\"; 1715 Fleet Society on historian Eugene Lyon.\n\nAccounts differ on who the five survivors were (most say three sailors and two enslaved men) and on the treasure's value. The main character is fictional; the ships and the named people are real. Animated story, with AI-assisted narration, based on historical accounts.\n\n#History #POV #Shipwreck",
+ "tags": [
+  "atocha",
+  "nuestra senora de atocha",
+  "spanish galleon",
+  "treasure",
+  "shipwreck",
+  "1622",
+  "florida keys",
+  "key west",
+  "mel fisher",
+  "hurricane",
+  "survival story",
+  "would you survive",
+  "history",
+  "pov history",
+  "animated history"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "thumb_text": "24 TONS\nOF SILVER",
+ "thumb_scene": 38,
+ "thumb_t": 2.2,
+ "thumb_dx": 300,
+ "title_card": {
+  "after_scene": 4,
+  "lines": [
+   "24 HOURS ON A SPANISH TREASURE GALLEON",
+   "WOULD YOU HAVE SURVIVED?"
+  ]
+ },
+ "style": "cartoon",
+ "chapters": [
+  {
+   "title": "",
+   "yt_chapter": "Intro",
+   "scenes": [
+    {
+     "text": "Two days from now, a Spanish treasure galleon will lie at the bottom of the sea, off the Florida Keys, with twenty-four tons of silver inside.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "vasa": true,
+        "flags": false,
+        "ports": false,
+        "x": 640,
+        "y": 470,
+        "s": 1,
+        "waterY": 518,
+        "sails": "set",
+        "nsails": 3
+       }
+      ],
+      "time": "dusk",
+      "storm": 1,
+      "horizon": 440,
+      "badge": [
+       "SEPT 4, 1622",
+       "HAVANA"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Two hundred and sixty-five people are on board. Only five of them will live.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "count",
+        "to": 265,
+        "post": " ON BOARD",
+        "at": 0.3,
+        "dur": 1.6,
+        "fs": 96,
+        "y": 300
+       },
+       {
+        "k": "text",
+        "text": "5 WILL LIVE",
+        "fs": 80,
+        "y": 450,
+        "c": "#e8c14a",
+        "at": "@five"
+       }
+      ],
+      "color": "#1e2a3a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Remember one thing. A single broken mast, sticking out of the waves. It's the only part of the ship that will stay above water.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,520) scale(1.4)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-16 40 L-16 -200 L-6 -230 L4 -205 L12 -240 L16 -200 L16 40Z\" fill=\"#5a3a22\"/><path d=\"M-120 -150 L110 -130\" stroke=\"#4a3020\" stroke-width=\"14\"/><path d=\"M-120 -150 L-150 -128 M110 -130 L150 -150\" stroke=\"#4a3020\" stroke-width=\"10\"/><path d=\"M-110 -146 Q-60 -60 -20 -40 M100 -132 Q60 -60 20 -40\" stroke=\"#c8b89a\" stroke-width=\"4\" fill=\"none\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect x=\"-20\" y=\"565\" width=\"1320\" height=\"170\" fill=\"#2f6f8f\"/><path d=\"M-20 565 Q160 555 320 565 T640 565 T960 565 T1300 565\" stroke=\"#d6eef8\" stroke-width=\"5\" fill=\"none\"/></g>"
+       }
+      ],
+      "time": "grey",
+      "horizon": 430,
+      "focus": 640
+     }
+    },
+    {
+     "text": "You're seventeen, a ship's boy on board. Hour by hour, you'll face the choices they faced. And by the end, you'll know whether you would have survived.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 640,
+        "y": 650,
+        "s": 1.15,
+        "look": {
+         "coat": "#7a3b2a",
+         "capc": "#d8cbb0",
+         "scarf": "#2f5d8c"
+        },
+        "face": "happy"
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "AUGUST 1622  ·  THE TREASURE",
+   "yt_chapter": "August 1622: The treasure",
+   "scenes": [
+    {
+     "text": "Summer 1622. Portobelo, on the Caribbean coast of Panama. The air is hot and wet, and the harbor smells of tar.",
+     "v": {
+      "bg": "tropic",
+      "items": [
+       {
+        "k": "ship",
+        "vasa": true,
+        "flags": false,
+        "ports": false,
+        "x": 640,
+        "y": 470,
+        "s": 0.75,
+        "waterY": 506.0
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "SUMMER 1622",
+       "PORTOBELO"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Your ship is the Nuestra Señora de Atocha. Our Lady of Atocha. A new galleon, built in Havana for the King of Spain.",
+     "v": {
+      "bg": "tropic",
+      "items": [
+       {
+        "k": "ship",
+        "vasa": true,
+        "flags": false,
+        "ports": false,
+        "x": 640,
+        "y": 470,
+        "s": 0.9,
+        "waterY": 513.2
+       },
+       {
+        "k": "text",
+        "text": "ATOCHA",
+        "fs": 90,
+        "y": 140,
+        "at": 0.8
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "She's about thirty-four meters long, with three masts and twenty bronze cannons.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,470) scale(1)\"><g transform=\"translate(-200,0) rotate(-8)\"><rect x=\"-90\" y=\"-20\" width=\"180\" height=\"40\" rx=\"18\" fill=\"#7a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><circle cx=\"-90\" cy=\"0\" r=\"16\" fill=\"#7a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/></g><g transform=\"translate(0,20) rotate(5)\"><rect x=\"-90\" y=\"-20\" width=\"180\" height=\"40\" rx=\"18\" fill=\"#7a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><circle cx=\"-90\" cy=\"0\" r=\"16\" fill=\"#7a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/></g><g transform=\"translate(200,-4) rotate(12)\"><rect x=\"-90\" y=\"-20\" width=\"180\" height=\"40\" rx=\"18\" fill=\"#7a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><circle cx=\"-90\" cy=\"0\" r=\"16\" fill=\"#7a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/></g><g transform=\"translate(-90,60) rotate(-2)\"><rect x=\"-90\" y=\"-20\" width=\"180\" height=\"40\" rx=\"18\" fill=\"#7a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><circle cx=\"-90\" cy=\"0\" r=\"16\" fill=\"#7a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/></g><g transform=\"translate(110,64) rotate(3)\"><rect x=\"-90\" y=\"-20\" width=\"180\" height=\"40\" rx=\"18\" fill=\"#7a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><circle cx=\"-90\" cy=\"0\" r=\"16\" fill=\"#7a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/></g></g>"
+       },
+       {
+        "k": "count",
+        "to": 20,
+        "post": " CANNONS",
+        "at": 0.4,
+        "dur": 1.4,
+        "fs": 96,
+        "y": 240
+       }
+      ],
+      "color": "#2f4a6a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Every year, a fleet carries the riches of the Americas home to Spain. This year, there are twenty-eight ships.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "vasa": true,
+        "flags": false,
+        "ports": false,
+        "x": 300,
+        "y": 470,
+        "s": 0.4,
+        "waterY": 489.2
+       },
+       {
+        "k": "ship",
+        "vasa": true,
+        "flags": false,
+        "ports": false,
+        "x": 640,
+        "y": 460,
+        "s": 0.45,
+        "waterY": 481.6
+       },
+       {
+        "k": "ship",
+        "vasa": true,
+        "flags": false,
+        "ports": false,
+        "x": 980,
+        "y": 470,
+        "s": 0.4,
+        "waterY": 489.2
+       },
+       {
+        "k": "text",
+        "text": "28 SHIPS",
+        "fs": 80,
+        "y": 150,
+        "at": 0.9
+       }
+      ],
+      "time": "day",
+      "horizon": 440,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Silver arrives from the great mines of Peru and Bolivia, carried across Panama. You help bring it on board.",
+     "v": {
+      "bg": "tropic",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 460,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#7a3b2a",
+         "capc": "#d8cbb0",
+         "scarf": "#2f5d8c"
+        },
+        "face": "calm",
+        "pose": "walk"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(600,600) scale(0.7)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-80\" y=\"-80\" width=\"160\" height=\"90\" fill=\"#7a4e2d\"/><path d=\"M-80 -80 Q0 -130 80 -80Z\" fill=\"#8a5a34\"/><path d=\"M-50 -110 L-50 10 M50 -110 L50 10\" stroke=\"#3a3a3a\" stroke-width=\"9\"/><rect x=\"-12\" y=\"-74\" width=\"24\" height=\"26\" fill=\"#d9b44a\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "sailor2",
+        "x": 780,
+        "y": 650,
+        "s": 1,
+        "face": "calm",
+        "pose": "walk"
+       }
+      ],
+      "time": "day",
+      "focus": 620
+     }
+    },
+    {
+     "text": "Bar after bar. More than a thousand silver ingots, each one weighing about seventy pounds.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,480) scale(1)\"><g transform=\"translate(-260,40) scale(1)\"><path d=\"M-111 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-93 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-19 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M55 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-75 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-57 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-1 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M17 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M73 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M91 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-39 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-21 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M35 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M53 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M109 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M127 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/></g><g transform=\"translate(0,0) scale(1.2)\"><path d=\"M-111 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-93 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-19 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M55 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-75 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-57 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-1 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M17 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M73 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M91 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-39 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-21 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M35 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M53 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M109 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M127 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/></g><g transform=\"translate(250,50) scale(1)\"><path d=\"M-111 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-93 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-19 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M55 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-75 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-57 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-1 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M17 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M73 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M91 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-39 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-21 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M35 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M53 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M109 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M127 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/></g><g transform=\"translate(-120,70) scale(0.9)\"><path d=\"M-111 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-93 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-19 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M55 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-75 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-57 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-1 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M17 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M73 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M91 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-39 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-21 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M35 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M53 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M109 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M127 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/></g><g transform=\"translate(130,80) scale(0.9)\"><path d=\"M-111 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-93 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-19 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M55 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-75 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-57 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-1 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M17 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M73 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M91 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-39 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-21 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M35 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M53 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M109 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M127 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/></g></g>"
+       },
+       {
+        "k": "count",
+        "to": 1038,
+        "post": " BARS",
+        "at": 0.4,
+        "dur": 1.8,
+        "fs": 96,
+        "y": 230
+       }
+      ],
+      "color": "#3a3a42",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Then chests of silver coins, gold bars, copper, tobacco, and indigo dye.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(380,620) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-80\" y=\"-80\" width=\"160\" height=\"90\" fill=\"#7a4e2d\"/><path d=\"M-80 -80 Q0 -130 80 -80Z\" fill=\"#8a5a34\"/><path d=\"M-50 -110 L-50 10 M50 -110 L50 10\" stroke=\"#3a3a3a\" stroke-width=\"9\"/><rect x=\"-12\" y=\"-74\" width=\"24\" height=\"26\" fill=\"#d9b44a\"/></g></g>"
+       },
+       {
+        "k": "gold",
+        "x": 700,
+        "y": 600,
+        "s": 1.1,
+        "n": 6
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(1000,620) scale(0.9)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-80\" y=\"-80\" width=\"160\" height=\"90\" fill=\"#7a4e2d\"/><path d=\"M-80 -80 Q0 -130 80 -80Z\" fill=\"#8a5a34\"/><path d=\"M-50 -110 L-50 10 M50 -110 L50 10\" stroke=\"#3a3a3a\" stroke-width=\"9\"/><rect x=\"-12\" y=\"-74\" width=\"24\" height=\"26\" fill=\"#d9b44a\"/></g></g>"
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "And some things that aren't on any list. Gold and emeralds, smuggled on board to avoid the King's tax.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "p",
+        "role": "noble28",
+        "x": 460,
+        "y": 640,
+        "s": 1.1,
+        "face": "look"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(820,480) scale(1.2)\"><g transform=\"translate(-90,0) scale(1.2)\"><path d=\"M-30 0 L-18 -26 L18 -26 L30 0 L18 26 L-18 26Z\" fill=\"#2fa86a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M-18 -26 L-8 0 L-18 26 M18 -26 L8 0 L18 26 M-30 0 L30 0\" stroke=\"#9ff0c4\" stroke-width=\"3\" fill=\"none\"/></g><g transform=\"translate(0,-30) scale(1.5)\"><path d=\"M-30 0 L-18 -26 L18 -26 L30 0 L18 26 L-18 26Z\" fill=\"#2fa86a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M-18 -26 L-8 0 L-18 26 M18 -26 L8 0 L18 26 M-30 0 L30 0\" stroke=\"#9ff0c4\" stroke-width=\"3\" fill=\"none\"/></g><g transform=\"translate(90,10) scale(1.1)\"><path d=\"M-30 0 L-18 -26 L18 -26 L30 0 L18 26 L-18 26Z\" fill=\"#2fa86a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M-18 -26 L-8 0 L-18 26 M18 -26 L8 0 L18 26 M-30 0 L30 0\" stroke=\"#9ff0c4\" stroke-width=\"3\" fill=\"none\"/></g><g transform=\"translate(40,50) scale(0.8)\"><path d=\"M-30 0 L-18 -26 L18 -26 L30 0 L18 26 L-18 26Z\" fill=\"#2fa86a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M-18 -26 L-8 0 L-18 26 M18 -26 L8 0 L18 26 M-30 0 L30 0\" stroke=\"#9ff0c4\" stroke-width=\"3\" fill=\"none\"/></g><g transform=\"translate(-40,50) scale(0.9)\"><path d=\"M-30 0 L-18 -26 L18 -26 L30 0 L18 26 L-18 26Z\" fill=\"#2fa86a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M-18 -26 L-8 0 L-18 26 M18 -26 L8 0 L18 26 M-30 0 L30 0\" stroke=\"#9ff0c4\" stroke-width=\"3\" fill=\"none\"/></g></g>"
+       }
+      ],
+      "bubble": {
+       "text": "SHH!",
+       "x": 460,
+       "y": 200
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "In all, about twenty-four tons of silver. Today, it would be worth hundreds of millions of dollars.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "text",
+        "text": "24 TONS",
+        "fs": 130,
+        "y": 300,
+        "at": 0.3
+       },
+       {
+        "k": "text",
+        "text": "OF SILVER",
+        "fs": 70,
+        "y": 430,
+        "c": "#e8c14a",
+        "at": "@silver"
+       }
+      ],
+      "color": "#2a2a30",
+      "focus": 640
+     }
+    },
+    {
+     "text": "The Atocha has a special job. She's the almiranta, the rear guard. She sails at the back of the fleet, to protect it from pirates and enemy ships.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "vasa": true,
+        "flags": false,
+        "ports": false,
+        "x": 380,
+        "y": 480,
+        "s": 0.65,
+        "waterY": 511.2
+       },
+       {
+        "k": "ship",
+        "vasa": true,
+        "flags": false,
+        "ports": false,
+        "x": 820,
+        "y": 470,
+        "s": 0.35,
+        "waterY": 486.8
+       },
+       {
+        "k": "ship",
+        "vasa": true,
+        "flags": false,
+        "ports": false,
+        "x": 1080,
+        "y": 465,
+        "s": 0.3,
+        "waterY": 479.4
+       }
+      ],
+      "time": "day",
+      "horizon": 440,
+      "focus": 520
+     }
+    },
+    {
+     "text": "Your first choice. Stay ashore in Panama, or sail with the treasure? A ship's boy earns his bread at sea. You sign on.",
+     "v": {
+      "bg": "tropic",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "coat": "#7a3b2a",
+         "capc": "#d8cbb0",
+         "scarf": "#2f5d8c"
+        },
+        "face": "worry"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "STAY?",
+       "x": 540,
+       "y": 150
+      },
+      "bubble2": {
+       "text": "SAIL?",
+       "x": 760,
+       "y": 290,
+       "at": "@sail",
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "SEPT 4, 1622  ·  HAVANA",
+   "yt_chapter": "September 4: Leaving Havana",
+   "scenes": [
+    {
+     "text": "The fleet sails on to Havana, in Cuba, to meet more ships and load more treasure. And there, it waits.",
+     "v": {
+      "bg": "tropic",
+      "items": [
+       {
+        "k": "ship",
+        "vasa": true,
+        "flags": false,
+        "ports": false,
+        "x": 420,
+        "y": 470,
+        "s": 0.6,
+        "waterY": 498.8
+       },
+       {
+        "k": "ship",
+        "vasa": true,
+        "flags": false,
+        "ports": false,
+        "x": 860,
+        "y": 470,
+        "s": 0.55,
+        "waterY": 496.4
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "AUGUST 1622",
+       "HAVANA"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "The treasure was late reaching the coast. Now the whole fleet is six weeks behind schedule.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "count",
+        "to": 6,
+        "post": " WEEKS LATE",
+        "at": 0.4,
+        "dur": 1.2,
+        "fs": 96,
+        "y": 330
+       }
+      ],
+      "color": "#2a2a30",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Every sailor knows the danger. Late summer is hurricane season in these waters.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 480,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#7a3b2a",
+         "capc": "#d8cbb0",
+         "scarf": "#2f5d8c"
+        },
+        "face": "worry"
+       },
+       {
+        "k": "p",
+        "role": "sailor2",
+        "x": 800,
+        "y": 650,
+        "s": 1,
+        "face": "stern"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "HURRICANES!",
+       "x": 800,
+       "y": 200
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "The safe choice is to stay in Havana for the winter, and sail for Spain in the spring.",
+     "v": {
+      "bg": "tropic",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "coat": "#7a3b2a",
+         "capc": "#d8cbb0",
+         "scarf": "#2f5d8c"
+        },
+        "face": "calm"
+       }
+      ],
+      "time": "dusk",
+      "bubble": {
+       "text": "WAIT?",
+       "x": 640,
+       "y": 200
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "But in Madrid, the King needs his silver. Spain is at war, and soldiers must be paid.",
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "p",
+        "role": "king28",
+        "x": 640,
+        "y": 650,
+        "s": 1.15,
+        "look": {
+         "coat": "#1e1e22",
+         "sash": "#b8322a"
+        },
+        "face": "stern",
+        "pose": "point"
+       }
+      ],
+      "wall": "#8a6a4a",
+      "time": "day",
+      "bubble": {
+       "text": "MY SILVER!",
+       "x": 640,
+       "y": 190
+      },
+      "badge": [
+       "1622",
+       "MADRID"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "The fleet's commander, the Marquis of Cadereita, makes the call. On September fourth, 1622, the fleet leaves Havana.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "admiral28",
+        "x": 640,
+        "y": 650,
+        "s": 1.15,
+        "look": {
+         "coat": "#5a1f2a"
+        },
+        "face": "stern",
+        "pose": "point"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "WE SAIL!",
+       "x": 640,
+       "y": 190
+      },
+      "badge": [
+       "SEPT 4, 1622",
+       "HAVANA"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "The weather is perfect. Clear skies, a gentle breeze. Twenty-eight ships, sails full, heading north.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "vasa": true,
+        "flags": false,
+        "ports": false,
+        "x": 380,
+        "y": 470,
+        "s": 0.5,
+        "waterY": 494.0,
+        "sails": "set",
+        "nsails": 3
+       },
+       {
+        "k": "ship",
+        "vasa": true,
+        "flags": false,
+        "ports": false,
+        "x": 760,
+        "y": 465,
+        "s": 0.4,
+        "waterY": 484.2,
+        "sails": "set",
+        "nsails": 3
+       },
+       {
+        "k": "ship",
+        "vasa": true,
+        "flags": false,
+        "ports": false,
+        "x": 1050,
+        "y": 470,
+        "s": 0.35,
+        "waterY": 486.8,
+        "sails": "set",
+        "nsails": 3
+       }
+      ],
+      "time": "day",
+      "horizon": 440,
+      "focus": 640
+     }
+    },
+    {
+     "text": "The plan is to catch the Gulf Stream, a fast ocean current that sweeps past Florida, out into the Atlantic, toward Spain.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#2f5a7a\"/><g transform=\"translate(0,-130)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\" fill=\"#d9c99a\"><path d=\"M720 -20 L1060 -20 Q1080 120 1000 220 Q950 300 900 330 Q860 320 850 250 Q820 150 720 -20Z\"/><path d=\"M-20 600 Q200 560 420 580 Q700 560 900 600 Q1100 620 1300 580 L1300 740 L-20 740Z\"/></g><ellipse cx=\"870\" cy=\"360\" rx=\"22\" ry=\"9\" fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"830\" cy=\"382\" rx=\"20\" ry=\"9\" fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"780\" cy=\"400\" rx=\"24\" ry=\"9\" fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"725\" cy=\"414\" rx=\"22\" ry=\"9\" fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"670\" cy=\"424\" rx=\"20\" ry=\"9\" fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"615\" cy=\"430\" rx=\"18\" ry=\"9\" fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"560\" cy=\"434\" rx=\"22\" ry=\"9\" fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"500\" cy=\"440\" rx=\"16\" ry=\"9\" fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><g fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"><circle cx=\"420\" cy=\"446\" r=\"12\"/><circle cx=\"398\" cy=\"440\" r=\"9\"/><circle cx=\"440\" cy=\"440\" r=\"8\"/></g><g font-weight=\"bold\" fill=\"#f3efe6\" font-size=\"28\" stroke=\"#1a1a1a\" stroke-width=\"6\" paint-order=\"stroke\"><text x=\"800\" y=\"230\">FLORIDA</text><text x=\"520\" y=\"690\">CUBA</text><text x=\"530\" y=\"400\" font-size=\"22\">FLORIDA KEYS</text><text x=\"460\" y=\"630\" font-size=\"22\">HAVANA</text></g><circle cx=\"520\" cy=\"598\" r=\"10\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><path d=\"M200 520 Q600 500 900 470 Q1100 420 1180 200 L1200 -20\" stroke=\"#8fd0ff\" stroke-width=\"22\" fill=\"none\" opacity=\".55\"/><path d=\"M1160 90 L1186 40 L1206 96\" stroke=\"#8fd0ff\" stroke-width=\"8\" fill=\"none\"/><path d=\"M520 590 Q560 530 640 500 Q800 470 980 430\" stroke=\"#e8c14a\" stroke-width=\"7\" fill=\"none\" stroke-dasharray=\"18 12\"/></g></g>"
+       }
+      ],
+      "color": "#2f5a7a",
+      "focus": 700
+     }
+    },
+    {
+     "text": "On board the Atocha, two hundred and sixty-five people. Sailors, soldiers, priests, merchants, rich families, and enslaved servants.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "priest28",
+        "x": 260,
+        "y": 650,
+        "s": 0.9
+       },
+       {
+        "k": "p",
+        "role": "noble28",
+        "x": 450,
+        "y": 650,
+        "s": 0.95
+       },
+       {
+        "k": "p",
+        "role": "wife28",
+        "x": 640,
+        "y": 650,
+        "s": 0.95
+       },
+       {
+        "k": "p",
+        "role": "child28",
+        "x": 780,
+        "y": 650,
+        "s": 0.75
+       },
+       {
+        "k": "p",
+        "role": "kaw",
+        "x": 950,
+        "y": 650,
+        "s": 0.9,
+        "look": {
+         "fur": 0,
+         "coat": "#c8b898"
+        }
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "That night, you sleep below deck, near the cannons, with the treasure locked away beneath your feet.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 560,
+        "y": 560,
+        "s": 1,
+        "look": {
+         "coat": "#7a3b2a",
+         "capc": "#d8cbb0",
+         "scarf": "#2f5d8c"
+        },
+        "face": "sleep",
+        "pose": "sleep"
+       },
+       {
+        "k": "cannon",
+        "x": 900,
+        "y": 560,
+        "s": 0.9
+       },
+       {
+        "k": "lantern",
+        "x": 740,
+        "y": 300
+       }
+      ],
+      "time": "night",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Your choice. Stay below in the stuffy dark, or sleep up on deck in the fresh air? Up top, you'd notice the weather turning first.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 640,
+        "y": 650,
+        "s": 1.05,
+        "look": {
+         "coat": "#7a3b2a",
+         "capc": "#d8cbb0",
+         "scarf": "#2f5d8c"
+        },
+        "face": "look"
+       }
+      ],
+      "time": "night",
+      "bubble": {
+       "text": "BELOW?",
+       "x": 540,
+       "y": 150
+      },
+      "bubble2": {
+       "text": "ON DECK?",
+       "x": 760,
+       "y": 290,
+       "at": "@deck",
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "SEPT 5  ·  THE HURRICANE",
+   "yt_chapter": "September 5: The hurricane",
+   "scenes": [
+    {
+     "text": "September fifth. By morning, the wind is rising, and it doesn't stop.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 640,
+        "y": 650,
+        "s": 1.05,
+        "look": {
+         "coat": "#7a3b2a",
+         "capc": "#d8cbb0",
+         "scarf": "#2f5d8c"
+        },
+        "face": "worry"
+       }
+      ],
+      "time": "grey",
+      "storm": 1,
+      "fx": [
+       "wind"
+      ],
+      "badge": [
+       "SEPT 5, 1622",
+       "AT SEA"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "The sky goes grey, then dark. The swells grow taller than the ship's rails.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "vasa": true,
+        "flags": false,
+        "ports": false,
+        "x": 640,
+        "y": 470,
+        "s": 0.8,
+        "waterY": 508.4
+       }
+      ],
+      "time": "grey",
+      "storm": 2,
+      "fx": [
+       "wind",
+       "rain"
+      ],
+      "horizon": 430,
+      "focus": 640
+     }
+    },
+    {
+     "text": "By the afternoon, it's a full hurricane.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "vasa": true,
+        "flags": false,
+        "ports": false,
+        "x": 640,
+        "y": 470,
+        "s": 0.7,
+        "waterY": 503.6,
+        "broken": 1
+       },
+       {
+        "k": "text",
+        "text": "HURRICANE",
+        "fs": 110,
+        "y": 170,
+        "at": 0.5
+       }
+      ],
+      "time": "night",
+      "storm": 3,
+      "fx": [
+       "wind",
+       "rain",
+       "lightning"
+      ],
+      "horizon": 430,
+      "focus": 640
+     }
+    },
+    {
+     "text": "The sailors haul in the sails, before the wind can tear them away. You climb with them, soaking wet, fingers numb.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 480,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#7a3b2a",
+         "capc": "#d8cbb0",
+         "scarf": "#2f5d8c"
+        },
+        "face": "shock",
+        "pose": "cling"
+       },
+       {
+        "k": "p",
+        "role": "sailor2",
+        "x": 800,
+        "y": 650,
+        "s": 1,
+        "face": "stern",
+        "pose": "cling"
+       }
+      ],
+      "time": "night",
+      "storm": 3,
+      "fx": [
+       "rain",
+       "wind"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "The ships of the fleet lose sight of each other in the rain. Every captain is alone now.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "vasa": true,
+        "flags": false,
+        "ports": false,
+        "x": 640,
+        "y": 470,
+        "s": 0.55,
+        "waterY": 496.4,
+        "broken": 1
+       }
+      ],
+      "time": "night",
+      "storm": 3,
+      "fx": [
+       "rain",
+       "lightning"
+      ],
+      "horizon": 430,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Down below, the passengers pray. Water pours in through every seam.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "p",
+        "role": "priest28",
+        "x": 420,
+        "y": 640,
+        "s": 1,
+        "face": "worry",
+        "pose": "pray"
+       },
+       {
+        "k": "p",
+        "role": "wife28",
+        "x": 660,
+        "y": 640,
+        "s": 1,
+        "face": "worry",
+        "pose": "pray"
+       },
+       {
+        "k": "p",
+        "role": "child28",
+        "x": 830,
+        "y": 640,
+        "s": 0.75,
+        "face": "worry"
+       }
+      ],
+      "storm": 2,
+      "fx": [
+       "shake"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "You work the pumps for hours. For every bucket you clear, the sea seems to send in two more.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 520,
+        "y": 640,
+        "s": 1,
+        "look": {
+         "coat": "#7a3b2a",
+         "capc": "#d8cbb0",
+         "scarf": "#2f5d8c"
+        },
+        "face": "worry",
+        "pose": "bucket"
+       },
+       {
+        "k": "p",
+        "role": "sailor",
+        "x": 800,
+        "y": 640,
+        "s": 1,
+        "look": {
+         "capc": "#b8322a"
+        },
+        "face": "worry",
+        "pose": "bucket"
+       }
+      ],
+      "storm": 2,
+      "focus": 640
+     }
+    },
+    {
+     "text": "In the darkness, the storm drives the whole fleet north, toward the Florida Keys.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#2f5a7a\"/><g transform=\"translate(0,-130)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\" fill=\"#d9c99a\"><path d=\"M720 -20 L1060 -20 Q1080 120 1000 220 Q950 300 900 330 Q860 320 850 250 Q820 150 720 -20Z\"/><path d=\"M-20 600 Q200 560 420 580 Q700 560 900 600 Q1100 620 1300 580 L1300 740 L-20 740Z\"/></g><ellipse cx=\"870\" cy=\"360\" rx=\"22\" ry=\"9\" fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"830\" cy=\"382\" rx=\"20\" ry=\"9\" fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"780\" cy=\"400\" rx=\"24\" ry=\"9\" fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"725\" cy=\"414\" rx=\"22\" ry=\"9\" fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"670\" cy=\"424\" rx=\"20\" ry=\"9\" fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"615\" cy=\"430\" rx=\"18\" ry=\"9\" fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"560\" cy=\"434\" rx=\"22\" ry=\"9\" fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"500\" cy=\"440\" rx=\"16\" ry=\"9\" fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><g fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"><circle cx=\"420\" cy=\"446\" r=\"12\"/><circle cx=\"398\" cy=\"440\" r=\"9\"/><circle cx=\"440\" cy=\"440\" r=\"8\"/></g><g font-weight=\"bold\" fill=\"#f3efe6\" font-size=\"28\" stroke=\"#1a1a1a\" stroke-width=\"6\" paint-order=\"stroke\"><text x=\"800\" y=\"230\">FLORIDA</text><text x=\"520\" y=\"690\">CUBA</text><text x=\"530\" y=\"400\" font-size=\"22\">FLORIDA KEYS</text><text x=\"460\" y=\"630\" font-size=\"22\">HAVANA</text></g><circle cx=\"520\" cy=\"598\" r=\"10\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><path d=\"M520 590 Q560 530 640 500 Q800 470 980 430\" stroke=\"#e8c14a\" stroke-width=\"7\" fill=\"none\" stroke-dasharray=\"18 12\"/><path d=\"M560 520 Q500 480 450 460\" stroke=\"#ff8a6a\" stroke-width=\"9\" fill=\"none\"/><path d=\"M462 448 L446 462 L470 470\" stroke=\"#ff8a6a\" stroke-width=\"7\" fill=\"none\"/><path d=\"M640 470 q30 -30 60 0 q-30 30 -60 0\" stroke=\"#f3efe6\" stroke-width=\"5\" fill=\"none\" opacity=\".7\"/><path d=\"M720 500 q30 -30 60 0 q-30 30 -60 0\" stroke=\"#f3efe6\" stroke-width=\"5\" fill=\"none\" opacity=\".7\"/><path d=\"M580 520 q30 -30 60 0 q-30 30 -60 0\" stroke=\"#f3efe6\" stroke-width=\"5\" fill=\"none\" opacity=\".7\"/></g></g>"
+       }
+      ],
+      "color": "#2f5a7a",
+      "focus": 600
+     }
+    },
+    {
+     "text": "The Keys are a long chain of small islands, surrounded by coral reefs. In this weather, you can't see them at all.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "rocks",
+        "x": 640,
+        "y": 560,
+        "s": 1,
+        "n": 6
+       }
+      ],
+      "time": "night",
+      "storm": 3,
+      "fx": [
+       "rain"
+      ],
+      "horizon": 430,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Your choice. Stay below, out of the wind, or go up on deck, where you can see what's coming?",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 640,
+        "y": 640,
+        "s": 1.05,
+        "look": {
+         "coat": "#7a3b2a",
+         "capc": "#d8cbb0",
+         "scarf": "#2f5d8c"
+        },
+        "face": "worry"
+       }
+      ],
+      "storm": 2,
+      "bubble": {
+       "text": "STAY BELOW?",
+       "x": 540,
+       "y": 150
+      },
+      "bubble2": {
+       "text": "GO UP?",
+       "x": 760,
+       "y": 290,
+       "at": "@go",
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "You go up. If something happens, you want to be outside.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "coat": "#7a3b2a",
+         "capc": "#d8cbb0",
+         "scarf": "#2f5d8c"
+        },
+        "face": "stern",
+        "pose": "cling"
+       }
+      ],
+      "time": "night",
+      "storm": 3,
+      "fx": [
+       "rain",
+       "wind"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "SEPT 6, DAWN  ·  THE REEF",
+   "yt_chapter": "September 6: The reef",
+   "scenes": [
+    {
+     "text": "September sixth, just before dawn. A lookout screams. White water, dead ahead. Breakers, on a reef.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "rocks",
+        "x": 640,
+        "y": 560,
+        "s": 1.1,
+        "n": 6
+       }
+      ],
+      "time": "dawn",
+      "storm": 3,
+      "fx": [
+       "rain"
+      ],
+      "horizon": 430,
+      "bubble": {
+       "text": "REEF!",
+       "x": 640,
+       "y": 200
+      },
+      "badge": [
+       "SEPT 6, 1622",
+       "DAWN"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "There's nothing the helmsman can do. A huge wave lifts the Atocha, and drops her onto the coral.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "vasa": true,
+        "flags": false,
+        "ports": false,
+        "x": 560,
+        "y": 470,
+        "s": 0.85,
+        "waterY": 510.8,
+        "broken": 1,
+        "tilt": -14,
+        "tiltAt": 1.2,
+        "tiltDur": 0.6
+       },
+       {
+        "k": "rocks",
+        "x": 800,
+        "y": 600,
+        "s": 1,
+        "n": 4
+       }
+      ],
+      "time": "dawn",
+      "storm": 3,
+      "fx": [
+       "rain"
+      ],
+      "shakeAt": 1.6,
+      "horizon": 430,
+      "focus": 620
+     }
+    },
+    {
+     "text": "The hull cracks open. You feel it through your bare feet. A deep, terrible groan.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "coat": "#7a3b2a",
+         "capc": "#d8cbb0",
+         "scarf": "#2f5d8c"
+        },
+        "face": "shock"
+       }
+      ],
+      "time": "dawn",
+      "storm": 3,
+      "fx": [
+       "rain",
+       "shake"
+      ],
+      "bubble": {
+       "text": "CRACK!",
+       "x": 640,
+       "y": 190
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Water rushes in below. The ship is so heavy with silver that she goes down fast.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "vasa": true,
+        "flags": false,
+        "ports": false,
+        "x": 640,
+        "y": 470,
+        "s": 0.85,
+        "waterY": 510.8,
+        "broken": 2,
+        "tilt": -10,
+        "sink": 0.6,
+        "sinkAt": 0.8,
+        "sinkDur": 4
+       }
+      ],
+      "time": "dawn",
+      "storm": 2,
+      "fx": [
+       "rain"
+      ],
+      "horizon": 430,
+      "focus": 640
+     }
+    },
+    {
+     "text": "In minutes, the Atocha settles on the bottom, in about fifty-five feet of water.",
+     "v": {
+      "bg": "underwater",
+      "items": [
+       {
+        "k": "ship",
+        "vasa": true,
+        "flags": false,
+        "ports": false,
+        "x": 640,
+        "y": 520,
+        "s": 0.8,
+        "broken": 2,
+        "tilt": -6
+       },
+       {
+        "k": "count",
+        "to": 55,
+        "post": " FEET",
+        "at": 0.5,
+        "dur": 1.2,
+        "fs": 90,
+        "y": 160
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "But the sea here isn't deep enough to swallow all of her. One stump of a mast still sticks up above the waves.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,520) scale(1.4)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-16 40 L-16 -200 L-6 -230 L4 -205 L12 -240 L16 -200 L16 40Z\" fill=\"#5a3a22\"/><path d=\"M-120 -150 L110 -130\" stroke=\"#4a3020\" stroke-width=\"14\"/><path d=\"M-120 -150 L-150 -128 M110 -130 L150 -150\" stroke=\"#4a3020\" stroke-width=\"10\"/><path d=\"M-110 -146 Q-60 -60 -20 -40 M100 -132 Q60 -60 20 -40\" stroke=\"#c8b89a\" stroke-width=\"4\" fill=\"none\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect x=\"-20\" y=\"565\" width=\"1320\" height=\"170\" fill=\"#2f6f8f\"/><path d=\"M-20 565 Q160 555 320 565 T640 565 T960 565 T1300 565\" stroke=\"#d6eef8\" stroke-width=\"5\" fill=\"none\"/></g>"
+       }
+      ],
+      "time": "dawn",
+      "storm": 2,
+      "fx": [
+       "rain"
+      ],
+      "horizon": 430,
+      "focus": 640
+     }
+    },
+    {
+     "text": "It's the mizzenmast, the mast at the back of the ship. The thing I asked you to remember.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,520) scale(1.5)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-16 40 L-16 -200 L-6 -230 L4 -205 L12 -240 L16 -200 L16 40Z\" fill=\"#5a3a22\"/><path d=\"M-120 -150 L110 -130\" stroke=\"#4a3020\" stroke-width=\"14\"/><path d=\"M-120 -150 L-150 -128 M110 -130 L150 -150\" stroke=\"#4a3020\" stroke-width=\"10\"/><path d=\"M-110 -146 Q-60 -60 -20 -40 M100 -132 Q60 -60 20 -40\" stroke=\"#c8b89a\" stroke-width=\"4\" fill=\"none\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect x=\"-20\" y=\"565\" width=\"1320\" height=\"170\" fill=\"#2f6f8f\"/><path d=\"M-20 565 Q160 555 320 565 T640 565 T960 565 T1300 565\" stroke=\"#d6eef8\" stroke-width=\"5\" fill=\"none\"/></g>"
+       },
+       {
+        "k": "text",
+        "text": "THE MIZZENMAST",
+        "fs": 56,
+        "y": 150,
+        "at": 0.6
+       }
+      ],
+      "time": "dawn",
+      "storm": 1,
+      "horizon": 430,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Your choice. Swim for it, toward land you can't see, through breaking waves. Or grab the mast, and hold on.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(900,520) scale(1.2)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-16 40 L-16 -200 L-6 -230 L4 -205 L12 -240 L16 -200 L16 40Z\" fill=\"#5a3a22\"/><path d=\"M-120 -150 L110 -130\" stroke=\"#4a3020\" stroke-width=\"14\"/><path d=\"M-120 -150 L-150 -128 M110 -130 L150 -150\" stroke=\"#4a3020\" stroke-width=\"10\"/><path d=\"M-110 -146 Q-60 -60 -20 -40 M100 -132 Q60 -60 20 -40\" stroke=\"#c8b89a\" stroke-width=\"4\" fill=\"none\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "you",
+        "x": 500,
+        "y": 690,
+        "s": 0.95,
+        "look": {
+         "coat": "#7a3b2a",
+         "capc": "#d8cbb0",
+         "scarf": "#2f5d8c"
+        },
+        "face": "shock",
+        "pose": "armsup"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect x=\"-20\" y=\"565\" width=\"1320\" height=\"170\" fill=\"#2f6f8f\"/><path d=\"M-20 565 Q160 555 320 565 T640 565 T960 565 T1300 565\" stroke=\"#d6eef8\" stroke-width=\"5\" fill=\"none\"/></g>"
+       }
+      ],
+      "time": "dawn",
+      "storm": 2,
+      "horizon": 430,
+      "bubble": {
+       "text": "SWIM?",
+       "x": 540,
+       "y": 150
+      },
+      "bubble2": {
+       "text": "HOLD ON?",
+       "x": 760,
+       "y": 290,
+       "at": "@grab",
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Most of the people on board never get to choose. They're trapped below, as the ship goes down.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "text",
+        "text": "TRAPPED BELOW",
+        "fs": 90,
+        "y": 340,
+        "at": 0.4
+       }
+      ],
+      "color": "#1e2a3a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Five people reach that mast. Three sailors, and two enslaved men, according to most accounts. Records differ on exactly who they were.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,520) scale(1.3)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-16 40 L-16 -200 L-6 -230 L4 -205 L12 -240 L16 -200 L16 40Z\" fill=\"#5a3a22\"/><path d=\"M-120 -150 L110 -130\" stroke=\"#4a3020\" stroke-width=\"14\"/><path d=\"M-120 -150 L-150 -128 M110 -130 L150 -150\" stroke=\"#4a3020\" stroke-width=\"10\"/><path d=\"M-110 -146 Q-60 -60 -20 -40 M100 -132 Q60 -60 20 -40\" stroke=\"#c8b89a\" stroke-width=\"4\" fill=\"none\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "sailor2",
+        "x": 520,
+        "y": 690,
+        "s": 0.85,
+        "face": "worry",
+        "pose": "cling",
+        "flip": false
+       },
+       {
+        "k": "p",
+        "role": "sailor",
+        "x": 750,
+        "y": 695,
+        "s": 0.85,
+        "look": {
+         "capc": "#b8322a"
+        },
+        "face": "worry",
+        "pose": "cling",
+        "flip": true
+       },
+       {
+        "k": "p",
+        "role": "you",
+        "x": 610,
+        "y": 640,
+        "s": 0.85,
+        "look": {
+         "coat": "#7a3b2a",
+         "capc": "#d8cbb0",
+         "scarf": "#2f5d8c"
+        },
+        "face": "worry",
+        "pose": "cling",
+        "flip": false
+       },
+       {
+        "k": "p",
+        "role": "kaw",
+        "x": 430,
+        "y": 705,
+        "s": 0.85,
+        "look": {
+         "fur": 0,
+         "coat": "#c8b898"
+        },
+        "face": "worry",
+        "pose": "cling",
+        "flip": false
+       },
+       {
+        "k": "p",
+        "role": "kaw",
+        "x": 840,
+        "y": 710,
+        "s": 0.85,
+        "look": {
+         "fur": 0,
+         "coat": "#c8b898"
+        },
+        "face": "worry",
+        "pose": "cling",
+        "flip": true
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect x=\"-20\" y=\"565\" width=\"1320\" height=\"170\" fill=\"#2f6f8f\"/><path d=\"M-20 565 Q160 555 320 565 T640 565 T960 565 T1300 565\" stroke=\"#d6eef8\" stroke-width=\"5\" fill=\"none\"/></g>"
+       }
+      ],
+      "time": "dawn",
+      "storm": 1,
+      "horizon": 430,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Hour after hour, they cling to the wood, as the storm goes on around them.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,520) scale(1.3)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-16 40 L-16 -200 L-6 -230 L4 -205 L12 -240 L16 -200 L16 40Z\" fill=\"#5a3a22\"/><path d=\"M-120 -150 L110 -130\" stroke=\"#4a3020\" stroke-width=\"14\"/><path d=\"M-120 -150 L-150 -128 M110 -130 L150 -150\" stroke=\"#4a3020\" stroke-width=\"10\"/><path d=\"M-110 -146 Q-60 -60 -20 -40 M100 -132 Q60 -60 20 -40\" stroke=\"#c8b89a\" stroke-width=\"4\" fill=\"none\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "sailor2",
+        "x": 520,
+        "y": 690,
+        "s": 0.85,
+        "face": "worry",
+        "pose": "cling",
+        "flip": false
+       },
+       {
+        "k": "p",
+        "role": "sailor",
+        "x": 750,
+        "y": 695,
+        "s": 0.85,
+        "look": {
+         "capc": "#b8322a"
+        },
+        "face": "worry",
+        "pose": "cling",
+        "flip": true
+       },
+       {
+        "k": "p",
+        "role": "you",
+        "x": 610,
+        "y": 640,
+        "s": 0.85,
+        "look": {
+         "coat": "#7a3b2a",
+         "capc": "#d8cbb0",
+         "scarf": "#2f5d8c"
+        },
+        "face": "worry",
+        "pose": "cling",
+        "flip": false
+       },
+       {
+        "k": "p",
+        "role": "kaw",
+        "x": 430,
+        "y": 705,
+        "s": 0.85,
+        "look": {
+         "fur": 0,
+         "coat": "#c8b898"
+        },
+        "face": "worry",
+        "pose": "cling",
+        "flip": false
+       },
+       {
+        "k": "p",
+        "role": "kaw",
+        "x": 840,
+        "y": 710,
+        "s": 0.85,
+        "look": {
+         "fur": 0,
+         "coat": "#c8b898"
+        },
+        "face": "worry",
+        "pose": "cling",
+        "flip": true
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect x=\"-20\" y=\"565\" width=\"1320\" height=\"170\" fill=\"#2f6f8f\"/><path d=\"M-20 565 Q160 555 320 565 T640 565 T960 565 T1300 565\" stroke=\"#d6eef8\" stroke-width=\"5\" fill=\"none\"/></g>"
+       }
+      ],
+      "time": "grey",
+      "storm": 2,
+      "fx": [
+       "rain",
+       "wind"
+      ],
+      "horizon": 430,
+      "focus": 640
+     }
+    },
+    {
+     "text": "The same hurricane sinks the Santa Margarita, the Atocha's sister ship, and others in the fleet. Hundreds of people are lost.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "vasa": true,
+        "flags": false,
+        "ports": false,
+        "x": 400,
+        "y": 470,
+        "s": 0.5,
+        "waterY": 494.0,
+        "broken": 2,
+        "sink": 0.7,
+        "sinkAt": 0.5,
+        "sinkDur": 5
+       },
+       {
+        "k": "ship",
+        "vasa": true,
+        "flags": false,
+        "ports": false,
+        "x": 900,
+        "y": 470,
+        "s": 0.45,
+        "waterY": 491.6,
+        "broken": 3,
+        "tilt": 12,
+        "tiltDur": 2
+       }
+      ],
+      "time": "grey",
+      "storm": 3,
+      "fx": [
+       "rain"
+      ],
+      "horizon": 430,
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "SEPT 7  ·  THE MAST",
+   "yt_chapter": "After the storm: the mast",
+   "scenes": [
+    {
+     "text": "Then the wind finally drops. The sea goes calm and blue again, as if nothing has happened.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,520) scale(1.3)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-16 40 L-16 -200 L-6 -230 L4 -205 L12 -240 L16 -200 L16 40Z\" fill=\"#5a3a22\"/><path d=\"M-120 -150 L110 -130\" stroke=\"#4a3020\" stroke-width=\"14\"/><path d=\"M-120 -150 L-150 -128 M110 -130 L150 -150\" stroke=\"#4a3020\" stroke-width=\"10\"/><path d=\"M-110 -146 Q-60 -60 -20 -40 M100 -132 Q60 -60 20 -40\" stroke=\"#c8b89a\" stroke-width=\"4\" fill=\"none\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "sailor2",
+        "x": 520,
+        "y": 690,
+        "s": 0.85,
+        "face": "sad",
+        "pose": "cling",
+        "flip": false
+       },
+       {
+        "k": "p",
+        "role": "sailor",
+        "x": 750,
+        "y": 695,
+        "s": 0.85,
+        "look": {
+         "capc": "#b8322a"
+        },
+        "face": "sad",
+        "pose": "cling",
+        "flip": true
+       },
+       {
+        "k": "p",
+        "role": "you",
+        "x": 610,
+        "y": 640,
+        "s": 0.85,
+        "look": {
+         "coat": "#7a3b2a",
+         "capc": "#d8cbb0",
+         "scarf": "#2f5d8c"
+        },
+        "face": "sad",
+        "pose": "cling",
+        "flip": false
+       },
+       {
+        "k": "p",
+        "role": "kaw",
+        "x": 430,
+        "y": 705,
+        "s": 0.85,
+        "look": {
+         "fur": 0,
+         "coat": "#c8b898"
+        },
+        "face": "sad",
+        "pose": "cling",
+        "flip": false
+       },
+       {
+        "k": "p",
+        "role": "kaw",
+        "x": 840,
+        "y": 710,
+        "s": 0.85,
+        "look": {
+         "fur": 0,
+         "coat": "#c8b898"
+        },
+        "face": "sad",
+        "pose": "cling",
+        "flip": true
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect x=\"-20\" y=\"565\" width=\"1320\" height=\"170\" fill=\"#2f6f8f\"/><path d=\"M-20 565 Q160 555 320 565 T640 565 T960 565 T1300 565\" stroke=\"#d6eef8\" stroke-width=\"5\" fill=\"none\"/></g>"
+       }
+      ],
+      "time": "day",
+      "horizon": 430,
+      "focus": 640
+     }
+    },
+    {
+     "text": "A ship of the fleet comes back, searching. Its crew spots the broken mast, and the five people clinging to it.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "vasa": true,
+        "flags": false,
+        "ports": false,
+        "x": 1040,
+        "y": 470,
+        "s": 0.45,
+        "waterY": 491.6
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(480,520) scale(1.3)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-16 40 L-16 -200 L-6 -230 L4 -205 L12 -240 L16 -200 L16 40Z\" fill=\"#5a3a22\"/><path d=\"M-120 -150 L110 -130\" stroke=\"#4a3020\" stroke-width=\"14\"/><path d=\"M-120 -150 L-150 -128 M110 -130 L150 -150\" stroke=\"#4a3020\" stroke-width=\"10\"/><path d=\"M-110 -146 Q-60 -60 -20 -40 M100 -132 Q60 -60 20 -40\" stroke=\"#c8b89a\" stroke-width=\"4\" fill=\"none\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "sailor2",
+        "x": 360,
+        "y": 690,
+        "s": 0.75,
+        "face": "sad",
+        "pose": "cling",
+        "flip": false
+       },
+       {
+        "k": "p",
+        "role": "sailor",
+        "x": 590,
+        "y": 695,
+        "s": 0.75,
+        "look": {
+         "capc": "#b8322a"
+        },
+        "face": "sad",
+        "pose": "cling",
+        "flip": true
+       },
+       {
+        "k": "p",
+        "role": "you",
+        "x": 450,
+        "y": 640,
+        "s": 0.75,
+        "look": {
+         "coat": "#7a3b2a",
+         "capc": "#d8cbb0",
+         "scarf": "#2f5d8c"
+        },
+        "face": "sad",
+        "pose": "cling",
+        "flip": false
+       },
+       {
+        "k": "p",
+        "role": "kaw",
+        "x": 270,
+        "y": 705,
+        "s": 0.75,
+        "look": {
+         "fur": 0,
+         "coat": "#c8b898"
+        },
+        "face": "sad",
+        "pose": "cling",
+        "flip": false
+       },
+       {
+        "k": "p",
+        "role": "kaw",
+        "x": 680,
+        "y": 710,
+        "s": 0.75,
+        "look": {
+         "fur": 0,
+         "coat": "#c8b898"
+        },
+        "face": "sad",
+        "pose": "cling",
+        "flip": true
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect x=\"-20\" y=\"565\" width=\"1320\" height=\"170\" fill=\"#2f6f8f\"/><path d=\"M-20 565 Q160 555 320 565 T640 565 T960 565 T1300 565\" stroke=\"#d6eef8\" stroke-width=\"5\" fill=\"none\"/></g>"
+       }
+      ],
+      "time": "day",
+      "horizon": 430,
+      "bubble": {
+       "text": "THERE!",
+       "x": 1000,
+       "y": 210
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "They are the only survivors of the Atocha. Five, out of two hundred and sixty-five.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "count",
+        "to": 5,
+        "at": 0.3,
+        "dur": 1,
+        "fs": 150,
+        "y": 300
+       },
+       {
+        "k": "text",
+        "text": "OUT OF 265",
+        "fs": 70,
+        "y": 440,
+        "c": "#e8c14a",
+        "at": "@out"
+       }
+      ],
+      "color": "#1e2a3a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "The rescuers try to reach the treasure. But they can't break open the hatches. And fifty-five feet is too deep for divers to work.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,520) scale(1.2)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-16 40 L-16 -200 L-6 -230 L4 -205 L12 -240 L16 -200 L16 40Z\" fill=\"#5a3a22\"/><path d=\"M-120 -150 L110 -130\" stroke=\"#4a3020\" stroke-width=\"14\"/><path d=\"M-120 -150 L-150 -128 M110 -130 L150 -150\" stroke=\"#4a3020\" stroke-width=\"10\"/><path d=\"M-110 -146 Q-60 -60 -20 -40 M100 -132 Q60 -60 20 -40\" stroke=\"#c8b89a\" stroke-width=\"4\" fill=\"none\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect x=\"-20\" y=\"565\" width=\"1320\" height=\"170\" fill=\"#2f6f8f\"/><path d=\"M-20 565 Q160 555 320 565 T640 565 T960 565 T1300 565\" stroke=\"#d6eef8\" stroke-width=\"5\" fill=\"none\"/></g>"
+       },
+       {
+        "k": "longboat",
+        "x": 860,
+        "y": 560,
+        "s": 0.9,
+        "n": 4,
+        "sail": false
+       },
+       {
+        "k": "text",
+        "text": "TOO DEEP",
+        "fs": 80,
+        "y": 150,
+        "at": "@deep"
+       }
+      ],
+      "time": "day",
+      "horizon": 430,
+      "focus": 700
+     }
+    },
+    {
+     "text": "They mark the spot, and sail away for help.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#2f5a7a\"/><g transform=\"translate(0,-130)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\" fill=\"#d9c99a\"><path d=\"M720 -20 L1060 -20 Q1080 120 1000 220 Q950 300 900 330 Q860 320 850 250 Q820 150 720 -20Z\"/><path d=\"M-20 600 Q200 560 420 580 Q700 560 900 600 Q1100 620 1300 580 L1300 740 L-20 740Z\"/></g><ellipse cx=\"870\" cy=\"360\" rx=\"22\" ry=\"9\" fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"830\" cy=\"382\" rx=\"20\" ry=\"9\" fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"780\" cy=\"400\" rx=\"24\" ry=\"9\" fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"725\" cy=\"414\" rx=\"22\" ry=\"9\" fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"670\" cy=\"424\" rx=\"20\" ry=\"9\" fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"615\" cy=\"430\" rx=\"18\" ry=\"9\" fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"560\" cy=\"434\" rx=\"22\" ry=\"9\" fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"500\" cy=\"440\" rx=\"16\" ry=\"9\" fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><g fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"><circle cx=\"420\" cy=\"446\" r=\"12\"/><circle cx=\"398\" cy=\"440\" r=\"9\"/><circle cx=\"440\" cy=\"440\" r=\"8\"/></g><g font-weight=\"bold\" fill=\"#f3efe6\" font-size=\"28\" stroke=\"#1a1a1a\" stroke-width=\"6\" paint-order=\"stroke\"><text x=\"800\" y=\"230\">FLORIDA</text><text x=\"520\" y=\"690\">CUBA</text><text x=\"530\" y=\"400\" font-size=\"22\">FLORIDA KEYS</text><text x=\"460\" y=\"630\" font-size=\"22\">HAVANA</text></g><circle cx=\"520\" cy=\"598\" r=\"10\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><text x=\"402\" y=\"486\" font-size=\"50\" font-weight=\"bold\" fill=\"#e8c14a\" stroke=\"#1a1a1a\" stroke-width=\"4\" paint-order=\"stroke\">X</text></g></g>"
+       }
+      ],
+      "color": "#2f5a7a",
+      "focus": 520
+     }
+    },
+    {
+     "text": "Then, on October fifth, a second hurricane hits the same waters. It rips the wreck apart and scatters it for miles.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "rocks",
+        "x": 640,
+        "y": 580,
+        "s": 0.9,
+        "n": 4
+       }
+      ],
+      "time": "night",
+      "storm": 3,
+      "fx": [
+       "rain",
+       "lightning",
+       "wind"
+      ],
+      "horizon": 430,
+      "badge": [
+       "OCT 5, 1622",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "When the salvagers come back, the mast is gone. The Atocha has vanished.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "text",
+        "text": "GONE",
+        "fs": 140,
+        "y": 300,
+        "at": 0.6
+       }
+      ],
+      "time": "day",
+      "horizon": 430,
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "1626  ·  THE DIVER",
+   "yt_chapter": "1626: Juan Bañon, the diver",
+   "scenes": [
+    {
+     "text": "Spain won't give up on its silver. In 1626, an officer named Francisco Nuñez Melián takes charge of the salvage.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "captain28",
+        "x": 640,
+        "y": 650,
+        "s": 1.15,
+        "look": {
+         "coat": "#6a2a22",
+         "hair": "#2a2018"
+        },
+        "face": "stern",
+        "pose": "point"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "1626",
+       "FLORIDA KEYS"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "His divers are enslaved men. They go down beside a metal diving bell, lowered from a boat, with a pocket of air trapped inside.",
+     "v": {
+      "bg": "underwater",
+      "items": [
+       {
+        "k": "bell",
+        "x": 640,
+        "y": 330,
+        "y0": 60,
+        "dur": 3,
+        "s": 1
+       },
+       {
+        "k": "p",
+        "role": "kaw",
+        "x": 900,
+        "y": 420,
+        "s": 0.7,
+        "look": {
+         "fur": 0,
+         "coat": "#e6dcc4",
+         "hair": "#1f1a14"
+        },
+        "face": "calm",
+        "pose": "armsup"
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "It's exhausting, dangerous work. Many of the divers die. The Spanish account books list their deaths as expenses.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "paper",
+        "x": 640,
+        "y": 340,
+        "title": "EXPENSES",
+        "sub": "1626",
+        "fs": 56,
+        "at": 0.4
+       }
+      ],
+      "color": "#2a2a30",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Melián makes a promise. The first diver to bring up a silver bar will win his freedom.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "captain28",
+        "x": 500,
+        "y": 650,
+        "s": 1.05,
+        "look": {
+         "coat": "#6a2a22",
+         "hair": "#2a2018"
+        },
+        "face": "stern",
+        "pose": "point"
+       },
+       {
+        "k": "p",
+        "role": "kaw",
+        "x": 820,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "fur": 0,
+         "coat": "#e6dcc4",
+         "hair": "#1f1a14"
+        },
+        "face": "look"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "FREEDOM!",
+       "x": 500,
+       "y": 200
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "One of the divers is Juan Bañon. He's about forty, an enslaved Black man, sent from New Spain, today's Mexico.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "kaw",
+        "x": 640,
+        "y": 650,
+        "s": 1.15,
+        "look": {
+         "fur": 0,
+         "coat": "#e6dcc4",
+         "hair": "#1f1a14"
+        },
+        "face": "stern"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "JUAN BAÑON",
+       "x": 640,
+       "y": 190
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "In 1626, Bañon comes up from the bottom holding a silver bar. Not from the Atocha, but from her sister ship, the Santa Margarita.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "p",
+        "role": "kaw",
+        "x": 640,
+        "y": 690,
+        "s": 1,
+        "look": {
+         "fur": 0,
+         "coat": "#e6dcc4",
+         "hair": "#1f1a14"
+        },
+        "face": "happy",
+        "pose": "armsup"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect x=\"-20\" y=\"570\" width=\"1320\" height=\"170\" fill=\"#2f6f8f\"/><path d=\"M-20 570 Q160 560 320 570 T640 570 T960 570 T1300 570\" stroke=\"#d6eef8\" stroke-width=\"5\" fill=\"none\"/></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,380) scale(1.4)\"><path d=\"M-70 0 l16 -26 l108 0 l16 26 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M-44 -18 l80 0\" stroke=\"#f4f6f8\" stroke-width=\"5\"/></g>"
+       }
+      ],
+      "time": "day",
+      "horizon": 430,
+      "focus": 640
+     }
+    },
+    {
+     "text": "The Crown keeps the promise, slowly. In 1630, four years later, Juan Bañon's freedom is approved.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "paper",
+        "x": 640,
+        "y": 340,
+        "title": "FREE",
+        "sub": "Juan Bañon · 1630",
+        "fs": 72,
+        "at": 0.4
+       }
+      ],
+      "color": "#2f4a6a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Melián's men recover silver from the Santa Margarita for years. But the Atocha? Spain searches for sixty years, and never finds her.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "count",
+        "to": 60,
+        "post": " YEARS",
+        "at": 0.3,
+        "dur": 1.4,
+        "fs": 100,
+        "y": 280
+       },
+       {
+        "k": "text",
+        "text": "NEVER FOUND",
+        "fs": 70,
+        "y": 430,
+        "c": "#e8c14a",
+        "at": "@never"
+       }
+      ],
+      "color": "#1e2a3a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Her silver lies under the sand, forgotten, for more than three centuries.",
+     "v": {
+      "bg": "underwater",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><path d=\"M-20 620 Q300 590 640 615 Q960 640 1300 600 L1300 740 L-20 740Z\" fill=\"#c9b890\" stroke=\"#1a1a1a\" stroke-width=\"5\"/></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,600) scale(1)\"><path d=\"M-111 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-93 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-19 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M55 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-75 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-57 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-1 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M17 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M73 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M91 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/></g>"
+       }
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "1969  ·  TODAY'S THE DAY",
+   "yt_chapter": "1969: Today's the day",
+   "scenes": [
+    {
+     "text": "1969. Florida. A former chicken farmer from California, now a treasure hunter, sets out to find the Atocha. His name is Mel Fisher.",
+     "v": {
+      "bg": "tropic",
+      "items": [
+       {
+        "k": "p",
+        "role": "modern",
+        "x": 640,
+        "y": 650,
+        "s": 1.15,
+        "look": {
+         "coat": "#e8e0c8",
+         "hair": "#c8c8c8",
+         "beard": 0
+        },
+        "face": "happy"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "1969",
+       "FLORIDA KEYS"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Every morning, he tells his crew the same three words. Today's the day!",
+     "v": {
+      "bg": "tropic",
+      "items": [
+       {
+        "k": "p",
+        "role": "modern",
+        "x": 560,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "coat": "#e8e0c8",
+         "hair": "#c8c8c8",
+         "beard": 0
+        },
+        "face": "happy",
+        "pose": "armsup"
+       },
+       {
+        "k": "p",
+        "role": "modern",
+        "x": 840,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#2f5d8c",
+         "hair": "#8a6a3a"
+        },
+        "face": "happy"
+       }
+      ],
+      "time": "dawn",
+      "bubble": {
+       "text": "TODAY'S THE DAY!",
+       "x": 600,
+       "y": 190
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "But for years, the day doesn't come. Most searchers have been looking near the Matecumbe Keys, far to the east.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#2f5a7a\"/><g transform=\"translate(0,-130)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\" fill=\"#d9c99a\"><path d=\"M720 -20 L1060 -20 Q1080 120 1000 220 Q950 300 900 330 Q860 320 850 250 Q820 150 720 -20Z\"/><path d=\"M-20 600 Q200 560 420 580 Q700 560 900 600 Q1100 620 1300 580 L1300 740 L-20 740Z\"/></g><ellipse cx=\"870\" cy=\"360\" rx=\"22\" ry=\"9\" fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"830\" cy=\"382\" rx=\"20\" ry=\"9\" fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"780\" cy=\"400\" rx=\"24\" ry=\"9\" fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"725\" cy=\"414\" rx=\"22\" ry=\"9\" fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"670\" cy=\"424\" rx=\"20\" ry=\"9\" fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"615\" cy=\"430\" rx=\"18\" ry=\"9\" fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"560\" cy=\"434\" rx=\"22\" ry=\"9\" fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"500\" cy=\"440\" rx=\"16\" ry=\"9\" fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><g fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"><circle cx=\"420\" cy=\"446\" r=\"12\"/><circle cx=\"398\" cy=\"440\" r=\"9\"/><circle cx=\"440\" cy=\"440\" r=\"8\"/></g><g font-weight=\"bold\" fill=\"#f3efe6\" font-size=\"28\" stroke=\"#1a1a1a\" stroke-width=\"6\" paint-order=\"stroke\"><text x=\"800\" y=\"230\">FLORIDA</text><text x=\"520\" y=\"690\">CUBA</text><text x=\"530\" y=\"400\" font-size=\"22\">FLORIDA KEYS</text><text x=\"460\" y=\"630\" font-size=\"22\">HAVANA</text></g><circle cx=\"520\" cy=\"598\" r=\"10\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><circle cx=\"770\" cy=\"402\" r=\"60\" fill=\"none\" stroke=\"#e8c14a\" stroke-width=\"6\" stroke-dasharray=\"14 10\"/><text x=\"740\" y=\"330\" font-size=\"60\" font-weight=\"bold\" fill=\"#e8c14a\" stroke=\"#1a1a1a\" stroke-width=\"4\" paint-order=\"stroke\">?</text></g></g>"
+       }
+      ],
+      "color": "#2f5a7a",
+      "focus": 700
+     }
+    },
+    {
+     "text": "Then a historian, Eugene Lyon, goes to Seville, in Spain, to the great archive of Spain's empire.",
+     "v": {
+      "bg": "desk",
+      "items": [
+       {
+        "k": "p",
+        "role": "prof",
+        "x": 560,
+        "y": 650,
+        "s": 1.1,
+        "face": "calm",
+        "pose": "write"
+       },
+       {
+        "k": "paper",
+        "x": 900,
+        "y": 330,
+        "title": "1626",
+        "sub": "Archive of the Indies",
+        "fs": 50,
+        "at": 0.8,
+        "s": 0.8
+       }
+      ],
+      "badge": [
+       "1970",
+       "SEVILLE"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "In Melián's old salvage reports, he finds the clue. The wreck lies near a group of islands called the Marquesas Keys.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#2f5a7a\"/><g transform=\"translate(0,-130)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\" fill=\"#d9c99a\"><path d=\"M720 -20 L1060 -20 Q1080 120 1000 220 Q950 300 900 330 Q860 320 850 250 Q820 150 720 -20Z\"/><path d=\"M-20 600 Q200 560 420 580 Q700 560 900 600 Q1100 620 1300 580 L1300 740 L-20 740Z\"/></g><ellipse cx=\"870\" cy=\"360\" rx=\"22\" ry=\"9\" fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"830\" cy=\"382\" rx=\"20\" ry=\"9\" fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"780\" cy=\"400\" rx=\"24\" ry=\"9\" fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"725\" cy=\"414\" rx=\"22\" ry=\"9\" fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"670\" cy=\"424\" rx=\"20\" ry=\"9\" fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"615\" cy=\"430\" rx=\"18\" ry=\"9\" fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"560\" cy=\"434\" rx=\"22\" ry=\"9\" fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><ellipse cx=\"500\" cy=\"440\" rx=\"16\" ry=\"9\" fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><g fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"3\"><circle cx=\"420\" cy=\"446\" r=\"12\"/><circle cx=\"398\" cy=\"440\" r=\"9\"/><circle cx=\"440\" cy=\"440\" r=\"8\"/></g><g font-weight=\"bold\" fill=\"#f3efe6\" font-size=\"28\" stroke=\"#1a1a1a\" stroke-width=\"6\" paint-order=\"stroke\"><text x=\"800\" y=\"230\">FLORIDA</text><text x=\"520\" y=\"690\">CUBA</text><text x=\"530\" y=\"400\" font-size=\"22\">FLORIDA KEYS</text><text x=\"460\" y=\"630\" font-size=\"22\">HAVANA</text></g><circle cx=\"520\" cy=\"598\" r=\"10\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><text x=\"402\" y=\"486\" font-size=\"50\" font-weight=\"bold\" fill=\"#e8c14a\" stroke=\"#1a1a1a\" stroke-width=\"4\" paint-order=\"stroke\">X</text></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "MARQUESAS KEYS",
+        "fs": 56,
+        "y": 120,
+        "at": "@Marquesas",
+        "c": "#e8c14a"
+       }
+      ],
+      "color": "#2f5a7a",
+      "focus": 520
+     }
+    },
+    {
+     "text": "Fisher moves his search. In 1973, his divers bring up three silver bars. Their numbers match the Atocha's cargo list.",
+     "v": {
+      "bg": "underwater",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><path d=\"M-20 620 Q300 590 640 615 Q960 640 1300 600 L1300 740 L-20 740Z\" fill=\"#c9b890\" stroke=\"#1a1a1a\" stroke-width=\"5\"/></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,600) scale(1.1)\"><path d=\"M-111 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-93 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-19 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M55 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/></g>"
+       },
+       {
+        "k": "p",
+        "role": "diver",
+        "x": 900,
+        "y": 380,
+        "s": 0.75,
+        "face": "happy",
+        "pose": "armsup"
+       },
+       {
+        "k": "text",
+        "text": "IT MATCHES!",
+        "fs": 64,
+        "y": 140,
+        "at": "@match"
+       }
+      ],
+      "badge": [
+       "1973",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "In 1975, his son Dirk finds five bronze cannons, marked as the Atocha's own.",
+     "v": {
+      "bg": "underwater",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><path d=\"M-20 620 Q300 590 640 615 Q960 640 1300 600 L1300 740 L-20 740Z\" fill=\"#c9b890\" stroke=\"#1a1a1a\" stroke-width=\"5\"/></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,600) scale(0.9)\"><g transform=\"translate(-200,0) rotate(-8)\"><rect x=\"-90\" y=\"-20\" width=\"180\" height=\"40\" rx=\"18\" fill=\"#7a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><circle cx=\"-90\" cy=\"0\" r=\"16\" fill=\"#7a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/></g><g transform=\"translate(0,20) rotate(5)\"><rect x=\"-90\" y=\"-20\" width=\"180\" height=\"40\" rx=\"18\" fill=\"#7a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><circle cx=\"-90\" cy=\"0\" r=\"16\" fill=\"#7a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/></g><g transform=\"translate(200,-4) rotate(12)\"><rect x=\"-90\" y=\"-20\" width=\"180\" height=\"40\" rx=\"18\" fill=\"#7a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><circle cx=\"-90\" cy=\"0\" r=\"16\" fill=\"#7a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/></g><g transform=\"translate(-90,60) rotate(-2)\"><rect x=\"-90\" y=\"-20\" width=\"180\" height=\"40\" rx=\"18\" fill=\"#7a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><circle cx=\"-90\" cy=\"0\" r=\"16\" fill=\"#7a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/></g><g transform=\"translate(110,64) rotate(3)\"><rect x=\"-90\" y=\"-20\" width=\"180\" height=\"40\" rx=\"18\" fill=\"#7a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><circle cx=\"-90\" cy=\"0\" r=\"16\" fill=\"#7a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "diver",
+        "x": 940,
+        "y": 360,
+        "s": 0.75,
+        "face": "happy"
+       }
+      ],
+      "badge": [
+       "1975",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "A few days later, Dirk's boat capsizes in the night. Dirk, his wife Angel, and diver Rick Gage are lost.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "text",
+        "text": "DIRK · ANGEL · RICK",
+        "fs": 64,
+        "y": 340,
+        "at": 0.4
+       }
+      ],
+      "color": "#1a1a1e",
+      "badge": [
+       "JULY 20, 1975",
+       null
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Your choice, if you're Mel Fisher. Your son is gone. Do you stop? Or do you keep looking?",
+     "v": {
+      "bg": "tropic",
+      "items": [
+       {
+        "k": "p",
+        "role": "modern",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "coat": "#e8e0c8",
+         "hair": "#c8c8c8",
+         "beard": 0
+        },
+        "face": "sad"
+       }
+      ],
+      "time": "dusk",
+      "bubble": {
+       "text": "STOP?",
+       "x": 540,
+       "y": 150
+      },
+      "bubble2": {
+       "text": "KEEP GOING?",
+       "x": 760,
+       "y": 290,
+       "at": "@keep",
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Fisher keeps going. He fights the state of Florida in court for the right to the treasure. In 1982, the US Supreme Court rules for him.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,420) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-300 -150 L0 -260 L300 -150Z\" fill=\"#ece5d4\"/><rect x=\"-300\" y=\"-150\" width=\"600\" height=\"30\" fill=\"#ece5d4\"/><rect x=\"-262\" y=\"-120\" width=\"44\" height=\"240\" fill=\"#f3efe6\"/><rect x=\"-162\" y=\"-120\" width=\"44\" height=\"240\" fill=\"#f3efe6\"/><rect x=\"-62\" y=\"-120\" width=\"44\" height=\"240\" fill=\"#f3efe6\"/><rect x=\"38\" y=\"-120\" width=\"44\" height=\"240\" fill=\"#f3efe6\"/><rect x=\"138\" y=\"-120\" width=\"44\" height=\"240\" fill=\"#f3efe6\"/><rect x=\"238\" y=\"-120\" width=\"44\" height=\"240\" fill=\"#f3efe6\"/><rect x=\"-320\" y=\"120\" width=\"640\" height=\"40\" fill=\"#d8d0bc\"/></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "1982",
+        "fs": 80,
+        "y": 110,
+        "at": 0.4,
+        "c": "#e8c14a"
+       }
+      ],
+      "color": "#2f4a6a",
+      "badge": [
+       "1982",
+       "SUPREME COURT"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Year after year, his divers find coins, a gold chain, an anchor. But never the main pile of silver.",
+     "v": {
+      "bg": "underwater",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><path d=\"M-20 620 Q300 590 640 615 Q960 640 1300 600 L1300 740 L-20 740Z\" fill=\"#c9b890\" stroke=\"#1a1a1a\" stroke-width=\"5\"/></g>"
+       },
+       {
+        "k": "coins",
+        "x": 640,
+        "y": 560,
+        "n": 9
+       },
+       {
+        "k": "p",
+        "role": "diver",
+        "x": 640,
+        "y": 360,
+        "s": 0.8,
+        "face": "worry"
+       }
+      ],
+      "badge": [
+       "1975-1985",
+       null
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "JULY 20, 1985  ·  THE MOTHER LODE",
+   "yt_chapter": "July 20, 1985: The mother lode",
+   "scenes": [
+    {
+     "text": "July twentieth, 1985. Ten years to the day since Dirk died. About forty miles west of Key West.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,500) scale(1.1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-240 -10 L240 -10 L210 60 L-220 60Z\" fill=\"#f3efe6\"/><path d=\"M-236 14 L232 14\" stroke=\"#2f5d8c\" stroke-width=\"10\"/><rect x=\"-60\" y=\"-90\" width=\"160\" height=\"80\" fill=\"#f3efe6\"/><rect x=\"-40\" y=\"-76\" width=\"40\" height=\"28\" fill=\"#9cc0d8\"/><rect x=\"20\" y=\"-76\" width=\"40\" height=\"28\" fill=\"#9cc0d8\"/><path d=\"M-200 -10 L-170 -140 L-140 -10\" fill=\"none\" stroke-width=\"7\"/><path d=\"M-170 -140 L-170 -60\" stroke-width=\"3\"/><path d=\"M120 -90 L120 -170\" stroke-width=\"6\"/><text x=\"0\" y=\"45\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\" stroke=\"none\">DAUNTLESS</text></g></g>"
+       }
+      ],
+      "time": "day",
+      "horizon": 440,
+      "badge": [
+       "JULY 20, 1985",
+       "KEY WEST"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Mel's son Kane is captain of the salvage boat Dauntless. Two of his divers go down, fifty-four feet.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "p",
+        "role": "modern",
+        "x": 420,
+        "y": 650,
+        "s": 1.05,
+        "look": {
+         "coat": "#d8662a",
+         "hair": "#6b4a2a",
+         "beard": 1
+        },
+        "face": "calm"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(900,520) scale(0.7)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-240 -10 L240 -10 L210 60 L-220 60Z\" fill=\"#f3efe6\"/><path d=\"M-236 14 L232 14\" stroke=\"#2f5d8c\" stroke-width=\"10\"/><rect x=\"-60\" y=\"-90\" width=\"160\" height=\"80\" fill=\"#f3efe6\"/><rect x=\"-40\" y=\"-76\" width=\"40\" height=\"28\" fill=\"#9cc0d8\"/><rect x=\"20\" y=\"-76\" width=\"40\" height=\"28\" fill=\"#9cc0d8\"/><path d=\"M-200 -10 L-170 -140 L-140 -10\" fill=\"none\" stroke-width=\"7\"/><path d=\"M-170 -140 L-170 -60\" stroke-width=\"3\"/><path d=\"M120 -90 L120 -170\" stroke-width=\"6\"/><text x=\"0\" y=\"45\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\" stroke=\"none\">DAUNTLESS</text></g></g>"
+       }
+      ],
+      "time": "day",
+      "horizon": 440,
+      "focus": 600
+     }
+    },
+    {
+     "text": "On the seabed they see something that looks like a reef. But it isn't coral. It's silver.",
+     "v": {
+      "bg": "underwater",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><path d=\"M-20 620 Q300 590 640 615 Q960 640 1300 600 L1300 740 L-20 740Z\" fill=\"#c9b890\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><g transform=\"translate(640,560) scale(1.2)\"><g transform=\"translate(-260,40) scale(1)\"><path d=\"M-111 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-93 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-19 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M55 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-75 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-57 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-1 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M17 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M73 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M91 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-39 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-21 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M35 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M53 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M109 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M127 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/></g><g transform=\"translate(0,0) scale(1.2)\"><path d=\"M-111 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-93 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-19 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M55 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-75 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-57 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-1 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M17 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M73 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M91 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-39 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-21 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M35 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M53 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M109 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M127 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/></g><g transform=\"translate(250,50) scale(1)\"><path d=\"M-111 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-93 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-19 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M55 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-75 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-57 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-1 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M17 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M73 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M91 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-39 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-21 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M35 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M53 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M109 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M127 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/></g><g transform=\"translate(-120,70) scale(0.9)\"><path d=\"M-111 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-93 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-19 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M55 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-75 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-57 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-1 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M17 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M73 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M91 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-39 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-21 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M35 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M53 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M109 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M127 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/></g><g transform=\"translate(130,80) scale(0.9)\"><path d=\"M-111 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-93 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-19 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M55 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-75 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-57 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-1 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M17 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M73 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M91 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-39 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-21 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M35 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M53 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M109 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M127 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/></g></g><path d=\"M180 640 q-10 -40 6 -80\" stroke=\"#4a7a3a\" stroke-width=\"6\" fill=\"none\"/><path d=\"M300 640 q-10 -40 6 -80\" stroke=\"#4a7a3a\" stroke-width=\"6\" fill=\"none\"/><path d=\"M980 640 q-10 -40 6 -80\" stroke=\"#4a7a3a\" stroke-width=\"6\" fill=\"none\"/><path d=\"M1100 640 q-10 -40 6 -80\" stroke=\"#4a7a3a\" stroke-width=\"6\" fill=\"none\"/></g>"
+       },
+       {
+        "k": "p",
+        "role": "diver",
+        "x": 400,
+        "y": 340,
+        "s": 0.7,
+        "face": "shock"
+       },
+       {
+        "k": "p",
+        "role": "diver",
+        "x": 900,
+        "y": 360,
+        "s": 0.7,
+        "face": "shock",
+        "flip": true
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Kane grabs the radio. Put away the charts. We've found the main pile!",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "modern",
+        "x": 640,
+        "y": 650,
+        "s": 1.15,
+        "look": {
+         "coat": "#d8662a",
+         "hair": "#6b4a2a",
+         "beard": 1
+        },
+        "face": "happy",
+        "pose": "armsup"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "THE MAIN PILE!",
+       "x": 640,
+       "y": 190
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Hundreds of silver bars, stacked where they fell, three hundred and sixty-three years before.",
+     "v": {
+      "bg": "underwater",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><path d=\"M-20 620 Q300 590 640 615 Q960 640 1300 600 L1300 740 L-20 740Z\" fill=\"#c9b890\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><g transform=\"translate(640,560) scale(1.2)\"><g transform=\"translate(-260,40) scale(1)\"><path d=\"M-111 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-93 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-19 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M55 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-75 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-57 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-1 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M17 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M73 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M91 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-39 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-21 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M35 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M53 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M109 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M127 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/></g><g transform=\"translate(0,0) scale(1.2)\"><path d=\"M-111 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-93 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-19 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M55 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-75 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-57 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-1 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M17 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M73 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M91 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-39 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-21 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M35 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M53 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M109 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M127 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/></g><g transform=\"translate(250,50) scale(1)\"><path d=\"M-111 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-93 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-19 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M55 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-75 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-57 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-1 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M17 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M73 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M91 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-39 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-21 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M35 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M53 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M109 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M127 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/></g><g transform=\"translate(-120,70) scale(0.9)\"><path d=\"M-111 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-93 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-19 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M55 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-75 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-57 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-1 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M17 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M73 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M91 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-39 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-21 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M35 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M53 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M109 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M127 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/></g><g transform=\"translate(130,80) scale(0.9)\"><path d=\"M-111 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-93 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-19 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M55 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-75 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-57 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-1 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M17 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M73 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M91 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-39 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-21 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M35 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M53 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M109 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M127 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/></g></g><path d=\"M180 640 q-10 -40 6 -80\" stroke=\"#4a7a3a\" stroke-width=\"6\" fill=\"none\"/><path d=\"M300 640 q-10 -40 6 -80\" stroke=\"#4a7a3a\" stroke-width=\"6\" fill=\"none\"/><path d=\"M980 640 q-10 -40 6 -80\" stroke=\"#4a7a3a\" stroke-width=\"6\" fill=\"none\"/><path d=\"M1100 640 q-10 -40 6 -80\" stroke=\"#4a7a3a\" stroke-width=\"6\" fill=\"none\"/></g>"
+       },
+       {
+        "k": "count",
+        "to": 363,
+        "post": " YEARS",
+        "at": 0.5,
+        "dur": 1.6,
+        "fs": 90,
+        "y": 170
+       }
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "In the first two days, divers bring up more than two hundred bars. Seven tons of silver.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,530) scale(1)\"><g transform=\"translate(-260,40) scale(1)\"><path d=\"M-111 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-93 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-19 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M55 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-75 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-57 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-1 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M17 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M73 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M91 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-39 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-21 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M35 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M53 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M109 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M127 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/></g><g transform=\"translate(0,0) scale(1.2)\"><path d=\"M-111 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-93 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-19 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M55 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-75 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-57 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-1 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M17 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M73 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M91 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-39 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-21 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M35 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M53 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M109 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M127 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/></g><g transform=\"translate(250,50) scale(1)\"><path d=\"M-111 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-93 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-19 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M55 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-75 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-57 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-1 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M17 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M73 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M91 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-39 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-21 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M35 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M53 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M109 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M127 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/></g><g transform=\"translate(-120,70) scale(0.9)\"><path d=\"M-111 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-93 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-19 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M55 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-75 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-57 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-1 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M17 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M73 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M91 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-39 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-21 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M35 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M53 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M109 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M127 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/></g><g transform=\"translate(130,80) scale(0.9)\"><path d=\"M-111 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-93 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-19 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M55 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-75 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-57 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-1 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M17 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M73 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M91 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-39 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-21 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M35 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M53 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M109 -68 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M127 -84 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/></g></g>"
+       },
+       {
+        "k": "count",
+        "to": 200,
+        "pre": "",
+        "post": "+ BARS",
+        "at": 0.4,
+        "dur": 1.4,
+        "fs": 90,
+        "y": 180
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Then gold chains, coins, and emeralds from the mines of Colombia. Estimates of the treasure's value reach four hundred million dollars.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,520) scale(1.3)\"><g transform=\"translate(-90,0) scale(1.2)\"><path d=\"M-30 0 L-18 -26 L18 -26 L30 0 L18 26 L-18 26Z\" fill=\"#2fa86a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M-18 -26 L-8 0 L-18 26 M18 -26 L8 0 L18 26 M-30 0 L30 0\" stroke=\"#9ff0c4\" stroke-width=\"3\" fill=\"none\"/></g><g transform=\"translate(0,-30) scale(1.5)\"><path d=\"M-30 0 L-18 -26 L18 -26 L30 0 L18 26 L-18 26Z\" fill=\"#2fa86a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M-18 -26 L-8 0 L-18 26 M18 -26 L8 0 L18 26 M-30 0 L30 0\" stroke=\"#9ff0c4\" stroke-width=\"3\" fill=\"none\"/></g><g transform=\"translate(90,10) scale(1.1)\"><path d=\"M-30 0 L-18 -26 L18 -26 L30 0 L18 26 L-18 26Z\" fill=\"#2fa86a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M-18 -26 L-8 0 L-18 26 M18 -26 L8 0 L18 26 M-30 0 L30 0\" stroke=\"#9ff0c4\" stroke-width=\"3\" fill=\"none\"/></g><g transform=\"translate(40,50) scale(0.8)\"><path d=\"M-30 0 L-18 -26 L18 -26 L30 0 L18 26 L-18 26Z\" fill=\"#2fa86a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M-18 -26 L-8 0 L-18 26 M18 -26 L8 0 L18 26 M-30 0 L30 0\" stroke=\"#9ff0c4\" stroke-width=\"3\" fill=\"none\"/></g><g transform=\"translate(-40,50) scale(0.9)\"><path d=\"M-30 0 L-18 -26 L18 -26 L30 0 L18 26 L-18 26Z\" fill=\"#2fa86a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M-18 -26 L-8 0 L-18 26 M18 -26 L8 0 L18 26 M-30 0 L30 0\" stroke=\"#9ff0c4\" stroke-width=\"3\" fill=\"none\"/></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "$400 MILLION",
+        "fs": 110,
+        "y": 280,
+        "at": "@four",
+        "c": "#e8c14a"
+       }
+      ],
+      "color": "#1e2a3a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Asked about the cost, Fisher said, notwithstanding the deaths, it was worth it. Not everyone agreed.",
+     "v": {
+      "bg": "tropic",
+      "items": [
+       {
+        "k": "p",
+        "role": "modern",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "coat": "#e8e0c8",
+         "hair": "#c8c8c8",
+         "beard": 0
+        },
+        "face": "calm"
+       }
+      ],
+      "time": "dusk",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Much of the treasure is now in a museum in Key West. And the search goes on. The back of the ship, where the richest cargo was likely kept, has never been found.",
+     "v": {
+      "bg": "museum",
+      "items": [
+       {
+        "k": "gold",
+        "x": 440,
+        "y": 500,
+        "s": 1.3,
+        "n": 6
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(860,520) scale(1.2)\"><path d=\"M-111 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-93 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-19 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M37 0 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M55 -16 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-75 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M-57 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M-1 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M17 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/><path d=\"M73 -34 l14 -22 l52 0 l14 22 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M91 -50 l40 0\" stroke=\"#f4f6f8\" stroke-width=\"4\"/></g>"
+       }
+      ],
+      "badge": [
+       "TODAY",
+       "KEY WEST"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Divers are still bringing up silver. In 2026, they found another bar.",
+     "v": {
+      "bg": "underwater",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><path d=\"M-20 620 Q300 590 640 615 Q960 640 1300 600 L1300 740 L-20 740Z\" fill=\"#c9b890\" stroke=\"#1a1a1a\" stroke-width=\"5\"/></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,600) scale(1.5)\"><path d=\"M-70 0 l16 -26 l108 0 l16 26 Z\" fill=\"#c8ccd2\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M-44 -18 l80 0\" stroke=\"#f4f6f8\" stroke-width=\"5\"/></g>"
+       },
+       {
+        "k": "p",
+        "role": "diver",
+        "x": 880,
+        "y": 380,
+        "s": 0.75,
+        "face": "happy"
+       },
+       {
+        "k": "text",
+        "text": "2026",
+        "fs": 90,
+        "y": 150,
+        "at": 0.5,
+        "c": "#e8c14a"
+       }
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "THE ANSWER",
+   "yt_chapter": "The answer: would you have survived?",
+   "scenes": [
+    {
+     "text": "So. Would you have survived the Atocha?",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 640,
+        "y": 650,
+        "s": 1.15,
+        "look": {
+         "coat": "#7a3b2a",
+         "capc": "#d8cbb0",
+         "scarf": "#2f5d8c"
+        },
+        "face": "worry"
+       }
+      ],
+      "time": "dusk",
+      "badge": [
+       "1622",
+       "THE ANSWER"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Probably not. Of two hundred and sixty-five people, only five lived. Fewer than two in every hundred.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "text",
+        "text": "5 OF 265",
+        "fs": 130,
+        "y": 320,
+        "at": 0.3
+       },
+       {
+        "k": "text",
+        "text": "LIVED",
+        "fs": 70,
+        "y": 450,
+        "c": "#e8c14a",
+        "at": "@lived"
+       }
+      ],
+      "color": "#1e2a3a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "If you'd been below deck when she hit the reef, you'd have had almost no chance.",
+     "v": {
+      "bg": "below",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 640,
+        "y": 640,
+        "s": 1.05,
+        "look": {
+         "coat": "#7a3b2a",
+         "capc": "#d8cbb0",
+         "scarf": "#2f5d8c"
+        },
+        "face": "shock"
+       }
+      ],
+      "fx": [
+       "dark",
+       "shake"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "On deck, at least you'd have had a choice. And the five who lived all made the same one. They didn't swim. They held on.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,520) scale(1.3)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-16 40 L-16 -200 L-6 -230 L4 -205 L12 -240 L16 -200 L16 40Z\" fill=\"#5a3a22\"/><path d=\"M-120 -150 L110 -130\" stroke=\"#4a3020\" stroke-width=\"14\"/><path d=\"M-120 -150 L-150 -128 M110 -130 L150 -150\" stroke=\"#4a3020\" stroke-width=\"10\"/><path d=\"M-110 -146 Q-60 -60 -20 -40 M100 -132 Q60 -60 20 -40\" stroke=\"#c8b89a\" stroke-width=\"4\" fill=\"none\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "sailor2",
+        "x": 520,
+        "y": 690,
+        "s": 0.85,
+        "face": "sad",
+        "pose": "cling",
+        "flip": false
+       },
+       {
+        "k": "p",
+        "role": "sailor",
+        "x": 750,
+        "y": 695,
+        "s": 0.85,
+        "look": {
+         "capc": "#b8322a"
+        },
+        "face": "sad",
+        "pose": "cling",
+        "flip": true
+       },
+       {
+        "k": "p",
+        "role": "you",
+        "x": 610,
+        "y": 640,
+        "s": 0.85,
+        "look": {
+         "coat": "#7a3b2a",
+         "capc": "#d8cbb0",
+         "scarf": "#2f5d8c"
+        },
+        "face": "sad",
+        "pose": "cling",
+        "flip": false
+       },
+       {
+        "k": "p",
+        "role": "kaw",
+        "x": 430,
+        "y": 705,
+        "s": 0.85,
+        "look": {
+         "fur": 0,
+         "coat": "#c8b898"
+        },
+        "face": "sad",
+        "pose": "cling",
+        "flip": false
+       },
+       {
+        "k": "p",
+        "role": "kaw",
+        "x": 840,
+        "y": 710,
+        "s": 0.85,
+        "look": {
+         "fur": 0,
+         "coat": "#c8b898"
+        },
+        "face": "sad",
+        "pose": "cling",
+        "flip": true
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect x=\"-20\" y=\"565\" width=\"1320\" height=\"170\" fill=\"#2f6f8f\"/><path d=\"M-20 565 Q160 555 320 565 T640 565 T960 565 T1300 565\" stroke=\"#d6eef8\" stroke-width=\"5\" fill=\"none\"/></g>"
+       }
+      ],
+      "time": "dawn",
+      "storm": 1,
+      "horizon": 430,
+      "focus": 640
+     }
+    },
+    {
+     "text": "But the best choice of all was made in Havana. Wait for spring. Let the silver be late. A few months of patience, and you'd likely have sailed home.",
+     "v": {
+      "bg": "tropic",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "coat": "#7a3b2a",
+         "capc": "#d8cbb0",
+         "scarf": "#2f5d8c"
+        },
+        "face": "happy"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "WAIT!",
+       "x": 640,
+       "y": 190
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "And that broken mast? It saved five lives. And it was the last anyone saw of the Atocha, for three hundred and sixty-three years.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,520) scale(1.4)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-16 40 L-16 -200 L-6 -230 L4 -205 L12 -240 L16 -200 L16 40Z\" fill=\"#5a3a22\"/><path d=\"M-120 -150 L110 -130\" stroke=\"#4a3020\" stroke-width=\"14\"/><path d=\"M-120 -150 L-150 -128 M110 -130 L150 -150\" stroke=\"#4a3020\" stroke-width=\"10\"/><path d=\"M-110 -146 Q-60 -60 -20 -40 M100 -132 Q60 -60 20 -40\" stroke=\"#c8b89a\" stroke-width=\"4\" fill=\"none\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect x=\"-20\" y=\"565\" width=\"1320\" height=\"170\" fill=\"#2f6f8f\"/><path d=\"M-20 565 Q160 555 320 565 T640 565 T960 565 T1300 565\" stroke=\"#d6eef8\" stroke-width=\"5\" fill=\"none\"/></g>"
+       }
+      ],
+      "time": "dusk",
+      "horizon": 430,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Which would you choose? Sail in September, or wait for spring? Tell me in the comments. And subscribe, for a new true story every day.",
+     "v": {
+      "bg": "tropic",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "coat": "#7a3b2a",
+         "capc": "#d8cbb0",
+         "scarf": "#2f5d8c"
+        },
+        "face": "look"
+       }
+      ],
+      "time": "dusk",
+      "bubble": {
+       "text": "SAIL?",
+       "x": 540,
+       "y": 150
+      },
+      "bubble2": {
+       "text": "WAIT?",
+       "x": 760,
+       "y": 290,
+       "at": 2.4,
+       "tail": "right"
+      },
+      "badge": [
+       "1622",
+       "YOUR CHOICE"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "label": "24 TONS",
+   "footer": "Subscribe: a new true story every day",
+   "title": "You Have 24 Tons of Silver and a Hurricane Is Coming #Shorts",
+   "description": "Havana, September 1622: your Spanish treasure galleon is six weeks late, it's hurricane season, and the King wants his silver. Do you sail, or wait for spring? Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #POV #Shipwreck #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "sail, or wait for spring?",
+     "prompt": null,
+     "src": 18
+    },
+    {
+     "text": "1622. Havana. You're on a Spanish galleon, the Atocha, loaded with twenty-four tons of silver for the King.",
+     "prompt": null,
+     "src": 12
+    },
+    {
+     "text": "The fleet is six weeks late. And it's hurricane season.",
+     "prompt": null,
+     "src": 16
+    },
+    {
+     "text": "The commander sails anyway. Two days later, a hurricane throws your ship onto a reef off Florida.",
+     "prompt": null,
+     "src": 38
+    },
+    {
+     "text": "Of two hundred and sixty-five people, five survive, clinging to one broken mast.",
+     "prompt": null,
+     "src": 46
+    },
+    {
+     "text": "The silver stays lost for three hundred and sixty-three years. So, with a hurricane coming, do you",
+     "prompt": null,
+     "src": 80
+    }
+   ]
+  },
+  {
+   "label": "THE MAST",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+6%",
+   "title": "Your Treasure Ship Hits a Reef at Dawn. Swim, or Hold the Mast? #Shorts",
+   "description": "September 6, 1622: the Spanish galleon Atocha hits a reef off the Florida Keys in a hurricane. 265 people on board, one broken mast above the water. Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #POV #Shipwreck #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "hold on to the mast?",
+     "prompt": null,
+     "src": 44,
+     "fx": 720
+    },
+    {
+     "text": "September sixth, 1622. Before dawn, a hurricane drives your Spanish galleon onto a coral reef off the Florida Keys.",
+     "prompt": null,
+     "src": 37
+    },
+    {
+     "text": "She's so heavy with silver that she sinks in minutes. One broken mast still sticks out of the waves.",
+     "prompt": null,
+     "src": 42
+    },
+    {
+     "text": "Two hundred and sixty-five people were on board. Five reach that mast, and hold on for hours.",
+     "prompt": null,
+     "src": 47
+    },
+    {
+     "text": "When the storm ends, a ship of the fleet finds them. The only survivors.",
+     "prompt": null,
+     "src": 50
+    },
+    {
+     "text": "So, when your ship goes down, do you swim, or",
+     "prompt": null,
+     "src": 46
+    }
+   ]
+  },
+  {
+   "label": "FREEDOM",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+4%",
+   "title": "A Silver Bar Bought This Diver His Freedom #Shorts",
+   "description": "1626, Florida Keys: Spain promised freedom to the first enslaved diver who brought up a silver bar from its sunken treasure fleet. Juan Bañon did it. Full story: {LONG_URL}\n\nAnimated story based on historical accounts. Source: Mel Fisher Maritime Museum, \"Freedom for Enslaved Diver Juan Bañon\".\n\n#History #Shipwreck #Treasure #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "bought his freedom.",
+     "prompt": null,
+     "src": 60
+    },
+    {
+     "text": "1626. Off the Florida Keys, Spain is trying to salvage treasure ships sunk by a hurricane.",
+     "prompt": null,
+     "src": 56
+    },
+    {
+     "text": "The divers are enslaved men, working beside a metal diving bell. Many of them die.",
+     "prompt": null,
+     "src": 57
+    },
+    {
+     "text": "The officer in charge makes a promise. The first diver to bring up a silver bar wins his freedom.",
+     "prompt": null,
+     "src": 59,
+     "fx": 640
+    },
+    {
+     "text": "Juan Bañon, about forty, dives again and again. Then he comes up holding a silver bar.",
+     "prompt": null,
+     "src": 61
+    },
+    {
+     "text": "Four years later, the Crown keeps its word. One bar of silver",
+     "prompt": null,
+     "src": 62
+    }
+   ]
+  },
+  {
+   "label": "GULF STREAM",
+   "footer": "Subscribe: a new true story every day",
+   "standalone": true,
+   "style": "cartoon",
+   "rate": "+8%",
+   "title": "Ben Franklin Asked Why the Mail Ships Were 2 Weeks Late. A Whaler Knew #Shorts",
+   "description": "1768: Benjamin Franklin, running the colonies' mail from London, wanted to know why British mail ships took about two weeks longer to cross the Atlantic. A Nantucket whaling captain, his cousin Timothy Folger, knew why: the Gulf Stream. Newest full story: {LONG_URL}\n\nAnimated story based on historical accounts. Sources: Franklin, \"Maritime Observations\" (1785); Philip Richardson, WHOI (1980); Smithsonian Magazine; Library of Congress.\n\n#History #BenjaminFranklin #Ocean #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "a whaler knew why.",
+     "prompt": null,
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "cummins",
+        "x": 640,
+        "y": 650,
+        "s": 1.15,
+        "look": {
+         "coat": "#3b4a5a"
+        },
+        "face": "happy",
+        "pose": "point"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "THE GULF STREAM",
+       "x": 640,
+       "y": 190
+      },
+      "badge": [
+       "1768",
+       "NANTUCKET"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "1768. Benjamin Franklin runs the American colonies' mail service, from London. Something puzzles him.",
+     "prompt": null,
+     "v": {
+      "bg": "desk",
+      "items": [
+       {
+        "k": "p",
+        "role": "townsman",
+        "x": 640,
+        "y": 650,
+        "s": 1.15,
+        "look": {
+         "hat": null,
+         "wig": "#d8d0c0",
+         "hair": "#d8d0c0",
+         "glasses": 1,
+         "coat": "#6a5a44"
+        },
+        "face": "worry",
+        "pose": "write"
+       }
+      ],
+      "badge": [
+       "1768",
+       "LONDON"
+      ],
+      "bubble": {
+       "text": "WHY SO SLOW?",
+       "x": 640,
+       "y": 190
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "British mail ships take about two weeks longer to reach New York than American merchant ships take to Rhode Island.",
+     "prompt": null,
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "x": 420,
+        "y": 480,
+        "s": 0.55,
+        "sails": "set",
+        "waterY": 504.2
+       },
+       {
+        "k": "ship",
+        "x": 900,
+        "y": 480,
+        "s": 0.45,
+        "sails": "set",
+        "waterY": 499.8,
+        "masts": 2
+       },
+       {
+        "k": "text",
+        "text": "2 WEEKS",
+        "fs": 80,
+        "y": 140,
+        "at": 0.8
+       },
+       {
+        "k": "text",
+        "text": "SLOWER",
+        "fs": 56,
+        "y": 230,
+        "c": "#fff",
+        "at": 1.1
+       }
+      ],
+      "time": "day",
+      "horizon": 440,
+      "focus": 640
+     }
+    },
+    {
+     "text": "His cousin Timothy Folger, a Nantucket whaling captain, explains. A powerful current is running against them.",
+     "prompt": null,
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "p",
+        "role": "townsman",
+        "x": 545,
+        "y": 650,
+        "s": 0.9,
+        "look": {
+         "hat": null,
+         "wig": "#d8d0c0",
+         "hair": "#d8d0c0",
+         "glasses": 1,
+         "coat": "#6a5a44"
+        },
+        "face": "look"
+       },
+       {
+        "k": "p",
+        "role": "cummins",
+        "x": 745,
+        "y": 650,
+        "s": 0.9,
+        "look": {
+         "coat": "#3b4a5a"
+        },
+        "face": "calm",
+        "pose": "point",
+        "flip": true
+       }
+      ],
+      "wall": "#8a6a4a",
+      "time": "day",
+      "bubble": {
+       "text": "A RIVER IN THE SEA",
+       "x": 680,
+       "y": 200
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Whalers had even warned the mail captains. In Franklin's words, they were too wise to listen to simple American fishermen.",
+     "prompt": null,
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "x": 820,
+        "y": 480,
+        "s": 0.6,
+        "sails": "set",
+        "waterY": 506.4
+       },
+       {
+        "k": "longboat",
+        "x": 380,
+        "y": 580,
+        "s": 1,
+        "n": 4,
+        "sail": false
+       }
+      ],
+      "time": "day",
+      "horizon": 440,
+      "bubble": {
+       "text": "TOO WISE!",
+       "x": 820,
+       "y": 200
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "So Franklin printed one of the first charts of the Gulf Stream. Britain's finest captains never figured it out, but",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#2f5a7a\"/><g stroke=\"#1a1a1a\" stroke-width=\"5\" fill=\"#d9c99a\"><path d=\"M-20 -20 L360 -20 Q380 120 320 220 Q260 300 300 380 Q240 480 160 560 L-20 600Z\"/><path d=\"M1300 -20 L1050 -20 Q1000 160 1080 260 Q1020 400 1100 520 Q1200 640 1300 640Z\"/></g><path d=\"M150 620 Q260 470 330 320 Q520 180 800 160 Q960 150 1060 120\" stroke=\"#8fd0ff\" stroke-width=\"40\" fill=\"none\" opacity=\".6\"/><path d=\"M1000 100 L1060 120 L1010 160\" stroke=\"#8fd0ff\" stroke-width=\"10\" fill=\"none\"/><g font-weight=\"bold\" fill=\"#f3efe6\" font-size=\"26\" stroke=\"#1a1a1a\" stroke-width=\"6\" paint-order=\"stroke\"><text x=\"40\" y=\"200\">AMERICA</text><text x=\"1080\" y=\"320\">EUROPE</text></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "GULF STREAM",
+        "fs": 64,
+        "y": 420,
+        "at": 1,
+        "c": "#e8c14a"
+       }
+      ],
+      "color": "#2f5a7a",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "label": "SILVER REEF",
+   "footer": "Subscribe: a new true story every day",
+   "title": "Found After 363 Years Off Key West: A Reef Made of Silver Bars #Shorts",
+   "description": "July 20, 1985: divers looking for the Spanish galleon Atocha, lost in 1622, found a 'reef' 54 feet down, 40 miles west of Key West. It was silver bars. Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #Treasure #KeyWest #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "a reef made of silver.",
+     "prompt": null,
+     "src": 78
+    },
+    {
+     "text": "1622. A Spanish galleon carrying twenty-four tons of silver sinks in a hurricane off the Florida Keys.",
+     "prompt": null,
+     "src": 0
+    },
+    {
+     "text": "Spain searches for sixty years. Nothing.",
+     "prompt": null,
+     "src": 63
+    },
+    {
+     "text": "July twentieth, 1985. Forty miles west of Key West, two divers go down fifty-four feet.",
+     "prompt": null,
+     "src": 77,
+     "fx": 520
+    },
+    {
+     "text": "Their captain grabs the radio. Put away the charts! Hundreds of silver bars, stacked where they fell.",
+     "prompt": null,
+     "src": 79
+    },
+    {
+     "text": "Estimates reach four hundred million dollars. After three hundred and sixty-three years, they'd found",
+     "prompt": null,
+     "src": 82
+    }
+   ]
+  },
+  {
+   "label": "TODAY'S THE DAY",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+6%",
+   "title": "He Said \"Today's the Day\" Every Morning for 16 Years. Then It Was #Shorts",
+   "description": "From 1969, treasure hunter Mel Fisher searched the Florida Keys for the Spanish galleon Atocha, lost in 1622, telling his crew \"Today's the day!\" every morning. In 1985 it was. Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #Treasure #MelFisher #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "Today's the day!",
+     "prompt": null,
+     "src": 66
+    },
+    {
+     "text": "1969. A former chicken farmer named Mel Fisher sets out to find a Spanish treasure galleon, lost off Florida in 1622.",
+     "prompt": null,
+     "src": 65
+    },
+    {
+     "text": "Every morning, he tells his crew the same thing. For years, they find almost nothing.",
+     "prompt": null,
+     "src": 75
+    },
+    {
+     "text": "In 1975, his son Dirk finds the ship's cannons. Days later, Dirk is lost when his boat capsizes.",
+     "prompt": null,
+     "src": 71
+    },
+    {
+     "text": "Ten years to the day later, his other son radios: a reef of silver bars.",
+     "prompt": null,
+     "src": 79
+    },
+    {
+     "text": "Sixteen years, every single morning, the same three words.",
+     "prompt": null,
+     "src": 80
+    }
+   ]
+  }
+ ]
+}

@@ -445,6 +445,20 @@ In the **built-in browser** (`mcp__remote-devices__Claude_Browser__*`), tab on `
 - Shorts list check (12-12): only winner 3-10 days old with 500+ was still the Sherlock Holmes writer (861). The 4 "famous writer" copies
   since then got 4-31 views, so today's standalone copied the mechanism with a much bigger name + an object (JFK + coconut) instead.
 
+**Notes from 2026-12-13 (Atocha 1622, from the 12-12 research notes, everything worked end to end in ~1.5 h):**
+- No new engine pieces. Spanish galleon = ship `vasa: true, flags: false, ports: false` (+ `sails: "set", nsails: 3`). Raw helpers in
+  `episodes/2026-12-13-atocha-1622.build.py`: `MAST` (broken mast stump) + `MASTMEN()` (5 people clinging, mast at y 520 and a sea band at
+  y 565 so heads stay above the caption area), `BARS(n)`/`BIGPILE` (silver ingots), `CHEST`, `EMER` (emeralds), `CANNONS`, `MAPFL()`
+  (Florida Strait map, drawn 130 px higher so Cuba/Havana labels clear the captions), `DAUNTLESS` (1980s salvage boat), `SILVERREEF`, `COURT`.
+  Standalone (Ben Franklin + Gulf Stream) in `*-atocha-standalone.py`; Ben Franklin = role `townsman` with `hat: None, wig, glasses`.
+- The `diver` role is a modern scuba diver: don't use it before the 20th century (17th-century divers = a person with pose `armsup`).
+- Things in the bottom ~70 px of a 1280x720 frame sit under the captions: keep piles, coins and people's heads above y ~600.
+- Voice 93 scenes ≈ 12 min; long render (2 workers) + 6 Shorts in parallel ≈ 45 min. Long + subtitles + 6 scheduled Shorts + pinned
+  comment + related video on all 6 ≈ 25 min. Shorts 5-6 again ended as Rascunho; the 12-06 fix (Editar rascunho → next ×3 → re-paste
+  gcSchedule/finishShort → gcSchedule → `#done-button` → finishShort) worked for both. Related-video option ref stayed `ref_382` on all 6.
+- Shorts list check (12-13): only winner 3-10 days old with 500+ was still the Sherlock Holmes writer (861) → standalone copied the
+  mechanism with Ben Franklin (famous person + an exact number).
+
 The thumbnail upload is skipped automatically until the channel is phone-verified. Once it is verified, the custom thumbnail goes up with the long video.
 
 ### 5. Wrap up

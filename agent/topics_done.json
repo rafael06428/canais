@@ -957,5 +957,64 @@
   "pending": [],
   "copied_formula": "Only 3-10-day winner with 500+: Sherlock Holmes writer (861) -> JFK coconut standalone (famous person + object)",
   "research_next": "agent/research/atocha-1622.md"
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "atocha-1622",
+  "title": "24 Hours on a Spanish Treasure Galleon, 1622: Would You Have Survived?",
+  "long_url": "https://youtu.be/j8LA01JMk7A",
+  "thumb_test": true,
+  "thumb_text": "24 TONS OF SILVER",
+  "subtitles": "published",
+  "pinned_comment": true,
+  "shorts": [
+   {
+    "title": "You Have 24 Tons of Silver and a Hurricane Is Coming",
+    "url": "https://youtube.com/shorts/eprM1lzNL6Y",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-13 14:00",
+    "copied_formula": "You Have 30 Hours on a Ship Carrying 10 Tons of Gold (681): you + exact amount of treasure"
+   },
+   {
+    "title": "Your Treasure Ship Hits a Reef at Dawn. Swim, or Hold the Mast?",
+    "url": "https://youtube.com/shorts/6POB6KtI_bE",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-13 17:30"
+   },
+   {
+    "title": "A Silver Bar Bought This Diver His Freedom",
+    "url": "https://youtube.com/shorts/yLVtWnLe_2w",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-13 21:00"
+   },
+   {
+    "title": "Ben Franklin Asked Why the Mail Ships Were 2 Weeks Late. A Whaler Knew",
+    "url": "https://youtube.com/shorts/ed8BV7ptPk4",
+    "style": "cartoon",
+    "kind": "standalone",
+    "publish_at": "2026-12-14 00:30",
+    "story": "Franklin (deputy postmaster, 1768) asked why Falmouth mail packets were ~2 weeks slower; cousin Timothy Folger, Nantucket whaler, explained the Gulf Stream; Franklin-Folger chart ~1769",
+    "copied_formula": "The Sherlock Holmes Writer Who Invented a Ghost Ship Survivor (861): famous person secretly tied to a sea story"
+   },
+   {
+    "title": "Found After 363 Years Off Key West: A Reef Made of Silver Bars",
+    "url": "https://youtube.com/shorts/f2PmTJryyG0",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-14 04:00",
+    "copied_formula": "Found With a Homemade Tube (722): found after N years"
+   },
+   {
+    "title": "He Said \"Today's the Day\" Every Morning for 16 Years. Then It Was",
+    "url": "https://youtube.com/shorts/hsknZFgD1aQ",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-14 07:30"
+   }
+  ],
+  "pending": []
  }
 ]
