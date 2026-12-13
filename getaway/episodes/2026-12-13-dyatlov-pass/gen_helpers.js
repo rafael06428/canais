@@ -1,0 +1,10 @@
+const OR = s => `<span style="color:#ff6b3d">${s}</span>`;
+const CY = s => `<span style="color:#7fd6ff">${s}</span>`;
+const CAP = (id, x, y, txt) => MO(id, x, y, 26, txt, 'color:#9dbccd;letter-spacing:3px');
+function shake(id, t, a, d = .5, amp = 10) { const el = $(id); if (t < a || t > a + d) return; const k = 1 - (t - a) / d; el.style.transform += ` translate(${Math.sin(t * 80) * amp * k}px,0)`; }
+const QUOTEP = (id, x, y, w, h, label, fs = 60) => P(id, x, y, w, h, `<div class="quote" id="${id}t" style="position:absolute;left:44px;top:40px;right:44px;font-size:${fs}px"></div><div class="lbl26" style="position:absolute;left:44px;bottom:30px;color:#ff6b3d">${label}</div>`);
+function osc(id, t, a, amp = 40, f = 1.4, ang = 0) { const el = $(id); if (t < a) return; const k = Math.sin((t - a) * f * Math.PI) * amp; const r = ang * Math.PI / 180; el.style.transform += ` translate(${Math.sin(r) * k}px,${-Math.cos(r) * k}px)`; }
+const CHIPR = (id, x, y, txt, col = '#e6f1f6', fs = 40) => `<div class="abs anton" id="${id}" style="left:${x}px;top:${y}px;font-size:${fs}px;padding:10px 26px;border:4px solid ${col};border-radius:14px;color:${col};white-space:nowrap;background:rgba(6,19,31,.75)">${txt}</div>`;
+const STK = (id, x, y, fs, txt, ex = '') => `<div class="abs anton" id="${id}" style="left:${x}px;top:${y}px;font-size:${fs}px;line-height:1.05;white-space:nowrap;${ex}">${txt}<div class="strike" id="${id}k"></div></div>`;
+const SEARCH = (id, x, y, w) => P(id, x, y, w, 130, `<svg style="position:absolute;left:34px;top:36px" width="58" height="58" viewBox="0 0 58 58"><circle cx="24" cy="24" r="18" fill="none" stroke="#9dbccd" stroke-width="6"/><line x1="37" y1="37" x2="54" y2="54" stroke="#9dbccd" stroke-width="7" stroke-linecap="round"/></svg><div class="abs" id="${id}t" style="left:120px;top:30px;font-size:62px;font-family:Inter;font-weight:600"></div>`);
+function spin(id, t, a, speed = 40) { const el = $(id); el.style.transform += ` rotate(${Math.max(0, t - a) * speed}deg)`; }

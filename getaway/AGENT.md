@@ -243,3 +243,10 @@ AI line, 3 hashtags (#Shorts #TrueCrime #<Topic>).
   because it seeks fresh): the cold-open ship spun wildly. Always start the run with `$(id).style.transform = ''` for such elements (or pop them first);
   fixed by re-rendering only frames 0-480 with `render_range.cjs` + `assemble.sh`. Same bug in native Shorts hooks (h2/h4/h0). Long render 8:50 at
   2 workers took ~45 min with 3 Shorts rendering in parallel. Cartoon POV big text: fs 34 still clips 13-letter words in the 405 px crop; keep ≤ 10 letters.
+- 2026-12-13 (Dyatlov Pass run): all 5 scheduled on the first try (gcPrep -> screenshot -> gcFinish, same tab, navigate ?d=ud + click + paste for each
+  item; the 4 Shorts used a gcPrep without the thumbnail block). Took Dyatlov Pass before Victor Lustig (analyst rule 2). Question comment posted and
+  pinned on the Mary Celeste long at ~8:20 and Studio switched back right after; uploads at ~9:08-9:20. Schematic slope cross-section `SLOPE(id,x,y,sc)`
+  (tent on a cut ledge, wind-drifted pile, slab + crack, hidden steeper terrain, angle arc, 24 footprints `prints()`, 3 markers, pine + fire) and a
+  north-Urals map `UMAP()` are in `episodes/2026-12-13-dyatlov-pass/scenes_long.js` (also used in native Shorts via shorts/helpers.js).
+  Cartoon POV: editing build.py needs `cartoon.py <dir> data` again before `shorts` (otherwise the old scene data is rendered); bg "andes"
+  (snowy peaks), "maine" with `road` + `prints` for footprints in snow, item `tent`, fx `snow`. Long 9:18 rendered in ~30 min with Shorts in parallel.

@@ -1,0 +1,285 @@
+{
+ "slug": "dyatlov-pov",
+ "title": "The Getaway Case",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "chapters": [],
+ "style": "cartoon",
+ "shorts": [
+  {
+   "label": "CUT FROM INSIDE",
+   "footer": "Full story: Dyatlov Pass",
+   "standalone": true,
+   "style": "cartoon",
+   "rate": "+10%",
+   "blocks": [
+    {
+     "text": "and it was cut open, from the inside.",
+     "prompt": null,
+     "v": {
+      "bg": "andes",
+      "items": [
+       {
+        "k": "tent",
+        "x": 760,
+        "y": 640,
+        "s": 1.0
+       },
+       {
+        "k": "raw",
+        "svg": "<path d=\"M742 520 L756 556 L744 582 L760 610\" fill=\"none\" stroke=\"#b8322a\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+       },
+       {
+        "k": "p",
+        "role": "you",
+        "x": 470,
+        "y": 650,
+        "s": 1.1,
+        "face": "shock",
+        "pose": "armsup"
+       },
+       {
+        "k": "text",
+        "text": "CUT OPEN",
+        "fs": 40,
+        "y": 180,
+        "c": "#ff6a4a",
+        "at": 0
+       }
+      ],
+      "focus": 620,
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "badge": [
+       "FEB 26, 1959",
+       "URAL MOUNTAINS"
+      ]
+     }
+    },
+    {
+     "text": "POV: It's February 26, 1959. You're a student volunteer, searching the Ural Mountains for nine missing hikers.",
+     "prompt": null,
+     "v": {
+      "bg": "andes",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 520,
+        "y": 650,
+        "s": 1.1,
+        "face": "calm",
+        "pose": "walk",
+        "dx": 180,
+        "dxDur": 6
+       },
+       {
+        "k": "p",
+        "role": "modern",
+        "x": 400,
+        "y": 650,
+        "s": 1.0,
+        "pose": "walk",
+        "dx": 180,
+        "dxDur": 6
+       },
+       {
+        "k": "count",
+        "to": 9,
+        "post": " MISSING",
+        "at": 3.5,
+        "dur": 1.2
+       }
+      ],
+      "focus": 600,
+      "time": "grey",
+      "fx": [
+       "snow",
+       "wind"
+      ],
+      "badge": [
+       "FEB 26, 1959",
+       "URAL MOUNTAINS"
+      ]
+     }
+    },
+    {
+     "text": "On a snowy slope, you spot something. A tent, half buried in snow.",
+     "prompt": null,
+     "v": {
+      "bg": "andes",
+      "items": [
+       {
+        "k": "tent",
+        "x": 730,
+        "y": 640,
+        "s": 0.9
+       },
+       {
+        "k": "raw",
+        "svg": "<path d=\"M560 640 Q600 540 680 560 Q760 520 830 580 Q880 600 900 640 Z\" fill=\"#f3f6f8\" stroke=\"#1a1a1a\" stroke-width=\"4\"/>"
+       },
+       {
+        "k": "p",
+        "role": "you",
+        "x": 420,
+        "y": 650,
+        "s": 1.1,
+        "face": "look",
+        "pose": "point"
+       }
+      ],
+      "focus": 600,
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "bubble": {
+       "text": "Over there!",
+       "x": 470,
+       "y": 270,
+       "at": 1.4,
+       "tail": "left"
+      }
+     }
+    },
+    {
+     "text": "Inside are their boots, their coats, their food. But nobody.",
+     "prompt": null,
+     "v": {
+      "bg": "black",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 420,
+        "y": 650,
+        "s": 1.1,
+        "face": "worry",
+        "pose": "hold"
+       },
+       {
+        "k": "text",
+        "text": "BOOTS",
+        "fs": 40,
+        "y": 170,
+        "c": "#e8eef2",
+        "at": 0.9
+       },
+       {
+        "k": "text",
+        "text": "COATS",
+        "fs": 40,
+        "y": 240,
+        "c": "#e8eef2",
+        "at": 1.7
+       },
+       {
+        "k": "text",
+        "text": "FOOD",
+        "fs": 40,
+        "y": 310,
+        "c": "#e8eef2",
+        "at": 2.4
+       },
+       {
+        "k": "text",
+        "text": "NOBODY",
+        "fs": 44,
+        "y": 400,
+        "c": "#ff6a4a",
+        "at": 3.1
+       },
+       {
+        "k": "lantern",
+        "x": 700,
+        "y": 520
+       }
+      ],
+      "focus": 560,
+      "color": "#3a3228"
+     }
+    },
+    {
+     "text": "Below it, footprints. In socks, in one boot, in bare feet. They lead down toward the forest.",
+     "prompt": null,
+     "v": {
+      "bg": "maine",
+      "items": [
+       {
+        "k": "p",
+        "role": "you",
+        "x": 560,
+        "y": 650,
+        "s": 1.1,
+        "face": "look",
+        "pose": "kneel"
+       }
+      ],
+      "focus": 640,
+      "time": "grey",
+      "road": true,
+      "prints": [
+       640,
+       610,
+       1180,
+       480
+      ],
+      "printsAt": 0.6,
+      "fx": [
+       "snow"
+      ],
+      "bubble": {
+       "text": "Bare feet?",
+       "x": 600,
+       "y": 270,
+       "at": 2.6,
+       "tail": "left"
+      }
+     }
+    },
+    {
+     "text": "You go back to the tent and look closer at the side wall. It wasn't torn by the wind,",
+     "prompt": null,
+     "v": {
+      "bg": "andes",
+      "items": [
+       {
+        "k": "tent",
+        "x": 660,
+        "y": 660,
+        "s": 1.9
+       },
+       {
+        "k": "raw",
+        "svg": "<path d=\"M640 330 L672 410 L646 470 L680 560\" fill=\"none\" stroke=\"#b8322a\" stroke-width=\"12\" stroke-linecap=\"round\"/>"
+       },
+       {
+        "k": "p",
+        "role": "you",
+        "x": 360,
+        "y": 650,
+        "s": 1.1,
+        "face": "look",
+        "pose": "point"
+       }
+      ],
+      "focus": 560,
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "bubble": {
+       "text": "Not wind...",
+       "x": 410,
+       "y": 250,
+       "at": 3.4,
+       "tail": "left"
+      }
+     }
+    }
+   ]
+  }
+ ]
+}
