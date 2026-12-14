@@ -1,0 +1,4150 @@
+{
+ "slug": "south-pole-1911",
+ "title": "The Race to the South Pole, 1911",
+ "title_yt": "The Race to the South Pole, 1911: Would You Have Survived?",
+ "description": "December 14, 1911: Roald Amundsen and four Norwegians become the first people to reach the South Pole. Hundreds of miles behind them, Captain Robert Falcon Scott's British team is hauling its sledges by hand, and doesn't know it has already lost. Step by step, from the telegram that started the race to the black flag at the Pole, Tom Crean's 18-hour walk alone across the ice, and the tent found eleven miles from One Ton Depot: what would you have done, and would you have survived?\n\n{CHAPTERS}\n\nSources: Royal Museums Greenwich, \"The race to the South Pole\"; HISTORY, \"The Treacherous Race to the South Pole\"; Scott Polar Research Institute, Thomas Crean biography; coolantarctica.com, \"Thomas Crean (1877-1938)\"; Smithsonian Magazine on the November 1912 search party; Norwegian Polar Institute, South Pole 2011 diary (\"The Butcher\"); Wikipedia, \"Polheim\"; Robert Falcon Scott's journals.\n\nSources differ on some details (the date Scott reached the Pole is given as 17 or 18 January 1912, and Crean's walk as 30 to 35 miles), and historians still debate how much of the British tragedy was bad luck and how much was planning. The main character is fictional; the expeditions and the named people are real. Animated story, with AI-assisted narration, based on historical accounts.\n\n#History #POV #SouthPole",
+ "tags": [
+  "south pole",
+  "race to the south pole",
+  "amundsen",
+  "roald amundsen",
+  "captain scott",
+  "robert falcon scott",
+  "terra nova expedition",
+  "tom crean",
+  "antarctica",
+  "1911",
+  "survival story",
+  "would you survive",
+  "history",
+  "pov history",
+  "animated history"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "thumb_text": "SOUTH POLE\nBLACK FLAG",
+ "thumb_scene": 52,
+ "thumb_t": 0.05,
+ "thumb_dx": 0,
+ "title_card": {
+  "after_scene": 5,
+  "lines": [
+   "THE RACE TO THE SOUTH POLE",
+   "WOULD YOU HAVE SURVIVED?"
+  ]
+ },
+ "style": "cartoon",
+ "chapters": [
+  {
+   "title": "",
+   "yt_chapter": "Intro",
+   "scenes": [
+    {
+     "text": "December fourteenth, 1911. Five men and their dogs stand on a flat white plain, at the bottom of the world. They're the first people ever to reach the South Pole.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,600) scale(1.2)\"><path d=\"M0 0 L0 -200\" stroke=\"#1a1a1a\" stroke-width=\"6\"/><g transform=\"translate(0,-200)\"><rect width=\"120\" height=\"86\" fill=\"#ba0c2f\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"32\" width=\"22\" height=\"86\" fill=\"#fff\"/><rect y=\"32\" width=\"120\" height=\"22\" fill=\"#fff\"/><rect x=\"37\" width=\"12\" height=\"86\" fill=\"#00205b\"/><rect y=\"37\" width=\"120\" height=\"12\" fill=\"#00205b\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "polar",
+        "x": 400,
+        "y": 650,
+        "s": 0.9,
+        "look": {
+         "coat": "#5a4632",
+         "hatc": "#c8b89a"
+        },
+        "face": "happy",
+        "pose": "cheer"
+       },
+       {
+        "k": "p",
+        "role": "polar",
+        "x": 880,
+        "y": 650,
+        "s": 0.95,
+        "look": {
+         "coat": "#6a4a2a",
+         "hatc": "#b89a6a",
+         "beard": 0,
+         "hair": "#9a9a9a"
+        },
+        "face": "happy"
+       },
+       {
+        "k": "dog",
+        "x": 1080,
+        "y": 660,
+        "s": 0.6,
+        "flip": true
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "DEC 14, 1911",
+       "SOUTH POLE"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "But you're not with them. You're with the British team, hundreds of miles behind. And nobody on your side knows they've already lost.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(430.0,630) scale(0.81)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-200 20 L200 20 Q230 20 236 0\" fill=\"none\" stroke=\"#5a3a22\" stroke-width=\"10\"/><path d=\"M-160 20 L-160 -10 M-60 20 L-60 -10 M40 20 L40 -10 M140 20 L140 -10\" stroke=\"#5a3a22\" stroke-width=\"8\"/><path d=\"M-180 -10 L180 -10 L170 -70 L-170 -70Z\" fill=\"#c8b89a\"/><path d=\"M-120 -70 L-120 -10 M0 -70 L0 -10 M120 -70 L120 -10\" stroke=\"#8a7a5a\" stroke-width=\"4\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<path d=\"M610.0 610 Q628.0 580 646.0 541.0\" stroke=\"#c8b89a\" stroke-width=\"4\" fill=\"none\"/>"
+       },
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 646.0,
+        "y": 640,
+        "s": 0.9,
+        "look": {
+         "coat": "#2f4a6a",
+         "capc": "#b8322a",
+         "beard": 0
+        },
+        "face": "stern",
+        "pose": "walk",
+        "lean": 12
+       },
+       {
+        "k": "raw",
+        "svg": "<path d=\"M610.0 610 Q682.0 580 754.0 541.0\" stroke=\"#c8b89a\" stroke-width=\"4\" fill=\"none\"/>"
+       },
+       {
+        "k": "p",
+        "role": "worsley",
+        "x": 754.0,
+        "y": 640,
+        "s": 0.9,
+        "look": {
+         "beard": 0,
+         "hair": "#5a4030",
+         "coat": "#1d2f4f"
+        },
+        "face": "stern",
+        "pose": "walk",
+        "lean": 12
+       },
+       {
+        "k": "raw",
+        "svg": "<path d=\"M610.0 610 Q736.0 580 862.0 541.0\" stroke=\"#c8b89a\" stroke-width=\"4\" fill=\"none\"/>"
+       },
+       {
+        "k": "p",
+        "role": "scientist",
+        "x": 862.0,
+        "y": 640,
+        "s": 0.9,
+        "look": {
+         "coat": "#556b2f",
+         "hair": "#8a6a4a",
+         "hatc": "#3a3a3a"
+        },
+        "face": "stern",
+        "pose": "walk",
+        "lean": 12
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Five British men will reach this same spot a month later. Not one of those five will make it home.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "text",
+        "text": "5 MEN",
+        "fs": 130,
+        "y": 300,
+        "at": 0.3
+       },
+       {
+        "k": "text",
+        "text": "0 CAME HOME",
+        "fs": 70,
+        "y": 430,
+        "c": "#e8c14a",
+        "at": "@Not"
+       }
+      ],
+      "color": "#1e2a3a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Remember one thing. A small black flag, flapping in the wind on the ice. It's how they find out.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,620) scale(1.3)\"><path d=\"M0 0 L0 -260\" stroke=\"#5a3a22\" stroke-width=\"10\"/><path d=\"M0 -260 Q60 -280 130 -255 L130 -175 Q60 -200 0 -180Z\" fill=\"#1a1a1a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M-90 10 L90 10 Q110 10 116 -6\" stroke=\"#5a3a22\" stroke-width=\"9\" fill=\"none\"/></g>"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "You're a young navy sailor on Captain Scott's expedition. Step by step, you'll face the choices they faced. And by the end, you'll know whether you would have survived.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 640,
+        "y": 650,
+        "s": 1.15,
+        "look": {
+         "coat": "#2f4a6a",
+         "capc": "#b8322a",
+         "beard": 0
+        },
+        "face": "calm"
+       }
+      ],
+      "time": "day",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "JUNE 1910  ·  THE RACE BEGINS",
+   "yt_chapter": "1910: The race begins",
+   "scenes": [
+    {
+     "text": "June 1910. Your ship, the Terra Nova, an old whaling ship, sails from Wales for Antarctica.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "ship",
+        "funnel": true,
+        "name": "TERRA NOVA",
+        "x": 640,
+        "y": 470,
+        "s": 0.9,
+        "sails": "set",
+        "waterY": 513.2
+       }
+      ],
+      "time": "day",
+      "horizon": 440,
+      "badge": [
+       "JUNE 1910",
+       "CARDIFF"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Your captain is Robert Falcon Scott, a Royal Navy officer. He's been to Antarctica before, and he wants the South Pole for Britain.",
+     "v": {
+      "bg": "deck",
+      "items": [
+       {
+        "k": "p",
+        "role": "worsley",
+        "x": 640,
+        "y": 650,
+        "s": 1.15,
+        "look": {
+         "beard": 0,
+         "hair": "#5a4030",
+         "coat": "#1d2f4f"
+        },
+        "face": "stern",
+        "pose": "point"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "THE POLE!",
+       "x": 640,
+       "y": 190
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "October 1910. In Melbourne, Australia, a telegram is waiting for him. Just a few words, from Norway.",
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "p",
+        "role": "worsley",
+        "x": 480,
+        "y": 650,
+        "s": 1.05,
+        "look": {
+         "beard": 0,
+         "hair": "#5a4030",
+         "coat": "#1d2f4f"
+        },
+        "face": "look"
+       },
+       {
+        "k": "paper",
+        "x": 860,
+        "y": 330,
+        "title": "TELEGRAM",
+        "sub": "FROM NORWAY",
+        "fs": 48,
+        "at": 0.8
+       }
+      ],
+      "wall": "#8a6a4a",
+      "time": "day",
+      "badge": [
+       "OCT 1910",
+       "MELBOURNE"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Beg leave to inform you Fram proceeding Antarctic. Amundsen.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "text",
+        "text": "FRAM PROCEEDING",
+        "fs": 78,
+        "y": 290,
+        "at": 0.2
+       },
+       {
+        "k": "text",
+        "text": "ANTARCTIC",
+        "fs": 96,
+        "y": 410,
+        "c": "#e8c14a",
+        "at": "@Antarctic"
+       },
+       {
+        "k": "text",
+        "text": "AMUNDSEN",
+        "fs": 48,
+        "y": 520,
+        "c": "#fff",
+        "at": "@Amundsen"
+       }
+      ],
+      "color": "#2a2a30",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Roald Amundsen is Norway's greatest polar explorer. Everyone thought he was heading north, to the Arctic. He secretly changed his mind.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "p",
+        "role": "polar",
+        "x": 460,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "coat": "#6a4a2a",
+         "hatc": "#b89a6a",
+         "beard": 0,
+         "hair": "#9a9a9a"
+        },
+        "face": "stern",
+        "pose": "point"
+       },
+       {
+        "k": "ship",
+        "funnel": true,
+        "name": "FRAM",
+        "x": 920,
+        "y": 470,
+        "s": 0.55,
+        "sails": "set",
+        "waterY": 496.4
+       }
+      ],
+      "time": "dusk",
+      "horizon": 440,
+      "bubble": {
+       "text": "SOUTH!",
+       "x": 460,
+       "y": 200
+      },
+      "badge": [
+       "1910",
+       "NORWAY"
+      ],
+      "focus": 560
+     }
+    },
+    {
+     "text": "Now it's a race. Two teams, two plans, and one point on the map that nobody has ever reached.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#2f5a7a\"/><g transform=\"translate(96,-5) scale(.85)\"><path d=\"M140 380 Q160 160 400 90 Q640 30 880 90 Q1120 170 1140 380 Q1120 560 960 640 Q860 560 760 590 Q700 640 640 640 Q560 600 520 680 Q360 650 260 580 Q150 500 140 380Z\" fill=\"#f4fafc\" stroke=\"#1a1a1a\" stroke-width=\"6\"/><path d=\"M520 640 Q580 560 680 560 Q740 560 760 590\" fill=\"#dbe9ef\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"640\" cy=\"300\" r=\"12\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><g font-weight=\"bold\" font-size=\"26\" fill=\"#1a1a1a\"><text x=\"660\" y=\"290\">SOUTH POLE</text></g><circle cx=\"540\" cy=\"650\" r=\"9\" fill=\"#2f5d8c\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><circle cx=\"730\" cy=\"575\" r=\"9\" fill=\"#ba0c2f\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><g font-weight=\"bold\" font-size=\"24\" fill=\"#f3efe6\" stroke=\"#1a1a1a\" stroke-width=\"6\" paint-order=\"stroke\"><text x=\"360\" y=\"700\">SCOTT</text><text x=\"770\" y=\"600\">AMUNDSEN</text></g></g></g>"
+       }
+      ],
+      "color": "#2f5a7a",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "JANUARY 1911  ·  TWO CAMPS",
+   "yt_chapter": "January 1911: Two camps",
+   "scenes": [
+    {
+     "text": "January 1911. Scott lands on Ross Island, at a place called Cape Evans, and builds a wooden hut on the shore.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,600) scale(1.1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-220 0 L-220 -120 L0 -190 L220 -120 L220 0Z\" fill=\"#7a5a3a\"/><path d=\"M-240 -114 L0 -200 L240 -114\" fill=\"none\" stroke=\"#3a2a1c\" stroke-width=\"16\"/><path d=\"M-236 -118 L0 -204 L236 -118\" fill=\"none\" stroke=\"#f4fafc\" stroke-width=\"8\"/><rect x=\"-30\" y=\"-84\" width=\"60\" height=\"84\" fill=\"#3a2a1c\"/><rect x=\"-160\" y=\"-92\" width=\"54\" height=\"40\" fill=\"#e8c14a\"/><rect x=\"106\" y=\"-92\" width=\"54\" height=\"40\" fill=\"#e8c14a\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 980,
+        "y": 650,
+        "s": 0.9,
+        "look": {
+         "coat": "#2f4a6a",
+         "capc": "#b8322a",
+         "beard": 0
+        },
+        "face": "happy"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "JAN 1911",
+       "CAPE EVANS"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Amundsen lands farther east, at the Bay of Whales, right on the floating ice shelf. That puts him about sixty miles closer to the Pole.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#2f5a7a\"/><g transform=\"translate(96,-5) scale(.85)\"><path d=\"M140 380 Q160 160 400 90 Q640 30 880 90 Q1120 170 1140 380 Q1120 560 960 640 Q860 560 760 590 Q700 640 640 640 Q560 600 520 680 Q360 650 260 580 Q150 500 140 380Z\" fill=\"#f4fafc\" stroke=\"#1a1a1a\" stroke-width=\"6\"/><path d=\"M520 640 Q580 560 680 560 Q740 560 760 590\" fill=\"#dbe9ef\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"640\" cy=\"300\" r=\"12\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><g font-weight=\"bold\" font-size=\"26\" fill=\"#1a1a1a\"><text x=\"660\" y=\"290\">SOUTH POLE</text></g><circle cx=\"540\" cy=\"650\" r=\"9\" fill=\"#2f5d8c\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><circle cx=\"730\" cy=\"575\" r=\"9\" fill=\"#ba0c2f\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><g font-weight=\"bold\" font-size=\"24\" fill=\"#f3efe6\" stroke=\"#1a1a1a\" stroke-width=\"6\" paint-order=\"stroke\"><text x=\"360\" y=\"700\">SCOTT</text><text x=\"770\" y=\"600\">AMUNDSEN</text></g></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "60 MILES CLOSER",
+        "fs": 64,
+        "y": 150,
+        "at": "@sixty",
+        "c": "#e8c14a"
+       }
+      ],
+      "color": "#2f5a7a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Your expedition brings three kinds of transport. Motor sledges, ponies from Manchuria, and dogs.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(300,640) scale(0.9)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-140\" y=\"-44\" width=\"280\" height=\"44\" rx=\"20\" fill=\"#3a3a3e\"/><circle cx=\"-110\" cy=\"-22\" r=\"14\" fill=\"#6a6a70\"/><circle cx=\"-55\" cy=\"-22\" r=\"14\" fill=\"#6a6a70\"/><circle cx=\"0\" cy=\"-22\" r=\"14\" fill=\"#6a6a70\"/><circle cx=\"55\" cy=\"-22\" r=\"14\" fill=\"#6a6a70\"/><circle cx=\"110\" cy=\"-22\" r=\"14\" fill=\"#6a6a70\"/><rect x=\"-120\" y=\"-120\" width=\"160\" height=\"76\" fill=\"#8a6a3a\"/><rect x=\"40\" y=\"-100\" width=\"80\" height=\"56\" fill=\"#5a5a60\"/><path d=\"M70 -100 L70 -150\" stroke-width=\"12\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,640) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-55 0 L-52 -66 M-28 0 L-28 -66 M38 0 L36 -66 M62 0 L58 -66\" stroke-width=\"11\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-92\" rx=\"84\" ry=\"42\" fill=\"#d8cfc0\"/><path d=\"M58 -112 L92 -168 L118 -176 L150 -150 L140 -134 L110 -138 L88 -100Z\" fill=\"#d8cfc0\"/><path d=\"M66 -126 L94 -176\" stroke=\"#6a5a4a\" stroke-width=\"13\"/><path d=\"M-84 -100 q-26 20 -20 62\" stroke=\"#6a5a4a\" stroke-width=\"11\" fill=\"none\"/><circle cx=\"126\" cy=\"-158\" r=\"4\" fill=\"#1a1a1a\"/><path d=\"M-60 -126 L40 -126 L40 -98 L-60 -98Z\" fill=\"#2f5d8c\" stroke-width=\"3\"/></g></g>"
+       },
+       {
+        "k": "dog",
+        "x": 1000,
+        "y": 650,
+        "s": 0.8,
+        "flip": true
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Scott trusts the ponies most. Amundsen brings almost a hundred sled dogs, and almost nothing else.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "dog",
+        "x": 330,
+        "y": 650,
+        "s": 0.75
+       },
+       {
+        "k": "dog",
+        "x": 560,
+        "y": 660,
+        "s": 0.8,
+        "c": "#6a5a4a"
+       },
+       {
+        "k": "dog",
+        "x": 790,
+        "y": 650,
+        "s": 0.75,
+        "c": "#e8e0d0"
+       },
+       {
+        "k": "dog",
+        "x": 1010,
+        "y": 660,
+        "s": 0.7
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "DOGS!",
+       "x": 640,
+       "y": 220
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "The Norwegians grew up on skis. Scott even hires a young Norwegian, Tryggve Gran, to teach his men how to ski.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "polar",
+        "x": 520,
+        "y": 650,
+        "s": 1.05,
+        "look": {
+         "coat": "#2a4a6a",
+         "hatc": "#e8e0c8",
+         "beard": 0,
+         "hair": "#d8c080"
+        },
+        "face": "happy",
+        "pose": "point"
+       },
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 800,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#2f4a6a",
+         "capc": "#b8322a",
+         "beard": 0
+        },
+        "face": "worry"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "BEND THE KNEES!",
+       "x": 520,
+       "y": 200
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Your first choice. On ice no one has ever crossed, what would you trust? Machines, ponies, or dogs?",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "coat": "#2f4a6a",
+         "capc": "#b8322a",
+         "beard": 0
+        },
+        "face": "worry"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "PONIES?",
+       "x": 540,
+       "y": 150
+      },
+      "bubble2": {
+       "text": "DOGS?",
+       "x": 760,
+       "y": 290,
+       "at": "@dogs",
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "FEBRUARY 1911  ·  THE DEPOT",
+   "yt_chapter": "February 1911: One Ton Depot",
+   "scenes": [
+    {
+     "text": "Before winter, both teams haul food south and leave it in depots, piles of supplies for the long trip.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,620) scale(1.2)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-120 0 Q-100 -90 0 -110 Q100 -90 120 0Z\" fill=\"#f4fafc\"/><rect x=\"-70\" y=\"-80\" width=\"60\" height=\"40\" fill=\"#7a4e2d\"/><rect x=\"0\" y=\"-70\" width=\"60\" height=\"40\" fill=\"#b8b8b0\"/><path d=\"M0 -105 L0 -250\" stroke-width=\"6\"/><path d=\"M0 -250 L70 -230 L0 -210Z\" fill=\"#1a1a1a\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 360,
+        "y": 650,
+        "s": 0.95,
+        "look": {
+         "coat": "#2f4a6a",
+         "capc": "#b8322a",
+         "beard": 0
+        },
+        "face": "calm",
+        "pose": "walk"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "FEB 1911",
+       "THE BARRIER"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Amundsen marks his depots with lines of flags, running for miles to either side, so they can't be missed in a blizzard.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,600) scale(0.8)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-120 0 Q-100 -90 0 -110 Q100 -90 120 0Z\" fill=\"#f4fafc\"/><rect x=\"-70\" y=\"-80\" width=\"60\" height=\"40\" fill=\"#7a4e2d\"/><rect x=\"0\" y=\"-70\" width=\"60\" height=\"40\" fill=\"#b8b8b0\"/><path d=\"M0 -105 L0 -250\" stroke-width=\"6\"/><path d=\"M0 -250 L70 -230 L0 -210Z\" fill=\"#1a1a1a\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,600) scale(1)\"><g transform=\"translate(-640,0) scale(0.6)\"><path d=\"M0 0 L0 -120\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M0 -120 L50 -108 L0 -94Z\" fill=\"#ba0c2f\" stroke=\"#1a1a1a\" stroke-width=\"2\"/></g><g transform=\"translate(-480,6) scale(0.7)\"><path d=\"M0 0 L0 -120\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M0 -120 L50 -108 L0 -94Z\" fill=\"#ba0c2f\" stroke=\"#1a1a1a\" stroke-width=\"2\"/></g><g transform=\"translate(-320,0) scale(0.8)\"><path d=\"M0 0 L0 -120\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M0 -120 L50 -108 L0 -94Z\" fill=\"#ba0c2f\" stroke=\"#1a1a1a\" stroke-width=\"2\"/></g><g transform=\"translate(-160,6) scale(0.9)\"><path d=\"M0 0 L0 -120\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M0 -120 L50 -108 L0 -94Z\" fill=\"#ba0c2f\" stroke=\"#1a1a1a\" stroke-width=\"2\"/></g><g transform=\"translate(0,0) scale(1.0)\"><path d=\"M0 0 L0 -120\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M0 -120 L50 -108 L0 -94Z\" fill=\"#ba0c2f\" stroke=\"#1a1a1a\" stroke-width=\"2\"/></g><g transform=\"translate(160,6) scale(0.9)\"><path d=\"M0 0 L0 -120\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M0 -120 L50 -108 L0 -94Z\" fill=\"#ba0c2f\" stroke=\"#1a1a1a\" stroke-width=\"2\"/></g><g transform=\"translate(320,0) scale(0.8)\"><path d=\"M0 0 L0 -120\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M0 -120 L50 -108 L0 -94Z\" fill=\"#ba0c2f\" stroke=\"#1a1a1a\" stroke-width=\"2\"/></g><g transform=\"translate(480,6) scale(0.7)\"><path d=\"M0 0 L0 -120\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M0 -120 L50 -108 L0 -94Z\" fill=\"#ba0c2f\" stroke=\"#1a1a1a\" stroke-width=\"2\"/></g><g transform=\"translate(640,0) scale(0.6)\"><path d=\"M0 0 L0 -120\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M0 -120 L50 -108 L0 -94Z\" fill=\"#ba0c2f\" stroke=\"#1a1a1a\" stroke-width=\"2\"/></g></g>"
+       }
+      ],
+      "time": "day",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Scott wants his biggest depot far south, at eighty degrees. But the ponies are struggling in the cold.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(520,650) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-55 0 L-52 -66 M-28 0 L-28 -66 M38 0 L36 -66 M62 0 L58 -66\" stroke-width=\"11\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-92\" rx=\"84\" ry=\"42\" fill=\"#d8cfc0\"/><path d=\"M58 -112 L92 -168 L118 -176 L150 -150 L140 -134 L110 -138 L88 -100Z\" fill=\"#d8cfc0\"/><path d=\"M66 -126 L94 -176\" stroke=\"#6a5a4a\" stroke-width=\"13\"/><path d=\"M-84 -100 q-26 20 -20 62\" stroke=\"#6a5a4a\" stroke-width=\"11\" fill=\"none\"/><circle cx=\"126\" cy=\"-158\" r=\"4\" fill=\"#1a1a1a\"/><path d=\"M-60 -126 L40 -126 L40 -98 L-60 -98Z\" fill=\"#2f5d8c\" stroke-width=\"3\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "wild",
+        "x": 820,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#6a6a52",
+         "hatc": "#2a2a2a",
+         "hair": "#4a3626"
+        },
+        "face": "worry"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Scott decides to stop short. The depot is built about thirty miles north of where he planned. They call it One Ton Depot.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,610) scale(1.1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-120 0 Q-100 -90 0 -110 Q100 -90 120 0Z\" fill=\"#f4fafc\"/><rect x=\"-70\" y=\"-80\" width=\"60\" height=\"40\" fill=\"#7a4e2d\"/><rect x=\"0\" y=\"-70\" width=\"60\" height=\"40\" fill=\"#b8b8b0\"/><path d=\"M0 -105 L0 -250\" stroke-width=\"6\"/><path d=\"M0 -250 L70 -230 L0 -210Z\" fill=\"#1a1a1a\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "worsley",
+        "x": 330,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "beard": 0,
+         "hair": "#5a4030",
+         "coat": "#1d2f4f"
+        },
+        "face": "stern"
+       }
+      ],
+      "time": "grey",
+      "bubble": {
+       "text": "ONE TON DEPOT",
+       "x": 640,
+       "y": 170
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Thirty miles. It doesn't sound like much. Remember it.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "text",
+        "text": "30 MILES",
+        "fs": 140,
+        "y": 340,
+        "at": 0.3
+       }
+      ],
+      "color": "#2a2a30",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "WINTER 1911  ·  THE DARK",
+   "yt_chapter": "Winter 1911: The dark",
+   "scenes": [
+    {
+     "text": "April. The sun sets, and for four months it doesn't come back.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,600) scale(1.1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-220 0 L-220 -120 L0 -190 L220 -120 L220 0Z\" fill=\"#7a5a3a\"/><path d=\"M-240 -114 L0 -200 L240 -114\" fill=\"none\" stroke=\"#3a2a1c\" stroke-width=\"16\"/><path d=\"M-236 -118 L0 -204 L236 -118\" fill=\"none\" stroke=\"#f4fafc\" stroke-width=\"8\"/><rect x=\"-30\" y=\"-84\" width=\"60\" height=\"84\" fill=\"#3a2a1c\"/><rect x=\"-160\" y=\"-92\" width=\"54\" height=\"40\" fill=\"#e8c14a\"/><rect x=\"106\" y=\"-92\" width=\"54\" height=\"40\" fill=\"#e8c14a\"/></g></g>"
+       }
+      ],
+      "time": "night",
+      "fx": [
+       "snow"
+      ],
+      "badge": [
+       "APRIL 1911",
+       "CAPE EVANS"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Inside the hut, it's warm and crowded. There are lectures, a gramophone, and a newspaper the men write by hand.",
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 420,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#2f4a6a",
+         "capc": "#b8322a",
+         "beard": 0
+        },
+        "face": "happy",
+        "pose": "sit"
+       },
+       {
+        "k": "p",
+        "role": "scientist",
+        "x": 700,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#556b2f",
+         "hair": "#8a6a4a",
+         "hatc": "#3a3a3a"
+        },
+        "face": "calm",
+        "pose": "write"
+       },
+       {
+        "k": "candle",
+        "x": 940,
+        "y": 520,
+        "s": 1.2
+       }
+      ],
+      "wall": "#7a5a3a",
+      "time": "night",
+      "focus": 600
+     }
+    },
+    {
+     "text": "Outside, it's forty below. Three men walk through the dark for five weeks, just to collect penguin eggs for science.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "scientist",
+        "x": 420,
+        "y": 650,
+        "s": 0.95,
+        "look": {
+         "coat": "#556b2f",
+         "hair": "#8a6a4a",
+         "hatc": "#3a3a3a"
+        },
+        "face": "stern",
+        "pose": "walk"
+       },
+       {
+        "k": "p",
+        "role": "hussey",
+        "x": 640,
+        "y": 650,
+        "s": 0.95,
+        "look": {
+         "coat": "#6b5a48",
+         "glasses": 1,
+         "beard": 0
+        },
+        "face": "worry",
+        "pose": "walk"
+       },
+       {
+        "k": "p",
+        "role": "blackb",
+        "x": 860,
+        "y": 650,
+        "s": 0.874,
+        "look": {
+         "coat": "#7a4a2a",
+         "capc": "#e8c14a"
+        },
+        "face": "stern",
+        "pose": "walk"
+       },
+       {
+        "k": "penguin",
+        "x": 1120,
+        "y": 650,
+        "s": 0.8
+       }
+      ],
+      "time": "night",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "One of them, Apsley Cherry-Garrard, will later call it the worst journey in the world.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "text",
+        "text": "THE WORST",
+        "fs": 110,
+        "y": 300,
+        "at": 0.3
+       },
+       {
+        "k": "text",
+        "text": "JOURNEY IN THE WORLD",
+        "fs": 60,
+        "y": 420,
+        "c": "#e8c14a",
+        "at": "@journey"
+       }
+      ],
+      "color": "#1e2a3a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "At their own base, Framheim, the Norwegians spend the winter making their sledges lighter and their boots better.",
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "p",
+        "role": "polar",
+        "x": 480,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#5a4632",
+         "hatc": "#c8b89a"
+        },
+        "face": "calm",
+        "pose": "sit"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(820,600) scale(0.8)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-200 20 L200 20 Q230 20 236 0\" fill=\"none\" stroke=\"#5a3a22\" stroke-width=\"10\"/><path d=\"M-160 20 L-160 -10 M-60 20 L-60 -10 M40 20 L40 -10 M140 20 L140 -10\" stroke=\"#5a3a22\" stroke-width=\"8\"/><path d=\"M-180 -10 L180 -10 L170 -70 L-170 -70Z\" fill=\"#c8b89a\"/><path d=\"M-120 -70 L-120 -10 M0 -70 L0 -10 M120 -70 L120 -10\" stroke=\"#8a7a5a\" stroke-width=\"4\"/></g></g>"
+       }
+      ],
+      "wall": "#8a6a4a",
+      "time": "night",
+      "badge": [
+       "WINTER 1911",
+       "FRAMHEIM"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "In September, Amundsen starts too early. It's nearly seventy below. Men get frostbite, and he has to turn back.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "polar",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "coat": "#6a4a2a",
+         "hatc": "#b89a6a",
+         "beard": 0,
+         "hair": "#9a9a9a"
+        },
+        "face": "shock"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "bubble": {
+       "text": "TOO COLD!",
+       "x": 640,
+       "y": 200
+      },
+      "badge": [
+       "SEPT 1911",
+       "FALSE START"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "October twentieth, 1911. He tries again, with four men, four sledges and fifty-two dogs.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "dog",
+        "x": 330,
+        "y": 650,
+        "s": 0.6
+       },
+       {
+        "k": "dog",
+        "x": 470,
+        "y": 650,
+        "s": 0.6,
+        "c": "#6a5a4a"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(700,630) scale(0.7)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-200 20 L200 20 Q230 20 236 0\" fill=\"none\" stroke=\"#5a3a22\" stroke-width=\"10\"/><path d=\"M-160 20 L-160 -10 M-60 20 L-60 -10 M40 20 L40 -10 M140 20 L140 -10\" stroke=\"#5a3a22\" stroke-width=\"8\"/><path d=\"M-180 -10 L180 -10 L170 -70 L-170 -70Z\" fill=\"#c8b89a\"/><path d=\"M-120 -70 L-120 -10 M0 -70 L0 -10 M120 -70 L120 -10\" stroke=\"#8a7a5a\" stroke-width=\"4\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "polar",
+        "x": 950,
+        "y": 650,
+        "s": 0.95,
+        "look": {
+         "coat": "#6a4a2a",
+         "hatc": "#b89a6a",
+         "beard": 0,
+         "hair": "#9a9a9a"
+        },
+        "face": "stern",
+        "pose": "walk"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "OCT 20, 1911",
+       "FRAMHEIM"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "NOV 1, 1911  ·  HEADING SOUTH",
+   "yt_chapter": "November 1911: Heading south",
+   "scenes": [
+    {
+     "text": "November first. Scott's team leaves Cape Evans. Men, ponies, dogs. Two motor sledges have already gone on ahead.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 360,
+        "y": 650,
+        "s": 0.95,
+        "look": {
+         "coat": "#2f4a6a",
+         "capc": "#b8322a",
+         "beard": 0
+        },
+        "face": "calm",
+        "pose": "walk"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,650) scale(0.9)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-55 0 L-52 -66 M-28 0 L-28 -66 M38 0 L36 -66 M62 0 L58 -66\" stroke-width=\"11\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-92\" rx=\"84\" ry=\"42\" fill=\"#d8cfc0\"/><path d=\"M58 -112 L92 -168 L118 -176 L150 -150 L140 -134 L110 -138 L88 -100Z\" fill=\"#d8cfc0\"/><path d=\"M66 -126 L94 -176\" stroke=\"#6a5a4a\" stroke-width=\"13\"/><path d=\"M-84 -100 q-26 20 -20 62\" stroke=\"#6a5a4a\" stroke-width=\"11\" fill=\"none\"/><circle cx=\"126\" cy=\"-158\" r=\"4\" fill=\"#1a1a1a\"/><path d=\"M-60 -126 L40 -126 L40 -98 L-60 -98Z\" fill=\"#2f5d8c\" stroke-width=\"3\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "worsley",
+        "x": 920,
+        "y": 650,
+        "s": 0.95,
+        "look": {
+         "beard": 0,
+         "hair": "#5a4030",
+         "coat": "#1d2f4f"
+        },
+        "face": "stern",
+        "pose": "walk"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "NOV 1, 1911",
+       "CAPE EVANS"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Within days, both motor sledges break down. The men leave them behind and start pulling the loads themselves.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,640) scale(1.1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-140\" y=\"-44\" width=\"280\" height=\"44\" rx=\"20\" fill=\"#3a3a3e\"/><circle cx=\"-110\" cy=\"-22\" r=\"14\" fill=\"#6a6a70\"/><circle cx=\"-55\" cy=\"-22\" r=\"14\" fill=\"#6a6a70\"/><circle cx=\"0\" cy=\"-22\" r=\"14\" fill=\"#6a6a70\"/><circle cx=\"55\" cy=\"-22\" r=\"14\" fill=\"#6a6a70\"/><circle cx=\"110\" cy=\"-22\" r=\"14\" fill=\"#6a6a70\"/><rect x=\"-120\" y=\"-120\" width=\"160\" height=\"76\" fill=\"#8a6a3a\"/><rect x=\"40\" y=\"-100\" width=\"80\" height=\"56\" fill=\"#5a5a60\"/><path d=\"M70 -100 L70 -150\" stroke-width=\"12\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,640) scale(1.1)\"><g fill=\"#3a3a3e\" opacity=\".75\"><circle cx=\"70\" cy=\"-170\" r=\"18\"/><circle cx=\"90\" cy=\"-200\" r=\"24\"/><circle cx=\"120\" cy=\"-235\" r=\"30\"/></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "BROKEN",
+        "fs": 70,
+        "y": 180,
+        "at": 1,
+        "c": "#b8322a"
+       }
+      ],
+      "time": "grey",
+      "focus": 640
+     }
+    },
+    {
+     "text": "You walk beside a pony through the soft snow. With every step, it sinks to its belly.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 440,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#2f4a6a",
+         "capc": "#b8322a",
+         "beard": 0
+        },
+        "face": "worry",
+        "pose": "walk"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(760,660) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-55 0 L-52 -66 M-28 0 L-28 -66 M38 0 L36 -66 M62 0 L58 -66\" stroke-width=\"11\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-92\" rx=\"84\" ry=\"42\" fill=\"#d8cfc0\"/><path d=\"M58 -112 L92 -168 L118 -176 L150 -150 L140 -134 L110 -138 L88 -100Z\" fill=\"#d8cfc0\"/><path d=\"M66 -126 L94 -176\" stroke=\"#6a5a4a\" stroke-width=\"13\"/><path d=\"M-84 -100 q-26 20 -20 62\" stroke=\"#6a5a4a\" stroke-width=\"11\" fill=\"none\"/><circle cx=\"126\" cy=\"-158\" r=\"4\" fill=\"#1a1a1a\"/><path d=\"M-60 -126 L40 -126 L40 -98 L-60 -98Z\" fill=\"#2f5d8c\" stroke-width=\"3\"/></g></g>"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "focus": 600
+     }
+    },
+    {
+     "text": "Early December, a blizzard traps you in your tent for four days. Food meant for later is eaten now.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "tent",
+        "x": 640,
+        "y": 640,
+        "s": 1.2
+       }
+      ],
+      "time": "grey",
+      "storm": 2,
+      "fx": [
+       "snow",
+       "wind"
+      ],
+      "badge": [
+       "DEC 5, 1911",
+       "BLIZZARD"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "When it clears, the worn-out ponies can't go any further. They're put down, and their meat is kept for men and dogs.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "wild",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "coat": "#6a6a52",
+         "hatc": "#2a2a2a",
+         "hair": "#4a3626"
+        },
+        "face": "sad"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Soon the dogs are sent back to base. From here, it's men pulling sledges, up the Beardmore Glacier, one of the biggest in the world.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "ridge",
+        "x": 640,
+        "y": 520,
+        "s": 0.9,
+        "n": 12
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(445.0,640) scale(0.765)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-200 20 L200 20 Q230 20 236 0\" fill=\"none\" stroke=\"#5a3a22\" stroke-width=\"10\"/><path d=\"M-160 20 L-160 -10 M-60 20 L-60 -10 M40 20 L40 -10 M140 20 L140 -10\" stroke=\"#5a3a22\" stroke-width=\"8\"/><path d=\"M-180 -10 L180 -10 L170 -70 L-170 -70Z\" fill=\"#c8b89a\"/><path d=\"M-120 -70 L-120 -10 M0 -70 L0 -10 M120 -70 L120 -10\" stroke=\"#8a7a5a\" stroke-width=\"4\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<path d=\"M615.0 620 Q632.0 590 649.0 556.5\" stroke=\"#c8b89a\" stroke-width=\"4\" fill=\"none\"/>"
+       },
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 649.0,
+        "y": 650,
+        "s": 0.85,
+        "look": {
+         "coat": "#2f4a6a",
+         "capc": "#b8322a",
+         "beard": 1
+        },
+        "face": "stern",
+        "pose": "walk",
+        "lean": 12
+       },
+       {
+        "k": "raw",
+        "svg": "<path d=\"M615.0 620 Q683.0 590 751.0 556.5\" stroke=\"#c8b89a\" stroke-width=\"4\" fill=\"none\"/>"
+       },
+       {
+        "k": "p",
+        "role": "mcnish",
+        "x": 751.0,
+        "y": 650,
+        "s": 0.8925,
+        "look": {
+         "coat": "#3b4a5a",
+         "hair": "#4a3626"
+        },
+        "face": "stern",
+        "pose": "walk",
+        "lean": 12
+       },
+       {
+        "k": "raw",
+        "svg": "<path d=\"M615.0 620 Q734.0 590 853.0 556.5\" stroke=\"#c8b89a\" stroke-width=\"4\" fill=\"none\"/>"
+       },
+       {
+        "k": "p",
+        "role": "blackb",
+        "x": 853.0,
+        "y": 650,
+        "s": 0.782,
+        "look": {
+         "coat": "#7a4a2a",
+         "capc": "#e8c14a"
+        },
+        "face": "stern",
+        "pose": "walk",
+        "lean": 12
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "DEC 1911",
+       "BEARDMORE"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Each man hauls about two hundred pounds. Hour after hour, uphill, around hidden cracks in the ice.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(355.0,640) scale(0.855)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-200 20 L200 20 Q230 20 236 0\" fill=\"none\" stroke=\"#5a3a22\" stroke-width=\"10\"/><path d=\"M-160 20 L-160 -10 M-60 20 L-60 -10 M40 20 L40 -10 M140 20 L140 -10\" stroke=\"#5a3a22\" stroke-width=\"8\"/><path d=\"M-180 -10 L180 -10 L170 -70 L-170 -70Z\" fill=\"#c8b89a\"/><path d=\"M-120 -70 L-120 -10 M0 -70 L0 -10 M120 -70 L120 -10\" stroke=\"#8a7a5a\" stroke-width=\"4\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<path d=\"M545.0 620 Q564.0 590 583.0 545.5\" stroke=\"#c8b89a\" stroke-width=\"4\" fill=\"none\"/>"
+       },
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 583.0,
+        "y": 650,
+        "s": 0.95,
+        "look": {
+         "coat": "#2f4a6a",
+         "capc": "#b8322a",
+         "beard": 1
+        },
+        "face": "stern",
+        "pose": "walk",
+        "lean": 12
+       },
+       {
+        "k": "raw",
+        "svg": "<path d=\"M545.0 620 Q621.0 590 697.0 545.5\" stroke=\"#c8b89a\" stroke-width=\"4\" fill=\"none\"/>"
+       },
+       {
+        "k": "p",
+        "role": "crean",
+        "x": 697.0,
+        "y": 650,
+        "s": 0.95,
+        "face": "stern",
+        "pose": "walk",
+        "lean": 12
+       },
+       {
+        "k": "raw",
+        "svg": "<path d=\"M545.0 620 Q678.0 590 811.0 545.5\" stroke=\"#c8b89a\" stroke-width=\"4\" fill=\"none\"/>"
+       },
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 811.0,
+        "y": 650,
+        "s": 0.95,
+        "look": {
+         "coat": "#4a4a3a",
+         "capc": "#3b4a5a",
+         "hair": "#3a2a1c"
+        },
+        "face": "stern",
+        "pose": "walk",
+        "lean": 12
+       },
+       {
+        "k": "crack",
+        "y": 690,
+        "at": 0.5,
+        "w": 20
+       }
+      ],
+      "time": "day",
+      "fx": [
+       "wind"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "DEC 14, 1911  ·  AMUNDSEN",
+   "yt_chapter": "December 14: Amundsen",
+   "scenes": [
+    {
+     "text": "Far to the east, the Norwegians are moving fast.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#2f5a7a\"/><g transform=\"translate(96,-5) scale(.85)\"><path d=\"M140 380 Q160 160 400 90 Q640 30 880 90 Q1120 170 1140 380 Q1120 560 960 640 Q860 560 760 590 Q700 640 640 640 Q560 600 520 680 Q360 650 260 580 Q150 500 140 380Z\" fill=\"#f4fafc\" stroke=\"#1a1a1a\" stroke-width=\"6\"/><path d=\"M520 640 Q580 560 680 560 Q740 560 760 590\" fill=\"#dbe9ef\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"640\" cy=\"300\" r=\"12\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><g font-weight=\"bold\" font-size=\"26\" fill=\"#1a1a1a\"><text x=\"660\" y=\"290\">SOUTH POLE</text></g><circle cx=\"540\" cy=\"650\" r=\"9\" fill=\"#2f5d8c\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><circle cx=\"730\" cy=\"575\" r=\"9\" fill=\"#ba0c2f\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><g font-weight=\"bold\" font-size=\"24\" fill=\"#f3efe6\" stroke=\"#1a1a1a\" stroke-width=\"6\" paint-order=\"stroke\"><text x=\"360\" y=\"700\">SCOTT</text><text x=\"770\" y=\"600\">AMUNDSEN</text></g><path d=\"M540 645 Q560 560 520 470 Q560 380 640 305\" stroke=\"#2f5d8c\" stroke-width=\"8\" fill=\"none\" stroke-dasharray=\"18 12\"/><path d=\"M730 570 Q740 480 700 400 Q680 340 645 305\" stroke=\"#ba0c2f\" stroke-width=\"8\" fill=\"none\" stroke-dasharray=\"18 12\"/></g></g>"
+       }
+      ],
+      "color": "#2f5a7a",
+      "badge": [
+       "NOV-DEC 1911",
+       "THE NORWEGIANS"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Their dogs pull the loads. The men ski alongside, often covering twenty miles a day.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "dog",
+        "x": 300,
+        "y": 650,
+        "s": 0.6
+       },
+       {
+        "k": "dog",
+        "x": 440,
+        "y": 650,
+        "s": 0.6,
+        "c": "#6a5a4a"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(680,630) scale(0.7)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-200 20 L200 20 Q230 20 236 0\" fill=\"none\" stroke=\"#5a3a22\" stroke-width=\"10\"/><path d=\"M-160 20 L-160 -10 M-60 20 L-60 -10 M40 20 L40 -10 M140 20 L140 -10\" stroke=\"#5a3a22\" stroke-width=\"8\"/><path d=\"M-180 -10 L180 -10 L170 -70 L-170 -70Z\" fill=\"#c8b89a\"/><path d=\"M-120 -70 L-120 -10 M0 -70 L0 -10 M120 -70 L120 -10\" stroke=\"#8a7a5a\" stroke-width=\"4\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "polar",
+        "x": 950,
+        "y": 650,
+        "s": 0.95,
+        "look": {
+         "coat": "#5a4632",
+         "hatc": "#c8b89a"
+        },
+        "face": "happy",
+        "pose": "walk"
+       }
+      ],
+      "time": "day",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "They climb a huge glacier no one has ever seen. At the top comes the hardest part of Amundsen's plan.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "ridge",
+        "x": 640,
+        "y": 560,
+        "s": 1,
+        "n": 12
+       },
+       {
+        "k": "p",
+        "role": "polar",
+        "x": 640,
+        "y": 660,
+        "s": 1,
+        "look": {
+         "coat": "#6a4a2a",
+         "hatc": "#b89a6a",
+         "beard": 0,
+         "hair": "#9a9a9a"
+        },
+        "face": "stern"
+       }
+      ],
+      "time": "grey",
+      "focus": 640
+     }
+    },
+    {
+     "text": "The weakest dogs become food for the others, and for the men. The Norwegians name the camp the Butcher's Shop.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "tent",
+        "x": 640,
+        "y": 640,
+        "s": 1
+       }
+      ],
+      "time": "dusk",
+      "fx": [
+       "snow"
+      ],
+      "bubble": {
+       "text": "THE BUTCHER'S SHOP",
+       "x": 640,
+       "y": 200
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "December fourteenth, around three in the afternoon. The sledge drivers stop. The instruments say they've arrived.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "polar",
+        "x": 400,
+        "y": 650,
+        "s": 0.95,
+        "look": {
+         "coat": "#5a4632",
+         "hatc": "#c8b89a"
+        },
+        "face": "look"
+       },
+       {
+        "k": "p",
+        "role": "polar",
+        "x": 640,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#6a4a2a",
+         "hatc": "#b89a6a",
+         "beard": 0,
+         "hair": "#9a9a9a"
+        },
+        "face": "look",
+        "pose": "point"
+       },
+       {
+        "k": "p",
+        "role": "polar",
+        "x": 880,
+        "y": 650,
+        "s": 0.95,
+        "look": {
+         "coat": "#3a4a5a",
+         "hatc": "#c8b89a"
+        },
+        "face": "shock"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "DEC 14, 1911",
+       "3 PM"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "All five men grip the Norwegian flag and plant it together. Amundsen names the spot Polheim. Pole Home.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,610) scale(1.3)\"><path d=\"M0 0 L0 -200\" stroke=\"#1a1a1a\" stroke-width=\"6\"/><g transform=\"translate(0,-200)\"><rect width=\"120\" height=\"86\" fill=\"#ba0c2f\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"32\" width=\"22\" height=\"86\" fill=\"#fff\"/><rect y=\"32\" width=\"120\" height=\"22\" fill=\"#fff\"/><rect x=\"37\" width=\"12\" height=\"86\" fill=\"#00205b\"/><rect y=\"37\" width=\"120\" height=\"12\" fill=\"#00205b\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "polar",
+        "x": 470,
+        "y": 650,
+        "s": 0.95,
+        "look": {
+         "coat": "#5a4632",
+         "hatc": "#c8b89a"
+        },
+        "face": "happy",
+        "pose": "cheer"
+       },
+       {
+        "k": "p",
+        "role": "polar",
+        "x": 810,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#6a4a2a",
+         "hatc": "#b89a6a",
+         "beard": 0,
+         "hair": "#9a9a9a"
+        },
+        "face": "happy",
+        "pose": "cheer"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "POLHEIM",
+       "x": 640,
+       "y": 140
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Before leaving, they put up a small tent. Inside is a letter to Norway's king, and a note asking Captain Scott to deliver it.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,640) scale(1.4)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-100 0 L0 -180 L100 0Z\" fill=\"#6a5a4a\"/><path d=\"M0 -180 L-40 0 M0 -180 L40 0\" stroke=\"#4a3e34\" stroke-width=\"3\"/><path d=\"M-22 0 L0 -60 L22 0Z\" fill=\"#2a2a2e\"/></g><g transform=\"translate(0,-176) scale(0.6)\"><path d=\"M0 0 L0 -90\" stroke=\"#1a1a1a\" stroke-width=\"6\"/><g transform=\"translate(0,-90)\"><rect width=\"120\" height=\"86\" fill=\"#ba0c2f\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"32\" width=\"22\" height=\"86\" fill=\"#fff\"/><rect y=\"32\" width=\"120\" height=\"22\" fill=\"#fff\"/><rect x=\"37\" width=\"12\" height=\"86\" fill=\"#00205b\"/><rect y=\"37\" width=\"120\" height=\"12\" fill=\"#00205b\"/></g></g></g>"
+       },
+       {
+        "k": "paper",
+        "x": 1000,
+        "y": 330,
+        "title": "TO CAPT. SCOTT",
+        "sub": "",
+        "fs": 38,
+        "at": 1.2,
+        "s": 0.7
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Just in case the Norwegians don't make it home. Then they turn north, with the wind at their backs.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(300,620) scale(0.8)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-100 0 L0 -180 L100 0Z\" fill=\"#6a5a4a\"/><path d=\"M0 -180 L-40 0 M0 -180 L40 0\" stroke=\"#4a3e34\" stroke-width=\"3\"/><path d=\"M-22 0 L0 -60 L22 0Z\" fill=\"#2a2a2e\"/></g><g transform=\"translate(0,-176) scale(0.6)\"><path d=\"M0 0 L0 -90\" stroke=\"#1a1a1a\" stroke-width=\"6\"/><g transform=\"translate(0,-90)\"><rect width=\"120\" height=\"86\" fill=\"#ba0c2f\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"32\" width=\"22\" height=\"86\" fill=\"#fff\"/><rect y=\"32\" width=\"120\" height=\"22\" fill=\"#fff\"/><rect x=\"37\" width=\"12\" height=\"86\" fill=\"#00205b\"/><rect y=\"37\" width=\"120\" height=\"12\" fill=\"#00205b\"/></g></g></g>"
+       },
+       {
+        "k": "dog",
+        "x": 640,
+        "y": 650,
+        "s": 0.6,
+        "flip": true
+       },
+       {
+        "k": "p",
+        "role": "polar",
+        "x": 880,
+        "y": 650,
+        "s": 0.95,
+        "look": {
+         "coat": "#5a4632",
+         "hatc": "#c8b89a"
+        },
+        "face": "happy",
+        "pose": "walk",
+        "flip": true
+       }
+      ],
+      "time": "day",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "DEC 22, 1911  ·  SENT BACK",
+   "yt_chapter": "December 22: Sent back",
+   "scenes": [
+    {
+     "text": "December twenty-second, at the top of the glacier. Scott sends his first support team back to base. Four men, and you.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "worsley",
+        "x": 420,
+        "y": 650,
+        "s": 1.05,
+        "look": {
+         "beard": 0,
+         "hair": "#5a4030",
+         "coat": "#1d2f4f"
+        },
+        "face": "stern",
+        "pose": "point"
+       },
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 780,
+        "y": 650,
+        "s": 1.05,
+        "look": {
+         "coat": "#2f4a6a",
+         "capc": "#b8322a",
+         "beard": 1
+        },
+        "face": "shock"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "GO BACK",
+       "x": 420,
+       "y": 200
+      },
+      "badge": [
+       "DEC 22, 1911",
+       "THE PLATEAU"
+      ],
+      "focus": 600
+     }
+    },
+    {
+     "text": "Your choice. Beg to go on toward the Pole, or turn around and walk five hundred miles home?",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "coat": "#2f4a6a",
+         "capc": "#b8322a",
+         "beard": 1
+        },
+        "face": "worry"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "THE POLE?",
+       "x": 540,
+       "y": 150
+      },
+      "bubble2": {
+       "text": "HOME?",
+       "x": 760,
+       "y": 290,
+       "at": "@turn",
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "It isn't your call. You turn north. Two weeks later, Scott sends his last support team back too.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(370.0,640) scale(0.81)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-200 20 L200 20 Q230 20 236 0\" fill=\"none\" stroke=\"#5a3a22\" stroke-width=\"10\"/><path d=\"M-160 20 L-160 -10 M-60 20 L-60 -10 M40 20 L40 -10 M140 20 L140 -10\" stroke=\"#5a3a22\" stroke-width=\"8\"/><path d=\"M-180 -10 L180 -10 L170 -70 L-170 -70Z\" fill=\"#c8b89a\"/><path d=\"M-120 -70 L-120 -10 M0 -70 L0 -10 M120 -70 L120 -10\" stroke=\"#8a7a5a\" stroke-width=\"4\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<path d=\"M550.0 620 Q568.0 590 586.0 551.0\" stroke=\"#c8b89a\" stroke-width=\"4\" fill=\"none\"/>"
+       },
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 586.0,
+        "y": 650,
+        "s": 0.9,
+        "look": {
+         "coat": "#2f4a6a",
+         "capc": "#b8322a",
+         "beard": 1
+        },
+        "face": "stern",
+        "pose": "walk",
+        "lean": 12
+       },
+       {
+        "k": "raw",
+        "svg": "<path d=\"M550.0 620 Q622.0 590 694.0 551.0\" stroke=\"#c8b89a\" stroke-width=\"4\" fill=\"none\"/>"
+       },
+       {
+        "k": "p",
+        "role": "hussey",
+        "x": 694.0,
+        "y": 650,
+        "s": 0.9,
+        "look": {
+         "coat": "#3a3a42",
+         "glasses": 0
+        },
+        "face": "stern",
+        "pose": "walk",
+        "lean": 12
+       },
+       {
+        "k": "raw",
+        "svg": "<path d=\"M550.0 620 Q676.0 590 802.0 551.0\" stroke=\"#c8b89a\" stroke-width=\"4\" fill=\"none\"/>"
+       },
+       {
+        "k": "p",
+        "role": "hussey",
+        "x": 802.0,
+        "y": 650,
+        "s": 0.9,
+        "look": {
+         "coat": "#6b5a48",
+         "glasses": 1,
+         "beard": 0
+        },
+        "face": "stern",
+        "pose": "walk",
+        "lean": 12
+       }
+      ],
+      "time": "day",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "January fourth, 1912. About a hundred and fifty miles from the Pole, three more men turn back. Teddy Evans, Tom Crean and William Lashly.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "worsley",
+        "x": 400,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "beard": 0,
+         "hair": "#c8a060",
+         "coat": "#22385c"
+        },
+        "face": "sad"
+       },
+       {
+        "k": "p",
+        "role": "crean",
+        "x": 640,
+        "y": 650,
+        "s": 1.05,
+        "face": "sad"
+       },
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 880,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#4a4a3a",
+         "capc": "#3b4a5a",
+         "hair": "#3a2a1c"
+        },
+        "face": "sad"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "JAN 4, 1912",
+       "150 MILES TO GO"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Scott had planned four men for the final push. At the last moment, he takes five. But the tent, the cooking and the food were planned for four.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "text",
+        "text": "4 PLANNED",
+        "fs": 100,
+        "y": 290,
+        "at": 0.3
+       },
+       {
+        "k": "text",
+        "text": "5 WENT",
+        "fs": 100,
+        "y": 430,
+        "c": "#e8c14a",
+        "at": "@five"
+       }
+      ],
+      "color": "#2a2a30",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Tom Crean is a tough Irish sailor. As they part, Scott writes in his diary: poor old Crean wept.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "crean",
+        "x": 640,
+        "y": 650,
+        "s": 1.15,
+        "face": "sad"
+       }
+      ],
+      "time": "day",
+      "fx": [
+       "snow"
+      ],
+      "bubble": {
+       "text": "POOR OLD CREAN",
+       "x": 640,
+       "y": 190
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "The five walk away to the south, smaller and smaller, until they're one dark dot on the white.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(535.0,550) scale(0.315)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-200 20 L200 20 Q230 20 236 0\" fill=\"none\" stroke=\"#5a3a22\" stroke-width=\"10\"/><path d=\"M-160 20 L-160 -10 M-60 20 L-60 -10 M40 20 L40 -10 M140 20 L140 -10\" stroke=\"#5a3a22\" stroke-width=\"8\"/><path d=\"M-180 -10 L180 -10 L170 -70 L-170 -70Z\" fill=\"#c8b89a\"/><path d=\"M-120 -70 L-120 -10 M0 -70 L0 -10 M120 -70 L120 -10\" stroke=\"#8a7a5a\" stroke-width=\"4\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<path d=\"M605.0 530 Q612.0 500 619.0 521.5\" stroke=\"#c8b89a\" stroke-width=\"4\" fill=\"none\"/>"
+       },
+       {
+        "k": "p",
+        "role": "worsley",
+        "x": 619.0,
+        "y": 560,
+        "s": 0.35,
+        "look": {
+         "beard": 0,
+         "hair": "#5a4030",
+         "coat": "#1d2f4f"
+        },
+        "face": "stern",
+        "pose": "walk",
+        "lean": 12
+       },
+       {
+        "k": "raw",
+        "svg": "<path d=\"M605.0 530 Q633.0 500 661.0 521.5\" stroke=\"#c8b89a\" stroke-width=\"4\" fill=\"none\"/>"
+       },
+       {
+        "k": "p",
+        "role": "scientist",
+        "x": 661.0,
+        "y": 560,
+        "s": 0.35,
+        "look": {
+         "coat": "#556b2f",
+         "hair": "#8a6a4a",
+         "hatc": "#3a3a3a"
+        },
+        "face": "stern",
+        "pose": "walk",
+        "lean": 12
+       },
+       {
+        "k": "raw",
+        "svg": "<path d=\"M605.0 530 Q654.0 500 703.0 521.5\" stroke=\"#c8b89a\" stroke-width=\"4\" fill=\"none\"/>"
+       },
+       {
+        "k": "p",
+        "role": "wild",
+        "x": 703.0,
+        "y": 560,
+        "s": 0.35,
+        "look": {
+         "coat": "#6a6a52",
+         "hatc": "#2a2a2a",
+         "hair": "#4a3626"
+        },
+        "face": "stern",
+        "pose": "walk",
+        "lean": 12
+       },
+       {
+        "k": "raw",
+        "svg": "<path d=\"M605.0 530 Q675.0 500 745.0 521.5\" stroke=\"#c8b89a\" stroke-width=\"4\" fill=\"none\"/>"
+       },
+       {
+        "k": "p",
+        "role": "blackb",
+        "x": 745.0,
+        "y": 560,
+        "s": 0.322,
+        "look": {
+         "coat": "#7a4a2a",
+         "capc": "#e8c14a"
+        },
+        "face": "stern",
+        "pose": "walk",
+        "lean": 12
+       },
+       {
+        "k": "raw",
+        "svg": "<path d=\"M605.0 530 Q696.0 500 787.0 521.5\" stroke=\"#c8b89a\" stroke-width=\"4\" fill=\"none\"/>"
+       },
+       {
+        "k": "p",
+        "role": "mcnish",
+        "x": 787.0,
+        "y": 560,
+        "s": 0.3675,
+        "look": {
+         "coat": "#3b4a5a",
+         "hair": "#4a3626"
+        },
+        "face": "stern",
+        "pose": "walk",
+        "lean": 12
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "cam": "out",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "JAN 17, 1912  ·  THE BLACK FLAG",
+   "yt_chapter": "January 17: The black flag",
+   "scenes": [
+    {
+     "text": "January sixteenth. Henry Bowers, the one with the sharpest eyes, sees something ahead.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "blackb",
+        "x": 640,
+        "y": 650,
+        "s": 1.058,
+        "look": {
+         "coat": "#7a4a2a",
+         "capc": "#e8c14a"
+        },
+        "face": "shock",
+        "pose": "point"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "JAN 16, 1912",
+       "NEAR THE POLE"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "A small black flag, tied to a sledge runner, flapping in the wind.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(930,620) scale(1.4)\"><path d=\"M0 0 L0 -260\" stroke=\"#5a3a22\" stroke-width=\"10\"/><path d=\"M0 -260 Q60 -280 130 -255 L130 -175 Q60 -200 0 -180Z\" fill=\"#1a1a1a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M-90 10 L90 10 Q110 10 116 -6\" stroke=\"#5a3a22\" stroke-width=\"9\" fill=\"none\"/></g>"
+       }
+      ],
+      "time": "day",
+      "fx": [
+       "wind"
+      ],
+      "cam": "zoom",
+      "zoomAt": 0.3,
+      "cx": 930,
+      "cy": 430,
+      "focus": 930
+     }
+    },
+    {
+     "text": "All around it, sledge tracks, ski tracks, and the paw prints of many dogs. The Norwegians were here first.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(900,620) scale(0.9)\"><path d=\"M0 0 L0 -260\" stroke=\"#5a3a22\" stroke-width=\"10\"/><path d=\"M0 -260 Q60 -280 130 -255 L130 -175 Q60 -200 0 -180Z\" fill=\"#1a1a1a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M-90 10 L90 10 Q110 10 116 -6\" stroke=\"#5a3a22\" stroke-width=\"9\" fill=\"none\"/></g>"
+       },
+       {
+        "k": "p",
+        "role": "worsley",
+        "x": 460,
+        "y": 650,
+        "s": 1.05,
+        "look": {
+         "beard": 0,
+         "hair": "#5a4030",
+         "coat": "#1d2f4f"
+        },
+        "face": "sad"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "THE WORST HAS HAPPENED",
+       "x": 460,
+       "y": 200
+      },
+      "focus": 600
+     }
+    },
+    {
+     "text": "The next day, they reach the Pole. Scott writes: Great God! This is an awful place.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "worsley",
+        "x": 420,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "beard": 0,
+         "hair": "#5a4030",
+         "coat": "#1d2f4f"
+        },
+        "face": "sad",
+        "pose": "write"
+       },
+       {
+        "k": "paper",
+        "x": 860,
+        "y": 330,
+        "title": "GREAT GOD!",
+        "sub": "THIS IS AN AWFUL PLACE",
+        "fs": 44,
+        "at": "@Great"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "badge": [
+       "JAN 17, 1912",
+       "SOUTH POLE"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Nearby stands Amundsen's tent. Inside, they find the letter for the King of Norway. Scott takes it with him.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(520,640) scale(1.2)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-100 0 L0 -180 L100 0Z\" fill=\"#6a5a4a\"/><path d=\"M0 -180 L-40 0 M0 -180 L40 0\" stroke=\"#4a3e34\" stroke-width=\"3\"/><path d=\"M-22 0 L0 -60 L22 0Z\" fill=\"#2a2a2e\"/></g><g transform=\"translate(0,-176) scale(0.6)\"><path d=\"M0 0 L0 -90\" stroke=\"#1a1a1a\" stroke-width=\"6\"/><g transform=\"translate(0,-90)\"><rect width=\"120\" height=\"86\" fill=\"#ba0c2f\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"32\" width=\"22\" height=\"86\" fill=\"#fff\"/><rect y=\"32\" width=\"120\" height=\"22\" fill=\"#fff\"/><rect x=\"37\" width=\"12\" height=\"86\" fill=\"#00205b\"/><rect y=\"37\" width=\"120\" height=\"12\" fill=\"#00205b\"/></g></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "worsley",
+        "x": 860,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "beard": 0,
+         "hair": "#5a4030",
+         "coat": "#1d2f4f"
+        },
+        "face": "sad"
+       },
+       {
+        "k": "paper",
+        "x": 860,
+        "y": 320,
+        "title": "TO THE KING",
+        "sub": "",
+        "fs": 40,
+        "at": 1.2,
+        "s": 0.6
+       }
+      ],
+      "time": "grey",
+      "focus": 640
+     }
+    },
+    {
+     "text": "They take a photograph of themselves, five tired faces in the snow. Then they turn north, eight hundred miles from home.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,600) scale(1)\"><path d=\"M0 0 L0 -200\" stroke=\"#1a1a1a\" stroke-width=\"6\"/><g transform=\"translate(0,-200)\"><rect width=\"120\" height=\"70\" fill=\"#1f3a8a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><path d=\"M0 0 L120 70 M120 0 L0 70\" stroke=\"#fff\" stroke-width=\"14\"/><path d=\"M0 0 L120 70 M120 0 L0 70\" stroke=\"#c8102e\" stroke-width=\"5\"/><rect x=\"48\" width=\"24\" height=\"70\" fill=\"#fff\"/><rect y=\"23\" width=\"120\" height=\"24\" fill=\"#fff\"/><rect x=\"53\" width=\"14\" height=\"70\" fill=\"#c8102e\"/><rect y=\"28\" width=\"120\" height=\"14\" fill=\"#c8102e\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "wild",
+        "x": 360,
+        "y": 650,
+        "s": 0.85,
+        "look": {
+         "coat": "#6a6a52",
+         "hatc": "#2a2a2a",
+         "hair": "#4a3626"
+        },
+        "face": "sad"
+       },
+       {
+        "k": "p",
+        "role": "worsley",
+        "x": 500,
+        "y": 650,
+        "s": 0.85,
+        "look": {
+         "beard": 0,
+         "hair": "#5a4030",
+         "coat": "#1d2f4f"
+        },
+        "face": "sad"
+       },
+       {
+        "k": "p",
+        "role": "scientist",
+        "x": 780,
+        "y": 650,
+        "s": 0.85,
+        "look": {
+         "coat": "#556b2f",
+         "hair": "#8a6a4a",
+         "hatc": "#3a3a3a"
+        },
+        "face": "sad"
+       },
+       {
+        "k": "p",
+        "role": "blackb",
+        "x": 920,
+        "y": 650,
+        "s": 0.782,
+        "look": {
+         "coat": "#7a4a2a",
+         "capc": "#e8c14a"
+        },
+        "face": "sad"
+       },
+       {
+        "k": "p",
+        "role": "mcnish",
+        "x": 1060,
+        "y": 650,
+        "s": 0.8925,
+        "look": {
+         "coat": "#3b4a5a",
+         "hair": "#4a3626"
+        },
+        "face": "sad"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "FEB 1912  ·  THE LONG WALK",
+   "yt_chapter": "February 1912: Crean's walk",
+   "scenes": [
+    {
+     "text": "Mid-February. You're back at Hut Point, an old wooden hut by the sea, with the expedition's doctor, Edward Atkinson.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(520,600) scale(0.9)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-220 0 L-220 -120 L0 -190 L220 -120 L220 0Z\" fill=\"#7a5a3a\"/><path d=\"M-240 -114 L0 -200 L240 -114\" fill=\"none\" stroke=\"#3a2a1c\" stroke-width=\"16\"/><path d=\"M-236 -118 L0 -204 L236 -118\" fill=\"none\" stroke=\"#f4fafc\" stroke-width=\"8\"/><rect x=\"-30\" y=\"-84\" width=\"60\" height=\"84\" fill=\"#3a2a1c\"/><rect x=\"-160\" y=\"-92\" width=\"54\" height=\"40\" fill=\"#e8c14a\"/><rect x=\"106\" y=\"-92\" width=\"54\" height=\"40\" fill=\"#e8c14a\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 900,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#2f4a6a",
+         "capc": "#b8322a",
+         "beard": 1
+        },
+        "face": "calm"
+       },
+       {
+        "k": "p",
+        "role": "hussey",
+        "x": 1080,
+        "y": 650,
+        "s": 0.95,
+        "look": {
+         "coat": "#3a3a42",
+         "glasses": 0
+        },
+        "face": "calm"
+       }
+      ],
+      "time": "dusk",
+      "badge": [
+       "FEB 1912",
+       "HUT POINT"
+      ],
+      "focus": 720
+     }
+    },
+    {
+     "text": "Out on the ice, Crean's team is in trouble. Teddy Evans has scurvy. Soon he can't walk at all.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "worsley",
+        "x": 640,
+        "y": 590,
+        "s": 1.1,
+        "look": {
+         "beard": 0,
+         "hair": "#c8a060",
+         "coat": "#22385c"
+        },
+        "face": "sad",
+        "pose": "sleep"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Crean and Lashly put him on the sledge and pull, day after day. Evans orders them to leave him. They refuse.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(355.0,640) scale(0.855)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-200 20 L200 20 Q230 20 236 0\" fill=\"none\" stroke=\"#5a3a22\" stroke-width=\"10\"/><path d=\"M-160 20 L-160 -10 M-60 20 L-60 -10 M40 20 L40 -10 M140 20 L140 -10\" stroke=\"#5a3a22\" stroke-width=\"8\"/><path d=\"M-180 -10 L180 -10 L170 -70 L-170 -70Z\" fill=\"#c8b89a\"/><path d=\"M-120 -70 L-120 -10 M0 -70 L0 -10 M120 -70 L120 -10\" stroke=\"#8a7a5a\" stroke-width=\"4\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<path d=\"M545.0 620 Q564.0 590 583.0 545.5\" stroke=\"#c8b89a\" stroke-width=\"4\" fill=\"none\"/>"
+       },
+       {
+        "k": "p",
+        "role": "crean",
+        "x": 583.0,
+        "y": 650,
+        "s": 0.95,
+        "face": "stern",
+        "pose": "walk",
+        "lean": 12
+       },
+       {
+        "k": "raw",
+        "svg": "<path d=\"M545.0 620 Q621.0 590 697.0 545.5\" stroke=\"#c8b89a\" stroke-width=\"4\" fill=\"none\"/>"
+       },
+       {
+        "k": "p",
+        "role": "tar76",
+        "x": 697.0,
+        "y": 650,
+        "s": 0.95,
+        "look": {
+         "coat": "#4a4a3a",
+         "capc": "#3b4a5a",
+         "hair": "#3a2a1c"
+        },
+        "face": "stern",
+        "pose": "walk",
+        "lean": 12
+       },
+       {
+        "k": "p",
+        "role": "worsley",
+        "x": 420,
+        "y": 600,
+        "s": 0.6,
+        "look": {
+         "beard": 0,
+         "hair": "#c8a060",
+         "coat": "#22385c"
+        },
+        "face": "sad",
+        "pose": "sleep"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "bubble": {
+       "text": "LEAVE ME!",
+       "x": 380,
+       "y": 250
+      },
+      "focus": 600
+     }
+    },
+    {
+     "text": "February eighteenth. Still about thirty-five miles from help, they can't go on. Lashly stays with Evans. Crean walks for help, alone.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "crean",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "face": "stern",
+        "pose": "walk"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "badge": [
+       "FEB 18, 1912",
+       "35 MILES"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "No tent. No sleeping bag. In his pocket, three biscuits and two sticks of chocolate.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,380) scale(1.3)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-315\" y=\"-55\" width=\"110\" height=\"110\" rx=\"12\" fill=\"#e0c88a\" transform=\"rotate(-8 -260 0)\"/><circle cx=\"-285\" cy=\"-25\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"-285\" cy=\"0\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"-285\" cy=\"25\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"-260\" cy=\"-25\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"-260\" cy=\"0\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"-260\" cy=\"25\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"-235\" cy=\"-25\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"-235\" cy=\"0\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"-235\" cy=\"25\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><rect x=\"-185\" y=\"-55\" width=\"110\" height=\"110\" rx=\"12\" fill=\"#e0c88a\" transform=\"rotate(4 -130 0)\"/><circle cx=\"-155\" cy=\"-25\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"-155\" cy=\"0\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"-155\" cy=\"25\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"-130\" cy=\"-25\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"-130\" cy=\"0\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"-130\" cy=\"25\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"-105\" cy=\"-25\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"-105\" cy=\"0\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"-105\" cy=\"25\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><rect x=\"-55\" y=\"-55\" width=\"110\" height=\"110\" rx=\"12\" fill=\"#e0c88a\" transform=\"rotate(-3 0 0)\"/><circle cx=\"-25\" cy=\"-25\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"-25\" cy=\"0\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"-25\" cy=\"25\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"0\" cy=\"-25\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"0\" cy=\"0\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"0\" cy=\"25\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"25\" cy=\"-25\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"25\" cy=\"0\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"25\" cy=\"25\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><rect x=\"140\" y=\"-40\" width=\"56\" height=\"150\" rx=\"6\" fill=\"#5a3418\" transform=\"rotate(8 140 30)\"/><path d=\"M146 -10 L190 -10 M146 30 L190 30 M146 70 L190 70\" stroke=\"#3a2010\" stroke-width=\"4\"/><rect x=\"230\" y=\"-40\" width=\"56\" height=\"150\" rx=\"6\" fill=\"#5a3418\" transform=\"rotate(-6 230 30)\"/><path d=\"M236 -10 L280 -10 M236 30 L280 30 M236 70 L280 70\" stroke=\"#3a2010\" stroke-width=\"4\"/></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "3 BISCUITS",
+        "fs": 80,
+        "y": 170,
+        "at": 0.6,
+        "c": "#e8c14a"
+       }
+      ],
+      "color": "#2a2a30",
+      "focus": 640
+     }
+    },
+    {
+     "text": "He walks for eighteen hours, without stopping, as a blizzard builds behind him.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "crean",
+        "x": 640,
+        "y": 650,
+        "s": 1.05,
+        "face": "stern",
+        "pose": "walk"
+       },
+       {
+        "k": "count",
+        "to": 18,
+        "post": " HOURS",
+        "at": 0.5,
+        "dur": 2.5,
+        "fs": 70,
+        "y": 180
+       }
+      ],
+      "time": "night",
+      "fx": [
+       "snow",
+       "wind"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "At Hut Point, the door bangs open. Crean staggers in, barely able to stand. Soon after, the blizzard hits.",
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "p",
+        "role": "crean",
+        "x": 500,
+        "y": 650,
+        "s": 1.05,
+        "face": "shock"
+       },
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 820,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#2f4a6a",
+         "capc": "#b8322a",
+         "beard": 1
+        },
+        "face": "shock"
+       }
+      ],
+      "wall": "#7a5a3a",
+      "time": "night",
+      "storm": 0,
+      "shakeAt": 0.4,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Atkinson takes the dogs out and brings Evans and Lashly back alive. Crean and Lashly later receive the Albert Medal for saving him.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "dog",
+        "x": 360,
+        "y": 650,
+        "s": 0.6
+       },
+       {
+        "k": "dog",
+        "x": 500,
+        "y": 650,
+        "s": 0.6,
+        "c": "#6a5a4a"
+       },
+       {
+        "k": "p",
+        "role": "hussey",
+        "x": 760,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#3a3a42",
+         "glasses": 0
+        },
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "worsley",
+        "x": 980,
+        "y": 650,
+        "s": 0.95,
+        "look": {
+         "beard": 0,
+         "hair": "#c8a060",
+         "coat": "#22385c"
+        },
+        "face": "happy"
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "MARCH 1912  ·  ONE TON DEPOT",
+   "yt_chapter": "March 1912: One Ton Depot",
+   "scenes": [
+    {
+     "text": "Meanwhile, Scott's five are falling behind. Edgar Evans, the strongest of them, grows weak and confused.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(370.0,640) scale(0.81)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-200 20 L200 20 Q230 20 236 0\" fill=\"none\" stroke=\"#5a3a22\" stroke-width=\"10\"/><path d=\"M-160 20 L-160 -10 M-60 20 L-60 -10 M40 20 L40 -10 M140 20 L140 -10\" stroke=\"#5a3a22\" stroke-width=\"8\"/><path d=\"M-180 -10 L180 -10 L170 -70 L-170 -70Z\" fill=\"#c8b89a\"/><path d=\"M-120 -70 L-120 -10 M0 -70 L0 -10 M120 -70 L120 -10\" stroke=\"#8a7a5a\" stroke-width=\"4\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<path d=\"M550.0 620 Q568.0 590 586.0 551.0\" stroke=\"#c8b89a\" stroke-width=\"4\" fill=\"none\"/>"
+       },
+       {
+        "k": "p",
+        "role": "worsley",
+        "x": 586.0,
+        "y": 650,
+        "s": 0.9,
+        "look": {
+         "beard": 0,
+         "hair": "#5a4030",
+         "coat": "#1d2f4f"
+        },
+        "face": "stern",
+        "pose": "walk",
+        "lean": 12
+       },
+       {
+        "k": "raw",
+        "svg": "<path d=\"M550.0 620 Q622.0 590 694.0 551.0\" stroke=\"#c8b89a\" stroke-width=\"4\" fill=\"none\"/>"
+       },
+       {
+        "k": "p",
+        "role": "mcnish",
+        "x": 694.0,
+        "y": 650,
+        "s": 0.9450000000000001,
+        "look": {
+         "coat": "#3b4a5a",
+         "hair": "#4a3626"
+        },
+        "face": "stern",
+        "pose": "walk",
+        "lean": 12
+       },
+       {
+        "k": "raw",
+        "svg": "<path d=\"M550.0 620 Q676.0 590 802.0 551.0\" stroke=\"#c8b89a\" stroke-width=\"4\" fill=\"none\"/>"
+       },
+       {
+        "k": "p",
+        "role": "scientist",
+        "x": 802.0,
+        "y": 650,
+        "s": 0.9,
+        "look": {
+         "coat": "#556b2f",
+         "hair": "#8a6a4a",
+         "hatc": "#3a3a3a"
+        },
+        "face": "stern",
+        "pose": "walk",
+        "lean": 12
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "badge": [
+       "FEB 1912",
+       "THE GLACIER"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "On February seventeenth, at the foot of the glacier, he collapses. He dies that night.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "tent",
+        "x": 640,
+        "y": 640,
+        "s": 1.1
+       }
+      ],
+      "time": "night",
+      "fx": [
+       "snow"
+      ],
+      "badge": [
+       "FEB 17, 1912",
+       "THE GLACIER"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Now they're four. And March is colder than anyone expected. Around forty below, day after day.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "text",
+        "text": "-40°",
+        "fs": 160,
+        "y": 340,
+        "at": 0.3,
+        "c": "#cfe3ec"
+       }
+      ],
+      "color": "#1e2a3a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "At their depots, the fuel cans have leaked. There's less paraffin to melt snow and cook.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,620) scale(1.3)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-60\" y=\"-150\" width=\"120\" height=\"150\" fill=\"#a8a8a0\"/><ellipse cx=\"0\" cy=\"-150\" rx=\"60\" ry=\"14\" fill=\"#c8c8c0\"/><path d=\"M-20 -150 L-20 -176 L20 -176 L20 -150\" fill=\"#7a7a72\"/><text x=\"0\" y=\"-60\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"bold\" fill=\"#1a1a1a\" stroke=\"none\">PARAFFIN</text></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,620) scale(1.3)\"><path d=\"M50 -40 Q56 -20 50 -8 Q44 -20 50 -40Z\" fill=\"#8fd0ff\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g>"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Back at base, you get an order. Take the dogs south to One Ton Depot, with Cherry-Garrard and the dog driver Dimitri, and meet Scott.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "hussey",
+        "x": 420,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#6b5a48",
+         "glasses": 1,
+         "beard": 0
+        },
+        "face": "calm"
+       },
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 660,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#2f4a6a",
+         "capc": "#b8322a",
+         "beard": 1
+        },
+        "face": "calm"
+       },
+       {
+        "k": "dog",
+        "x": 920,
+        "y": 650,
+        "s": 0.7,
+        "flip": true
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "FEB 26, 1912",
+       "HUT POINT"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "March fourth. You reach the depot. You wait. Wind, snow, and nothing on the horizon.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(420,610) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-120 0 Q-100 -90 0 -110 Q100 -90 120 0Z\" fill=\"#f4fafc\"/><rect x=\"-70\" y=\"-80\" width=\"60\" height=\"40\" fill=\"#7a4e2d\"/><rect x=\"0\" y=\"-70\" width=\"60\" height=\"40\" fill=\"#b8b8b0\"/><path d=\"M0 -105 L0 -250\" stroke-width=\"6\"/><path d=\"M0 -250 L70 -230 L0 -210Z\" fill=\"#1a1a1a\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 800,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#2f4a6a",
+         "capc": "#b8322a",
+         "beard": 1
+        },
+        "face": "worry"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "badge": [
+       "MARCH 4, 1912",
+       "ONE TON DEPOT"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Your choice. The dog food is running low, and your orders say don't risk the dogs. Push further south? Or turn back?",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "coat": "#2f4a6a",
+         "capc": "#b8322a",
+         "beard": 1
+        },
+        "face": "worry"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "bubble": {
+       "text": "SOUTH?",
+       "x": 540,
+       "y": 150
+      },
+      "bubble2": {
+       "text": "BACK?",
+       "x": 760,
+       "y": 290,
+       "at": "@back",
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "On March tenth, you turn back. You don't know it, but Scott's team is only about seventy miles south of you.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#2f5a7a\"/><g transform=\"translate(96,-5) scale(.85)\"><path d=\"M140 380 Q160 160 400 90 Q640 30 880 90 Q1120 170 1140 380 Q1120 560 960 640 Q860 560 760 590 Q700 640 640 640 Q560 600 520 680 Q360 650 260 580 Q150 500 140 380Z\" fill=\"#f4fafc\" stroke=\"#1a1a1a\" stroke-width=\"6\"/><path d=\"M520 640 Q580 560 680 560 Q740 560 760 590\" fill=\"#dbe9ef\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"640\" cy=\"300\" r=\"12\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><g font-weight=\"bold\" font-size=\"26\" fill=\"#1a1a1a\"><text x=\"660\" y=\"290\">SOUTH POLE</text></g><circle cx=\"540\" cy=\"650\" r=\"9\" fill=\"#2f5d8c\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><circle cx=\"730\" cy=\"575\" r=\"9\" fill=\"#ba0c2f\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><g font-weight=\"bold\" font-size=\"24\" fill=\"#f3efe6\" stroke=\"#1a1a1a\" stroke-width=\"6\" paint-order=\"stroke\"><text x=\"360\" y=\"700\">SCOTT</text><text x=\"770\" y=\"600\">AMUNDSEN</text></g><rect x=\"526\" y=\"574\" width=\"22\" height=\"22\" fill=\"#e8c14a\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><text x=\"380\" y=\"590\" font-size=\"22\" font-weight=\"bold\" fill=\"#f3efe6\" stroke=\"#1a1a1a\" stroke-width=\"5\" paint-order=\"stroke\">ONE TON</text></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "70 MILES",
+        "fs": 70,
+        "y": 150,
+        "at": "@seventy",
+        "c": "#e8c14a"
+       }
+      ],
+      "color": "#2f5a7a",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "MARCH 17, 1912  ·  OATES",
+   "yt_chapter": "March 17: Oates",
+   "scenes": [
+    {
+     "text": "Lawrence Oates, the cavalry officer, has badly frozen feet. He knows he's slowing the others down.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "wild",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "coat": "#6a6a52",
+         "hatc": "#2a2a2a",
+         "hair": "#4a3626"
+        },
+        "face": "sad"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "It's his thirty-second birthday, and a blizzard is blowing.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "tent",
+        "x": 640,
+        "y": 640,
+        "s": 1.2
+       }
+      ],
+      "time": "grey",
+      "storm": 2,
+      "fx": [
+       "snow",
+       "wind"
+      ],
+      "badge": [
+       "MARCH 17, 1912",
+       "BLIZZARD"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "He says, I am just going outside, and may be some time. He walks out into the storm, and is never seen again.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "tent",
+        "x": 420,
+        "y": 640,
+        "s": 1
+       },
+       {
+        "k": "p",
+        "role": "wild",
+        "x": 820,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#6a6a52",
+         "hatc": "#2a2a2a",
+         "hair": "#4a3626"
+        },
+        "face": "calm",
+        "pose": "walk"
+       }
+      ],
+      "time": "grey",
+      "storm": 2,
+      "fx": [
+       "snow",
+       "wind"
+      ],
+      "bubble": {
+       "text": "I MAY BE SOME TIME",
+       "x": 820,
+       "y": 210
+      },
+      "focus": 680
+     }
+    },
+    {
+     "text": "Now three. Scott, Wilson and Bowers keep going. On the sledge, thirty-five pounds of rocks and fossils from the glacier. They won't leave them.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(355.0,640) scale(0.855)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-200 20 L200 20 Q230 20 236 0\" fill=\"none\" stroke=\"#5a3a22\" stroke-width=\"10\"/><path d=\"M-160 20 L-160 -10 M-60 20 L-60 -10 M40 20 L40 -10 M140 20 L140 -10\" stroke=\"#5a3a22\" stroke-width=\"8\"/><path d=\"M-180 -10 L180 -10 L170 -70 L-170 -70Z\" fill=\"#c8b89a\"/><path d=\"M-120 -70 L-120 -10 M0 -70 L0 -10 M120 -70 L120 -10\" stroke=\"#8a7a5a\" stroke-width=\"4\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<path d=\"M545.0 620 Q564.0 590 583.0 545.5\" stroke=\"#c8b89a\" stroke-width=\"4\" fill=\"none\"/>"
+       },
+       {
+        "k": "p",
+        "role": "worsley",
+        "x": 583.0,
+        "y": 650,
+        "s": 0.95,
+        "look": {
+         "beard": 0,
+         "hair": "#5a4030",
+         "coat": "#1d2f4f"
+        },
+        "face": "stern",
+        "pose": "walk",
+        "lean": 12
+       },
+       {
+        "k": "raw",
+        "svg": "<path d=\"M545.0 620 Q621.0 590 697.0 545.5\" stroke=\"#c8b89a\" stroke-width=\"4\" fill=\"none\"/>"
+       },
+       {
+        "k": "p",
+        "role": "scientist",
+        "x": 697.0,
+        "y": 650,
+        "s": 0.95,
+        "look": {
+         "coat": "#556b2f",
+         "hair": "#8a6a4a",
+         "hatc": "#3a3a3a"
+        },
+        "face": "stern",
+        "pose": "walk",
+        "lean": 12
+       },
+       {
+        "k": "raw",
+        "svg": "<path d=\"M545.0 620 Q678.0 590 811.0 545.5\" stroke=\"#c8b89a\" stroke-width=\"4\" fill=\"none\"/>"
+       },
+       {
+        "k": "p",
+        "role": "blackb",
+        "x": 811.0,
+        "y": 650,
+        "s": 0.874,
+        "look": {
+         "coat": "#7a4a2a",
+         "capc": "#e8c14a"
+        },
+        "face": "stern",
+        "pose": "walk",
+        "lean": 12
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(360,560) scale(1)\"><ellipse cx=\"-80\" cy=\"0\" rx=\"50\" ry=\"34\" fill=\"#7a7268\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><ellipse cx=\"10\" cy=\"-10\" rx=\"44\" ry=\"30\" fill=\"#5a5450\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><ellipse cx=\"90\" cy=\"4\" rx=\"40\" ry=\"28\" fill=\"#8a8070\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><ellipse cx=\"-20\" cy=\"-46\" rx=\"36\" ry=\"24\" fill=\"#6a6258\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><ellipse cx=\"50\" cy=\"-50\" rx=\"30\" ry=\"20\" fill=\"#9a9080\" stroke=\"#1a1a1a\" stroke-width=\"4\"/></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(360,540) scale(1)\"><path d=\"M-60 -10 Q0 -20 60 -10\" stroke=\"#3a5a2a\" stroke-width=\"5\" fill=\"none\"/><path d=\"M-40 -14 l-10 -22 M-40 -14 l10 -22\" stroke=\"#3a5a2a\" stroke-width=\"4\"/><path d=\"M-20 -14 l-10 -22 M-20 -14 l10 -22\" stroke=\"#3a5a2a\" stroke-width=\"4\"/><path d=\"M0 -14 l-10 -22 M0 -14 l10 -22\" stroke=\"#3a5a2a\" stroke-width=\"4\"/><path d=\"M20 -14 l-10 -22 M20 -14 l10 -22\" stroke=\"#3a5a2a\" stroke-width=\"4\"/><path d=\"M40 -14 l-10 -22 M40 -14 l10 -22\" stroke=\"#3a5a2a\" stroke-width=\"4\"/></g>"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "focus": 600
+     }
+    },
+    {
+     "text": "Around March nineteenth, they put up their tent for the last time. They're just eleven miles from One Ton Depot.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "text",
+        "text": "11 MILES",
+        "fs": 140,
+        "y": 320,
+        "at": 0.3
+       },
+       {
+        "k": "text",
+        "text": "FROM FOOD",
+        "fs": 70,
+        "y": 450,
+        "c": "#e8c14a",
+        "at": "@One"
+       }
+      ],
+      "color": "#1e2a3a",
+      "badge": [
+       "MARCH 1912",
+       "LAST CAMP"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "The depot that was built thirty miles short. Then the blizzard comes, and for days they can't move.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "tent",
+        "x": 640,
+        "y": 640,
+        "s": 1.1
+       }
+      ],
+      "time": "night",
+      "storm": 3,
+      "fx": [
+       "snow",
+       "wind"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Scott writes letters. To his wife, to the families of his men, and to the public.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "worsley",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "beard": 0,
+         "hair": "#5a4030",
+         "coat": "#1d2f4f"
+        },
+        "face": "sad",
+        "pose": "write"
+       }
+      ],
+      "time": "night",
+      "focus": 640
+     }
+    },
+    {
+     "text": "His last diary entry is dated March twenty-ninth. It seems a pity, but I do not think I can write more.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "paper",
+        "x": 640,
+        "y": 360,
+        "title": "MARCH 29, 1912",
+        "sub": "I DO NOT THINK I CAN WRITE MORE",
+        "fs": 32,
+        "at": 0.3,
+        "s": 1.3
+       }
+      ],
+      "color": "#1e2a3a",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "NOV 12, 1912  ·  FOUND",
+   "yt_chapter": "November 1912: Found",
+   "scenes": [
+    {
+     "text": "That same March, Amundsen sends a telegram from Tasmania. The world learns Norway won. Nobody knows where Scott is.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "paper",
+        "x": 640,
+        "y": 360,
+        "title": "NORWAY WINS",
+        "sub": "AMUNDSEN AT THE SOUTH POLE",
+        "fs": 38,
+        "at": 0.3,
+        "s": 1.2
+       }
+      ],
+      "color": "#2a2a30",
+      "badge": [
+       "MARCH 1912",
+       "HOBART"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "A second winter passes. In late October, a search party heads south. You go with them, and so does Tom Crean.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "crean",
+        "x": 420,
+        "y": 650,
+        "s": 1,
+        "face": "stern",
+        "pose": "walk"
+       },
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 640,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#2f4a6a",
+         "capc": "#b8322a",
+         "beard": 1
+        },
+        "face": "stern",
+        "pose": "walk"
+       },
+       {
+        "k": "p",
+        "role": "polar",
+        "x": 860,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#2a4a6a",
+         "hatc": "#e8e0c8",
+         "beard": 0,
+         "hair": "#d8c080"
+        },
+        "face": "stern",
+        "pose": "walk"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "OCT 1912",
+       "CAPE EVANS"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "November twelfth. Charles Wright, a young physicist, spots something. The top of a tent, almost buried in the snow.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "polar",
+        "x": 420,
+        "y": 650,
+        "s": 1.05,
+        "look": {
+         "coat": "#3a4a3a",
+         "hatc": "#8a8a8a",
+         "beard": 1,
+         "hair": "#3a2a1c"
+        },
+        "face": "shock",
+        "pose": "point"
+       },
+       {
+        "k": "raw",
+        "svg": "<path d=\"M800 600 Q860 560 920 600Z\" fill=\"#6a6a62\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M620 604 Q860 580 1100 606\" stroke=\"#f4fafc\" stroke-width=\"12\" fill=\"none\"/>"
+       }
+      ],
+      "time": "grey",
+      "badge": [
+       "NOV 12, 1912",
+       "THE BARRIER"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Inside are Scott, Wilson and Bowers. And their diaries, their letters, the rocks, and Amundsen's letter to the King of Norway.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "tent",
+        "x": 420,
+        "y": 640,
+        "s": 1
+       },
+       {
+        "k": "paper",
+        "x": 860,
+        "y": 330,
+        "title": "DIARIES",
+        "sub": "LETTERS",
+        "fs": 50,
+        "at": 0.8,
+        "s": 0.8
+       }
+      ],
+      "time": "grey",
+      "focus": 640
+     }
+    },
+    {
+     "text": "The searchers build a tall snow cairn over the tent, with a cross made from skis on top.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,640) scale(1.1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-170 0 Q-130 -210 0 -240 Q130 -210 170 0Z\" fill=\"#f4fafc\"/><path d=\"M-80 -40 Q0 -60 90 -30\" stroke=\"#cfe3ec\" stroke-width=\"4\" fill=\"none\"/><path d=\"M0 -238 L0 -420 M-70 -360 L70 -360\" stroke=\"#7a4e2d\" stroke-width=\"13\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "crean",
+        "x": 1000,
+        "y": 650,
+        "s": 0.9,
+        "face": "sad"
+       }
+      ],
+      "time": "dusk",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Tryggve Gran takes Scott's skis for the walk back, so that at least Scott's skis finish the journey.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "polar",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "coat": "#2a4a6a",
+         "hatc": "#e8e0c8",
+         "beard": 0,
+         "hair": "#d8c080"
+        },
+        "face": "sad",
+        "pose": "walk"
+       }
+      ],
+      "time": "dusk",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Of Oates, they find only his sleeping bag. Near the spot, they leave a note for a very gallant gentleman.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "paper",
+        "x": 640,
+        "y": 340,
+        "title": "A VERY GALLANT",
+        "sub": "GENTLEMAN",
+        "fs": 32,
+        "at": 0.4,
+        "s": 1.1
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "In February 1913, the world finally hears. Britain is stunned, and Scott becomes a national hero.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "paper",
+        "x": 640,
+        "y": 360,
+        "title": "CAPT. SCOTT",
+        "sub": "LOST IN THE ANTARCTIC",
+        "fs": 40,
+        "at": 0.3,
+        "s": 1.2
+       }
+      ],
+      "color": "#2a2a30",
+      "badge": [
+       "FEB 1913",
+       "LONDON"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "THE ANSWER  ·  WOULD YOU HAVE SURVIVED?",
+   "yt_chapter": "Would you have survived?",
+   "scenes": [
+    {
+     "text": "So, would you have survived? If you'd been a Norwegian, yes. All five of Amundsen's men came home.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "polar",
+        "x": 400,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#5a4632",
+         "hatc": "#c8b89a"
+        },
+        "face": "happy",
+        "pose": "cheer"
+       },
+       {
+        "k": "p",
+        "role": "polar",
+        "x": 640,
+        "y": 650,
+        "s": 1.05,
+        "look": {
+         "coat": "#6a4a2a",
+         "hatc": "#b89a6a",
+         "beard": 0,
+         "hair": "#9a9a9a"
+        },
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "polar",
+        "x": 880,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#3a4a5a",
+         "hatc": "#c8b89a"
+        },
+        "face": "happy",
+        "pose": "cheer"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "1911-1912",
+       "THE ANSWER"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "They had dogs, skis, and fur clothes copied from Arctic peoples. Flagged depots, and a shorter route.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "dog",
+        "x": 360,
+        "y": 650,
+        "s": 0.7
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,520) scale(0.8)\"><g transform=\"translate(-640,0) scale(0.6)\"><path d=\"M0 0 L0 -120\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M0 -120 L50 -108 L0 -94Z\" fill=\"#ba0c2f\" stroke=\"#1a1a1a\" stroke-width=\"2\"/></g><g transform=\"translate(-480,6) scale(0.7)\"><path d=\"M0 0 L0 -120\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M0 -120 L50 -108 L0 -94Z\" fill=\"#ba0c2f\" stroke=\"#1a1a1a\" stroke-width=\"2\"/></g><g transform=\"translate(-320,0) scale(0.8)\"><path d=\"M0 0 L0 -120\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M0 -120 L50 -108 L0 -94Z\" fill=\"#ba0c2f\" stroke=\"#1a1a1a\" stroke-width=\"2\"/></g><g transform=\"translate(-160,6) scale(0.9)\"><path d=\"M0 0 L0 -120\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M0 -120 L50 -108 L0 -94Z\" fill=\"#ba0c2f\" stroke=\"#1a1a1a\" stroke-width=\"2\"/></g><g transform=\"translate(0,0) scale(1.0)\"><path d=\"M0 0 L0 -120\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M0 -120 L50 -108 L0 -94Z\" fill=\"#ba0c2f\" stroke=\"#1a1a1a\" stroke-width=\"2\"/></g><g transform=\"translate(160,6) scale(0.9)\"><path d=\"M0 0 L0 -120\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M0 -120 L50 -108 L0 -94Z\" fill=\"#ba0c2f\" stroke=\"#1a1a1a\" stroke-width=\"2\"/></g><g transform=\"translate(320,0) scale(0.8)\"><path d=\"M0 0 L0 -120\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M0 -120 L50 -108 L0 -94Z\" fill=\"#ba0c2f\" stroke=\"#1a1a1a\" stroke-width=\"2\"/></g><g transform=\"translate(480,6) scale(0.7)\"><path d=\"M0 0 L0 -120\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M0 -120 L50 -108 L0 -94Z\" fill=\"#ba0c2f\" stroke=\"#1a1a1a\" stroke-width=\"2\"/></g><g transform=\"translate(640,0) scale(0.6)\"><path d=\"M0 0 L0 -120\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M0 -120 L50 -108 L0 -94Z\" fill=\"#ba0c2f\" stroke=\"#1a1a1a\" stroke-width=\"2\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "polar",
+        "x": 860,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#6a4a2a",
+         "hatc": "#b89a6a",
+         "beard": 0,
+         "hair": "#9a9a9a"
+        },
+        "face": "happy",
+        "pose": "point"
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Scott's men pulled by hand, through record cold, with leaking fuel and a depot built too short. Historians still argue how much was bad luck, and how much was bad planning.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(370.0,640) scale(0.81)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-200 20 L200 20 Q230 20 236 0\" fill=\"none\" stroke=\"#5a3a22\" stroke-width=\"10\"/><path d=\"M-160 20 L-160 -10 M-60 20 L-60 -10 M40 20 L40 -10 M140 20 L140 -10\" stroke=\"#5a3a22\" stroke-width=\"8\"/><path d=\"M-180 -10 L180 -10 L170 -70 L-170 -70Z\" fill=\"#c8b89a\"/><path d=\"M-120 -70 L-120 -10 M0 -70 L0 -10 M120 -70 L120 -10\" stroke=\"#8a7a5a\" stroke-width=\"4\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<path d=\"M550.0 620 Q568.0 590 586.0 551.0\" stroke=\"#c8b89a\" stroke-width=\"4\" fill=\"none\"/>"
+       },
+       {
+        "k": "p",
+        "role": "worsley",
+        "x": 586.0,
+        "y": 650,
+        "s": 0.9,
+        "look": {
+         "beard": 0,
+         "hair": "#5a4030",
+         "coat": "#1d2f4f"
+        },
+        "face": "stern",
+        "pose": "walk",
+        "lean": 12
+       },
+       {
+        "k": "raw",
+        "svg": "<path d=\"M550.0 620 Q622.0 590 694.0 551.0\" stroke=\"#c8b89a\" stroke-width=\"4\" fill=\"none\"/>"
+       },
+       {
+        "k": "p",
+        "role": "scientist",
+        "x": 694.0,
+        "y": 650,
+        "s": 0.9,
+        "look": {
+         "coat": "#556b2f",
+         "hair": "#8a6a4a",
+         "hatc": "#3a3a3a"
+        },
+        "face": "stern",
+        "pose": "walk",
+        "lean": 12
+       },
+       {
+        "k": "raw",
+        "svg": "<path d=\"M550.0 620 Q676.0 590 802.0 551.0\" stroke=\"#c8b89a\" stroke-width=\"4\" fill=\"none\"/>"
+       },
+       {
+        "k": "p",
+        "role": "blackb",
+        "x": 802.0,
+        "y": 650,
+        "s": 0.8280000000000001,
+        "look": {
+         "coat": "#7a4a2a",
+         "capc": "#e8c14a"
+        },
+        "face": "stern",
+        "pose": "walk",
+        "lean": 12
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "And you? Sent back at the glacier, you lived. Every man in the support teams came home, including Teddy Evans, Lashly and Crean.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "worsley",
+        "x": 380,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "beard": 0,
+         "hair": "#c8a060",
+         "coat": "#22385c"
+        },
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 640,
+        "y": 650,
+        "s": 1.05,
+        "look": {
+         "coat": "#2f4a6a",
+         "capc": "#b8322a",
+         "beard": 1
+        },
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "crean",
+        "x": 900,
+        "y": 650,
+        "s": 1,
+        "face": "happy"
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Crean later sailed with Shackleton on the Endurance, and survived that too. He died at home in Ireland, at sixty-one.",
+     "v": {
+      "bg": "sea",
+      "items": [
+       {
+        "k": "p",
+        "role": "crean",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "face": "happy"
+       }
+      ],
+      "time": "day",
+      "horizon": 440,
+      "badge": [
+       "1914-1916",
+       "ENDURANCE"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "And that small black flag? It told five men they had lost. Amundsen's tent is still out there, buried deep under the ice of the Pole.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,620) scale(1.3)\"><path d=\"M0 0 L0 -260\" stroke=\"#5a3a22\" stroke-width=\"10\"/><path d=\"M0 -260 Q60 -280 130 -255 L130 -175 Q60 -200 0 -180Z\" fill=\"#1a1a1a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M-90 10 L90 10 Q110 10 116 -6\" stroke=\"#5a3a22\" stroke-width=\"9\" fill=\"none\"/></g>"
+       }
+      ],
+      "time": "dusk",
+      "fx": [
+       "snow"
+      ],
+      "badge": [
+       "TODAY",
+       "SOUTH POLE"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Which would you choose? Ponies or dogs? Go on to the Pole, or turn back? Tell me in the comments. And subscribe, for a new true story every day.",
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "you15",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "coat": "#2f4a6a",
+         "capc": "#b8322a",
+         "beard": 1
+        },
+        "face": "look"
+       }
+      ],
+      "time": "dusk",
+      "bubble": {
+       "text": "PONIES?",
+       "x": 540,
+       "y": 150
+      },
+      "bubble2": {
+       "text": "DOGS?",
+       "x": 760,
+       "y": 290,
+       "at": 2.4,
+       "tail": "right"
+      },
+      "badge": [
+       "1911",
+       "YOUR CHOICE"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "label": "11 MILES",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+0%",
+   "title": "You're 11 Miles From Food on the Way Back From the South Pole #Shorts",
+   "description": "March 1912: Captain Scott's team pitches its tent just 11 miles from a depot full of food, on the way back from the South Pole. Then a blizzard hits. Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #POV #SouthPole #Antarctica #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "they can't move.",
+     "prompt": null,
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "tent",
+        "x": 640,
+        "y": 640,
+        "s": 1
+       },
+       {
+        "k": "text",
+        "text": "11 MILES",
+        "fs": 54,
+        "y": 200,
+        "at": 0,
+        "c": "#e8c14a"
+       },
+       {
+        "k": "text",
+        "text": "FROM FOOD",
+        "fs": 40,
+        "y": 280,
+        "at": 0,
+        "c": "#fff"
+       }
+      ],
+      "time": "night",
+      "storm": 2,
+      "fx": [
+       "snow",
+       "wind"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "1912. You're walking back from the South Pole with Captain Scott. You lost the race. Now you're racing the cold.",
+     "prompt": null,
+     "src": 56
+    },
+    {
+     "text": "Your fuel cans have leaked, and it's forty below, day after day.",
+     "prompt": null,
+     "src": 68
+    },
+    {
+     "text": "Edgar Evans and Lawrence Oates are already gone. Three of you are left, pulling the sledge.",
+     "prompt": null,
+     "src": 76
+    },
+    {
+     "text": "Then you see it on the map. One Ton Depot, full of food. Just eleven miles away.",
+     "prompt": null,
+     "src": 77
+    },
+    {
+     "text": "You pitch the tent for the night. And a blizzard hits. For days,",
+     "prompt": null,
+     "src": 78
+    }
+   ]
+  },
+  {
+   "label": "TURN BACK",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "-2%",
+   "title": "You're 150 Miles From the South Pole. Scott Says Turn Back #Shorts",
+   "description": "January 4, 1912: 150 miles from the South Pole, Captain Scott sends his last support team back to base and takes five men to the Pole. Would you beg to go on? Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #POV #SouthPole #Antarctica #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "go on, or turn back?",
+     "prompt": null,
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "worsley",
+        "x": 640,
+        "y": 650,
+        "s": 1.15,
+        "look": {
+         "beard": 0,
+         "hair": "#5a4030",
+         "coat": "#1d2f4f"
+        },
+        "face": "stern",
+        "pose": "point"
+       },
+       {
+        "k": "text",
+        "text": "150 MILES",
+        "fs": 50,
+        "y": 150,
+        "at": 0,
+        "c": "#e8c14a"
+       }
+      ],
+      "time": "day",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "1912, Antarctica. You've hauled a sledge for two months. The South Pole is a hundred and fifty miles away.",
+     "prompt": null,
+     "src": 35
+    },
+    {
+     "text": "Captain Scott picks five men for the final push. The rest must walk eight hundred miles home.",
+     "prompt": null,
+     "src": 48
+    },
+    {
+     "text": "Tom Crean is sent back. Scott writes: poor old Crean wept.",
+     "prompt": null,
+     "src": 49
+    },
+    {
+     "text": "The five who went on reached the Pole, and never came home. Every man sent back lived. So, would you",
+     "prompt": null,
+     "src": 50
+    }
+   ]
+  },
+  {
+   "label": "BLACK FLAG",
+   "footer": "Subscribe: a new true story every day",
+   "title": "This Black Flag Told Captain Scott He'd Lost the South Pole #Shorts",
+   "description": "January 16, 1912: near the South Pole, Henry Bowers spotted a black flag tied to a sledge runner. Captain Scott's team had lost the race to Roald Amundsen. Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #SouthPole #Antarctica #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "was flapping in the wind.",
+     "prompt": null,
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(590,620) scale(1.4)\"><path d=\"M0 0 L0 -260\" stroke=\"#5a3a22\" stroke-width=\"10\"/><path d=\"M0 -260 Q60 -280 130 -255 L130 -175 Q60 -200 0 -180Z\" fill=\"#1a1a1a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M-90 10 L90 10 Q110 10 116 -6\" stroke=\"#5a3a22\" stroke-width=\"9\" fill=\"none\"/></g>"
+       }
+      ],
+      "time": "day",
+      "fx": [
+       "wind"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "January 1912. Captain Scott's team has hauled heavy sledges across Antarctica for eleven weeks, to be the first at the South Pole.",
+     "prompt": null,
+     "src": 35
+    },
+    {
+     "text": "Then Henry Bowers, the one with the sharpest eyes, sees something ahead.",
+     "prompt": null,
+     "src": 51
+    },
+    {
+     "text": "All around it, ski tracks and the paw prints of dogs. The Norwegians got there a month earlier.",
+     "prompt": null,
+     "src": 53
+    },
+    {
+     "text": "Scott wrote: Great God! This is an awful place. All because a small black flag",
+     "prompt": null,
+     "src": 54
+    }
+   ]
+  },
+  {
+   "label": "FRUITCAKE",
+   "footer": "Subscribe: a new true story every day",
+   "standalone": true,
+   "style": "cartoon",
+   "rate": "+11%",
+   "title": "Found in Antarctica After 106 Years: Captain Scott's Fruitcake #Shorts",
+   "description": "2017, Cape Adare, Antarctica: conservators cataloguing about 1,500 objects in two huts from 1899 found a fruitcake in a rusty tin, probably brought by Captain Scott's 1910 expedition. It looked and smelled almost edible. Newest full story: {LONG_URL}\n\nAnimated story based on historical accounts. Sources: Antarctic Heritage Trust via NPR (Aug 2017); Smithsonian Magazine; National Geographic.\n\n#History #Antarctica #CaptainScott #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "almost edible.",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,470) scale(0.75)\"><g stroke=\"#1a1a1a\" stroke-width=\"6\"><rect x=\"-200\" y=\"-150\" width=\"400\" height=\"190\" rx=\"10\" fill=\"#8a6a4a\"/><path d=\"M-200 -110 L200 -110\" stroke=\"#6a4a2a\" stroke-width=\"5\"/><rect x=\"-150\" y=\"-250\" width=\"300\" height=\"130\" rx=\"12\" fill=\"#7a4a24\"/><circle cx=\"-110\" cy=\"-220\" r=\"11\" fill=\"#b8322a\" stroke-width=\"3\"/><circle cx=\"-60\" cy=\"-170\" r=\"11\" fill=\"#e8c14a\" stroke-width=\"3\"/><circle cx=\"-10\" cy=\"-215\" r=\"11\" fill=\"#3a2010\" stroke-width=\"3\"/><circle cx=\"40\" cy=\"-165\" r=\"11\" fill=\"#b8322a\" stroke-width=\"3\"/><circle cx=\"90\" cy=\"-215\" r=\"11\" fill=\"#e8c14a\" stroke-width=\"3\"/><circle cx=\"120\" cy=\"-160\" r=\"11\" fill=\"#3a2010\" stroke-width=\"3\"/><circle cx=\"-120\" cy=\"-150\" r=\"11\" fill=\"#3a2010\" stroke-width=\"3\"/><path d=\"M-170 -260 L-150 -120 M170 -260 L150 -120\" stroke=\"#e8e0c8\" stroke-width=\"14\"/><path d=\"M-200 -150 Q-160 -100 -120 -140 Q-60 -90 0 -140 Q60 -95 120 -140 Q160 -100 200 -150\" fill=\"none\" stroke=\"#5a3a1a\" stroke-width=\"7\"/></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "106 YEARS OLD",
+        "fs": 40,
+        "y": 150,
+        "at": 0,
+        "c": "#e8c14a"
+       }
+      ],
+      "color": "#2a2a30",
+      "focus": 640
+     }
+    },
+    {
+     "text": "2017. Cape Adare, Antarctica. Conservators are working inside two wooden huts, among the first buildings on the continent.",
+     "prompt": null,
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(420,610) scale(0.8)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-220 0 L-220 -120 L0 -190 L220 -120 L220 0Z\" fill=\"#7a5a3a\"/><path d=\"M-240 -114 L0 -200 L240 -114\" fill=\"none\" stroke=\"#3a2a1c\" stroke-width=\"16\"/><path d=\"M-236 -118 L0 -204 L236 -118\" fill=\"none\" stroke=\"#f4fafc\" stroke-width=\"8\"/><rect x=\"-30\" y=\"-84\" width=\"60\" height=\"84\" fill=\"#3a2a1c\"/><rect x=\"-160\" y=\"-92\" width=\"54\" height=\"40\" fill=\"#e8c14a\"/><rect x=\"106\" y=\"-92\" width=\"54\" height=\"40\" fill=\"#e8c14a\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(860,620) scale(0.6)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-220 0 L-220 -120 L0 -190 L220 -120 L220 0Z\" fill=\"#7a5a3a\"/><path d=\"M-240 -114 L0 -200 L240 -114\" fill=\"none\" stroke=\"#3a2a1c\" stroke-width=\"16\"/><path d=\"M-236 -118 L0 -204 L236 -118\" fill=\"none\" stroke=\"#f4fafc\" stroke-width=\"8\"/><rect x=\"-30\" y=\"-84\" width=\"60\" height=\"84\" fill=\"#3a2a1c\"/><rect x=\"-160\" y=\"-92\" width=\"54\" height=\"40\" fill=\"#e8c14a\"/><rect x=\"106\" y=\"-92\" width=\"54\" height=\"40\" fill=\"#e8c14a\"/></g></g>"
+       },
+       {
+        "k": "penguin",
+        "x": 1100,
+        "y": 660,
+        "s": 0.6
+       },
+       {
+        "k": "penguin",
+        "x": 1180,
+        "y": 660,
+        "s": 0.55
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "2017",
+       "CAPE ADARE"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "A Norwegian expedition built them in 1899. In 1911, men from Captain Scott's expedition lived here too.",
+     "prompt": null,
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "p",
+        "role": "polar",
+        "x": 545,
+        "y": 650,
+        "s": 0.9,
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "polar",
+        "x": 745,
+        "y": 650,
+        "s": 0.9,
+        "look": {
+         "coat": "#2f4a6a",
+         "hatc": "#e8e0c8"
+        },
+        "face": "calm",
+        "flip": true
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "1899 / 1911",
+       "CAPE ADARE"
+      ],
+      "focus": 600
+     }
+    },
+    {
+     "text": "The team catalogues nearly fifteen hundred objects. Then they open one more rusty tin.",
+     "prompt": null,
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "p",
+        "role": "langley",
+        "x": 540,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "dress": "#d8662a",
+         "hair": "#6b4a2a"
+        },
+        "face": "look"
+       },
+       {
+        "k": "count",
+        "to": 1500,
+        "post": " OBJECTS",
+        "at": 0.3,
+        "dur": 1.6,
+        "fs": 48,
+        "y": 170
+       },
+       {
+        "k": "p",
+        "role": "modern",
+        "x": 760,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#2f5d8c",
+         "hair": "#3a2a1c",
+         "beard": 1
+        },
+        "face": "calm"
+       }
+      ],
+      "wall": "#7a5a3a",
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Inside, wrapped in paper, a fruitcake. Probably from Scott's expedition, in 1910.",
+     "prompt": null,
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "p",
+        "role": "langley",
+        "x": 560,
+        "y": 650,
+        "s": 0.9,
+        "look": {
+         "dress": "#d8662a",
+         "hair": "#6b4a2a"
+        },
+        "face": "shock"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(750,560) scale(0.4)\"><g stroke=\"#1a1a1a\" stroke-width=\"6\"><rect x=\"-200\" y=\"-150\" width=\"400\" height=\"190\" rx=\"10\" fill=\"#8a6a4a\"/><path d=\"M-200 -110 L200 -110\" stroke=\"#6a4a2a\" stroke-width=\"5\"/><rect x=\"-150\" y=\"-250\" width=\"300\" height=\"130\" rx=\"12\" fill=\"#7a4a24\"/><circle cx=\"-110\" cy=\"-220\" r=\"11\" fill=\"#b8322a\" stroke-width=\"3\"/><circle cx=\"-60\" cy=\"-170\" r=\"11\" fill=\"#e8c14a\" stroke-width=\"3\"/><circle cx=\"-10\" cy=\"-215\" r=\"11\" fill=\"#3a2010\" stroke-width=\"3\"/><circle cx=\"40\" cy=\"-165\" r=\"11\" fill=\"#b8322a\" stroke-width=\"3\"/><circle cx=\"90\" cy=\"-215\" r=\"11\" fill=\"#e8c14a\" stroke-width=\"3\"/><circle cx=\"120\" cy=\"-160\" r=\"11\" fill=\"#3a2010\" stroke-width=\"3\"/><circle cx=\"-120\" cy=\"-150\" r=\"11\" fill=\"#3a2010\" stroke-width=\"3\"/><path d=\"M-170 -260 L-150 -120 M170 -260 L150 -120\" stroke=\"#e8e0c8\" stroke-width=\"14\"/><path d=\"M-200 -150 Q-160 -100 -120 -140 Q-60 -90 0 -140 Q60 -95 120 -140 Q160 -100 200 -150\" fill=\"none\" stroke=\"#5a3a1a\" stroke-width=\"7\"/></g></g>"
+       }
+      ],
+      "wall": "#7a5a3a",
+      "time": "day",
+      "bubble": {
+       "text": "A FRUITCAKE?!",
+       "x": 640,
+       "y": 200
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "The tin was falling apart. But after more than a century in the cold, the cake still looked, and smelled,",
+     "prompt": null,
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "p",
+        "role": "langley",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "dress": "#d8662a",
+         "hair": "#6b4a2a"
+        },
+        "face": "happy",
+        "pose": "point"
+       }
+      ],
+      "wall": "#7a5a3a",
+      "time": "day",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "label": "3 BISCUITS",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+4%",
+   "title": "3 Biscuits and 18 Hours: The Sailor Who Walked Alone Across Antarctica's Ice #Shorts",
+   "description": "February 1912: Tom Crean, sent back from Captain Scott's South Pole team, walked about 35 miles alone in 18 hours with three biscuits and two sticks of chocolate to save his officer's life. Full story: {LONG_URL}\n\nAnimated story based on historical accounts. Sources: Scott Polar Research Institute; coolantarctica.com.\n\n#History #Antarctica #TomCrean #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "three biscuits.",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(660,420) scale(0.45)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-315\" y=\"-55\" width=\"110\" height=\"110\" rx=\"12\" fill=\"#e0c88a\" transform=\"rotate(-8 -260 0)\"/><circle cx=\"-285\" cy=\"-25\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"-285\" cy=\"0\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"-285\" cy=\"25\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"-260\" cy=\"-25\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"-260\" cy=\"0\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"-260\" cy=\"25\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"-235\" cy=\"-25\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"-235\" cy=\"0\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"-235\" cy=\"25\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><rect x=\"-185\" y=\"-55\" width=\"110\" height=\"110\" rx=\"12\" fill=\"#e0c88a\" transform=\"rotate(4 -130 0)\"/><circle cx=\"-155\" cy=\"-25\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"-155\" cy=\"0\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"-155\" cy=\"25\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"-130\" cy=\"-25\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"-130\" cy=\"0\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"-130\" cy=\"25\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"-105\" cy=\"-25\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"-105\" cy=\"0\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"-105\" cy=\"25\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><rect x=\"-55\" y=\"-55\" width=\"110\" height=\"110\" rx=\"12\" fill=\"#e0c88a\" transform=\"rotate(-3 0 0)\"/><circle cx=\"-25\" cy=\"-25\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"-25\" cy=\"0\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"-25\" cy=\"25\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"0\" cy=\"-25\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"0\" cy=\"0\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"0\" cy=\"25\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"25\" cy=\"-25\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"25\" cy=\"0\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><circle cx=\"25\" cy=\"25\" r=\"6\" fill=\"#a8884a\" stroke=\"none\"/><rect x=\"140\" y=\"-40\" width=\"56\" height=\"150\" rx=\"6\" fill=\"#5a3418\" transform=\"rotate(8 140 30)\"/><path d=\"M146 -10 L190 -10 M146 30 L190 30 M146 70 L190 70\" stroke=\"#3a2010\" stroke-width=\"4\"/><rect x=\"230\" y=\"-40\" width=\"56\" height=\"150\" rx=\"6\" fill=\"#5a3418\" transform=\"rotate(-6 230 30)\"/><path d=\"M236 -10 L280 -10 M236 30 L280 30 M236 70 L280 70\" stroke=\"#3a2010\" stroke-width=\"4\"/></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "3 BISCUITS",
+        "fs": 50,
+        "y": 200,
+        "at": 0,
+        "c": "#e8c14a"
+       }
+      ],
+      "color": "#2a2a30",
+      "focus": 640
+     }
+    },
+    {
+     "text": "1912, Antarctica. Tom Crean, an Irish sailor, is walking back from Captain Scott's South Pole team.",
+     "prompt": null,
+     "src": 47
+    },
+    {
+     "text": "His officer, Teddy Evans, has scurvy and can't walk. Crean and Lashly pull him on a sledge, for days.",
+     "prompt": null,
+     "src": 59
+    },
+    {
+     "text": "Thirty-five miles from help, they stop. Crean goes alone. Eighteen hours, as a blizzard builds behind him.",
+     "prompt": null,
+     "src": 62
+    },
+    {
+     "text": "He made it, and Evans lived. No tent, no sleeping bag. Just two sticks of chocolate, and",
+     "prompt": null,
+     "src": 64
+    }
+   ]
+  },
+  {
+   "label": "POLHEIM",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+4%",
+   "title": "Found at the South Pole: A Norwegian Tent With a Letter for a King #Shorts",
+   "description": "January 1912: Captain Scott's team reached the South Pole and found Roald Amundsen's tent, with a letter for the King of Norway and a note asking Scott to deliver it. Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #SouthPole #Amundsen #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "a letter for a king.",
+     "prompt": null,
+     "v": {
+      "bg": "ice",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,640) scale(1.3)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-100 0 L0 -180 L100 0Z\" fill=\"#6a5a4a\"/><path d=\"M0 -180 L-40 0 M0 -180 L40 0\" stroke=\"#4a3e34\" stroke-width=\"3\"/><path d=\"M-22 0 L0 -60 L22 0Z\" fill=\"#2a2a2e\"/></g><g transform=\"translate(0,-176) scale(0.6)\"><path d=\"M0 0 L0 -90\" stroke=\"#1a1a1a\" stroke-width=\"6\"/><g transform=\"translate(0,-90)\"><rect width=\"120\" height=\"86\" fill=\"#ba0c2f\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"32\" width=\"22\" height=\"86\" fill=\"#fff\"/><rect y=\"32\" width=\"120\" height=\"22\" fill=\"#fff\"/><rect x=\"37\" width=\"12\" height=\"86\" fill=\"#00205b\"/><rect y=\"37\" width=\"120\" height=\"12\" fill=\"#00205b\"/></g></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "TO THE KING",
+        "fs": 42,
+        "y": 150,
+        "at": 0,
+        "c": "#e8c14a"
+       }
+      ],
+      "time": "day",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "December fourteenth, 1911. Roald Amundsen and four Norwegians are the first people ever to reach the South Pole.",
+     "prompt": null,
+     "src": 41
+    },
+    {
+     "text": "Before leaving, they put up a small tent. Inside, a note for their rival, Captain Scott. Please deliver this letter to Norway's king.",
+     "prompt": null,
+     "src": 42
+    },
+    {
+     "text": "Just in case the Norwegians don't make it home. A month later, Scott's team finds the tent.",
+     "prompt": null,
+     "src": 55
+    },
+    {
+     "text": "Scott never made it home. But in his tent, the searchers found it. Amundsen's letter, still waiting to be delivered,",
+     "prompt": null,
+     "src": 84
+    }
+   ]
+  }
+ ]
+}
