@@ -1,0 +1,102 @@
+[
+ {
+  "id": "01",
+  "say": "Seiscentos carros de guerra. O exército mais poderoso do mundo, correndo atrás de um povo de escravos que tinha acabado de fugir do Egito.",
+  "sub": [
+   "600 carros de guerra.",
+   "O exército mais poderoso do mundo,",
+   "correndo atrás de um povo de escravos que tinha acabado de fugir do Egito."
+  ],
+  "gap": 0.4
+ },
+ {
+  "id": "02",
+  "say": "À frente deles, o mar. Atrás, o faraó. Não havia para onde fugir.",
+  "sub": [
+   "À frente deles, o mar. Atrás, o faraó.",
+   "Não havia para onde fugir."
+  ]
+ },
+ {
+  "id": "03",
+  "say": "O povo gritou contra Moisés: Não havia sepulturas no Egito, para você nos trazer para morrer no deserto?",
+  "sub": [
+   "O povo gritou contra Moisés:",
+   "“Não havia sepulturas no Egito,",
+   "para você nos trazer para morrer no deserto?”"
+  ]
+ },
+ {
+  "id": "04",
+  "say": "Moisés respondeu: Não tenham medo. Fiquem firmes, e vejam o livramento que o Senhor vai fazer hoje.",
+  "sub": [
+   "Moisés respondeu: “Não tenham medo.",
+   "Fiquem firmes, e vejam o livramento que o Senhor vai fazer hoje.”"
+  ]
+ },
+ {
+  "id": "05",
+  "say": "Então a coluna de nuvem foi para trás deles. Do lado dos egípcios, escuridão. Do lado de Israel, uma luz de fogo, a noite inteira.",
+  "sub": [
+   "Então a coluna de nuvem foi para trás deles.",
+   "Do lado dos egípcios, escuridão.",
+   "Do lado de Israel, uma luz de fogo, a noite inteira."
+  ],
+  "gap": 0.9
+ },
+ {
+  "id": "06",
+  "say": "Moisés estendeu a mão sobre o mar. E o Senhor fez soprar um vento forte do oriente, a noite toda.",
+  "sub": [
+   "Moisés estendeu a mão sobre o mar.",
+   "E o Senhor fez soprar um vento forte do oriente, a noite toda."
+  ],
+  "gap": 0.8
+ },
+ {
+  "id": "07",
+  "say": "As águas se dividiram. Um muro à direita, um muro à esquerda. E o povo atravessou o mar em terra seca.",
+  "sub": [
+   "As águas se dividiram.",
+   "Um muro à direita, um muro à esquerda.",
+   "E o povo atravessou o mar em terra seca."
+  ],
+  "gap": 1.6
+ },
+ {
+  "id": "08",
+  "say": "Os egípcios foram atrás, com todos os cavalos e carros do faraó, pelo meio do mar.",
+  "sub": [
+   "Os egípcios foram atrás, com todos os cavalos",
+   "e carros do faraó, pelo meio do mar."
+  ],
+  "gap": 1.0
+ },
+ {
+  "id": "09",
+  "say": "Ao amanhecer, Moisés estendeu a mão outra vez.",
+  "sub": [
+   "Ao amanhecer, Moisés estendeu a mão outra vez."
+  ],
+  "gap": 1.3
+ },
+ {
+  "id": "10",
+  "say": "E o mar voltou ao seu lugar. Não sobrou nenhum deles.",
+  "sub": [
+   "E o mar voltou ao seu lugar.",
+   "Não sobrou nenhum deles."
+  ],
+  "gap": 1.0
+ },
+ {
+  "id": "11",
+  "say": "Do outro lado, um povo inteiro, livre. E naquela manhã, eles cantaram: O Senhor é a minha força, e o meu cântico.",
+  "sub": [
+   "Do outro lado, um povo inteiro, livre.",
+   "E naquela manhã, eles cantaram:",
+   "“O Senhor é a minha força, e o meu cântico.”"
+  ],
+  "gap": 2.2
+ }
+]

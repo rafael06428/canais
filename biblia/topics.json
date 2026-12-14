@@ -1,0 +1,153 @@
+[
+ {
+  "slug": "daniel-leoes",
+  "title": "Daniel na cova dos leões",
+  "ref": "Daniel 6"
+ },
+ {
+  "slug": "noe",
+  "title": "Noé e o dilúvio",
+  "ref": "Gênesis 6–8"
+ },
+ {
+  "slug": "jonas",
+  "title": "Jonas e o grande peixe",
+  "ref": "Jonas 1–2"
+ },
+ {
+  "slug": "nascimento-jesus",
+  "title": "O nascimento de Jesus",
+  "ref": "Lucas 2",
+  "date": "2026-12-23"
+ },
+ {
+  "slug": "jesus-aguas",
+  "title": "Jesus anda sobre as águas",
+  "ref": "Mateus 14"
+ },
+ {
+  "slug": "jerico",
+  "title": "As muralhas de Jericó",
+  "ref": "Josué 6"
+ },
+ {
+  "slug": "fornalha",
+  "title": "A fornalha ardente",
+  "ref": "Daniel 3"
+ },
+ {
+  "slug": "filho-prodigo",
+  "title": "O filho pródigo",
+  "ref": "Lucas 15"
+ },
+ {
+  "slug": "elias-baal",
+  "title": "Elias e os profetas de Baal",
+  "ref": "1 Reis 18"
+ },
+ {
+  "slug": "sansao",
+  "title": "Sansão e Dalila",
+  "ref": "Juízes 16"
+ },
+ {
+  "slug": "sarca",
+  "title": "A sarça ardente",
+  "ref": "Êxodo 3"
+ },
+ {
+  "slug": "jose-irmaos",
+  "title": "José vendido pelos irmãos",
+  "ref": "Gênesis 37"
+ },
+ {
+  "slug": "tempestade",
+  "title": "Jesus acalma a tempestade",
+  "ref": "Marcos 4"
+ },
+ {
+  "slug": "gideao",
+  "title": "Gideão e os 300",
+  "ref": "Juízes 7"
+ },
+ {
+  "slug": "abraao-isaque",
+  "title": "Abraão e Isaque no monte",
+  "ref": "Gênesis 22"
+ },
+ {
+  "slug": "lazaro",
+  "title": "Lázaro sai do túmulo",
+  "ref": "João 11"
+ },
+ {
+  "slug": "babel",
+  "title": "A Torre de Babel",
+  "ref": "Gênesis 11"
+ },
+ {
+  "slug": "salomao",
+  "title": "A sabedoria de Salomão",
+  "ref": "1 Reis 3"
+ },
+ {
+  "slug": "paes",
+  "title": "A multiplicação dos pães",
+  "ref": "João 6"
+ },
+ {
+  "slug": "elias-carro",
+  "title": "Elias e o carro de fogo",
+  "ref": "2 Reis 2"
+ },
+ {
+  "slug": "bom-samaritano",
+  "title": "O bom samaritano",
+  "ref": "Lucas 10"
+ },
+ {
+  "slug": "ester",
+  "title": "Ester diante do rei",
+  "ref": "Ester 4–5"
+ },
+ {
+  "slug": "escrita-parede",
+  "title": "A escrita na parede",
+  "ref": "Daniel 5"
+ },
+ {
+  "slug": "zaqueu",
+  "title": "Zaqueu na árvore",
+  "ref": "Lucas 19"
+ },
+ {
+  "slug": "pragas",
+  "title": "As dez pragas do Egito",
+  "ref": "Êxodo 7–12"
+ },
+ {
+  "slug": "mandamentos",
+  "title": "Os Dez Mandamentos",
+  "ref": "Êxodo 19–20"
+ },
+ {
+  "slug": "rute",
+  "title": "Rute e Noemi",
+  "ref": "Rute 1"
+ },
+ {
+  "slug": "ressurreicao",
+  "title": "A ressurreição",
+  "ref": "Mateus 28"
+ },
+ {
+  "slug": "paulo",
+  "title": "A conversão de Paulo",
+  "ref": "Atos 9"
+ },
+ {
+  "slug": "bezerro",
+  "title": "O bezerro de ouro",
+  "ref": "Êxodo 32"
+ }
+]
