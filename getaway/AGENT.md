@@ -250,3 +250,12 @@ AI line, 3 hashtags (#Shorts #TrueCrime #<Topic>).
   north-Urals map `UMAP()` are in `episodes/2026-12-13-dyatlov-pass/scenes_long.js` (also used in native Shorts via shorts/helpers.js).
   Cartoon POV: editing build.py needs `cartoon.py <dir> data` again before `shorts` (otherwise the old scene data is rendered); bg "andes"
   (snowy peaks), "maine" with `road` + `prints` for footprints in snow, item `tent`, fx `snow`. Long 9:18 rendered in ~30 min with Shorts in parallel.
+- 2026-12-14 (Great Train Robbery run): all 5 scheduled on the first try (gcPrep -> screenshot -> gcFinish). Faster: after the first item, the
+  helpers stay alive if you open the next upload with the page's **Criar > Enviar vídeos** menu (click the "Criar" button, then "Enviar vídeos"
+  via find refs) instead of navigating; close the "Vídeo programado" dialog (Fechar) first or the Criar menu won't open. Question comment posted and
+  pinned on the Dyatlov long at ~8:15, Studio switched back right after; uploads ~9:05-9:15. Took the Great Train Robbery before Victor Lustig
+  (analyst rule 2). Heist icons (signal with glove + battery, diesel loco, HVP coach, mailbag, banknote, board game, ketchup, fingerprint, farm,
+  army truck, Land Rover, van, trackside phone, bridge) + schematic rail map `LOCAL()` are in `episodes/2026-12-14-great-train-robbery/scenes_long.js`.
+  Long 8:37 rendered in ~32 min with 3 Shorts in parallel. Lessons: `w('rob')` matched "Robbery" at the start of the block (pick a word that
+  appears only where you mean it); cartoon.py skips a Short whose short.mp4 exists: delete shorts/0/short.mp4 + video.mp4 before re-rendering;
+  the 9:16 cartoon crop is ~405 px wide around `focus`: keep "you" within ±150 px of focus.
