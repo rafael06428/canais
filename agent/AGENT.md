@@ -459,6 +459,25 @@ In the **built-in browser** (`mcp__remote-devices__Claude_Browser__*`), tab on `
 - Shorts list check (12-13): only winner 3-10 days old with 500+ was still the Sherlock Holmes writer (861) → standalone copied the
   mechanism with Ben Franklin (famous person + an exact number).
 
+**Notes from 2026-12-14 (Race to the South Pole 1911, from the analyst's 12-13 queue, everything worked end to end in ~2 h):**
+- The analyst's 12-13 push was refused, so its rules never reached the repo: this run applied the YWTP part (insights.md, topic_queue.json,
+  analytics_log.json) from the Claude project doc `claude/analista/2026-12-13-commit.patch.txt`. If insights.md looks older than the last
+  Sunday, check the project's `claude/analista/` docs for an undelivered patch.
+- No new engine pieces. Raw helpers in `episodes/2026-12-14-south-pole-1911.build.py`: `PONY`, `MOTOR` (motor sledge) + `SMOKE`, `NORFLAG()`,
+  `UKFLAG`, `BLACKFLAG` (black flag on a sledge runner), `POLHEIM` (Amundsen's conical tent with flag), `HUT` (snowy wooden hut), `SLEDGE`,
+  `HAUL(x, y, s, [roles])` (men in harness pulling a sledge), `BISC` (biscuits + chocolate), `SNOWCAIRN` (cairn with ski cross), `DEPOT`,
+  `FLAGLINE()`, `TINC` (paraffin can) + `DRIP`, `ROCKS`, Antarctica `MAP(scott, amund, depot)` (drawn at scale .85 so labels clear the captions).
+  Roles: Scott = `worsley` (beard 0), Crean = `crean`, Amundsen/Norwegians/Gran/Wright = `polar` looks, Oates = `wild`, Wilson = `scientist`.
+  Background `ice` works for the Barrier and the plateau (time day/grey/dusk/night). Standalone (Scott's fruitcake) in `*-south-pole-standalone.py`.
+- `thumb_dx` shifts only normal items, not `raw` SVG: for a raw object in the thumbnail, place it at x ≈ 930 in that scene (and give the
+  Short that starts on it its own `"v"` centred at 640).
+- Paper titles (`paper` item) overflow above ~11 characters at fs 40+: use fs 32-38 for longer titles.
+- First-second rule (insights 12-13): every Short's block 0 got its own `"v"` with the title's object + a ≤ 3-word overlay at fs 40-54
+  (fs ≥ 60 gets cut in the 9:16 crop).
+- Long render (WORKERS=2) + 6 Shorts in parallel ≈ 55 min. Publish (long + 6 scheduled + subtitles via `__pickedEl` + pinned comment + related
+  video on all 6) ≈ 25 min: all 6 Shorts showed "Programado" on the first try (screenshot → `__shot=true` → 3 screenshots → `finishShort()`),
+  no drafts. Related-video option ref stayed `ref_382` on all 6.
+
 The thumbnail upload is skipped automatically until the channel is phone-verified. Once it is verified, the custom thumbnail goes up with the long video.
 
 ### 5. Wrap up

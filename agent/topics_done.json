@@ -1016,5 +1016,70 @@
    }
   ],
   "pending": []
+ },
+ {
+  "date": "2026-12-14",
+  "slug": "south-pole-1911",
+  "title": "The Race to the South Pole, 1911: Would You Have Survived?",
+  "long_url": "https://youtu.be/Ve6qKPReEpg",
+  "thumb_test": true,
+  "thumb_text": "SOUTH POLE BLACK FLAG",
+  "subtitles": "published",
+  "pinned_comment": true,
+  "source": "analyst queue 2026-12-13 (115th anniversary of Amundsen at the Pole)",
+  "shorts": [
+   {
+    "title": "You're 11 Miles From Food on the Way Back From the South Pole",
+    "url": "https://youtube.com/shorts/sMeCZk1d454",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-14 14:00",
+    "related_video": true
+   },
+   {
+    "title": "You're 150 Miles From the South Pole. Scott Says Turn Back",
+    "url": "https://youtube.com/shorts/elo6RNHeDMU",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-14 17:30",
+    "related_video": true
+   },
+   {
+    "title": "This Black Flag Told Captain Scott He'd Lost the South Pole",
+    "url": "https://youtube.com/shorts/4j_GaDxWLRw",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-14 21:00",
+    "related_video": true
+   },
+   {
+    "title": "Found in Antarctica After 106 Years: Captain Scott's Fruitcake",
+    "url": "https://youtube.com/shorts/45y1VE8DWXI",
+    "style": "cartoon",
+    "kind": "standalone",
+    "publish_at": "2026-12-15 00:30",
+    "related_video": true,
+    "story": "2017: Antarctic Heritage Trust conservators found a ~106-year-old Huntley & Palmers fruitcake among ~1,500 objects in the 1899 Cape Adare huts (used by Scott's Northern Party 1911); 'looked and smelled edible'",
+    "copied_formula": "analyst rule 3 (2026-12-13): discovery mechanism 'Found ...: famous thing after N years' (no 3-10-day-old Short had 500+; Sherlock writer 861 is 10 days old and its copies are worn out)"
+   },
+   {
+    "title": "3 Biscuits and 18 Hours: The Sailor Who Walked Alone Across Antarctica's Ice",
+    "url": "https://youtube.com/shorts/BpBljcTWrjc",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-15 04:00",
+    "related_video": true
+   },
+   {
+    "title": "Found at the South Pole: A Norwegian Tent With a Letter for a King",
+    "url": "https://youtube.com/shorts/VQVLikUjyO4",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-15 07:30",
+    "related_video": true,
+    "copied_formula": "discovery + famous anchor (South Pole)"
+   }
+  ],
+  "pending": []
  }
 ]

@@ -19,7 +19,7 @@ ST1 = {"label": "FRUITCAKE", "footer": FS, "standalone": True, "style": "cartoon
  "title": "Found in Antarctica After 106 Years: Captain Scott's Fruitcake #Shorts",
  "description": "2017, Cape Adare, Antarctica: conservators cataloguing about 1,500 objects in two huts from 1899 found a fruitcake in a rusty tin, probably brought by Captain Scott's 1910 expedition. It looked and smelled almost edible. Newest full story: {LONG_URL}" + TAIL + " Sources: Antarctic Heritage Trust via NPR (Aug 2017); Smithsonian Magazine; National Geographic.\n\n#History #Antarctica #CaptainScott #Shorts" + SUB,
  "blocks": [B("almost edible.",
-              v=V("plain", [R(CAKE, 640, 470, .75), I("text", text="106 YEARS OLD", fs=48, y=150, at=0, c="#e8c14a")], color="#2a2a30", focus=640)),
+              v=V("plain", [R(CAKE, 640, 470, .75), I("text", text="106 YEARS OLD", fs=40, y=150, at=0, c="#e8c14a")], color="#2a2a30", focus=640)),
             B("2017. Cape Adare, Antarctica. Conservators are working inside two wooden huts, among the first buildings on the continent.",
               v=V("ice", [R(HUT, 420, 610, .8), R(HUT, 860, 620, .6), PENG(1100, 660, .6), PENG(1180, 660, .55)], time="day", badge=["2017", "CAPE ADARE"], focus=640)),
             B("A Norwegian expedition built them in 1899. In 1911, men from Captain Scott's expedition lived here too.",
