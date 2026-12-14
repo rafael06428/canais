@@ -37,5 +37,18 @@
   "topic_queue": null,
   "daily_agent_time": null,
   "since": null
+ },
+ {
+  "name": "Escrituras Iluminadas",
+  "handle": "@escriturasiluminadasbr",
+  "channel_id": "UCOyB2ogAw7RDBAqeA7SqhMQ",
+  "language": "Português (Brasil)",
+  "niche": "histórias famosas da Bíblia como iluminuras medievais animadas (horizontal + Short vertical)",
+  "agent_dir": "biblia",
+  "agent_file": "biblia/AGENT.md",
+  "topics_done": "biblia/state.json",
+  "topic_queue": "biblia/topics.json",
+  "daily_agent_time": "seg/qua/sex 10:29 Brasília",
+  "since": "2026-12-14"
  }
 ]
