@@ -141,5 +141,85 @@
    "cuts_avg": 231
   },
   "note": "condensed from the 2026-12-07 analyst run (full patch in Claude project claude/analista/2026-12-07-commit.patch.txt)"
+ },
+ {
+  "week_ending": "2026-12-12",
+  "period": "2026-12-06..2026-12-12",
+  "channel": {
+   "views": 5057,
+   "watch_hours": 8.4,
+   "subs_gained": 4,
+   "subs_total": 13,
+   "impressions": 4266,
+   "ctr_pct": 0.8,
+   "avg_pct_viewed": 50.9,
+   "shorts_stayed_to_watch_pct": 15.0,
+   "shorts_stayed_lifetime_pct": 23.6,
+   "views_28d": 20384,
+   "watch_hours_28d": 45.7,
+   "traffic_pct": {
+    "shorts_feed": 94.4,
+    "yt_search": 2.8,
+    "browse": 1.5,
+    "suggested": 0.3
+   },
+   "daily_views": {
+    "12-06": 1326,
+    "12-07": 767,
+    "12-08": 779,
+    "12-09": 816,
+    "12-10": 569,
+    "12-11": 431,
+    "12-12": 369
+   },
+   "monetization_to_12_08": {
+    "subs": 13,
+    "long_form_hours_365d": 6,
+    "qualified_shorts_views_90d": 4400
+   }
+  },
+  "top_shorts": [
+   [
+    "2 Broken Compasses Made 5 Navy Bombers Vanish",
+    463,
+    10.2
+   ],
+   [
+    "Found Melting Out of a Glacier: A Plane Lost for 51 Years",
+    359,
+    14.3
+   ],
+   [
+    "This Torpedo Hunted Ships by the Sound of Their Propellers",
+    247,
+    17.4
+   ],
+   [
+    "You Have 1 Minute Before a Giant Wave Hits Your Ship",
+    233,
+    16.5
+   ],
+   [
+    "You Have 10 Minutes Before Your Ship Sinks Off Maine",
+    213,
+    23.6
+   ]
+  ],
+  "bottom_shorts_48h_plus": [
+   [
+    "Found Under a Pile of Stones: The Last Note From 129 Lost Men",
+    7
+   ],
+   [
+    "You Have 3 Years of Food in Tins, and the Ice Won't Melt",
+    9
+   ],
+   [
+    "Why Every Plane's Black Box Is Actually Orange",
+    9
+   ]
+  ],
+  "_top_cols": "title, views, stayed_to_watch_pct",
+  "note": "analyst 2026-12-13 (YWTP part of the undelivered patch in Claude project claude/analista/2026-12-13-commit.patch.txt, applied by the daily agent 2026-12-14)"
  }
 ]

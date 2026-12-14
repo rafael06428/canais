@@ -1,39 +1,41 @@
 # Weekly insights: You Were There POV
 
-**Updated:** 2026-12-07 by the weekly analyst (Studio data 29 Nov to 5 Dec 2026; Studio lags 1-2 days). Delivered to the repo on 2026-12-08.
-**Sample warning:** the channel is 3 weeks old. Patterns marked "hypothesis" need another week. The owner's rules in `agent/AGENT.md` always win over this file.
+**Updated:** 2026-12-13 by the weekly analyst (Studio data 6-12 Dec 2026; the last 2 days are still filling in). The owner's rules in `agent/AGENT.md` always win over this file.
+Delivered to the repo by the daily agent on 2026-12-14 (the analyst's own push was refused; full patch in Claude project `claude/analista/2026-12-13-commit.patch.txt`).
+**Sample warning:** the channel is 4 weeks old. Anything marked "hypothesis" needs another week.
 
 ## Key numbers
-- Week 29 Nov-5 Dec: **8,588 views** (prev. week 2,451, **+250%**), 16.9 h watch time, **+5 subscribers** (prev. +1), **10 subscribers in total**, 4,270 impressions, CTR 1.1%, 47% average viewed.
-- 28 days: 15.3k views, 37.3 h.
-- Traffic (week): Shorts feed 95.5% of views; YouTube search 2.1%; suggested 0.4% (but suggested gives 1.5 h, the long videos' main source). 99% new viewers, top demographic male 65+.
-- Monetization (Studio, data to 1 Dec): 10/1,000 subs, 4/4,000 long-form h (365 d), 3.5k/10M qualified Shorts views (90 d). From 2027-02-01 the bar becomes 8,000 h or 20M.
+- Week 6-12 Dec: **5,057 views** (prev. week 8,588, **-41%**), 8.4 h watch time (prev. 16.9 h), **+4 subscribers** (prev. +5), **13 in total**, 4,266 impressions, CTR 0.8%, 50.9% average viewed.
+- Daily views fell all week: 1,326 (6 Dec) → 767-816 (7-9 Dec) → 569 (10 Dec) → 431 / 369 (11-12 Dec, partial).
+- 28 days: 20.4k views, 45.7 h, +13 subs. Traffic (week): Shorts feed 94.4%, search 2.8%, browse 1.5%, suggested 0.3% (but 10% of watch time).
+- **"Stayed to watch" (Shorts feed, viewers who did not swipe away): 15.0% this week vs 23.6% lifetime.** The Nov winners had 34-47%:
+  Revolving Door 47%, Shackleton's ship found 47%, Little Doors 40.5%, 2h40 on the Titanic 38%, Homemade Tube 36%, 10 Tons of Gold 36%, Whale 34%, Tsunami Dog 34%.
+  This week's best: Ship Sinks Off Maine 23.6%, Snorkeler Bronze Warriors 23.4%, Sunk by Torpedoes Twice 19.8%. Most were 10-17%.
+- Long videos stay tiny: lifetime 2-43 views each (Halifax 36, Pearl Harbor 29, Krakatoa 4, Cornwallis 5, Franklin 15); long CTR 0.5-0.7%.
+- Monetization (Studio, data to 8 Dec): 13/1,000 subs, 6/4,000 long-form h (365 d), 4.4k/10M qualified Shorts views (90 d). From 2027-02-01: 8,000 h or 20M.
 
 ## What works
-- **Cut Shorts from the day's long video beat standalones ~4x.** Cuts published 29 Nov-2 Dec averaged **231 views** (14 Shorts); standalones averaged **~60** (14 Shorts, 5 of them at 3 views or fewer).
-  Best of the week, all cuts: "Why Every Revolving Door Has a Normal Door Next to It" 1,029; "The Sherlock Holmes Writer Who Invented a Ghost Ship Survivor" 857;
-  "Found With a Homemade Tube: A Warship Lost for 333 Years" 722; "You Have 30 Hours on a Ship Carrying 10 Tons of Gold" 680 (**169% viewed**: the loop works);
-  "These Little Doors Sank the Most Powerful Ship in the World" 468 (+2 subs).
-- **A famous anchor in the title** (a name or event every American knows: Titanic, Sherlock Holmes, a revolving door, gold) is the common thread of the winners.
-- Sea stories keep winning (Vasa, Ship of Gold, Bounty cuts 270-722).
+- **Discovery titles ("Found…") keep the best stay rates of the week:** Glacier plane 359 views (14.8%), Snorkeler bronzes 185 (23.4%), Lost camera 81.
+- **Concrete "you + deadline" on a sea story:** "You Have 10 Minutes Before Your Ship Sinks Off Maine" 213 (23.6%), "Giant Wave… 1 Minute" 233.
+- **A famous anchor still helps standalones:** "You Have 12 Days to Find the Titanic" 161; "2 Broken Compasses Made 5 Navy Bombers Vanish" (Flight 19 / Bermuda Triangle) 463, best of the week.
+- Loops work when people stay: Sunk Twice 349% viewed, Halifax Window 326%, Radar 307%, Twain 286%.
 
 ## What doesn't work
-- **Obscure standalones get almost no distribution:** pig on a warship, circle painted on ships, message in a bottle, Mayday three times, shepherd's scrolls (all ≤3 views), killer whale 3, lighthouse with no keepers 14.
-- **Copying "Why Every…" word for word failed 3 times out of 3** (Circle ≤3, Mayday ≤3, Black Box 22). The Revolving Door won because of the shocking real event behind an object everyone uses, not because of the two words.
-- **AI-image standalones (style test):** avg ~32 views vs cartoon standalones avg ~90 (7 vs 7). Cartoon looks better (hypothesis).
-- Long videos: CTR 0.4-1.6%, 7-23% average viewed; best long of the week Wager (36 views, 526 impressions). The thumbnail is still the leak.
-- Choice titles without a number or object lag: "One Gust of Wind. Do You Leave Your Cannon?" 46, "3 Boats for 578 People on a Sinking Ship" 63.
+- **The first second.** 85% of the people the feed shows a Short to swipe away (vs ~60% in November). Distribution falls with it.
+- **War / explosion weeks** (Halifax, Pearl Harbor, U-boat, Flight 19, 5-9 Dec) had lower stay rates than the November sea-mystery weeks (hypothesis: heavier topics; see the 28 Nov rule in AGENT.md).
+- **"Famous writer secretly tied to X" copies are worn out:** Frankenstein writer 31, Twain 26, Julia Child 18, JFK coconut 13 (all after Sherlock's 861). The Sherlock Short is now 2+ weeks old.
+- Franklin cuts (11-12 Dec) are at 7-20 views so far (young, check again next week).
 
 ## Rules for next week (daily agent: follow these, max 5)
-1. **Standalone Shorts need a famous anchor.** Each standalone's title names something a US viewer already knows (a famous ship, person, war, holiday, everyday object) plus one concrete detail; never an obscure person, ship or island as the hook.
-   *Evidence: famous-anchor Shorts 680-1,029 views; 7 obscure standalones ≤22 views.*
-2. **When copying a winner, copy the mechanism, not the words.** Copy: (a) "famous person secretly tied to the event" (Sherlock Holmes writer, 857); (b) "found by an ordinary person/tool" (Homemade Tube, 722); (c) "you + exact amount of treasure/time" (10 Tons of Gold, 680, 169% viewed). Don't start titles with "Why Every" unless the object is seen daily by everyone and the event is famous.
-3. **Style test result:** cartoon standalones averaged ~90 views vs ~32 for AI-image standalones (7 each, 29 Nov-5 Dec). Use this when you record the style decision in AGENT.md (the rule there still decides). (hypothesis)
-4. **Long-video thumbnail test:** `thumb_text` = the single concrete object or number from the day's strongest cut idea, max 3 words (e.g. "10 TONS OF GOLD", "ONE SPINNING DOOR"), not a generic phrase; keep the owner's title format. Log it in topics_done as `"thumb_test": true`.
-   *Evidence: long CTR 0.4-1.6% while object/number Shorts win.* (hypothesis)
-5. **Dated topics:** the queue holds Gallipoli evacuation (19 Dec), Christmas Truce (23 Dec), Juliane Koepcke (24 Dec) and Washington crossing the Delaware (25 Dec, 250th anniversary); undated: Krakatoa, SS Cornwallis, Franklin. Don't use dated items early.
+1. **First second = the title's object on screen.** In every Short, block 1's visual shows the concrete object/number/person the title names, big and centred (a big-word overlay of ≤ 3 words is fine), while the voice completes the loop sentence (the owner's loop rule stays exactly as it is). No establishing shot, no date badge alone, no wide empty scene in block 1.
+   *Evidence: stay rate 15% this week vs 34-47% on every November Short with 400+ views.* (hypothesis)
+2. **Topic choice for undated long days: wonder over war.** Prefer sea/ice survival, discoveries ("found after N years"), animals and treasure over battles and explosions; when the topic is a war, pick its strangest object (the compass, the radar, the raft) for the Shorts.
+   *Evidence: Nov sea mysteries 34-47% stay; 5-9 Dec war/explosion Shorts 10-17%.* (hypothesis)
+3. **Standalone formula this week:** no Short published 3-10 days ago has 500+ views, so copy the **discovery** mechanism ("Found by [ordinary person/tool]: [famous thing] lost for [N] years") or **"you + exact deadline on a famous ship"**. Stop the "famous writer" copies (4 flops in a row).
+4. **Long-video thumbnails:** keep the owner's "24 Hours… Would You Have Survived?" title and the `thumb_test` (object/number, ≤ 3 words), and when the story has a name every American knows (Titanic, Bermuda Triangle, Washington), make that name one of the thumbnail words. Longs get 0.5-0.7% CTR. (hypothesis)
+5. **Queue:** undated items (South Pole 1911 first, its anniversary is 14 Dec) come before the dated ones only on regular long days; dated items stay locked to their dates (Gallipoli 19 Dec, Christmas Truce 23 Dec, Koepcke 24 Dec, Delaware 25 Dec).
 
 ## Changes this week
-- First insights file the daily agent sees (the 22 Nov and 29 Nov runs could not push).
-- New: famous-anchor rule for standalones; style-test numbers; thumbnail test logged.
-- Queue: 7 topics added (Pearl Harbor, the owner's item, was already published on 7 Dec).
+- New: stay-rate metric and the first-second rule (1); wonder-over-war topic rule (2); stop "famous writer" copies (3).
+- Kept: famous anchor in standalones, thumbnail test, dated topics locked.
+- Queue: 5 undated topics added (South Pole 1911, Donner Party 1846, USS Cyclops 1918, Lady Be Good 1943, Whydah 1717). Nothing removed. (South Pole 1911 was published by the daily agent on 14 Dec, so it is not in the queue file.)
