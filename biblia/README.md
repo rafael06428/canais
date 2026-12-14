@@ -1,0 +1,18 @@
+# Escrituras Iluminadas (@escriturasiluminadasbr, UCOyB2ogAw7RDBAqeA7SqhMQ)
+
+Canal de histórias da Bíblia em português, no estilo Gilded Illumination (iluminura medieval com folha de ouro) da biblioteca
+Lemo-Opuscar (github.com/lemomo-ai/lemo-opuscar, MIT). Tudo feito em código: sem GPU, sem imagens de IA, custo US$ 0.
+
+- Voz: Microsoft Edge `pt-BR-AntonioNeural` (edge-tts com `proxy=$HTTPS_PROXY`), rate +8%, pitch -4Hz (`voice/gen_voice.py`).
+- Cada episódio fica em `biblia/<slug>/`: index.html, lib.js (do demo do estilo), world.js (o mundo pintado), film.js (linha do tempo),
+  warp.js (mapa tempo do filme ↔ tempo das cenas, gerado de voice/warp.json), mix.py (trilha com samples CC0 + foley + voz), build.sh.
+  Para renderizar: clonar lemo-opuscar, copiar a pasta para `films/<slug>/`, rodar `setup.sh deps` e `tools/fetch.sh instruments vcsl vsco2ce`.
+- Render: `node core/render/video.mjs films/<slug> --fps 30 --workers 2` (~10 min para 72 s). O container tem ffmpeg 6: loudnorm em 2 passos à mão (mux.sh exige ffmpeg 7).
+- Arte do canal: `brand/index.html` (`?mode=avatar` / `?mode=banner`).
+- Upload: arquivos no branch `biblia` (raw.githubusercontent.com/rafael06428/canais/biblia/...), `ytUpload` de agent/upload.js com
+  idioma Português (Brasil) e categoria Educação, no Studio do canal. As legendas automáticas em pt saem publicadas sozinhas.
+  O navegador volta para o You Were There POV no fim (o agente diário espera esse canal).
+- Ritmo combinado: 3 histórias por semana, versão horizontal + vertical.
+
+Publicados:
+- 2026-12-14 Davi e Golias (1 Samuel 17): https://youtu.be/LzTJ7PgQg-4

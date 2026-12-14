@@ -1,0 +1,9 @@
+Davi e Golias — third-party assets
+
+Voice: Kokoro-82M (hexgrad, Apache-2.0) via kokoro-onnx (MIT), voice pm_alex.
+Fonts: Uncial Antiqua (Astigmatic) and IM FELL English (Igino Marini), SIL Open Font License 1.1 (fonts/OFL.txt); files from the @fontsource npm packages.
+Instruments:
+Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)
+Synthesized foley: core/audio/sfx.py and mix.py (no third-party audio).
+Drawing engine pieces adapted from the library's Gilded Illumination demo (MIT).
+Text: 1 Samuel 17, retold in Portuguese.
