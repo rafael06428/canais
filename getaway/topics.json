@@ -105,7 +105,8 @@
    "slug": "banco-central-fortaleza",
    "topic": "The 2005 Banco Central tunnel heist in Fortaleza, Brazil",
    "kind": "crime",
-   "angle": "78 m tunnel from a fake landscaping company"
+   "angle": "78 m tunnel from a fake landscaping company",
+   "note": "Agent 2026-12-15: done (tunnel heist; taken before victor-lustig, analyst rule 2: heists before cons)."
   },
   {
    "slug": "roanoke-1590",
@@ -143,6 +144,76 @@
    "kind": "crime",
    "angle": "11 men, 2 years of rehearsal, $2.7M in about 30 minutes, solved days before the statute of limitations; convicted 1956",
    "note": "Analyst 2026-12-07: classic US heist, anniversary 17 Jan."
+  },
+  {
+   "slug": "baker-street-1971",
+   "topic": "The 1971 Baker Street 'walkie-talkie' bank robbery (London)",
+   "kind": "crime",
+   "angle": "a tunnel from a leather shop into Lloyds Bank vault; a radio ham overheard the robbers' walkie-talkies and police could not find which bank",
+   "note": "Agent 2026-12-15: added (queue had fewer than 5 items left)."
+  },
+  {
+   "slug": "hatton-garden-2015",
+   "topic": "The 2015 Hatton Garden safe deposit heist (London)",
+   "kind": "crime",
+   "angle": "elderly thieves, a drill through a vault wall over Easter weekend; convicted 2016; name only the convicted",
+   "note": "Agent 2026-12-15: added (queue had fewer than 5 items left)."
+  },
+  {
+   "slug": "flannan-isles-1900",
+   "topic": "The Flannan Isles lighthouse keepers (Scotland, 1900)",
+   "kind": "mystery",
+   "angle": "three keepers vanished, the log entries legend vs what the records really say",
+   "note": "Agent 2026-12-15: added (queue had fewer than 5 items left)."
+  },
+  {
+   "slug": "flight-19-1945",
+   "topic": "Flight 19 and the Bermuda Triangle (1945)",
+   "kind": "mystery",
+   "angle": "five Navy bombers lost on a training flight; the radio transcript and what the Navy concluded",
+   "note": "Agent 2026-12-15: added (queue had fewer than 5 items left)."
+  },
+  {
+   "slug": "dresden-green-vault-2019",
+   "topic": "The 2019 Dresden Green Vault jewel heist",
+   "kind": "crime",
+   "angle": "an electrical box fire, an axe through a display case, 21 pieces; convicted 2023; most pieces returned; accuse only the convicted",
+   "note": "Agent 2026-12-15: added (queue had fewer than 5 items left)."
+  },
+  {
+   "slug": "irish-crown-jewels-1907",
+   "topic": "The theft of the Irish Crown Jewels (Dublin Castle, 1907)",
+   "kind": "mystery",
+   "angle": "stolen from a locked safe days before a royal visit, never found; never solved, accuse no one",
+   "note": "Agent 2026-12-15: added (queue had fewer than 5 items left)."
+  },
+  {
+   "slug": "libby-prison-1864",
+   "topic": "The 1864 Libby Prison tunnel escape (Richmond, Virginia)",
+   "kind": "crime",
+   "angle": "109 Union officers escaped through a tunnel dug with spoons and a chisel; no graphic detail",
+   "note": "Agent 2026-12-15: added (queue had fewer than 5 items left)."
+  },
+  {
+   "slug": "oak-island",
+   "topic": "The Oak Island 'Money Pit' (Nova Scotia)",
+   "kind": "mystery",
+   "angle": "200+ years of digging for treasure; what was actually found vs the legend",
+   "note": "Agent 2026-12-15: added (queue had fewer than 5 items left)."
+  },
+  {
+   "slug": "voynich-manuscript",
+   "topic": "The Voynich manuscript",
+   "kind": "mystery",
+   "angle": "a 600-year-old book nobody can read: carbon dating, the theories, what is proven",
+   "note": "Agent 2026-12-15: added (queue had fewer than 5 items left)."
+  },
+  {
+   "slug": "red-headed-league",
+   "topic": "\"The Red-Headed League\" by Arthur Conan Doyle (1891)",
+   "kind": "fiction",
+   "angle": "classic Sherlock Holmes tale of a tunnel to a bank vault; mark as fiction in title, narration and description",
+   "note": "Agent 2026-12-15: added (queue had fewer than 5 items left)."
   }
  ]
 }

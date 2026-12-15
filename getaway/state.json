@@ -1,5 +1,5 @@
 {
- "last_long": "2026-12-14",
+ "last_long": "2026-12-15",
  "keep_media": [],
  "videos": [
   {
@@ -702,6 +702,51 @@
    "title": "POV: You Find the Great Train Robbers' Hideout #Shorts",
    "url": "https://youtube.com/shorts/xk94aCyR210",
    "publish_at": "2026-12-15 12:00",
+   "style": "cartoon"
+  },
+  {
+   "date": "2026-12-15",
+   "slug": "banco-central-fortaleza",
+   "kind": "long",
+   "title": "$70M Vanished Through a Tunnel. Most of It Was Never Found",
+   "url": "https://youtu.be/sJf3eRCKnjE",
+   "publish_at": "2026-12-15 15:00",
+   "thumb_ok": true
+  },
+  {
+   "date": "2026-12-15",
+   "slug": "banco-central-fortaleza",
+   "kind": "short-native",
+   "title": "A Perfect Bank Tunnel, Undone by a Car Dealership #Shorts",
+   "url": "https://youtube.com/shorts/hdTk84HIbhE",
+   "publish_at": "2026-12-15 18:00",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-15",
+   "slug": "banco-central-fortaleza",
+   "kind": "cut",
+   "title": "Inspectors Came. Nobody Saw the Bank Tunnel #Shorts",
+   "url": "https://youtube.com/shorts/f33wwpCdLEU",
+   "publish_at": "2026-12-15 21:00",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-16",
+   "slug": "banco-central-fortaleza",
+   "kind": "short-native",
+   "title": "\"Nobody Knew Who He Really Was\": The Fake Grass Shop #Shorts",
+   "url": "https://youtube.com/shorts/KLdMjJpz8yc",
+   "publish_at": "2026-12-16 09:00",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-16",
+   "slug": "banco-central-fortaleza",
+   "kind": "short-native",
+   "title": "POV: You Crawl Through the Bank Heist Tunnel #Shorts",
+   "url": "https://youtube.com/shorts/tf0zE1aozBc",
+   "publish_at": "2026-12-16 12:00",
    "style": "cartoon"
   }
  ]

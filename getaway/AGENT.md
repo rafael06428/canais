@@ -259,3 +259,9 @@ AI line, 3 hashtags (#Shorts #TrueCrime #<Topic>).
   Long 8:37 rendered in ~32 min with 3 Shorts in parallel. Lessons: `w('rob')` matched "Robbery" at the start of the block (pick a word that
   appears only where you mean it); cartoon.py skips a Short whose short.mp4 exists: delete shorts/0/short.mp4 + video.mp4 before re-rendering;
   the 9:16 cartoon crop is ~405 px wide around `focus`: keep "you" within ±150 px of focus.
+- 2026-12-15 (Banco Central Fortaleza run): all 5 scheduled on the first try (gcPrep -> screenshot -> gcFinish, same tab, next item via Criar > Enviar
+  vídeos; close the "Vídeo programado" dialog first). Question comment posted and pinned on the Great Train Robbery long at ~8:15, Studio switched back
+  right after; uploads 8:57-9:01. Took Banco Central before Victor Lustig (analyst rule 2); added 10 topics (queue was under 5). Brazil map from d3-geo +
+  world-atlas (`episodes/2026-12-15-banco-central-fortaleza/map_gen.mjs`, horizontal BRH + vertical BRV), tunnel cross-sections `TUNB()` (16:9) and
+  `TUNV()` (vertical, shorts/vert.js), icons R$50 note/stack, grass shop, cap, jackhammer, diamond disc, pulley, drum, car carrier, mole, armadillo, bell.
+  Long 8:24 rendered in ~25 min at 2 workers with 3 Shorts in parallel. Page = build_page.sh (GTR head + Antwerp icons + map.js + scenes + tail).
