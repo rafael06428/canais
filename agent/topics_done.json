@@ -1081,5 +1081,68 @@
    }
   ],
   "pending": []
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "shorts_day",
+  "cuts_from": "The Race to the South Pole, 1911: Would You Have Survived?",
+  "long_url": "https://youtu.be/Ve6qKPReEpg",
+  "shorts": [
+   {
+    "title": "You Wait 6 Days at a Food Depot. Captain Scott Is 70 Miles Away",
+    "url": "https://youtube.com/shorts/paWkizHZjrg",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-15 12:00",
+    "related_video": true
+   },
+   {
+    "title": "Ponies or Dogs: Your Animals Decided Who Came Home From the South Pole",
+    "url": "https://youtube.com/shorts/AtfTgbTdJYs",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-15 14:30",
+    "related_video": true,
+    "copied_formula": "Your Ticket Decided If You Survived the Titanic (582): an object/animal decided fate"
+   },
+   {
+    "title": "Found by Farmers Digging a Well: 8,000 Clay Soldiers",
+    "url": "https://youtube.com/shorts/szVfTmQY3KM",
+    "style": "cartoon",
+    "kind": "standalone",
+    "publish_at": "2026-12-15 17:00",
+    "related_video": true,
+    "story": "23 Mar 1974, Lintong (Xi'an), China: farmers digging a well in a drought (Yang Zhifa, brothers, Wang Puzhi) hit a terracotta head and bronze arrowheads; Zhao Kangmin reassembled warriors; ~8,000 life-size soldiers for Qin Shi Huang",
+    "copied_formula": "analyst rule 3: discovery 'Found by [ordinary people]: [famous thing]' (no 3-10-day-old Short with 500+ on 12-15; best: 2 Broken Compasses 465, Glacier plane 448)"
+   },
+   {
+    "title": "3 Men Walked 5 Weeks in the Dark for 3 Penguin Eggs",
+    "url": "https://youtube.com/shorts/v3uz3sTcfII",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-15 19:30",
+    "related_video": true
+   },
+   {
+    "title": "Captain Scott's Skis Finished His Journey Without Him",
+    "url": "https://youtube.com/shorts/Oia9LuDR_Js",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-15 22:00",
+    "related_video": true
+   },
+   {
+    "title": "Found in Captain Scott's Tent: 35 Pounds of Rocks They Wouldn't Leave Behind",
+    "url": "https://youtube.com/shorts/lvs_GlpswRQ",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-16 00:30",
+    "related_video": true,
+    "copied_formula": "discovery 'Found in ...' + famous anchor (Captain Scott)"
+   }
+  ],
+  "pending": [],
+  "copied_formula": "No 3-10-day winner with 500+ -> analyst rule 3 discovery mechanism (Terracotta Army standalone)",
+  "research_next": "agent/research/donner-party-1846.md"
  }
 ]

@@ -478,6 +478,18 @@ In the **built-in browser** (`mcp__remote-devices__Claude_Browser__*`), tab on `
   video on all 6) ≈ 25 min: all 6 Shorts showed "Programado" on the first try (screenshot → `__shot=true` → 3 screenshots → `finishShort()`),
   no drafts. Related-video option ref stayed `ref_382` on all 6.
 
+**Notes from 2026-12-15 (third Shorts day: 5 new South Pole cuts + Terracotta Army standalone, everything worked in ~1.5 h):**
+- Builder: `episodes/2026-12-15-south-pole-shorts-day.py` (runpy pattern). New raw helpers: `EGG` (3 penguin eggs), `SKIS` (pair of skis in snow),
+  `BIGROCKS` (fossil rocks + ferns), `CLAY()` (terracotta soldier, front view) + `ARMY(rows, n, s, y0, dy)`, `HEAD` (clay head), `WELL`;
+  1970s Chinese farmers = role `modern` with `look`. Next long topic researched in `agent/research/donner-party-1846.md` (Forlorn Hope, 16 Dec).
+- Shorts list check (12-15): no Short 3-10 days old with 500+ (best: 2 Broken Compasses 465, Glacier plane 448) → analyst rule 3 discovery formula.
+- Shorts 3-4 again ended as **Rascunho** (ytUpload's own `done.click()` while checks were running; finishShort then saw no dialog). Fixed with
+  the 12-06 recipe, and **upload.js now has `leave_open`** (set automatically by `runJob(i, when)`): ytUpload returns without clicking
+  Programar and `finishShort()` clicks it once "Verificações concluídas" shows. Shorts 5-6 used it: both "Programado" on the first try.
+- A leftover "Vídeo programado" / "Processando vídeo" dialog makes the Criar menu click land on nothing ("NO PICKER"): close it
+  (JS `#close-button` or real click on Fechar) and click Criar again.
+- Related video picker sometimes opens empty: wait 5 s more and `find` again (option ref was ref_400/ref_401).
+
 The thumbnail upload is skipped automatically until the channel is phone-verified. Once it is verified, the custom thumbnail goes up with the long video.
 
 ### 5. Wrap up

@@ -9,7 +9,7 @@ window.loadUp = async (u) => { window.__UP = await (await fetch(u, { cache: 'no-
 window.runJob = (which, when) => {
   const j = which === 'long' ? { ...window.__UP.long } : { ...window.__UP.shorts[which] };
   if (window.__LONG) j.description = j.description.split('{LONG_URL}').join(window.__LONG);
-  if (when) j.publish_at = when;
+  if (when) { j.publish_at = when; j.leave_open = true; }
   window.__res = null; window.__state = 'start';
   ytUpload(j).then(r => window.__res = r).catch(e => window.__res = 'ERR ' + e);
   return 'started ' + j.title;
