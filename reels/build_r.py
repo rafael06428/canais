@@ -7,8 +7,9 @@ ends = starts[1:] + [TOT]
 # caption groups: up to 3 words, break after punctuation
 words = W['words']; groups = []; cur = []
 for i, w in enumerate(words):
+    if cur and sum(len(words[k]['w']) + 1 for k in cur) + len(w['w']) > 18: groups.append(cur); cur = []
     cur.append(i)
-    if len(cur) == 3 or w['w'][-1:] in '.,:?!' or (i + 1 < len(words) and words[i + 1]['line'] != w['line']): groups.append(cur); cur = []
+    if len(cur) == 3 or w.get('p') or w['w'][-1:] in '.,:?!' or (i + 1 < len(words) and words[i + 1]['line'] != w['line']): groups.append(cur); cur = []
 if cur: groups.append(cur)
 G = []
 for gi, g in enumerate(groups):

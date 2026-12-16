@@ -4,7 +4,13 @@
    "date": "2026-12-15",
    "slug": "r01-zero-editor",
    "title": "Zero editor de vídeo"
+  },
+  {
+   "date": "2026-12-16",
+   "slug": "2026-12-16-whisper-transcrever",
+   "title": "Transcrever áudio e vídeo de graça com IA (Whisper)",
+   "mp4": "https://raw.githubusercontent.com/rafael06428/canais/reels-media/2026-12-16-whisper-transcrever.mp4"
   }
  ],
- "last": "2026-12-15"
+ "last": "2026-12-16"
 }
