@@ -490,6 +490,21 @@ In the **built-in browser** (`mcp__remote-devices__Claude_Browser__*`), tab on `
   (JS `#close-button` or real click on Fechar) and click Criar again.
 - Related video picker sometimes opens empty: wait 5 s more and `find` again (option ref was ref_400/ref_401).
 
+**Notes from 2026-12-16 (Donner Party 1846, from the 12-15 research notes, everything worked end to end in ~2.5 h):**
+- No new engine pieces. 1840s pioneers: "you" = `you57` (`beard` 0, then 1 in winter), Reed = `easton`, George Donner = `plimsoll`, Tamsen =
+  `addie`, Stanton/Eddy/Stark = `miner` looks, Breen = `johnsen` with `hat: "brim"`, Luis/Salvador = `kaw` with `fur: 0`, kids = `child57` at s .6-.8.
+  Raw helpers in `episodes/2026-12-16-donner-party-1846.build.py`: `WAGON` (covered wagon, `snow`), `OX`, `TEAM()` (wagon + oxen), `CABIN(drift)`
+  (log cabin buried in a snow drift 0-1), `SNOWSHOE`, `DOLL`, `PLATE` (Christmas dinner), `POT` (boiled hides), `SIGN` (trail fork), `FORT`
+  (stockade), `HILLS` (Wasatch over bg `fields`), `SALT` (salt flat over `fields`), `RANCH`, `MULE`/`MULES`, `MONUMENT`, `HEARTH`, US-West `MAP(stage)`.
+  Sierra scenes: bg `maine` with `road: True` (snowy pines) or without (Donner Lake = the bay) and `andes` for the pass. Lascaux cave raw art in `*-donner-standalone.py`.
+- Badges: the sub-line overflows when it is longer than the date line ("AUGUST 1846 / WASATCH MOUNTAINS"): keep sub-lines short or lengthen the top line.
+- Upload: `ytUpload` threw "title did not stick" on the first Shorts until **2-3 screenshots were taken during the 'details' step** (≈4, 7, 10 s after
+  `runJob`); with those, every Short set its title on the first try. A `resumeJob` (set title/description in the open dialog, next ×3, schedule,
+  wait bytes) rescued the two that failed. `finishShort()` only sees "Vídeo programado" after a screenshot: wait with `computer wait` + screenshot.
+  gcSchedule failed once ("month not found ... []"): re-run it in the background on the open dialog with screenshots at 0/1/3 s.
+- Related video: after picking the first tile, check `ytcp-button#save` has `aria-disabled="true"` (= saved); reading the field right after
+  navigation can say "Nenhum" before it renders, so take a screenshot first. Two of six needed a second try.
+
 The thumbnail upload is skipped automatically until the channel is phone-verified. Once it is verified, the custom thumbnail goes up with the long video.
 
 ### 5. Wrap up

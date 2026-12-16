@@ -1,0 +1,3564 @@
+{
+ "slug": "donner-party-1846",
+ "title": "Trapped With the Donner Party, 1846",
+ "title_yt": "Trapped With the Donner Party, 1846: Would You Have Survived?",
+ "description": "December 16, 1846: seventeen members of the Donner Party tie on homemade snowshoes and walk into the Sierra Nevada with six days of food, while about sixty more wait in cabins buried in snow. You're a young teamster on the wagon train. Step by step, from the untested Hastings shortcut and the salt desert to the storm at the pass, the Forlorn Hope, a hidden Christmas dinner and the rescue parties: what would you have done, and would you have survived?\n\n{CHAPTERS}\n\nSources: National Park Service, California National Historic Trail, \"Donner and Reed Wagon Train Incident\" and \"Christmas on the Emigrant Trails\"; HISTORY, \"10 Things You Should Know About the Donner Party\" (Evan Andrews) and \"Donner Party Survivors\" (Dave Roos); C. F. McGlashan, History of the Donner Party (1880); Patrick Breen's diary (1846-47); PieceWork Magazine, \"Patty Reed's Doll\"; Donner Memorial State Park; Kelly J. Dixon et al., archaeology at the Alder Creek camp.\n\nSources differ on some numbers (between 45 and 48 survivors; 81 or 87 members, depending on the count), and on details of the Forlorn Hope. The main character is fictional; the emigrants and the named people are real. The hardest part of the story is told briefly and without detail. Animated story, with AI-assisted narration, based on historical accounts.\n\n#History #POV #DonnerParty",
+ "tags": [
+  "donner party",
+  "the donner party",
+  "forlorn hope",
+  "donner lake",
+  "hastings cutoff",
+  "sierra nevada",
+  "oregon trail",
+  "california trail",
+  "patty reed",
+  "1846",
+  "pioneers",
+  "survival story",
+  "would you survive",
+  "history",
+  "animated history"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "thumb_text": "DONNER PARTY\n22 FT OF SNOW",
+ "thumb_scene": 1,
+ "thumb_t": 0.05,
+ "thumb_dx": 260,
+ "title_card": {
+  "after_scene": 5,
+  "lines": [
+   "TRAPPED WITH THE DONNER PARTY",
+   "WOULD YOU HAVE SURVIVED?"
+  ]
+ },
+ "style": "cartoon",
+ "chapters": [
+  {
+   "title": "",
+   "yt_chapter": "Intro",
+   "scenes": [
+    {
+     "text": "December sixteenth, 1846. Seventeen people tie on homemade snowshoes and walk into the Sierra Nevada, with six days of food.",
+     "v": {
+      "bg": "maine",
+      "items": [
+       {
+        "k": "p",
+        "role": "miner",
+        "x": 380,
+        "y": 650,
+        "s": 0.95,
+        "look": {
+         "coat": "#3a4a5a",
+         "hatc": "#2a2a2a",
+         "beard": 0,
+         "hair": "#3a2a1c"
+        },
+        "face": "stern",
+        "pose": "walk"
+       },
+       {
+        "k": "p",
+        "role": "miner",
+        "x": 640,
+        "y": 650,
+        "s": 0.95,
+        "look": {
+         "coat": "#6a4a2a",
+         "hatc": "#4a3a2a",
+         "beard": 1,
+         "hair": "#4a3626"
+        },
+        "face": "stern",
+        "pose": "walk"
+       },
+       {
+        "k": "p",
+        "role": "woman57",
+        "x": 900,
+        "y": 650,
+        "s": 0.9,
+        "look": {
+         "dress": "#4a5a6a"
+        },
+        "face": "worry",
+        "pose": "walk"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "road": true,
+      "badge": [
+       "DEC 16, 1846",
+       "SIERRA NEVADA"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Behind them, about sixty more wait in cabins, half buried in snow, below a mountain pass. That's where you are.",
+     "v": {
+      "bg": "maine",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(360,600) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-190\" y=\"-160\" width=\"380\" height=\"160\" fill=\"#7a5232\"/><path d=\"M-190 -133 L190 -133\" stroke=\"#5a3a22\" stroke-width=\"4\"/><path d=\"M-190 -106 L190 -106\" stroke=\"#5a3a22\" stroke-width=\"4\"/><path d=\"M-190 -79 L190 -79\" stroke=\"#5a3a22\" stroke-width=\"4\"/><path d=\"M-190 -52 L190 -52\" stroke=\"#5a3a22\" stroke-width=\"4\"/><path d=\"M-190 -25 L190 -25\" stroke=\"#5a3a22\" stroke-width=\"4\"/><rect x=\"110\" y=\"-260\" width=\"44\" height=\"80\" fill=\"#6a6a70\"/><g fill=\"#9a9aa0\" stroke=\"none\" opacity=\".7\"><circle cx=\"134\" cy=\"-286\" r=\"16\"/><circle cx=\"150\" cy=\"-316\" r=\"22\"/><circle cx=\"172\" cy=\"-352\" r=\"28\"/></g><path d=\"M-215 -150 L0 -240 L215 -150Z\" fill=\"#5a3a22\"/><path d=\"M-212 -154 L0 -244 L212 -154\" stroke=\"#f4fafc\" stroke-width=\"20\" fill=\"none\" stroke-linejoin=\"round\"/><rect x=\"-30\" y=\"-112\" width=\"60\" height=\"112\" fill=\"#3a2a1c\"/><rect x=\"88\" y=\"-112\" width=\"58\" height=\"44\" fill=\"#e8c14a\"/><path d=\"M-250 10 Q-210 -105 -110 -93 Q0 -117 110 -99 Q210 -105 250 10Z\" fill=\"#f4fafc\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 820,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#4a4a3a",
+         "hatc": "#3a2e22",
+         "beard": 1,
+         "scarf": "#b8322a",
+         "hair": "#5a3a22"
+        },
+        "face": "worry"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "pines": true,
+      "horizon": 360,
+      "focus": 600
+     }
+    },
+    {
+     "text": "You're trapped with the Donner Party. About half of you will make it out alive.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "text",
+        "text": "DONNER PARTY",
+        "fs": 110,
+        "y": 300,
+        "at": 0.3
+       },
+       {
+        "k": "text",
+        "text": "ABOUT HALF SURVIVE",
+        "fs": 60,
+        "y": 430,
+        "c": "#e8c14a",
+        "at": "@half"
+       }
+      ],
+      "color": "#1e2a3a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Remember one thing. A wooden doll, smaller than your hand, hidden in a little girl's dress.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,520) scale(1.5)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-30 -6 L-38 30 M30 -6 L38 30\" stroke=\"#d8b890\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M-56 0 L-70 -120 L70 -120 L56 0Z\" fill=\"#2f5d8c\"/><path d=\"M-70 -120 L70 -120\" stroke=\"#f3efe6\" stroke-width=\"6\"/><path d=\"M-64 -112 L-100 -50 M64 -112 L100 -50\" stroke=\"#d8b890\" stroke-width=\"14\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"-166\" r=\"46\" fill=\"#e8c8a0\"/><path d=\"M-46 -170 Q-46 -218 0 -218 Q46 -218 46 -170 Q30 -196 0 -196 Q-30 -196 -46 -170Z\" fill=\"#2a2018\"/><circle cx=\"-16\" cy=\"-164\" r=\"5\" fill=\"#1a1a1a\"/><circle cx=\"16\" cy=\"-164\" r=\"5\" fill=\"#1a1a1a\"/><path d=\"M-10 -144 Q0 -138 10 -144\" fill=\"none\" stroke-width=\"3\"/><circle cx=\"-26\" cy=\"-150\" r=\"7\" fill=\"#e89a8a\" stroke=\"none\"/><circle cx=\"26\" cy=\"-150\" r=\"7\" fill=\"#e89a8a\" stroke=\"none\"/></g></g>"
+       }
+      ],
+      "color": "#3a2a22",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Step by step, you'll face the choices they faced. And by the end, you'll know whether you would have survived.",
+     "v": {
+      "bg": "maine",
+      "items": [
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 640,
+        "y": 650,
+        "s": 1.15,
+        "look": {
+         "coat": "#4a4a3a",
+         "hatc": "#3a2e22",
+         "beard": 1,
+         "scarf": "#b8322a",
+         "hair": "#5a3a22"
+        },
+        "face": "calm"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "road": true,
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "SPRING 1846  ·  HEADING WEST",
+   "yt_chapter": "Spring 1846: Heading west",
+   "scenes": [
+    {
+     "text": "April 1846. Springfield, Illinois. Two rich families, the Donners and the Reeds, load their wagons for California.",
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(464.0,640) scale(0.8)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M150 -76 L260 -56\" stroke=\"#5a3a22\" stroke-width=\"11\"/><rect x=\"-160\" y=\"-140\" width=\"310\" height=\"70\" fill=\"#8a5a32\"/><path d=\"M-150 -140 Q-172 -280 -80 -272 L80 -272 Q172 -280 140 -140Z\" fill=\"#f3efe6\"/><path d=\"M-80 -272 L-92 -140 M0 -274 L0 -140 M80 -272 L82 -140\" stroke=\"#c8c0b0\" stroke-width=\"4\"/><circle cx=\"-100\" cy=\"-46\" r=\"46\" fill=\"none\" stroke-width=\"9\"/><path d=\"M-100 -46 L-60 -46\" stroke-width=\"4\"/><path d=\"M-100 -46 L-72 -18\" stroke-width=\"4\"/><path d=\"M-100 -46 L-100 -6\" stroke-width=\"4\"/><path d=\"M-100 -46 L-128 -18\" stroke-width=\"4\"/><path d=\"M-100 -46 L-140 -46\" stroke-width=\"4\"/><path d=\"M-100 -46 L-128 -74\" stroke-width=\"4\"/><path d=\"M-100 -46 L-100 -86\" stroke-width=\"4\"/><path d=\"M-100 -46 L-72 -74\" stroke-width=\"4\"/><circle cx=\"-100\" cy=\"-46\" r=\"9\" fill=\"#3a2a1c\"/><circle cx=\"95\" cy=\"-52\" r=\"52\" fill=\"none\" stroke-width=\"9\"/><path d=\"M95 -52 L141 -52\" stroke-width=\"4\"/><path d=\"M95 -52 L128 -19\" stroke-width=\"4\"/><path d=\"M95 -52 L95 -6\" stroke-width=\"4\"/><path d=\"M95 -52 L62 -19\" stroke-width=\"4\"/><path d=\"M95 -52 L49 -52\" stroke-width=\"4\"/><path d=\"M95 -52 L62 -85\" stroke-width=\"4\"/><path d=\"M95 -52 L95 -98\" stroke-width=\"4\"/><path d=\"M95 -52 L128 -85\" stroke-width=\"4\"/><circle cx=\"95\" cy=\"-52\" r=\"9\" fill=\"#3a2a1c\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(768.0,640) scale(0.76)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-60 0 L-58 -60 M-30 0 L-30 -60 M40 0 L38 -60 M66 0 L62 -60\" stroke-width=\"14\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-92\" rx=\"95\" ry=\"48\" fill=\"#6a4a2a\"/><path d=\"M70 -112 L122 -124 L152 -98 L142 -72 L100 -72Z\" fill=\"#6a4a2a\"/><path d=\"M116 -120 Q108 -152 86 -152\" fill=\"none\" stroke=\"#e8e0c8\" stroke-width=\"9\"/><path d=\"M134 -118 Q152 -148 174 -142\" fill=\"none\" stroke=\"#e8e0c8\" stroke-width=\"9\"/><circle cx=\"130\" cy=\"-102\" r=\"4\" fill=\"#1a1a1a\"/><path d=\"M-94 -98 q-24 20 -16 56\" fill=\"none\" stroke-width=\"7\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(936.0,640) scale(0.76)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-60 0 L-58 -60 M-30 0 L-30 -60 M40 0 L38 -60 M66 0 L62 -60\" stroke-width=\"14\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-92\" rx=\"95\" ry=\"48\" fill=\"#8a5a32\"/><path d=\"M70 -112 L122 -124 L152 -98 L142 -72 L100 -72Z\" fill=\"#8a5a32\"/><path d=\"M116 -120 Q108 -152 86 -152\" fill=\"none\" stroke=\"#e8e0c8\" stroke-width=\"9\"/><path d=\"M134 -118 Q152 -148 174 -142\" fill=\"none\" stroke=\"#e8e0c8\" stroke-width=\"9\"/><circle cx=\"130\" cy=\"-102\" r=\"4\" fill=\"#1a1a1a\"/><path d=\"M-94 -98 q-24 20 -16 56\" fill=\"none\" stroke-width=\"7\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "easton",
+        "x": 1100,
+        "y": 650,
+        "s": 0.9,
+        "look": {
+         "coat": "#2a2a30",
+         "hair": "#3a2a1c",
+         "beard": 1
+        },
+        "face": "happy"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "APRIL 1846",
+       "SPRINGFIELD"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "You're nineteen, a hired teamster. Your job is to drive a family's oxen two thousand miles across the continent.",
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 500,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "coat": "#6a5a3a",
+         "hatc": "#4a3a2a",
+         "beard": 0,
+         "scarf": "#b8322a",
+         "hair": "#5a3a22"
+        },
+        "face": "happy",
+        "pose": "point"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(820,650) scale(0.9)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-60 0 L-58 -60 M-30 0 L-30 -60 M40 0 L38 -60 M66 0 L62 -60\" stroke-width=\"14\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-92\" rx=\"95\" ry=\"48\" fill=\"#8a5a32\"/><path d=\"M70 -112 L122 -124 L152 -98 L142 -72 L100 -72Z\" fill=\"#8a5a32\"/><path d=\"M116 -120 Q108 -152 86 -152\" fill=\"none\" stroke=\"#e8e0c8\" stroke-width=\"9\"/><path d=\"M134 -118 Q152 -148 174 -142\" fill=\"none\" stroke=\"#e8e0c8\" stroke-width=\"9\"/><circle cx=\"130\" cy=\"-102\" r=\"4\" fill=\"#1a1a1a\"/><path d=\"M-94 -98 q-24 20 -16 56\" fill=\"none\" stroke-width=\"7\"/></g></g>"
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "James Reed builds a wagon so big his daughter Virginia calls it the Pioneer Palace Car. Two floors, bunks, and an iron stove.",
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(520,640) scale(1.05)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M150 -76 L260 -56\" stroke=\"#5a3a22\" stroke-width=\"11\"/><rect x=\"-160\" y=\"-140\" width=\"310\" height=\"70\" fill=\"#8a5a32\"/><path d=\"M-150 -140 Q-172 -280 -80 -272 L80 -272 Q172 -280 140 -140Z\" fill=\"#efe6c8\"/><path d=\"M-80 -272 L-92 -140 M0 -274 L0 -140 M80 -272 L82 -140\" stroke=\"#c8c0b0\" stroke-width=\"4\"/><circle cx=\"-100\" cy=\"-46\" r=\"46\" fill=\"none\" stroke-width=\"9\"/><path d=\"M-100 -46 L-60 -46\" stroke-width=\"4\"/><path d=\"M-100 -46 L-72 -18\" stroke-width=\"4\"/><path d=\"M-100 -46 L-100 -6\" stroke-width=\"4\"/><path d=\"M-100 -46 L-128 -18\" stroke-width=\"4\"/><path d=\"M-100 -46 L-140 -46\" stroke-width=\"4\"/><path d=\"M-100 -46 L-128 -74\" stroke-width=\"4\"/><path d=\"M-100 -46 L-100 -86\" stroke-width=\"4\"/><path d=\"M-100 -46 L-72 -74\" stroke-width=\"4\"/><circle cx=\"-100\" cy=\"-46\" r=\"9\" fill=\"#3a2a1c\"/><circle cx=\"95\" cy=\"-52\" r=\"52\" fill=\"none\" stroke-width=\"9\"/><path d=\"M95 -52 L141 -52\" stroke-width=\"4\"/><path d=\"M95 -52 L128 -19\" stroke-width=\"4\"/><path d=\"M95 -52 L95 -6\" stroke-width=\"4\"/><path d=\"M95 -52 L62 -19\" stroke-width=\"4\"/><path d=\"M95 -52 L49 -52\" stroke-width=\"4\"/><path d=\"M95 -52 L62 -85\" stroke-width=\"4\"/><path d=\"M95 -52 L95 -98\" stroke-width=\"4\"/><path d=\"M95 -52 L128 -85\" stroke-width=\"4\"/><circle cx=\"95\" cy=\"-52\" r=\"9\" fill=\"#3a2a1c\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "child57",
+        "x": 900,
+        "y": 650,
+        "s": 0.8,
+        "look": {
+         "dress": "#7a5a8a"
+        },
+        "face": "happy"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "PALACE CAR!",
+       "x": 900,
+       "y": 300
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "George Donner is in his sixties, a wealthy farmer. His wife Tamsen is a teacher. She packs books and paints for a school out west.",
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "p",
+        "role": "plimsoll",
+        "x": 500,
+        "y": 650,
+        "s": 1.05,
+        "look": {
+         "coat": "#4a3a2a",
+         "hatc": "#2a2420",
+         "hair": "#cfcfcf"
+        },
+        "face": "calm"
+       },
+       {
+        "k": "p",
+        "role": "addie",
+        "x": 760,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "dress": "#3a3a52"
+        },
+        "face": "happy"
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "May twelfth. You leave Independence, Missouri. You're one of the last big wagon trains of the year. Already late.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#d9c99a\"/><path d=\"M0 0 L120 0 Q90 200 120 380 Q80 560 110 720 L0 720Z\" fill=\"#3a6f9a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><g fill=\"#8a7a5a\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M176 360 L210 304 L244 360Z\"/><path d=\"M216 250 L250 194 L284 250Z\"/><path d=\"M196 450 L230 394 L264 450Z\"/><path d=\"M526 300 L560 244 L594 300Z\"/><path d=\"M686 240 L720 184 L754 240Z\"/><path d=\"M726 330 L760 274 L794 330Z\"/><path d=\"M656 380 L690 324 L724 380Z\"/></g><text x=\"360\" y=\"560\" font-size=\"26\" font-weight=\"bold\" fill=\"#5a4a2a\">SIERRA NEVADA</text><path d=\"M1170 330 L1020 380 L820 360 L650 300\" stroke=\"#2f5d8c\" stroke-width=\"8\" fill=\"none\" stroke-dasharray=\"18 12\"/><circle cx=\"1170\" cy=\"330\" r=\"11\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><text x=\"1154\" y=\"312\" text-anchor=\"end\" font-size=\"24\" font-weight=\"bold\" fill=\"#f3efe6\" stroke=\"#1a1a1a\" stroke-width=\"6\" paint-order=\"stroke\">SPRINGFIELD</text><circle cx=\"1020\" cy=\"380\" r=\"11\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><text x=\"1004\" y=\"362\" text-anchor=\"end\" font-size=\"24\" font-weight=\"bold\" fill=\"#f3efe6\" stroke=\"#1a1a1a\" stroke-width=\"6\" paint-order=\"stroke\">INDEPENDENCE</text><circle cx=\"650\" cy=\"300\" r=\"11\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><text x=\"666\" y=\"282\" text-anchor=\"start\" font-size=\"24\" font-weight=\"bold\" fill=\"#f3efe6\" stroke=\"#1a1a1a\" stroke-width=\"6\" paint-order=\"stroke\">FORT BRIDGER</text><circle cx=\"250\" cy=\"300\" r=\"11\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><text x=\"266\" y=\"282\" text-anchor=\"start\" font-size=\"24\" font-weight=\"bold\" fill=\"#f3efe6\" stroke=\"#1a1a1a\" stroke-width=\"6\" paint-order=\"stroke\">TRUCKEE LAKE</text><circle cx=\"150\" cy=\"390\" r=\"11\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><text x=\"166\" y=\"372\" text-anchor=\"start\" font-size=\"24\" font-weight=\"bold\" fill=\"#f3efe6\" stroke=\"#1a1a1a\" stroke-width=\"6\" paint-order=\"stroke\">SUTTER'S FORT</text></g>"
+       }
+      ],
+      "color": "#d9c99a",
+      "badge": [
+       "MAY 12, 1846",
+       "INDEPENDENCE"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Day after day across the prairie. Ten, fifteen miles a day, walking beside the oxen in the dust.",
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(430.0,640) scale(0.75)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M150 -76 L260 -56\" stroke=\"#5a3a22\" stroke-width=\"11\"/><rect x=\"-160\" y=\"-140\" width=\"310\" height=\"70\" fill=\"#8a5a32\"/><path d=\"M-150 -140 Q-172 -280 -80 -272 L80 -272 Q172 -280 140 -140Z\" fill=\"#f3efe6\"/><path d=\"M-80 -272 L-92 -140 M0 -274 L0 -140 M80 -272 L82 -140\" stroke=\"#c8c0b0\" stroke-width=\"4\"/><circle cx=\"-100\" cy=\"-46\" r=\"46\" fill=\"none\" stroke-width=\"9\"/><path d=\"M-100 -46 L-60 -46\" stroke-width=\"4\"/><path d=\"M-100 -46 L-72 -18\" stroke-width=\"4\"/><path d=\"M-100 -46 L-100 -6\" stroke-width=\"4\"/><path d=\"M-100 -46 L-128 -18\" stroke-width=\"4\"/><path d=\"M-100 -46 L-140 -46\" stroke-width=\"4\"/><path d=\"M-100 -46 L-128 -74\" stroke-width=\"4\"/><path d=\"M-100 -46 L-100 -86\" stroke-width=\"4\"/><path d=\"M-100 -46 L-72 -74\" stroke-width=\"4\"/><circle cx=\"-100\" cy=\"-46\" r=\"9\" fill=\"#3a2a1c\"/><circle cx=\"95\" cy=\"-52\" r=\"52\" fill=\"none\" stroke-width=\"9\"/><path d=\"M95 -52 L141 -52\" stroke-width=\"4\"/><path d=\"M95 -52 L128 -19\" stroke-width=\"4\"/><path d=\"M95 -52 L95 -6\" stroke-width=\"4\"/><path d=\"M95 -52 L62 -19\" stroke-width=\"4\"/><path d=\"M95 -52 L49 -52\" stroke-width=\"4\"/><path d=\"M95 -52 L62 -85\" stroke-width=\"4\"/><path d=\"M95 -52 L95 -98\" stroke-width=\"4\"/><path d=\"M95 -52 L128 -85\" stroke-width=\"4\"/><circle cx=\"95\" cy=\"-52\" r=\"9\" fill=\"#3a2a1c\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(715.0,640) scale(0.7124999999999999)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-60 0 L-58 -60 M-30 0 L-30 -60 M40 0 L38 -60 M66 0 L62 -60\" stroke-width=\"14\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-92\" rx=\"95\" ry=\"48\" fill=\"#6a4a2a\"/><path d=\"M70 -112 L122 -124 L152 -98 L142 -72 L100 -72Z\" fill=\"#6a4a2a\"/><path d=\"M116 -120 Q108 -152 86 -152\" fill=\"none\" stroke=\"#e8e0c8\" stroke-width=\"9\"/><path d=\"M134 -118 Q152 -148 174 -142\" fill=\"none\" stroke=\"#e8e0c8\" stroke-width=\"9\"/><circle cx=\"130\" cy=\"-102\" r=\"4\" fill=\"#1a1a1a\"/><path d=\"M-94 -98 q-24 20 -16 56\" fill=\"none\" stroke-width=\"7\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(872.5,640) scale(0.7124999999999999)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-60 0 L-58 -60 M-30 0 L-30 -60 M40 0 L38 -60 M66 0 L62 -60\" stroke-width=\"14\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-92\" rx=\"95\" ry=\"48\" fill=\"#8a5a32\"/><path d=\"M70 -112 L122 -124 L152 -98 L142 -72 L100 -72Z\" fill=\"#8a5a32\"/><path d=\"M116 -120 Q108 -152 86 -152\" fill=\"none\" stroke=\"#e8e0c8\" stroke-width=\"9\"/><path d=\"M134 -118 Q152 -148 174 -142\" fill=\"none\" stroke=\"#e8e0c8\" stroke-width=\"9\"/><circle cx=\"130\" cy=\"-102\" r=\"4\" fill=\"#1a1a1a\"/><path d=\"M-94 -98 q-24 20 -16 56\" fill=\"none\" stroke-width=\"7\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 1080,
+        "y": 650,
+        "s": 0.9,
+        "look": {
+         "coat": "#6a5a3a",
+         "hatc": "#4a3a2a",
+         "beard": 0,
+         "scarf": "#b8322a",
+         "hair": "#5a3a22"
+        },
+        "face": "calm",
+        "pose": "walk"
+       }
+      ],
+      "time": "dusk",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "JULY 1846  ·  THE SHORTCUT",
+   "yt_chapter": "July 1846: The shortcut",
+   "scenes": [
+    {
+     "text": "July 1846. Fort Bridger, a little trading post in what's now Wyoming. Here, the trail splits.",
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,600) scale(1.1)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-240 0 L-240 -150 L-225 -172 L-210 -150 L-210 0Z\" fill=\"#7a4e2d\"/><path d=\"M-210 0 L-210 -150 L-195 -172 L-180 -150 L-180 0Z\" fill=\"#8a5a32\"/><path d=\"M-180 0 L-180 -150 L-165 -172 L-150 -150 L-150 0Z\" fill=\"#7a4e2d\"/><path d=\"M-150 0 L-150 -150 L-135 -172 L-120 -150 L-120 0Z\" fill=\"#8a5a32\"/><path d=\"M-120 0 L-120 -150 L-105 -172 L-90 -150 L-90 0Z\" fill=\"#7a4e2d\"/><path d=\"M-90 0 L-90 -150 L-75 -172 L-60 -150 L-60 0Z\" fill=\"#8a5a32\"/><path d=\"M-60 0 L-60 -150 L-45 -172 L-30 -150 L-30 0Z\" fill=\"#7a4e2d\"/><path d=\"M-30 0 L-30 -150 L-15 -172 L0 -150 L0 0Z\" fill=\"#8a5a32\"/><path d=\"M0 0 L0 -150 L15 -172 L30 -150 L30 0Z\" fill=\"#7a4e2d\"/><path d=\"M30 0 L30 -150 L45 -172 L60 -150 L60 0Z\" fill=\"#8a5a32\"/><path d=\"M60 0 L60 -150 L75 -172 L90 -150 L90 0Z\" fill=\"#7a4e2d\"/><path d=\"M90 0 L90 -150 L105 -172 L120 -150 L120 0Z\" fill=\"#8a5a32\"/><path d=\"M120 0 L120 -150 L135 -172 L150 -150 L150 0Z\" fill=\"#7a4e2d\"/><path d=\"M150 0 L150 -150 L165 -172 L180 -150 L180 0Z\" fill=\"#8a5a32\"/><path d=\"M180 0 L180 -150 L195 -172 L210 -150 L210 0Z\" fill=\"#7a4e2d\"/><path d=\"M210 0 L210 -150 L225 -172 L240 -150 L240 0Z\" fill=\"#8a5a32\"/><rect x=\"-46\" y=\"-120\" width=\"92\" height=\"120\" fill=\"#3a2a1c\"/><path d=\"M0 -172 L0 -260\" stroke-width=\"5\"/><path d=\"M0 -260 L60 -246 L0 -232Z\" fill=\"#c8102e\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 1060,
+        "y": 650,
+        "s": 0.9,
+        "look": {
+         "coat": "#6a5a3a",
+         "hatc": "#4a3a2a",
+         "beard": 0,
+         "scarf": "#b8322a",
+         "hair": "#5a3a22"
+        },
+        "face": "look"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "JULY 1846",
+       "FORT BRIDGER"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "A guidebook writer, Lansford Hastings, has promised a new shortcut. South of the Great Salt Lake, saving hundreds of miles.",
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "p",
+        "role": "owner76",
+        "x": 480,
+        "y": 650,
+        "s": 1.05,
+        "look": {
+         "coat": "#3a2a24",
+         "hair": "#6b4a2a"
+        },
+        "face": "happy",
+        "pose": "point"
+       },
+       {
+        "k": "paper",
+        "x": 860,
+        "y": 330,
+        "title": "EMIGRANTS' GUIDE",
+        "sub": "L. W. HASTINGS",
+        "fs": 34,
+        "at": 0.8,
+        "s": 0.8
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "SHORTCUT!",
+       "x": 480,
+       "y": 200
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "But no wagon train has ever taken it. Hastings himself only crossed it on horseback.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "text",
+        "text": "0 WAGONS",
+        "fs": 130,
+        "y": 320,
+        "at": 0.3
+       },
+       {
+        "k": "text",
+        "text": "HAD EVER TRIED IT",
+        "fs": 60,
+        "y": 440,
+        "c": "#e8c14a",
+        "at": "@ever"
+       }
+      ],
+      "color": "#2a2a30",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Earlier, an old mountain man, James Clyman, warned Reed. Take the regular trail, and never leave it.",
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "p",
+        "role": "miner",
+        "x": 460,
+        "y": 650,
+        "s": 1.05,
+        "look": {
+         "coat": "#7a6a4a",
+         "hatc": "#5a4a32",
+         "beard": 1,
+         "hair": "#9a9a9a"
+        },
+        "face": "stern",
+        "pose": "point"
+       },
+       {
+        "k": "p",
+        "role": "easton",
+        "x": 800,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#2a2a30",
+         "hair": "#3a2a1c",
+         "beard": 1
+        },
+        "face": "look"
+       }
+      ],
+      "time": "dusk",
+      "bubble": {
+       "text": "TAKE THE TRAIL",
+       "x": 460,
+       "y": 200
+      },
+      "focus": 620
+     }
+    },
+    {
+     "text": "Your choice. The long, proven trail? Or the shortcut that could get you to California weeks sooner?",
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,640) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-10\" y=\"-320\" width=\"20\" height=\"320\" fill=\"#7a4e2d\"/><path d=\"M0 -300 L240 -300 L280 -268 L240 -236 L0 -236Z\" fill=\"#c8a060\"/><path d=\"M0 -210 L-240 -210 L-280 -178 L-240 -146 L0 -146Z\" fill=\"#c8a060\"/><text x=\"128\" y=\"-257\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"bold\" fill=\"#1a1a1a\" stroke=\"none\">SHORTCUT</text><text x=\"-130\" y=\"-167\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"bold\" fill=\"#1a1a1a\" stroke=\"none\">OLD TRAIL</text></g></g>"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "SHORTCUT?",
+       "x": 1000,
+       "y": 200,
+       "at": "@shortcut",
+       "tail": "left"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "About twenty wagons take the shortcut. They elect George Donner as captain. From now on, they're the Donner Party.",
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(430.0,640) scale(0.75)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M150 -76 L260 -56\" stroke=\"#5a3a22\" stroke-width=\"11\"/><rect x=\"-160\" y=\"-140\" width=\"310\" height=\"70\" fill=\"#8a5a32\"/><path d=\"M-150 -140 Q-172 -280 -80 -272 L80 -272 Q172 -280 140 -140Z\" fill=\"#f3efe6\"/><path d=\"M-80 -272 L-92 -140 M0 -274 L0 -140 M80 -272 L82 -140\" stroke=\"#c8c0b0\" stroke-width=\"4\"/><circle cx=\"-100\" cy=\"-46\" r=\"46\" fill=\"none\" stroke-width=\"9\"/><path d=\"M-100 -46 L-60 -46\" stroke-width=\"4\"/><path d=\"M-100 -46 L-72 -18\" stroke-width=\"4\"/><path d=\"M-100 -46 L-100 -6\" stroke-width=\"4\"/><path d=\"M-100 -46 L-128 -18\" stroke-width=\"4\"/><path d=\"M-100 -46 L-140 -46\" stroke-width=\"4\"/><path d=\"M-100 -46 L-128 -74\" stroke-width=\"4\"/><path d=\"M-100 -46 L-100 -86\" stroke-width=\"4\"/><path d=\"M-100 -46 L-72 -74\" stroke-width=\"4\"/><circle cx=\"-100\" cy=\"-46\" r=\"9\" fill=\"#3a2a1c\"/><circle cx=\"95\" cy=\"-52\" r=\"52\" fill=\"none\" stroke-width=\"9\"/><path d=\"M95 -52 L141 -52\" stroke-width=\"4\"/><path d=\"M95 -52 L128 -19\" stroke-width=\"4\"/><path d=\"M95 -52 L95 -6\" stroke-width=\"4\"/><path d=\"M95 -52 L62 -19\" stroke-width=\"4\"/><path d=\"M95 -52 L49 -52\" stroke-width=\"4\"/><path d=\"M95 -52 L62 -85\" stroke-width=\"4\"/><path d=\"M95 -52 L95 -98\" stroke-width=\"4\"/><path d=\"M95 -52 L128 -85\" stroke-width=\"4\"/><circle cx=\"95\" cy=\"-52\" r=\"9\" fill=\"#3a2a1c\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(715.0,640) scale(0.7124999999999999)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-60 0 L-58 -60 M-30 0 L-30 -60 M40 0 L38 -60 M66 0 L62 -60\" stroke-width=\"14\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-92\" rx=\"95\" ry=\"48\" fill=\"#6a4a2a\"/><path d=\"M70 -112 L122 -124 L152 -98 L142 -72 L100 -72Z\" fill=\"#6a4a2a\"/><path d=\"M116 -120 Q108 -152 86 -152\" fill=\"none\" stroke=\"#e8e0c8\" stroke-width=\"9\"/><path d=\"M134 -118 Q152 -148 174 -142\" fill=\"none\" stroke=\"#e8e0c8\" stroke-width=\"9\"/><circle cx=\"130\" cy=\"-102\" r=\"4\" fill=\"#1a1a1a\"/><path d=\"M-94 -98 q-24 20 -16 56\" fill=\"none\" stroke-width=\"7\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(872.5,640) scale(0.7124999999999999)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-60 0 L-58 -60 M-30 0 L-30 -60 M40 0 L38 -60 M66 0 L62 -60\" stroke-width=\"14\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-92\" rx=\"95\" ry=\"48\" fill=\"#8a5a32\"/><path d=\"M70 -112 L122 -124 L152 -98 L142 -72 L100 -72Z\" fill=\"#8a5a32\"/><path d=\"M116 -120 Q108 -152 86 -152\" fill=\"none\" stroke=\"#e8e0c8\" stroke-width=\"9\"/><path d=\"M134 -118 Q152 -148 174 -142\" fill=\"none\" stroke=\"#e8e0c8\" stroke-width=\"9\"/><circle cx=\"130\" cy=\"-102\" r=\"4\" fill=\"#1a1a1a\"/><path d=\"M-94 -98 q-24 20 -16 56\" fill=\"none\" stroke-width=\"7\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "plimsoll",
+        "x": 1080,
+        "y": 650,
+        "s": 0.95,
+        "look": {
+         "coat": "#4a3a2a",
+         "hatc": "#2a2420",
+         "hair": "#cfcfcf"
+        },
+        "face": "stern",
+        "pose": "point"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "JULY 31, 1846",
+       "HASTINGS CUTOFF"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "AUGUST 1846  ·  MOUNTAINS AND SALT",
+   "yt_chapter": "August 1846: Mountains and salt",
+   "scenes": [
+    {
+     "text": "August. In the Wasatch Mountains, there's no road at all. Just canyons choked with trees and brush.",
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><path d=\"M-20 490 L150 250 L300 380 L470 190 L640 360 L820 210 L1000 380 L1150 250 L1300 400 L1300 540 L-20 540Z\" fill=\"#7a6a4a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><circle cx=\"40\" cy=\"500\" r=\"30\" fill=\"#5a7a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"104\" cy=\"512\" r=\"36\" fill=\"#4a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"168\" cy=\"524\" r=\"42\" fill=\"#5a7a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"232\" cy=\"500\" r=\"48\" fill=\"#4a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"296\" cy=\"512\" r=\"30\" fill=\"#5a7a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"360\" cy=\"524\" r=\"36\" fill=\"#4a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"424\" cy=\"500\" r=\"42\" fill=\"#5a7a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"488\" cy=\"512\" r=\"48\" fill=\"#4a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"552\" cy=\"524\" r=\"30\" fill=\"#5a7a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"616\" cy=\"500\" r=\"36\" fill=\"#4a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"680\" cy=\"512\" r=\"42\" fill=\"#5a7a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"744\" cy=\"524\" r=\"48\" fill=\"#4a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"808\" cy=\"500\" r=\"30\" fill=\"#5a7a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"872\" cy=\"512\" r=\"36\" fill=\"#4a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"936\" cy=\"524\" r=\"42\" fill=\"#5a7a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"1000\" cy=\"500\" r=\"48\" fill=\"#4a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"1064\" cy=\"512\" r=\"30\" fill=\"#5a7a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"1128\" cy=\"524\" r=\"36\" fill=\"#4a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"1192\" cy=\"500\" r=\"42\" fill=\"#5a7a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"1256\" cy=\"512\" r=\"48\" fill=\"#4a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"1320\" cy=\"524\" r=\"30\" fill=\"#5a7a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/></g>"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "AUGUST 1846",
+       "WASATCH"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "You cut your own road, with axes and shovels. Some days, you move a mile and a half.",
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><path d=\"M-20 490 L150 250 L300 380 L470 190 L640 360 L820 210 L1000 380 L1150 250 L1300 400 L1300 540 L-20 540Z\" fill=\"#7a6a4a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><circle cx=\"40\" cy=\"500\" r=\"30\" fill=\"#5a7a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"104\" cy=\"512\" r=\"36\" fill=\"#4a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"168\" cy=\"524\" r=\"42\" fill=\"#5a7a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"232\" cy=\"500\" r=\"48\" fill=\"#4a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"296\" cy=\"512\" r=\"30\" fill=\"#5a7a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"360\" cy=\"524\" r=\"36\" fill=\"#4a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"424\" cy=\"500\" r=\"42\" fill=\"#5a7a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"488\" cy=\"512\" r=\"48\" fill=\"#4a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"552\" cy=\"524\" r=\"30\" fill=\"#5a7a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"616\" cy=\"500\" r=\"36\" fill=\"#4a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"680\" cy=\"512\" r=\"42\" fill=\"#5a7a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"744\" cy=\"524\" r=\"48\" fill=\"#4a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"808\" cy=\"500\" r=\"30\" fill=\"#5a7a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"872\" cy=\"512\" r=\"36\" fill=\"#4a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"936\" cy=\"524\" r=\"42\" fill=\"#5a7a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"1000\" cy=\"500\" r=\"48\" fill=\"#4a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"1064\" cy=\"512\" r=\"30\" fill=\"#5a7a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"1128\" cy=\"524\" r=\"36\" fill=\"#4a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"1192\" cy=\"500\" r=\"42\" fill=\"#5a7a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"1256\" cy=\"512\" r=\"48\" fill=\"#4a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"1320\" cy=\"524\" r=\"30\" fill=\"#5a7a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/></g>"
+       },
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 420,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#6a5a3a",
+         "hatc": "#4a3a2a",
+         "beard": 0,
+         "scarf": "#b8322a",
+         "hair": "#5a3a22"
+        },
+        "face": "stern",
+        "pose": "armsup"
+       },
+       {
+        "k": "p",
+        "role": "miner",
+        "x": 700,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#5a4a3a",
+         "hatc": "#3a3a3a",
+         "beard": 0,
+         "hair": "#2a2018"
+        },
+        "face": "worry",
+        "pose": "armsup"
+       },
+       {
+        "k": "tree",
+        "x": 980,
+        "y": 640,
+        "s": 0.9,
+        "fallAt": 1.5
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Hastings isn't there to guide you. He's gone ahead with another wagon train, and left a note on a bush telling you to wait.",
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><path d=\"M-20 490 L150 250 L300 380 L470 190 L640 360 L820 210 L1000 380 L1150 250 L1300 400 L1300 540 L-20 540Z\" fill=\"#7a6a4a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><circle cx=\"40\" cy=\"500\" r=\"30\" fill=\"#5a7a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"104\" cy=\"512\" r=\"36\" fill=\"#4a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"168\" cy=\"524\" r=\"42\" fill=\"#5a7a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"232\" cy=\"500\" r=\"48\" fill=\"#4a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"296\" cy=\"512\" r=\"30\" fill=\"#5a7a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"360\" cy=\"524\" r=\"36\" fill=\"#4a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"424\" cy=\"500\" r=\"42\" fill=\"#5a7a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"488\" cy=\"512\" r=\"48\" fill=\"#4a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"552\" cy=\"524\" r=\"30\" fill=\"#5a7a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"616\" cy=\"500\" r=\"36\" fill=\"#4a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"680\" cy=\"512\" r=\"42\" fill=\"#5a7a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"744\" cy=\"524\" r=\"48\" fill=\"#4a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"808\" cy=\"500\" r=\"30\" fill=\"#5a7a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"872\" cy=\"512\" r=\"36\" fill=\"#4a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"936\" cy=\"524\" r=\"42\" fill=\"#5a7a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"1000\" cy=\"500\" r=\"48\" fill=\"#4a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"1064\" cy=\"512\" r=\"30\" fill=\"#5a7a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"1128\" cy=\"524\" r=\"36\" fill=\"#4a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"1192\" cy=\"500\" r=\"42\" fill=\"#5a7a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"1256\" cy=\"512\" r=\"48\" fill=\"#4a6a3a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"1320\" cy=\"524\" r=\"30\" fill=\"#5a7a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/></g>"
+       },
+       {
+        "k": "paper",
+        "x": 640,
+        "y": 330,
+        "title": "WAIT HERE",
+        "sub": "L. W. HASTINGS",
+        "fs": 40,
+        "at": 0.6,
+        "s": 0.9
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "A trip Hastings said would take a week takes almost three. And it gets worse.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "count",
+        "to": 18,
+        "post": " DAYS",
+        "at": 0.4,
+        "dur": 2.5,
+        "fs": 110,
+        "y": 340
+       }
+      ],
+      "color": "#2a2a30",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Beyond the mountains lies the Great Salt Lake Desert. About eighty miles, with no water and no grass.",
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><path d=\"M-20 462 Q300 452 640 460 Q980 468 1300 456 L1300 470 L-20 470Z\" fill=\"#8a8a96\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"-20\" y=\"468\" width=\"1320\" height=\"272\" fill=\"#f2efe6\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M60 520 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M130 580 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M60 640 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M210 520 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M280 580 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M210 640 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M360 520 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M430 580 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M360 640 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M510 520 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M580 580 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M510 640 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M660 520 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M730 580 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M660 640 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M810 520 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M880 580 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M810 640 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M960 520 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M1030 580 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M960 640 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M1110 520 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M1180 580 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M1110 640 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M1260 520 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M1330 580 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M1260 640 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/></g>"
+       },
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 640,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#6a5a3a",
+         "hatc": "#4a3a2a",
+         "beard": 0,
+         "scarf": "#b8322a",
+         "hair": "#5a3a22"
+        },
+        "face": "worry"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "SEPT 1846",
+       "SALT DESERT"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "You were told two days. It takes nearly six. The oxen go mad with thirst. Some run off into the night.",
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><path d=\"M-20 462 Q300 452 640 460 Q980 468 1300 456 L1300 470 L-20 470Z\" fill=\"#8a8a96\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"-20\" y=\"468\" width=\"1320\" height=\"272\" fill=\"#f2efe6\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M60 520 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M130 580 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M60 640 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M210 520 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M280 580 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M210 640 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M360 520 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M430 580 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M360 640 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M510 520 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M580 580 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M510 640 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M660 520 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M730 580 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M660 640 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M810 520 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M880 580 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M810 640 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M960 520 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M1030 580 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M960 640 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M1110 520 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M1180 580 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M1110 640 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M1260 520 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M1330 580 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M1260 640 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(900,650) scale(0.9)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-60 0 L-58 -60 M-30 0 L-30 -60 M40 0 L38 -60 M66 0 L62 -60\" stroke-width=\"14\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-92\" rx=\"95\" ry=\"48\" fill=\"#6a4a2a\"/><path d=\"M70 -112 L122 -124 L152 -98 L142 -72 L100 -72Z\" fill=\"#6a4a2a\"/><path d=\"M116 -120 Q108 -152 86 -152\" fill=\"none\" stroke=\"#e8e0c8\" stroke-width=\"9\"/><path d=\"M134 -118 Q152 -148 174 -142\" fill=\"none\" stroke=\"#e8e0c8\" stroke-width=\"9\"/><circle cx=\"130\" cy=\"-102\" r=\"4\" fill=\"#1a1a1a\"/><path d=\"M-94 -98 q-24 20 -16 56\" fill=\"none\" stroke-width=\"7\"/></g></g>"
+       }
+      ],
+      "time": "night",
+      "bubble": {
+       "text": "THE OXEN!",
+       "x": 420,
+       "y": 220
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Reed loses most of his animals. The Pioneer Palace Car is left behind, out on the salt.",
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><path d=\"M-20 462 Q300 452 640 460 Q980 468 1300 456 L1300 470 L-20 470Z\" fill=\"#8a8a96\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"-20\" y=\"468\" width=\"1320\" height=\"272\" fill=\"#f2efe6\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M60 520 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M130 580 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M60 640 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M210 520 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M280 580 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M210 640 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M360 520 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M430 580 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M360 640 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M510 520 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M580 580 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M510 640 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M660 520 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M730 580 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M660 640 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M810 520 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M880 580 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M810 640 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M960 520 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M1030 580 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M960 640 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M1110 520 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M1180 580 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M1110 640 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M1260 520 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M1330 580 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M1260 640 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,640) scale(1.05)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-160\" y=\"-140\" width=\"310\" height=\"70\" fill=\"#8a5a32\"/><path d=\"M-150 -140 Q-172 -280 -80 -272 L80 -272 Q172 -280 140 -140Z\" fill=\"#efe6c8\"/><path d=\"M-80 -272 L-92 -140 M0 -274 L0 -140 M80 -272 L82 -140\" stroke=\"#c8c0b0\" stroke-width=\"4\"/><circle cx=\"-100\" cy=\"-46\" r=\"46\" fill=\"none\" stroke-width=\"9\"/><path d=\"M-100 -46 L-60 -46\" stroke-width=\"4\"/><path d=\"M-100 -46 L-72 -18\" stroke-width=\"4\"/><path d=\"M-100 -46 L-100 -6\" stroke-width=\"4\"/><path d=\"M-100 -46 L-128 -18\" stroke-width=\"4\"/><path d=\"M-100 -46 L-140 -46\" stroke-width=\"4\"/><path d=\"M-100 -46 L-128 -74\" stroke-width=\"4\"/><path d=\"M-100 -46 L-100 -86\" stroke-width=\"4\"/><path d=\"M-100 -46 L-72 -74\" stroke-width=\"4\"/><circle cx=\"-100\" cy=\"-46\" r=\"9\" fill=\"#3a2a1c\"/><circle cx=\"95\" cy=\"-52\" r=\"52\" fill=\"none\" stroke-width=\"9\"/><path d=\"M95 -52 L141 -52\" stroke-width=\"4\"/><path d=\"M95 -52 L128 -19\" stroke-width=\"4\"/><path d=\"M95 -52 L95 -6\" stroke-width=\"4\"/><path d=\"M95 -52 L62 -19\" stroke-width=\"4\"/><path d=\"M95 -52 L49 -52\" stroke-width=\"4\"/><path d=\"M95 -52 L62 -85\" stroke-width=\"4\"/><path d=\"M95 -52 L95 -98\" stroke-width=\"4\"/><path d=\"M95 -52 L128 -85\" stroke-width=\"4\"/><circle cx=\"95\" cy=\"-52\" r=\"9\" fill=\"#3a2a1c\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "easton",
+        "x": 1020,
+        "y": 650,
+        "s": 0.9,
+        "look": {
+         "coat": "#2a2a30",
+         "hair": "#3a2a1c",
+         "beard": 1
+        },
+        "face": "sad"
+       }
+      ],
+      "time": "dusk",
+      "focus": 640
+     }
+    },
+    {
+     "text": "In the end, the shortcut is about a hundred and twenty-five miles longer than the trail. It costs you nearly a month.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#d9c99a\"/><path d=\"M0 0 L120 0 Q90 200 120 380 Q80 560 110 720 L0 720Z\" fill=\"#3a6f9a\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><g fill=\"#8a7a5a\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M176 360 L210 304 L244 360Z\"/><path d=\"M216 250 L250 194 L284 250Z\"/><path d=\"M196 450 L230 394 L264 450Z\"/><path d=\"M526 300 L560 244 L594 300Z\"/><path d=\"M686 240 L720 184 L754 240Z\"/><path d=\"M726 330 L760 274 L794 330Z\"/><path d=\"M656 380 L690 324 L724 380Z\"/></g><text x=\"360\" y=\"560\" font-size=\"26\" font-weight=\"bold\" fill=\"#5a4a2a\">SIERRA NEVADA</text><path d=\"M1170 330 L1020 380 L820 360 L650 300\" stroke=\"#2f5d8c\" stroke-width=\"8\" fill=\"none\" stroke-dasharray=\"18 12\"/><path d=\"M650 300 Q560 270 470 330 Q360 380 250 300\" stroke=\"#b8322a\" stroke-width=\"9\" fill=\"none\" stroke-dasharray=\"18 12\"/><circle cx=\"1170\" cy=\"330\" r=\"11\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><text x=\"1154\" y=\"312\" text-anchor=\"end\" font-size=\"24\" font-weight=\"bold\" fill=\"#f3efe6\" stroke=\"#1a1a1a\" stroke-width=\"6\" paint-order=\"stroke\">SPRINGFIELD</text><circle cx=\"1020\" cy=\"380\" r=\"11\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><text x=\"1004\" y=\"362\" text-anchor=\"end\" font-size=\"24\" font-weight=\"bold\" fill=\"#f3efe6\" stroke=\"#1a1a1a\" stroke-width=\"6\" paint-order=\"stroke\">INDEPENDENCE</text><circle cx=\"650\" cy=\"300\" r=\"11\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><text x=\"666\" y=\"282\" text-anchor=\"start\" font-size=\"24\" font-weight=\"bold\" fill=\"#f3efe6\" stroke=\"#1a1a1a\" stroke-width=\"6\" paint-order=\"stroke\">FORT BRIDGER</text><circle cx=\"470\" cy=\"330\" r=\"11\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><text x=\"486\" y=\"312\" text-anchor=\"start\" font-size=\"24\" font-weight=\"bold\" fill=\"#f3efe6\" stroke=\"#1a1a1a\" stroke-width=\"6\" paint-order=\"stroke\">SALT DESERT</text><circle cx=\"250\" cy=\"300\" r=\"11\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><text x=\"266\" y=\"282\" text-anchor=\"start\" font-size=\"24\" font-weight=\"bold\" fill=\"#f3efe6\" stroke=\"#1a1a1a\" stroke-width=\"6\" paint-order=\"stroke\">TRUCKEE LAKE</text><circle cx=\"150\" cy=\"390\" r=\"11\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><text x=\"166\" y=\"372\" text-anchor=\"start\" font-size=\"24\" font-weight=\"bold\" fill=\"#f3efe6\" stroke=\"#1a1a1a\" stroke-width=\"6\" paint-order=\"stroke\">SUTTER'S FORT</text></g>"
+       },
+       {
+        "k": "text",
+        "text": "+125 MILES",
+        "fs": 70,
+        "y": 150,
+        "at": "@hundred",
+        "c": "#b8322a"
+       }
+      ],
+      "color": "#d9c99a",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "OCTOBER 1846  ·  BANISHED",
+   "yt_chapter": "October 1846: Banished",
+   "scenes": [
+    {
+     "text": "October fifth, beside the Humboldt River. Two wagons tangle on a steep hill. Tempers are thin.",
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(470.0,640) scale(0.75)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M150 -76 L260 -56\" stroke=\"#5a3a22\" stroke-width=\"11\"/><rect x=\"-160\" y=\"-140\" width=\"310\" height=\"70\" fill=\"#8a5a32\"/><path d=\"M-150 -140 Q-172 -280 -80 -272 L80 -272 Q172 -280 140 -140Z\" fill=\"#f3efe6\"/><path d=\"M-80 -272 L-92 -140 M0 -274 L0 -140 M80 -272 L82 -140\" stroke=\"#c8c0b0\" stroke-width=\"4\"/><circle cx=\"-100\" cy=\"-46\" r=\"46\" fill=\"none\" stroke-width=\"9\"/><path d=\"M-100 -46 L-60 -46\" stroke-width=\"4\"/><path d=\"M-100 -46 L-72 -18\" stroke-width=\"4\"/><path d=\"M-100 -46 L-100 -6\" stroke-width=\"4\"/><path d=\"M-100 -46 L-128 -18\" stroke-width=\"4\"/><path d=\"M-100 -46 L-140 -46\" stroke-width=\"4\"/><path d=\"M-100 -46 L-128 -74\" stroke-width=\"4\"/><path d=\"M-100 -46 L-100 -86\" stroke-width=\"4\"/><path d=\"M-100 -46 L-72 -74\" stroke-width=\"4\"/><circle cx=\"-100\" cy=\"-46\" r=\"9\" fill=\"#3a2a1c\"/><circle cx=\"95\" cy=\"-52\" r=\"52\" fill=\"none\" stroke-width=\"9\"/><path d=\"M95 -52 L141 -52\" stroke-width=\"4\"/><path d=\"M95 -52 L128 -19\" stroke-width=\"4\"/><path d=\"M95 -52 L95 -6\" stroke-width=\"4\"/><path d=\"M95 -52 L62 -19\" stroke-width=\"4\"/><path d=\"M95 -52 L49 -52\" stroke-width=\"4\"/><path d=\"M95 -52 L62 -85\" stroke-width=\"4\"/><path d=\"M95 -52 L95 -98\" stroke-width=\"4\"/><path d=\"M95 -52 L128 -85\" stroke-width=\"4\"/><circle cx=\"95\" cy=\"-52\" r=\"9\" fill=\"#3a2a1c\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(755.0,640) scale(0.7124999999999999)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-60 0 L-58 -60 M-30 0 L-30 -60 M40 0 L38 -60 M66 0 L62 -60\" stroke-width=\"14\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-92\" rx=\"95\" ry=\"48\" fill=\"#6a4a2a\"/><path d=\"M70 -112 L122 -124 L152 -98 L142 -72 L100 -72Z\" fill=\"#6a4a2a\"/><path d=\"M116 -120 Q108 -152 86 -152\" fill=\"none\" stroke=\"#e8e0c8\" stroke-width=\"9\"/><path d=\"M134 -118 Q152 -148 174 -142\" fill=\"none\" stroke=\"#e8e0c8\" stroke-width=\"9\"/><circle cx=\"130\" cy=\"-102\" r=\"4\" fill=\"#1a1a1a\"/><path d=\"M-94 -98 q-24 20 -16 56\" fill=\"none\" stroke-width=\"7\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(912.5,640) scale(0.7124999999999999)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-60 0 L-58 -60 M-30 0 L-30 -60 M40 0 L38 -60 M66 0 L62 -60\" stroke-width=\"14\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-92\" rx=\"95\" ry=\"48\" fill=\"#8a5a32\"/><path d=\"M70 -112 L122 -124 L152 -98 L142 -72 L100 -72Z\" fill=\"#8a5a32\"/><path d=\"M116 -120 Q108 -152 86 -152\" fill=\"none\" stroke=\"#e8e0c8\" stroke-width=\"9\"/><path d=\"M134 -118 Q152 -148 174 -142\" fill=\"none\" stroke=\"#e8e0c8\" stroke-width=\"9\"/><circle cx=\"130\" cy=\"-102\" r=\"4\" fill=\"#1a1a1a\"/><path d=\"M-94 -98 q-24 20 -16 56\" fill=\"none\" stroke-width=\"7\"/></g></g>"
+       }
+      ],
+      "time": "dusk",
+      "badge": [
+       "OCT 5, 1846",
+       "HUMBOLDT RIVER"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "A teamster, John Snyder, and James Reed start to fight. Reed pulls a knife. Snyder dies.",
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "p",
+        "role": "miner",
+        "x": 480,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#5a4a3a",
+         "hatc": "#3a3a3a",
+         "beard": 0,
+         "hair": "#2a2018"
+        },
+        "face": "shock"
+       },
+       {
+        "k": "p",
+        "role": "easton",
+        "x": 800,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#2a2a30",
+         "hair": "#3a2a1c",
+         "beard": 1
+        },
+        "face": "shock"
+       }
+      ],
+      "time": "dusk",
+      "shakeAt": 1.4,
+      "focus": 640
+     }
+    },
+    {
+     "text": "The others want Reed punished. He's banished, sent off alone, without his wife and four children.",
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "p",
+        "role": "easton",
+        "x": 900,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#2a2a30",
+         "hair": "#3a2a1c",
+         "beard": 1
+        },
+        "face": "sad",
+        "pose": "walk",
+        "flip": true
+       },
+       {
+        "k": "p",
+        "role": "woman57",
+        "x": 420,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "dress": "#5a3a4a"
+        },
+        "face": "sad"
+       },
+       {
+        "k": "p",
+        "role": "child57",
+        "x": 600,
+        "y": 650,
+        "s": 0.8,
+        "look": {
+         "dress": "#7a5a8a"
+        },
+        "face": "sad"
+       }
+      ],
+      "time": "dusk",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Your choice. Stand up for Reed, or keep your head down? You keep driving. You need this job to reach California.",
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "coat": "#6a5a3a",
+         "hatc": "#4a3a2a",
+         "beard": 0,
+         "scarf": "#b8322a",
+         "hair": "#5a3a22"
+        },
+        "face": "worry"
+       }
+      ],
+      "time": "dusk",
+      "bubble": {
+       "text": "SPEAK UP?",
+       "x": 540,
+       "y": 150
+      },
+      "bubble2": {
+       "text": "STAY QUIET?",
+       "x": 760,
+       "y": 290,
+       "at": "@keep",
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Weeks earlier, a young bachelor named Charles Stanton rode ahead to Sutter's Fort, in California, to bring back food.",
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "p",
+        "role": "miner",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "coat": "#3a4a5a",
+         "hatc": "#2a2a2a",
+         "beard": 0,
+         "hair": "#3a2a1c"
+        },
+        "face": "stern",
+        "pose": "walk"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "SEPT 1846",
+       "RIDING AHEAD"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "He has no family on this train. He's safe in California. He could stay.",
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,600) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-200\" y=\"-130\" width=\"400\" height=\"130\" fill=\"#d8b88a\"/><path d=\"M-220 -130 L220 -130 L200 -160 L-200 -160Z\" fill=\"#8a5a32\"/><rect x=\"-30\" y=\"-90\" width=\"60\" height=\"90\" fill=\"#5a3a22\"/><rect x=\"-150\" y=\"-100\" width=\"56\" height=\"44\" fill=\"#3a2a1c\"/><rect x=\"94\" y=\"-100\" width=\"56\" height=\"44\" fill=\"#3a2a1c\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "miner",
+        "x": 1020,
+        "y": 650,
+        "s": 0.95,
+        "look": {
+         "coat": "#3a4a5a",
+         "hatc": "#2a2a2a",
+         "beard": 0,
+         "hair": "#3a2a1c"
+        },
+        "face": "look"
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Instead, he comes back. Seven mules loaded with flour and beef, and two Miwok men, Luis and Salvador, as guides.",
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(330.0,650) scale(0.75)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-55 0 L-52 -66 M-28 0 L-28 -66 M38 0 L36 -66 M62 0 L58 -66\" stroke-width=\"11\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-92\" rx=\"84\" ry=\"42\" fill=\"#7a5a3a\"/><path d=\"M58 -112 L92 -168 L118 -176 L150 -150 L140 -134 L110 -138 L88 -100Z\" fill=\"#7a5a3a\"/><path d=\"M96 -170 L84 -214 L104 -176 M108 -174 L112 -218 L118 -178\" fill=\"#7a5a3a\"/><circle cx=\"126\" cy=\"-158\" r=\"4\" fill=\"#1a1a1a\"/><rect x=\"-70\" y=\"-160\" width=\"56\" height=\"46\" fill=\"#c8b48a\"/><rect x=\"-4\" y=\"-156\" width=\"56\" height=\"42\" fill=\"#b89a6a\"/><path d=\"M-84 -100 q-26 20 -20 62\" stroke-width=\"7\" fill=\"none\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(487.5,650) scale(0.75)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-55 0 L-52 -66 M-28 0 L-28 -66 M38 0 L36 -66 M62 0 L58 -66\" stroke-width=\"11\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-92\" rx=\"84\" ry=\"42\" fill=\"#7a5a3a\"/><path d=\"M58 -112 L92 -168 L118 -176 L150 -150 L140 -134 L110 -138 L88 -100Z\" fill=\"#7a5a3a\"/><path d=\"M96 -170 L84 -214 L104 -176 M108 -174 L112 -218 L118 -178\" fill=\"#7a5a3a\"/><circle cx=\"126\" cy=\"-158\" r=\"4\" fill=\"#1a1a1a\"/><rect x=\"-70\" y=\"-160\" width=\"56\" height=\"46\" fill=\"#c8b48a\"/><rect x=\"-4\" y=\"-156\" width=\"56\" height=\"42\" fill=\"#b89a6a\"/><path d=\"M-84 -100 q-26 20 -20 62\" stroke-width=\"7\" fill=\"none\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(645.0,650) scale(0.75)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-55 0 L-52 -66 M-28 0 L-28 -66 M38 0 L36 -66 M62 0 L58 -66\" stroke-width=\"11\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-92\" rx=\"84\" ry=\"42\" fill=\"#7a5a3a\"/><path d=\"M58 -112 L92 -168 L118 -176 L150 -150 L140 -134 L110 -138 L88 -100Z\" fill=\"#7a5a3a\"/><path d=\"M96 -170 L84 -214 L104 -176 M108 -174 L112 -218 L118 -178\" fill=\"#7a5a3a\"/><circle cx=\"126\" cy=\"-158\" r=\"4\" fill=\"#1a1a1a\"/><rect x=\"-70\" y=\"-160\" width=\"56\" height=\"46\" fill=\"#c8b48a\"/><rect x=\"-4\" y=\"-156\" width=\"56\" height=\"42\" fill=\"#b89a6a\"/><path d=\"M-84 -100 q-26 20 -20 62\" stroke-width=\"7\" fill=\"none\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "kaw",
+        "x": 900,
+        "y": 650,
+        "s": 0.95,
+        "look": {
+         "fur": 0,
+         "coat": "#8a6a4a"
+        },
+        "face": "calm"
+       },
+       {
+        "k": "p",
+        "role": "miner",
+        "x": 1080,
+        "y": 650,
+        "s": 0.95,
+        "look": {
+         "coat": "#3a4a5a",
+         "hatc": "#2a2a2a",
+         "beard": 0,
+         "hair": "#3a2a1c"
+        },
+        "face": "happy"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "FOOD!",
+       "x": 1080,
+       "y": 260
+      },
+      "focus": 700
+     }
+    }
+   ]
+  },
+  {
+   "title": "NOVEMBER 1846  ·  THE PASS",
+   "yt_chapter": "November 1846: Trapped at the pass",
+   "scenes": [
+    {
+     "text": "The end of October. You reach a lake high in the Sierra Nevada, today called Donner Lake. The pass is just above you.",
+     "v": {
+      "bg": "maine",
+      "items": [
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 640,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#6a5a3a",
+         "hatc": "#4a3a2a",
+         "beard": 0,
+         "scarf": "#b8322a",
+         "hair": "#5a3a22"
+        },
+        "face": "look"
+       }
+      ],
+      "time": "grey",
+      "fx": [],
+      "pines": true,
+      "badge": [
+       "OCT 31, 1846",
+       "TRUCKEE LAKE"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "But snow is already falling, early. Up at the pass, it's several feet deep.",
+     "v": {
+      "bg": "andes",
+      "items": [
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 640,
+        "y": 660,
+        "s": 1,
+        "look": {
+         "coat": "#6a5a3a",
+         "hatc": "#4a3a2a",
+         "beard": 0,
+         "scarf": "#b8322a",
+         "hair": "#5a3a22"
+        },
+        "face": "worry"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "You try to cross, again and again. The oxen flounder. The wagons sink to their axles.",
+     "v": {
+      "bg": "andes",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(520,660) scale(0.9)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M150 -76 L260 -56\" stroke=\"#5a3a22\" stroke-width=\"11\"/><rect x=\"-160\" y=\"-140\" width=\"310\" height=\"70\" fill=\"#8a5a32\"/><path d=\"M-150 -140 Q-172 -280 -80 -272 L80 -272 Q172 -280 140 -140Z\" fill=\"#f3efe6\"/><path d=\"M-80 -272 L-92 -140 M0 -274 L0 -140 M80 -272 L82 -140\" stroke=\"#c8c0b0\" stroke-width=\"4\"/><circle cx=\"-100\" cy=\"-46\" r=\"46\" fill=\"none\" stroke-width=\"9\"/><path d=\"M-100 -46 L-60 -46\" stroke-width=\"4\"/><path d=\"M-100 -46 L-72 -18\" stroke-width=\"4\"/><path d=\"M-100 -46 L-100 -6\" stroke-width=\"4\"/><path d=\"M-100 -46 L-128 -18\" stroke-width=\"4\"/><path d=\"M-100 -46 L-140 -46\" stroke-width=\"4\"/><path d=\"M-100 -46 L-128 -74\" stroke-width=\"4\"/><path d=\"M-100 -46 L-100 -86\" stroke-width=\"4\"/><path d=\"M-100 -46 L-72 -74\" stroke-width=\"4\"/><circle cx=\"-100\" cy=\"-46\" r=\"9\" fill=\"#3a2a1c\"/><circle cx=\"95\" cy=\"-52\" r=\"52\" fill=\"none\" stroke-width=\"9\"/><path d=\"M95 -52 L141 -52\" stroke-width=\"4\"/><path d=\"M95 -52 L128 -19\" stroke-width=\"4\"/><path d=\"M95 -52 L95 -6\" stroke-width=\"4\"/><path d=\"M95 -52 L62 -19\" stroke-width=\"4\"/><path d=\"M95 -52 L49 -52\" stroke-width=\"4\"/><path d=\"M95 -52 L62 -85\" stroke-width=\"4\"/><path d=\"M95 -52 L95 -98\" stroke-width=\"4\"/><path d=\"M95 -52 L128 -85\" stroke-width=\"4\"/><circle cx=\"95\" cy=\"-52\" r=\"9\" fill=\"#3a2a1c\"/><path d=\"M-130 -262 Q0 -300 120 -262\" stroke=\"#ffffff\" stroke-width=\"18\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-200 6 Q-120 -50 0 -40 Q120 -56 220 6Z\" fill=\"#f4fafc\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(860,660) scale(0.8)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-60 0 L-58 -60 M-30 0 L-30 -60 M40 0 L38 -60 M66 0 L62 -60\" stroke-width=\"14\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-92\" rx=\"95\" ry=\"48\" fill=\"#8a5a32\"/><path d=\"M70 -112 L122 -124 L152 -98 L142 -72 L100 -72Z\" fill=\"#8a5a32\"/><path d=\"M116 -120 Q108 -152 86 -152\" fill=\"none\" stroke=\"#e8e0c8\" stroke-width=\"9\"/><path d=\"M134 -118 Q152 -148 174 -142\" fill=\"none\" stroke=\"#e8e0c8\" stroke-width=\"9\"/><circle cx=\"130\" cy=\"-102\" r=\"4\" fill=\"#1a1a1a\"/><path d=\"M-94 -98 q-24 20 -16 56\" fill=\"none\" stroke-width=\"7\"/></g></g>"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow",
+       "wind"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Your choice. Leave the wagons and push over the pass on foot tonight? Or rest, and try in the morning?",
+     "v": {
+      "bg": "andes",
+      "items": [
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 640,
+        "y": 660,
+        "s": 1.1,
+        "look": {
+         "coat": "#6a5a3a",
+         "hatc": "#4a3a2a",
+         "beard": 0,
+         "scarf": "#b8322a",
+         "hair": "#5a3a22"
+        },
+        "face": "worry"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "bubble": {
+       "text": "GO NOW?",
+       "x": 540,
+       "y": 150
+      },
+      "bubble2": {
+       "text": "WAIT?",
+       "x": 760,
+       "y": 290,
+       "at": "@rest",
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Exhausted, they rest. That night, a storm buries the pass. It snows for eight days.",
+     "v": {
+      "bg": "andes",
+      "items": [
+       {
+        "k": "tent",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "c": "#c8b89a"
+       }
+      ],
+      "time": "night",
+      "storm": 2,
+      "fx": [
+       "snow",
+       "wind"
+      ],
+      "badge": [
+       "NOV 4, 1846",
+       "THE STORM"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "You're trapped. About sixty people crowd into cabins by the lake, one of them built by earlier travelers.",
+     "v": {
+      "bg": "maine",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(330,600) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-190\" y=\"-160\" width=\"380\" height=\"160\" fill=\"#7a5232\"/><path d=\"M-190 -133 L190 -133\" stroke=\"#5a3a22\" stroke-width=\"4\"/><path d=\"M-190 -106 L190 -106\" stroke=\"#5a3a22\" stroke-width=\"4\"/><path d=\"M-190 -79 L190 -79\" stroke=\"#5a3a22\" stroke-width=\"4\"/><path d=\"M-190 -52 L190 -52\" stroke=\"#5a3a22\" stroke-width=\"4\"/><path d=\"M-190 -25 L190 -25\" stroke=\"#5a3a22\" stroke-width=\"4\"/><rect x=\"110\" y=\"-260\" width=\"44\" height=\"80\" fill=\"#6a6a70\"/><g fill=\"#9a9aa0\" stroke=\"none\" opacity=\".7\"><circle cx=\"134\" cy=\"-286\" r=\"16\"/><circle cx=\"150\" cy=\"-316\" r=\"22\"/><circle cx=\"172\" cy=\"-352\" r=\"28\"/></g><path d=\"M-215 -150 L0 -240 L215 -150Z\" fill=\"#5a3a22\"/><path d=\"M-212 -154 L0 -244 L212 -154\" stroke=\"#f4fafc\" stroke-width=\"20\" fill=\"none\" stroke-linejoin=\"round\"/><rect x=\"-30\" y=\"-112\" width=\"60\" height=\"112\" fill=\"#3a2a1c\"/><rect x=\"88\" y=\"-112\" width=\"58\" height=\"44\" fill=\"#e8c14a\"/><path d=\"M-250 10 Q-210 -52 -110 -40 Q0 -64 110 -46 Q210 -52 250 10Z\" fill=\"#f4fafc\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 820,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#4a4a3a",
+         "hatc": "#3a2e22",
+         "beard": 1,
+         "scarf": "#b8322a",
+         "hair": "#5a3a22"
+        },
+        "face": "sad"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "pines": true,
+      "focus": 600
+     }
+    },
+    {
+     "text": "Six miles back, at a place called Alder Creek, the Donner families shelter in tents and brush huts. George Donner has hurt his hand fixing a broken axle.",
+     "v": {
+      "bg": "maine",
+      "items": [
+       {
+        "k": "tent",
+        "x": 420,
+        "y": 640,
+        "s": 1,
+        "c": "#8a7a5a"
+       },
+       {
+        "k": "p",
+        "role": "plimsoll",
+        "x": 780,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#4a3a2a",
+         "hatc": "#2a2420",
+         "hair": "#cfcfcf"
+        },
+        "face": "sad"
+       },
+       {
+        "k": "p",
+        "role": "addie",
+        "x": 980,
+        "y": 650,
+        "s": 0.95,
+        "look": {
+         "dress": "#3a3a52"
+        },
+        "face": "worry"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "road": true,
+      "badge": [
+       "NOV 1846",
+       "ALDER CREEK"
+      ],
+      "focus": 700
+     }
+    }
+   ]
+  },
+  {
+   "title": "DECEMBER 1846  ·  HUNGER",
+   "yt_chapter": "December 1846: Hunger",
+   "scenes": [
+    {
+     "text": "The cattle are killed and eaten. Then the dogs. Then the cowhides that cover the cabin roofs.",
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 420,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#4a4a3a",
+         "hatc": "#3a2e22",
+         "beard": 1,
+         "scarf": "#b8322a",
+         "hair": "#5a3a22"
+        },
+        "face": "sad",
+        "pose": "sit"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(800,600) scale(1.1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-90 -120 L90 -120 L70 0 L-70 0Z\" fill=\"#3a3a3e\"/><ellipse cx=\"0\" cy=\"-120\" rx=\"90\" ry=\"20\" fill=\"#5a4a3a\"/><path d=\"M-40 -126 Q-24 -210 12 -176 Q34 -154 22 -126\" fill=\"#8a6a44\"/><path d=\"M-40 -160 q-14 -30 4 -60 M40 -150 q14 -30 -4 -60\" stroke=\"#d8d8d8\" stroke-width=\"6\" fill=\"none\"/></g></g>"
+       },
+       {
+        "k": "campfire",
+        "x": 800,
+        "y": 620,
+        "s": 1.1
+       }
+      ],
+      "wall": "#6a4a2e",
+      "fireplace": false,
+      "time": "night",
+      "badge": [
+       "DEC 1846",
+       "TRUCKEE LAKE"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "You cut the hides into strips and boil them, until they turn into a kind of glue. It's almost no food at all.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,560) scale(1.5)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-90 -120 L90 -120 L70 0 L-70 0Z\" fill=\"#3a3a3e\"/><ellipse cx=\"0\" cy=\"-120\" rx=\"90\" ry=\"20\" fill=\"#5a4a3a\"/><path d=\"M-40 -126 Q-24 -210 12 -176 Q34 -154 22 -126\" fill=\"#8a6a44\"/><path d=\"M-40 -160 q-14 -30 4 -60 M40 -150 q14 -30 -4 -60\" stroke=\"#d8d8d8\" stroke-width=\"6\" fill=\"none\"/></g></g>"
+       },
+       {
+        "k": "campfire",
+        "x": 640,
+        "y": 590,
+        "s": 1.4
+       },
+       {
+        "k": "text",
+        "text": "BOILED HIDES",
+        "fs": 64,
+        "y": 160,
+        "at": 0.8,
+        "c": "#e8c14a"
+       }
+      ],
+      "color": "#2a2a30",
+      "focus": 640
+     }
+    },
+    {
+     "text": "In one cabin, an Irish farmer, Patrick Breen, keeps a diary. Most days, it's only the weather. Snow. Wind. Snow.",
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "p",
+        "role": "johnsen",
+        "x": 560,
+        "y": 650,
+        "s": 1.05,
+        "look": {
+         "hat": "brim",
+         "hatc": "#3a2a1c",
+         "coat": "#4a4a3a",
+         "hair": "#8a8a8a",
+         "long": 0
+        },
+        "face": "sad",
+        "pose": "write"
+       },
+       {
+        "k": "candle",
+        "x": 860,
+        "y": 520,
+        "s": 1.2
+       }
+      ],
+      "wall": "#6a4a2e",
+      "time": "night",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Outside, the snow keeps rising. It reaches the cabin roofs. Some days you climb out through a hole in the snow.",
+     "v": {
+      "bg": "maine",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,600) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-190\" y=\"-160\" width=\"380\" height=\"160\" fill=\"#7a5232\"/><path d=\"M-190 -133 L190 -133\" stroke=\"#5a3a22\" stroke-width=\"4\"/><path d=\"M-190 -106 L190 -106\" stroke=\"#5a3a22\" stroke-width=\"4\"/><path d=\"M-190 -79 L190 -79\" stroke=\"#5a3a22\" stroke-width=\"4\"/><path d=\"M-190 -52 L190 -52\" stroke=\"#5a3a22\" stroke-width=\"4\"/><path d=\"M-190 -25 L190 -25\" stroke=\"#5a3a22\" stroke-width=\"4\"/><rect x=\"110\" y=\"-260\" width=\"44\" height=\"80\" fill=\"#6a6a70\"/><g fill=\"#9a9aa0\" stroke=\"none\" opacity=\".7\"><circle cx=\"134\" cy=\"-286\" r=\"16\"/><circle cx=\"150\" cy=\"-316\" r=\"22\"/><circle cx=\"172\" cy=\"-352\" r=\"28\"/></g><path d=\"M-215 -150 L0 -240 L215 -150Z\" fill=\"#5a3a22\"/><path d=\"M-212 -154 L0 -244 L212 -154\" stroke=\"#f4fafc\" stroke-width=\"20\" fill=\"none\" stroke-linejoin=\"round\"/><rect x=\"-30\" y=\"-112\" width=\"60\" height=\"112\" fill=\"#3a2a1c\"/><rect x=\"88\" y=\"-112\" width=\"58\" height=\"44\" fill=\"#e8c14a\"/><path d=\"M-250 10 Q-210 -157 -110 -145 Q0 -169 110 -151 Q210 -157 250 10Z\" fill=\"#f4fafc\"/></g></g>"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "pines": true,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Margaret Reed has four children with her, and no husband. Every day she wonders if James is alive.",
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "p",
+        "role": "woman57",
+        "x": 460,
+        "y": 650,
+        "s": 1.05,
+        "look": {
+         "dress": "#5a3a4a"
+        },
+        "face": "worry"
+       },
+       {
+        "k": "p",
+        "role": "child57",
+        "x": 700,
+        "y": 650,
+        "s": 0.8,
+        "look": {
+         "dress": "#7a5a8a"
+        },
+        "face": "sad"
+       },
+       {
+        "k": "p",
+        "role": "child57",
+        "x": 860,
+        "y": 650,
+        "s": 0.66,
+        "look": {
+         "dress": "#2f5d8c"
+        },
+        "face": "sad"
+       }
+      ],
+      "wall": "#6a4a2e",
+      "fireplace": true,
+      "time": "night",
+      "focus": 640
+     }
+    },
+    {
+     "text": "The eldest, Virginia, is thirteen. Her little sister Patty is eight.",
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "p",
+        "role": "child57",
+        "x": 520,
+        "y": 650,
+        "s": 0.95,
+        "look": {
+         "dress": "#7a5a8a"
+        },
+        "face": "calm"
+       },
+       {
+        "k": "p",
+        "role": "child57",
+        "x": 780,
+        "y": 650,
+        "s": 0.8,
+        "look": {
+         "dress": "#2f5d8c"
+        },
+        "face": "calm"
+       }
+      ],
+      "wall": "#6a4a2e",
+      "fireplace": true,
+      "time": "night",
+      "focus": 640
+     }
+    },
+    {
+     "text": "They're not unusual. More than half of the people trapped in these mountains are under eighteen. Six are babies.",
+     "v": {
+      "bg": "maine",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(330,600) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-190\" y=\"-160\" width=\"380\" height=\"160\" fill=\"#7a5232\"/><path d=\"M-190 -133 L190 -133\" stroke=\"#5a3a22\" stroke-width=\"4\"/><path d=\"M-190 -106 L190 -106\" stroke=\"#5a3a22\" stroke-width=\"4\"/><path d=\"M-190 -79 L190 -79\" stroke=\"#5a3a22\" stroke-width=\"4\"/><path d=\"M-190 -52 L190 -52\" stroke=\"#5a3a22\" stroke-width=\"4\"/><path d=\"M-190 -25 L190 -25\" stroke=\"#5a3a22\" stroke-width=\"4\"/><rect x=\"110\" y=\"-260\" width=\"44\" height=\"80\" fill=\"#6a6a70\"/><g fill=\"#9a9aa0\" stroke=\"none\" opacity=\".7\"><circle cx=\"134\" cy=\"-286\" r=\"16\"/><circle cx=\"150\" cy=\"-316\" r=\"22\"/><circle cx=\"172\" cy=\"-352\" r=\"28\"/></g><path d=\"M-215 -150 L0 -240 L215 -150Z\" fill=\"#5a3a22\"/><path d=\"M-212 -154 L0 -244 L212 -154\" stroke=\"#f4fafc\" stroke-width=\"20\" fill=\"none\" stroke-linejoin=\"round\"/><rect x=\"-30\" y=\"-112\" width=\"60\" height=\"112\" fill=\"#3a2a1c\"/><rect x=\"88\" y=\"-112\" width=\"58\" height=\"44\" fill=\"#e8c14a\"/><path d=\"M-250 10 Q-210 -140 -110 -128 Q0 -152 110 -134 Q210 -140 250 10Z\" fill=\"#f4fafc\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "child57",
+        "x": 760,
+        "y": 650,
+        "s": 0.6,
+        "look": {
+         "dress": "#8a5a3a"
+        }
+       },
+       {
+        "k": "p",
+        "role": "child57",
+        "x": 880,
+        "y": 650,
+        "s": 0.55,
+        "look": {
+         "dress": "#6a5a7a"
+        }
+       },
+       {
+        "k": "p",
+        "role": "child57",
+        "x": 990,
+        "y": 650,
+        "s": 0.5,
+        "look": {
+         "dress": "#4a6a5a"
+        }
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "pines": true,
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "DEC 16, 1846  ·  THE FORLORN HOPE",
+   "yt_chapter": "December 16: The Forlorn Hope",
+   "scenes": [
+    {
+     "text": "Mid-December. Someone has to go for help. They make snowshoes from ox yokes and strips of rawhide.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(520,380) scale(1.4)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-42 -110 L42 -110\" stroke=\"#c8a870\" stroke-width=\"5\"/><path d=\"M-53 -82 L53 -82\" stroke=\"#c8a870\" stroke-width=\"5\"/><path d=\"M-59 -54 L59 -54\" stroke=\"#c8a870\" stroke-width=\"5\"/><path d=\"M-63 -26 L63 -26\" stroke=\"#c8a870\" stroke-width=\"5\"/><path d=\"M-64 2 L64 2\" stroke=\"#c8a870\" stroke-width=\"5\"/><path d=\"M-63 30 L63 30\" stroke=\"#c8a870\" stroke-width=\"5\"/><path d=\"M-59 58 L59 58\" stroke=\"#c8a870\" stroke-width=\"5\"/><path d=\"M-51 86 L51 86\" stroke=\"#c8a870\" stroke-width=\"5\"/><path d=\"M-39 114 L39 114\" stroke=\"#c8a870\" stroke-width=\"5\"/><path d=\"M-50 -100 L50 100 M50 -100 L-50 100\" stroke=\"#c8a870\" stroke-width=\"5\"/><ellipse cx=\"0\" cy=\"0\" rx=\"70\" ry=\"150\" fill=\"none\" stroke=\"#7a4e2d\" stroke-width=\"14\"/><ellipse cx=\"0\" cy=\"0\" rx=\"70\" ry=\"150\" fill=\"none\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(760,380) scale(1.4)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-42 -110 L42 -110\" stroke=\"#c8a870\" stroke-width=\"5\"/><path d=\"M-53 -82 L53 -82\" stroke=\"#c8a870\" stroke-width=\"5\"/><path d=\"M-59 -54 L59 -54\" stroke=\"#c8a870\" stroke-width=\"5\"/><path d=\"M-63 -26 L63 -26\" stroke=\"#c8a870\" stroke-width=\"5\"/><path d=\"M-64 2 L64 2\" stroke=\"#c8a870\" stroke-width=\"5\"/><path d=\"M-63 30 L63 30\" stroke=\"#c8a870\" stroke-width=\"5\"/><path d=\"M-59 58 L59 58\" stroke=\"#c8a870\" stroke-width=\"5\"/><path d=\"M-51 86 L51 86\" stroke=\"#c8a870\" stroke-width=\"5\"/><path d=\"M-39 114 L39 114\" stroke=\"#c8a870\" stroke-width=\"5\"/><path d=\"M-50 -100 L50 100 M50 -100 L-50 100\" stroke=\"#c8a870\" stroke-width=\"5\"/><ellipse cx=\"0\" cy=\"0\" rx=\"70\" ry=\"150\" fill=\"none\" stroke=\"#7a4e2d\" stroke-width=\"14\"/><ellipse cx=\"0\" cy=\"0\" rx=\"70\" ry=\"150\" fill=\"none\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g></g>"
+       }
+      ],
+      "color": "#2a2a30",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Seventeen volunteer, young men, fathers and mothers. Stanton, who came back for you, goes with them, with Luis and Salvador as guides.",
+     "v": {
+      "bg": "maine",
+      "items": [
+       {
+        "k": "p",
+        "role": "miner",
+        "x": 360,
+        "y": 650,
+        "s": 0.95,
+        "look": {
+         "coat": "#3a4a5a",
+         "hatc": "#2a2a2a",
+         "beard": 0,
+         "hair": "#3a2a1c"
+        },
+        "face": "stern"
+       },
+       {
+        "k": "p",
+        "role": "kaw",
+        "x": 560,
+        "y": 650,
+        "s": 0.95,
+        "look": {
+         "fur": 0,
+         "coat": "#8a6a4a"
+        },
+        "face": "calm"
+       },
+       {
+        "k": "p",
+        "role": "kaw",
+        "x": 740,
+        "y": 650,
+        "s": 0.95,
+        "look": {
+         "fur": 0,
+         "coat": "#6a7a5a"
+        },
+        "face": "calm"
+       },
+       {
+        "k": "p",
+        "role": "miner",
+        "x": 920,
+        "y": 650,
+        "s": 0.95,
+        "look": {
+         "coat": "#6a4a2a",
+         "hatc": "#4a3a2a",
+         "beard": 1,
+         "hair": "#4a3626"
+        },
+        "face": "stern"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "road": true,
+      "badge": [
+       "DEC 16, 1846",
+       "THE LAKE CAMP"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Your choice. Walk out with them on six days of food? Or stay in the cabins, and wait for a rescue that might never come?",
+     "v": {
+      "bg": "maine",
+      "items": [
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "coat": "#4a4a3a",
+         "hatc": "#3a2e22",
+         "beard": 1,
+         "scarf": "#b8322a",
+         "hair": "#5a3a22"
+        },
+        "face": "worry"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "road": true,
+      "bubble": {
+       "text": "GO?",
+       "x": 540,
+       "y": 150
+      },
+      "bubble2": {
+       "text": "STAY?",
+       "x": 760,
+       "y": 290,
+       "at": "@stay",
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Later, people will call them the Forlorn Hope. Two turn back early. Fifteen keep going.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "text",
+        "text": "THE FORLORN HOPE",
+        "fs": 86,
+        "y": 300,
+        "at": 0.3
+       },
+       {
+        "k": "count",
+        "to": 15,
+        "post": " KEEP GOING",
+        "at": "@Fifteen",
+        "dur": 1.5,
+        "fs": 60,
+        "y": 430,
+        "c": "#e8c14a"
+       }
+      ],
+      "color": "#1e2a3a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "The snow is deep and soft, and the glare off it burns their eyes. Stanton goes snow-blind.",
+     "v": {
+      "bg": "maine",
+      "items": [
+       {
+        "k": "p",
+        "role": "miner",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "coat": "#3a4a5a",
+         "hatc": "#2a2a2a",
+         "beard": 0,
+         "hair": "#3a2a1c"
+        },
+        "face": "sleep",
+        "pose": "walk"
+       }
+      ],
+      "time": "day",
+      "fx": [
+       "snow"
+      ],
+      "road": true,
+      "focus": 640
+     }
+    },
+    {
+     "text": "One morning, he sits by the fire, smoking his pipe. The others ask if he's coming. Yes, he says. I am coming soon.",
+     "v": {
+      "bg": "maine",
+      "items": [
+       {
+        "k": "p",
+        "role": "miner",
+        "x": 560,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#3a4a5a",
+         "hatc": "#2a2a2a",
+         "beard": 0,
+         "hair": "#3a2a1c"
+        },
+        "face": "calm",
+        "pose": "sit"
+       },
+       {
+        "k": "campfire",
+        "x": 800,
+        "y": 640,
+        "s": 1
+       }
+      ],
+      "time": "dawn",
+      "fx": [
+       "snow"
+      ],
+      "road": true,
+      "bubble": {
+       "text": "COMING SOON",
+       "x": 560,
+       "y": 260
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "He never catches up. Charles Stanton dies alone in the snow, for people who weren't his family.",
+     "v": {
+      "bg": "maine",
+      "items": [
+       {
+        "k": "campfire",
+        "x": 640,
+        "y": 640,
+        "s": 0.8,
+        "out": 1.5
+       }
+      ],
+      "time": "dawn",
+      "fx": [
+       "snow"
+      ],
+      "road": true,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Then a blizzard hits. Lost and starving, several die around a single fire on Christmas Eve.",
+     "v": {
+      "bg": "maine",
+      "items": [
+       {
+        "k": "campfire",
+        "x": 640,
+        "y": 640,
+        "s": 1
+       }
+      ],
+      "time": "night",
+      "fx": [
+       "snow",
+       "wind"
+      ],
+      "road": true,
+      "storm": 2,
+      "badge": [
+       "DEC 24, 1846",
+       "THE STORM"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "The survivors do the unthinkable. They live on the bodies of those who've died. It's the part of the story everyone has heard, and it came only at the very end of hope.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "text",
+        "text": "THE UNTHINKABLE",
+        "fs": 96,
+        "y": 340,
+        "at": 0.4,
+        "c": "#cfe3ec"
+       }
+      ],
+      "color": "#141a24",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Luis and Salvador, fearing for their lives, slip away. Later, a member of the group, William Foster, finds them too weak to stand, and kills them both.",
+     "v": {
+      "bg": "maine",
+      "items": [
+       {
+        "k": "p",
+        "role": "kaw",
+        "x": 520,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "fur": 0,
+         "coat": "#8a6a4a"
+        },
+        "face": "worry",
+        "pose": "walk",
+        "flip": true
+       },
+       {
+        "k": "p",
+        "role": "kaw",
+        "x": 760,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "fur": 0,
+         "coat": "#6a7a5a"
+        },
+        "face": "worry",
+        "pose": "walk",
+        "flip": true
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "road": true,
+      "focus": 640
+     }
+    },
+    {
+     "text": "January 1847. Out of the mountains at last, the survivors stumble into a Miwok village. The villagers feed them acorns.",
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "p",
+        "role": "miner",
+        "x": 500,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#6a4a2a",
+         "hatc": "#4a3a2a",
+         "beard": 1,
+         "hair": "#4a3626"
+        },
+        "face": "sad",
+        "pose": "walk"
+       },
+       {
+        "k": "p",
+        "role": "kaw",
+        "x": 820,
+        "y": 650,
+        "s": 1,
+        "face": "calm",
+        "pose": "point"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "JAN 1847",
+       "FOOTHILLS"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "William Eddy walks the last miles to a ranch, half carried, leaving bloody footprints. After thirty-three days, seven reach help.",
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(820,600) scale(0.9)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-200\" y=\"-130\" width=\"400\" height=\"130\" fill=\"#d8b88a\"/><path d=\"M-220 -130 L220 -130 L200 -160 L-200 -160Z\" fill=\"#8a5a32\"/><rect x=\"-30\" y=\"-90\" width=\"60\" height=\"90\" fill=\"#5a3a22\"/><rect x=\"-150\" y=\"-100\" width=\"56\" height=\"44\" fill=\"#3a2a1c\"/><rect x=\"94\" y=\"-100\" width=\"56\" height=\"44\" fill=\"#3a2a1c\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "miner",
+        "x": 400,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#6a4a2a",
+         "hatc": "#4a3a2a",
+         "beard": 1,
+         "hair": "#4a3626"
+        },
+        "face": "sad",
+        "pose": "walk"
+       },
+       {
+        "k": "count",
+        "to": 33,
+        "post": " DAYS",
+        "at": 1,
+        "dur": 2,
+        "fs": 64,
+        "y": 160
+       }
+      ],
+      "time": "dusk",
+      "badge": [
+       "JAN 17, 1847",
+       "JOHNSON'S RANCH"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Of the five women who kept going, all five survived. Of the ten men, only two.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "text",
+        "text": "5 OF 5 WOMEN",
+        "fs": 96,
+        "y": 300,
+        "at": 0.3,
+        "c": "#e8c14a"
+       },
+       {
+        "k": "text",
+        "text": "2 OF 10 MEN",
+        "fs": 96,
+        "y": 430,
+        "at": "@ten"
+       }
+      ],
+      "color": "#1e2a3a",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "DEC 25, 1846  ·  CHRISTMAS",
+   "yt_chapter": "December 25: Christmas at the lake",
+   "scenes": [
+    {
+     "text": "Back at the lake, it's Christmas Day. In the Reed cabin, Margaret pulls out food she has hidden all winter.",
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "p",
+        "role": "woman57",
+        "x": 520,
+        "y": 650,
+        "s": 1.05,
+        "look": {
+         "dress": "#5a3a4a"
+        },
+        "face": "calm",
+        "pose": "point"
+       },
+       {
+        "k": "p",
+        "role": "child57",
+        "x": 800,
+        "y": 650,
+        "s": 0.66,
+        "look": {
+         "dress": "#2f5d8c"
+        },
+        "face": "shock"
+       }
+      ],
+      "wall": "#6a4a2e",
+      "fireplace": true,
+      "time": "night",
+      "badge": [
+       "DEC 25, 1846",
+       "THE REED CABIN"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "A teacup of white beans. Half a cup of rice. Half a cup of dried apples. Some tripe, and a cube of fatty pork, two inches wide.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,420) scale(1.5)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><ellipse cx=\"0\" cy=\"0\" rx=\"270\" ry=\"92\" fill=\"#d8d2c4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"210\" ry=\"66\" fill=\"#efeae0\" stroke-width=\"3\"/><ellipse cx=\"-150\" cy=\"-14\" rx=\"9\" ry=\"6\" fill=\"#e6dcc0\" stroke-width=\"2\"/><ellipse cx=\"-134\" cy=\"-14\" rx=\"9\" ry=\"6\" fill=\"#e6dcc0\" stroke-width=\"2\"/><ellipse cx=\"-118\" cy=\"-14\" rx=\"9\" ry=\"6\" fill=\"#e6dcc0\" stroke-width=\"2\"/><ellipse cx=\"-102\" cy=\"-14\" rx=\"9\" ry=\"6\" fill=\"#e6dcc0\" stroke-width=\"2\"/><ellipse cx=\"-150\" cy=\"-2\" rx=\"9\" ry=\"6\" fill=\"#e6dcc0\" stroke-width=\"2\"/><ellipse cx=\"-134\" cy=\"-2\" rx=\"9\" ry=\"6\" fill=\"#e6dcc0\" stroke-width=\"2\"/><ellipse cx=\"-118\" cy=\"-2\" rx=\"9\" ry=\"6\" fill=\"#e6dcc0\" stroke-width=\"2\"/><ellipse cx=\"-102\" cy=\"-2\" rx=\"9\" ry=\"6\" fill=\"#e6dcc0\" stroke-width=\"2\"/><ellipse cx=\"-150\" cy=\"10\" rx=\"9\" ry=\"6\" fill=\"#e6dcc0\" stroke-width=\"2\"/><ellipse cx=\"-134\" cy=\"10\" rx=\"9\" ry=\"6\" fill=\"#e6dcc0\" stroke-width=\"2\"/><ellipse cx=\"-118\" cy=\"10\" rx=\"9\" ry=\"6\" fill=\"#e6dcc0\" stroke-width=\"2\"/><ellipse cx=\"-102\" cy=\"10\" rx=\"9\" ry=\"6\" fill=\"#e6dcc0\" stroke-width=\"2\"/><ellipse cx=\"-60\" cy=\"20\" rx=\"5\" ry=\"3\" fill=\"#ffffff\" stroke-width=\"1.5\"/><ellipse cx=\"-50\" cy=\"20\" rx=\"5\" ry=\"3\" fill=\"#ffffff\" stroke-width=\"1.5\"/><ellipse cx=\"-40\" cy=\"20\" rx=\"5\" ry=\"3\" fill=\"#ffffff\" stroke-width=\"1.5\"/><ellipse cx=\"-30\" cy=\"20\" rx=\"5\" ry=\"3\" fill=\"#ffffff\" stroke-width=\"1.5\"/><ellipse cx=\"-20\" cy=\"20\" rx=\"5\" ry=\"3\" fill=\"#ffffff\" stroke-width=\"1.5\"/><ellipse cx=\"-60\" cy=\"28\" rx=\"5\" ry=\"3\" fill=\"#ffffff\" stroke-width=\"1.5\"/><ellipse cx=\"-50\" cy=\"28\" rx=\"5\" ry=\"3\" fill=\"#ffffff\" stroke-width=\"1.5\"/><ellipse cx=\"-40\" cy=\"28\" rx=\"5\" ry=\"3\" fill=\"#ffffff\" stroke-width=\"1.5\"/><ellipse cx=\"-30\" cy=\"28\" rx=\"5\" ry=\"3\" fill=\"#ffffff\" stroke-width=\"1.5\"/><ellipse cx=\"-20\" cy=\"28\" rx=\"5\" ry=\"3\" fill=\"#ffffff\" stroke-width=\"1.5\"/><ellipse cx=\"-60\" cy=\"36\" rx=\"5\" ry=\"3\" fill=\"#ffffff\" stroke-width=\"1.5\"/><ellipse cx=\"-50\" cy=\"36\" rx=\"5\" ry=\"3\" fill=\"#ffffff\" stroke-width=\"1.5\"/><ellipse cx=\"-40\" cy=\"36\" rx=\"5\" ry=\"3\" fill=\"#ffffff\" stroke-width=\"1.5\"/><ellipse cx=\"-30\" cy=\"36\" rx=\"5\" ry=\"3\" fill=\"#ffffff\" stroke-width=\"1.5\"/><ellipse cx=\"-20\" cy=\"36\" rx=\"5\" ry=\"3\" fill=\"#ffffff\" stroke-width=\"1.5\"/><path d=\"M70 -30 q14 16 0 32 q8 -16 0 -32Z\" fill=\"#c8862a\" stroke-width=\"2\"/><path d=\"M96 -30 q14 16 0 32 q8 -16 0 -32Z\" fill=\"#c8862a\" stroke-width=\"2\"/><path d=\"M122 -30 q14 16 0 32 q8 -16 0 -32Z\" fill=\"#c8862a\" stroke-width=\"2\"/><path d=\"M148 -30 q14 16 0 32 q8 -16 0 -32Z\" fill=\"#c8862a\" stroke-width=\"2\"/><g transform=\"translate(150,-6)\"><path d=\"M-26 -10 L10 -10 L26 -26 L-10 -26Z\" fill=\"#f6e2d4\"/><rect x=\"-26\" y=\"-10\" width=\"36\" height=\"36\" fill=\"#f0d0c0\"/><path d=\"M10 -10 L26 -26 L26 10 L10 26Z\" fill=\"#d8b0a0\"/></g><path d=\"M-30 -40 q30 -14 50 6 q-20 10 -50 -6Z\" fill=\"#e8dcc8\" stroke-width=\"2\"/></g></g>"
+       }
+      ],
+      "color": "#3a2a22",
+      "focus": 640
+     }
+    },
+    {
+     "text": "She tells her children: eat slowly. There's plenty.",
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "p",
+        "role": "woman57",
+        "x": 440,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "dress": "#5a3a4a"
+        },
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "child57",
+        "x": 680,
+        "y": 650,
+        "s": 0.8,
+        "look": {
+         "dress": "#7a5a8a"
+        },
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "child57",
+        "x": 860,
+        "y": 650,
+        "s": 0.66,
+        "look": {
+         "dress": "#2f5d8c"
+        },
+        "face": "happy"
+       },
+       {
+        "k": "candle",
+        "x": 1060,
+        "y": 520,
+        "s": 1.1
+       }
+      ],
+      "wall": "#6a4a2e",
+      "fireplace": true,
+      "time": "night",
+      "bubble": {
+       "text": "EAT SLOWLY",
+       "x": 440,
+       "y": 240
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "In the next cabin, Patrick Breen writes in his diary. The prospect is appalling, but hope in God.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "paper",
+        "x": 640,
+        "y": 360,
+        "title": "HOPE IN GOD",
+        "sub": "P. BREEN, 1846",
+        "fs": 34,
+        "at": 0.3,
+        "s": 1.0
+       }
+      ],
+      "color": "#2a2a30",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "FEB 1847  ·  THE RESCUE",
+   "yt_chapter": "February 1847: The rescue",
+   "scenes": [
+    {
+     "text": "News from the Forlorn Hope reaches the settlements. Men from Sutter's Fort set out to cross the mountains.",
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "p",
+        "role": "miner",
+        "x": 420,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#3a3a2a",
+         "hatc": "#2a2a22",
+         "beard": 1,
+         "hair": "#3a2a1c"
+        },
+        "face": "stern",
+        "pose": "walk"
+       },
+       {
+        "k": "p",
+        "role": "miner",
+        "x": 660,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#6a4a2a",
+         "hatc": "#4a3a2a",
+         "beard": 1,
+         "hair": "#4a3626"
+        },
+        "face": "stern",
+        "pose": "point"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(1000,600) scale(0.7)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-200\" y=\"-130\" width=\"400\" height=\"130\" fill=\"#d8b88a\"/><path d=\"M-220 -130 L220 -130 L200 -160 L-200 -160Z\" fill=\"#8a5a32\"/><rect x=\"-30\" y=\"-90\" width=\"60\" height=\"90\" fill=\"#5a3a22\"/><rect x=\"-150\" y=\"-100\" width=\"56\" height=\"44\" fill=\"#3a2a1c\"/><rect x=\"94\" y=\"-100\" width=\"56\" height=\"44\" fill=\"#3a2a1c\"/></g></g>"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "FEB 1847",
+       "CALIFORNIA"
+      ],
+      "focus": 600
+     }
+    },
+    {
+     "text": "February eighteenth, 1847. The First Relief reaches the lake. The snow is more than ten feet deep.",
+     "v": {
+      "bg": "maine",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(360,600) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-190\" y=\"-160\" width=\"380\" height=\"160\" fill=\"#7a5232\"/><path d=\"M-190 -133 L190 -133\" stroke=\"#5a3a22\" stroke-width=\"4\"/><path d=\"M-190 -106 L190 -106\" stroke=\"#5a3a22\" stroke-width=\"4\"/><path d=\"M-190 -79 L190 -79\" stroke=\"#5a3a22\" stroke-width=\"4\"/><path d=\"M-190 -52 L190 -52\" stroke=\"#5a3a22\" stroke-width=\"4\"/><path d=\"M-190 -25 L190 -25\" stroke=\"#5a3a22\" stroke-width=\"4\"/><rect x=\"110\" y=\"-260\" width=\"44\" height=\"80\" fill=\"#6a6a70\"/><g fill=\"#9a9aa0\" stroke=\"none\" opacity=\".7\"><circle cx=\"134\" cy=\"-286\" r=\"16\"/><circle cx=\"150\" cy=\"-316\" r=\"22\"/><circle cx=\"172\" cy=\"-352\" r=\"28\"/></g><path d=\"M-215 -150 L0 -240 L215 -150Z\" fill=\"#5a3a22\"/><path d=\"M-212 -154 L0 -244 L212 -154\" stroke=\"#f4fafc\" stroke-width=\"20\" fill=\"none\" stroke-linejoin=\"round\"/><rect x=\"-30\" y=\"-112\" width=\"60\" height=\"112\" fill=\"#3a2a1c\"/><rect x=\"88\" y=\"-112\" width=\"58\" height=\"44\" fill=\"#e8c14a\"/><path d=\"M-250 10 Q-210 -166 -110 -154 Q0 -178 110 -160 Q210 -166 250 10Z\" fill=\"#f4fafc\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "miner",
+        "x": 820,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#3a3a2a",
+         "hatc": "#2a2a22",
+         "beard": 1,
+         "hair": "#3a2a1c"
+        },
+        "face": "shock",
+        "pose": "point"
+       }
+      ],
+      "time": "day",
+      "fx": [],
+      "pines": true,
+      "badge": [
+       "FEB 18, 1847",
+       "THE FIRST RELIEF"
+      ],
+      "focus": 600
+     }
+    },
+    {
+     "text": "Faces come up out of the snow. One woman calls out: are you men from California, or do you come from heaven?",
+     "v": {
+      "bg": "maine",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(360,600) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-190\" y=\"-160\" width=\"380\" height=\"160\" fill=\"#7a5232\"/><path d=\"M-190 -133 L190 -133\" stroke=\"#5a3a22\" stroke-width=\"4\"/><path d=\"M-190 -106 L190 -106\" stroke=\"#5a3a22\" stroke-width=\"4\"/><path d=\"M-190 -79 L190 -79\" stroke=\"#5a3a22\" stroke-width=\"4\"/><path d=\"M-190 -52 L190 -52\" stroke=\"#5a3a22\" stroke-width=\"4\"/><path d=\"M-190 -25 L190 -25\" stroke=\"#5a3a22\" stroke-width=\"4\"/><rect x=\"110\" y=\"-260\" width=\"44\" height=\"80\" fill=\"#6a6a70\"/><g fill=\"#9a9aa0\" stroke=\"none\" opacity=\".7\"><circle cx=\"134\" cy=\"-286\" r=\"16\"/><circle cx=\"150\" cy=\"-316\" r=\"22\"/><circle cx=\"172\" cy=\"-352\" r=\"28\"/></g><path d=\"M-215 -150 L0 -240 L215 -150Z\" fill=\"#5a3a22\"/><path d=\"M-212 -154 L0 -244 L212 -154\" stroke=\"#f4fafc\" stroke-width=\"20\" fill=\"none\" stroke-linejoin=\"round\"/><rect x=\"-30\" y=\"-112\" width=\"60\" height=\"112\" fill=\"#3a2a1c\"/><rect x=\"88\" y=\"-112\" width=\"58\" height=\"44\" fill=\"#e8c14a\"/><path d=\"M-250 10 Q-210 -166 -110 -154 Q0 -178 110 -160 Q210 -166 250 10Z\" fill=\"#f4fafc\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "woman57",
+        "x": 760,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "dress": "#4a5a6a"
+        },
+        "face": "shock"
+       }
+      ],
+      "time": "day",
+      "fx": [],
+      "pines": true,
+      "bubble": {
+       "text": "FROM HEAVEN?",
+       "x": 760,
+       "y": 240
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "The rescuers can only carry so much food. They take twenty-three people. Everyone else must wait.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "count",
+        "to": 23,
+        "post": " TAKEN OUT",
+        "at": 0.5,
+        "dur": 2,
+        "fs": 90,
+        "y": 340
+       }
+      ],
+      "color": "#2a2a30",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Your choice. Go now, weak and starving, through the snow? Or stay, and wait for the next rescue party?",
+     "v": {
+      "bg": "maine",
+      "items": [
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "coat": "#4a4a3a",
+         "hatc": "#3a2e22",
+         "beard": 1,
+         "scarf": "#b8322a",
+         "hair": "#5a3a22"
+        },
+        "face": "worry"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "pines": true,
+      "bubble": {
+       "text": "GO NOW?",
+       "x": 540,
+       "y": 150
+      },
+      "bubble2": {
+       "text": "WAIT?",
+       "x": 760,
+       "y": 290,
+       "at": "@stay",
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Margaret Reed takes all four of her children. But little Patty and her brother Tommy are too weak, and have to be sent back to the cabins.",
+     "v": {
+      "bg": "maine",
+      "items": [
+       {
+        "k": "p",
+        "role": "woman57",
+        "x": 480,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "dress": "#5a3a4a"
+        },
+        "face": "sad",
+        "pose": "walk"
+       },
+       {
+        "k": "p",
+        "role": "child57",
+        "x": 760,
+        "y": 650,
+        "s": 0.66,
+        "look": {
+         "dress": "#2f5d8c"
+        },
+        "face": "sad",
+        "flip": true
+       },
+       {
+        "k": "p",
+        "role": "child57",
+        "x": 880,
+        "y": 650,
+        "s": 0.55,
+        "look": {
+         "dress": "#6a5a4a"
+        },
+        "flip": true
+       }
+      ],
+      "time": "day",
+      "fx": [
+       "snow"
+      ],
+      "road": true,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Patty tells her mother: if you never see me again, do the best you can.",
+     "v": {
+      "bg": "maine",
+      "items": [
+       {
+        "k": "p",
+        "role": "child57",
+        "x": 640,
+        "y": 650,
+        "s": 0.85,
+        "look": {
+         "dress": "#2f5d8c"
+        },
+        "face": "calm"
+       }
+      ],
+      "time": "day",
+      "fx": [
+       "snow"
+      ],
+      "road": true,
+      "bubble": {
+       "text": "DO THE BEST YOU CAN",
+       "x": 640,
+       "y": 300
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "In the snow, Margaret meets the Second Relief coming the other way. At its head is her husband, James Reed.",
+     "v": {
+      "bg": "maine",
+      "items": [
+       {
+        "k": "p",
+        "role": "woman57",
+        "x": 500,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "dress": "#5a3a4a"
+        },
+        "face": "shock"
+       },
+       {
+        "k": "p",
+        "role": "easton",
+        "x": 800,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#2a2a30",
+         "hair": "#3a2a1c",
+         "beard": 1
+        },
+        "face": "happy",
+        "flip": true
+       }
+      ],
+      "time": "day",
+      "fx": [
+       "snow"
+      ],
+      "road": true,
+      "badge": [
+       "FEB 27, 1847",
+       "2ND RELIEF"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "March first. Reed reaches the lake cabins. Patty and Tommy are still alive.",
+     "v": {
+      "bg": "maine",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(300,600) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-190\" y=\"-160\" width=\"380\" height=\"160\" fill=\"#7a5232\"/><path d=\"M-190 -133 L190 -133\" stroke=\"#5a3a22\" stroke-width=\"4\"/><path d=\"M-190 -106 L190 -106\" stroke=\"#5a3a22\" stroke-width=\"4\"/><path d=\"M-190 -79 L190 -79\" stroke=\"#5a3a22\" stroke-width=\"4\"/><path d=\"M-190 -52 L190 -52\" stroke=\"#5a3a22\" stroke-width=\"4\"/><path d=\"M-190 -25 L190 -25\" stroke=\"#5a3a22\" stroke-width=\"4\"/><rect x=\"110\" y=\"-260\" width=\"44\" height=\"80\" fill=\"#6a6a70\"/><g fill=\"#9a9aa0\" stroke=\"none\" opacity=\".7\"><circle cx=\"134\" cy=\"-286\" r=\"16\"/><circle cx=\"150\" cy=\"-316\" r=\"22\"/><circle cx=\"172\" cy=\"-352\" r=\"28\"/></g><path d=\"M-215 -150 L0 -240 L215 -150Z\" fill=\"#5a3a22\"/><path d=\"M-212 -154 L0 -244 L212 -154\" stroke=\"#f4fafc\" stroke-width=\"20\" fill=\"none\" stroke-linejoin=\"round\"/><rect x=\"-30\" y=\"-112\" width=\"60\" height=\"112\" fill=\"#3a2a1c\"/><rect x=\"88\" y=\"-112\" width=\"58\" height=\"44\" fill=\"#e8c14a\"/><path d=\"M-250 10 Q-210 -166 -110 -154 Q0 -178 110 -160 Q210 -166 250 10Z\" fill=\"#f4fafc\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "easton",
+        "x": 700,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#2a2a30",
+         "hair": "#3a2a1c",
+         "beard": 1
+        },
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "child57",
+        "x": 900,
+        "y": 650,
+        "s": 0.66,
+        "look": {
+         "dress": "#2f5d8c"
+        },
+        "face": "happy"
+       }
+      ],
+      "time": "day",
+      "fx": [],
+      "pines": true,
+      "badge": [
+       "MARCH 1, 1847",
+       "THE LAKE"
+      ],
+      "focus": 700
+     }
+    },
+    {
+     "text": "At Alder Creek, George Donner is dying. Tamsen could leave with the rescuers. She chooses to stay with her husband.",
+     "v": {
+      "bg": "maine",
+      "items": [
+       {
+        "k": "tent",
+        "x": 420,
+        "y": 640,
+        "s": 1,
+        "c": "#8a7a5a"
+       },
+       {
+        "k": "p",
+        "role": "addie",
+        "x": 800,
+        "y": 650,
+        "s": 1.05,
+        "look": {
+         "dress": "#3a3a52"
+        },
+        "face": "sad"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "road": true,
+      "badge": [
+       "MARCH 1847",
+       "ALDER CREEK"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Neither of them survives. Their young daughters are carried out by the rescuers.",
+     "v": {
+      "bg": "maine",
+      "items": [
+       {
+        "k": "tent",
+        "x": 640,
+        "y": 640,
+        "s": 1,
+        "c": "#8a7a5a"
+       }
+      ],
+      "time": "dusk",
+      "fx": [
+       "snow"
+      ],
+      "road": true,
+      "focus": 640
+     }
+    },
+    {
+     "text": "In the Third Relief, a big man named John Stark refuses to leave anyone behind. He carries two children at a time.",
+     "v": {
+      "bg": "maine",
+      "items": [
+       {
+        "k": "p",
+        "role": "miner",
+        "x": 640,
+        "y": 650,
+        "s": 1.2,
+        "look": {
+         "coat": "#3a3a2a",
+         "hatc": "#2a2a22",
+         "beard": 1,
+         "hair": "#3a2a1c"
+        },
+        "face": "stern",
+        "pose": "walk"
+       },
+       {
+        "k": "p",
+        "role": "child57",
+        "x": 560,
+        "y": 560,
+        "s": 0.5,
+        "look": {
+         "dress": "#8a5a3a"
+        }
+       },
+       {
+        "k": "p",
+        "role": "child57",
+        "x": 730,
+        "y": 560,
+        "s": 0.5,
+        "look": {
+         "dress": "#6a5a7a"
+        }
+       }
+      ],
+      "time": "day",
+      "fx": [
+       "snow"
+      ],
+      "road": true,
+      "badge": [
+       "MARCH 1847",
+       "3RD RELIEF"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "SPRING 1847  ·  WHAT THEY FOUND",
+   "yt_chapter": "Spring 1847: What they found",
+   "scenes": [
+    {
+     "text": "The last survivor is brought out in April. Of about eighty-one people trapped, roughly forty-five survived. Sources differ by one or two.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "text",
+        "text": "81 TRAPPED",
+        "fs": 100,
+        "y": 290,
+        "at": 0.3
+       },
+       {
+        "k": "text",
+        "text": "45 SURVIVED",
+        "fs": 100,
+        "y": 420,
+        "c": "#e8c14a",
+        "at": "@roughly"
+       }
+      ],
+      "color": "#1e2a3a",
+      "badge": [
+       "APRIL 1847",
+       "LAST RESCUE"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Almost safe, by a campfire, Patty Reed finally shows her family what she carried all winter. A tiny wooden doll, hidden in her dress.",
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "p",
+        "role": "child57",
+        "x": 560,
+        "y": 650,
+        "s": 0.85,
+        "look": {
+         "dress": "#2f5d8c"
+        },
+        "face": "happy"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(760,500) scale(0.4)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-30 -6 L-38 30 M30 -6 L38 30\" stroke=\"#d8b890\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M-56 0 L-70 -120 L70 -120 L56 0Z\" fill=\"#2f5d8c\"/><path d=\"M-70 -120 L70 -120\" stroke=\"#f3efe6\" stroke-width=\"6\"/><path d=\"M-64 -112 L-100 -50 M64 -112 L100 -50\" stroke=\"#d8b890\" stroke-width=\"14\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"-166\" r=\"46\" fill=\"#e8c8a0\"/><path d=\"M-46 -170 Q-46 -218 0 -218 Q46 -218 46 -170 Q30 -196 0 -196 Q-30 -196 -46 -170Z\" fill=\"#2a2018\"/><circle cx=\"-16\" cy=\"-164\" r=\"5\" fill=\"#1a1a1a\"/><circle cx=\"16\" cy=\"-164\" r=\"5\" fill=\"#1a1a1a\"/><path d=\"M-10 -144 Q0 -138 10 -144\" fill=\"none\" stroke-width=\"3\"/><circle cx=\"-26\" cy=\"-150\" r=\"7\" fill=\"#e89a8a\" stroke=\"none\"/><circle cx=\"26\" cy=\"-150\" r=\"7\" fill=\"#e89a8a\" stroke=\"none\"/></g></g>"
+       }
+      ],
+      "wall": "#c8b08a",
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Her sister Virginia writes to a cousin back home. Never take no cutoffs, and hurry along as fast as you can.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "paper",
+        "x": 640,
+        "y": 360,
+        "title": "MAY 16, 1847",
+        "sub": "NEVER TAKE NO CUTOFFS",
+        "fs": 34,
+        "at": 0.3,
+        "s": 1.3
+       }
+      ],
+      "color": "#2a2a30",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Over a century and a half later, archaeologists dig at Alder Creek. They find the Donners' hearth, and burned bones of cattle, horses, deer, and a dog.",
+     "v": {
+      "bg": "maine",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,620) scale(1.2)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><ellipse cx=\"120\" cy=\"0\" rx=\"30\" ry=\"18\" fill=\"#7a7268\"/><ellipse cx=\"97\" cy=\"24\" rx=\"30\" ry=\"18\" fill=\"#7a7268\"/><ellipse cx=\"37\" cy=\"38\" rx=\"30\" ry=\"18\" fill=\"#7a7268\"/><ellipse cx=\"-37\" cy=\"38\" rx=\"30\" ry=\"18\" fill=\"#7a7268\"/><ellipse cx=\"-97\" cy=\"24\" rx=\"30\" ry=\"18\" fill=\"#7a7268\"/><ellipse cx=\"-120\" cy=\"0\" rx=\"30\" ry=\"18\" fill=\"#7a7268\"/><ellipse cx=\"-97\" cy=\"-24\" rx=\"30\" ry=\"18\" fill=\"#7a7268\"/><ellipse cx=\"-37\" cy=\"-38\" rx=\"30\" ry=\"18\" fill=\"#7a7268\"/><ellipse cx=\"37\" cy=\"-38\" rx=\"30\" ry=\"18\" fill=\"#7a7268\"/><ellipse cx=\"97\" cy=\"-24\" rx=\"30\" ry=\"18\" fill=\"#7a7268\"/><ellipse cx=\"0\" cy=\"0\" rx=\"80\" ry=\"24\" fill=\"#3a2a22\"/><path d=\"M-40 -4 l24 -6\" stroke=\"#e8e0c8\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M6 8 l24 -6\" stroke=\"#e8e0c8\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M20 -10 l24 -6\" stroke=\"#e8e0c8\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M180 -10 L260 -70\" stroke=\"#5a3a22\" stroke-width=\"8\"/><path d=\"M160 6 L200 -28 L180 -40 L148 -6Z\" fill=\"#b8b8b0\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "langley",
+        "x": 1000,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "dress": "#5a6a4a",
+         "hair": "#8a5a3a"
+        },
+        "face": "look"
+       }
+      ],
+      "time": "day",
+      "fx": [],
+      "road": true,
+      "badge": [
+       "SUMMER 2003",
+       "ALDER CREEK"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "They find no human bones there. It's a reminder that most of that winter was simply about hunger.",
+     "v": {
+      "bg": "maine",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,620) scale(1.2)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><ellipse cx=\"120\" cy=\"0\" rx=\"30\" ry=\"18\" fill=\"#7a7268\"/><ellipse cx=\"97\" cy=\"24\" rx=\"30\" ry=\"18\" fill=\"#7a7268\"/><ellipse cx=\"37\" cy=\"38\" rx=\"30\" ry=\"18\" fill=\"#7a7268\"/><ellipse cx=\"-37\" cy=\"38\" rx=\"30\" ry=\"18\" fill=\"#7a7268\"/><ellipse cx=\"-97\" cy=\"24\" rx=\"30\" ry=\"18\" fill=\"#7a7268\"/><ellipse cx=\"-120\" cy=\"0\" rx=\"30\" ry=\"18\" fill=\"#7a7268\"/><ellipse cx=\"-97\" cy=\"-24\" rx=\"30\" ry=\"18\" fill=\"#7a7268\"/><ellipse cx=\"-37\" cy=\"-38\" rx=\"30\" ry=\"18\" fill=\"#7a7268\"/><ellipse cx=\"37\" cy=\"-38\" rx=\"30\" ry=\"18\" fill=\"#7a7268\"/><ellipse cx=\"97\" cy=\"-24\" rx=\"30\" ry=\"18\" fill=\"#7a7268\"/><ellipse cx=\"0\" cy=\"0\" rx=\"80\" ry=\"24\" fill=\"#3a2a22\"/><path d=\"M-40 -4 l24 -6\" stroke=\"#e8e0c8\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M6 8 l24 -6\" stroke=\"#e8e0c8\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M20 -10 l24 -6\" stroke=\"#e8e0c8\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M180 -10 L260 -70\" stroke=\"#5a3a22\" stroke-width=\"8\"/><path d=\"M160 6 L200 -28 L180 -40 L148 -6Z\" fill=\"#b8b8b0\"/></g></g>"
+       }
+      ],
+      "time": "day",
+      "fx": [],
+      "road": true,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Today, near the lake, stands the Pioneer Monument. Its stone base is twenty-two feet tall. That's how deep the snow was.",
+     "v": {
+      "bg": "maine",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(900,640) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-80\" y=\"-420\" width=\"160\" height=\"420\" fill=\"#a8a8a0\"/><rect x=\"-100\" y=\"-30\" width=\"200\" height=\"30\" fill=\"#8a8a82\"/><rect x=\"-96\" y=\"-440\" width=\"192\" height=\"24\" fill=\"#8a8a82\"/><g fill=\"#5a4a3a\"><circle cx=\"-40\" cy=\"-560\" r=\"22\"/><path d=\"M-62 -538 L-18 -538 L-10 -440 L-70 -440Z\"/><circle cx=\"30\" cy=\"-540\" r=\"20\"/><path d=\"M10 -520 L50 -520 L60 -440 L0 -440Z\"/><circle cx=\"64\" cy=\"-482\" r=\"13\"/><path d=\"M50 -470 L78 -470 L82 -440 L46 -440Z\"/></g></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "22 FEET",
+        "fs": 70,
+        "y": 180,
+        "at": "@twenty",
+        "c": "#e8c14a"
+       }
+      ],
+      "time": "day",
+      "fx": [],
+      "road": true,
+      "badge": [
+       "DONNER LAKE",
+       "TODAY"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "THE ANSWER  ·  WOULD YOU HAVE SURVIVED?",
+   "yt_chapter": "Would you have survived?",
+   "scenes": [
+    {
+     "text": "So, would you have survived? The very young and the old suffered most. Older children and teenagers did best.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "text",
+        "text": "WOULD YOU",
+        "fs": 110,
+        "y": 300,
+        "at": 0.2
+       },
+       {
+        "k": "text",
+        "text": "HAVE SURVIVED?",
+        "fs": 80,
+        "y": 420,
+        "c": "#e8c14a",
+        "at": "@survived"
+       }
+      ],
+      "color": "#1e2a3a",
+      "badge": [
+       "1846-1847",
+       "THE ANSWER"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Family helped most of all. The Reeds and the Breens didn't lose a single person.",
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "p",
+        "role": "johnsen",
+        "x": 380,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "hat": "brim",
+         "hatc": "#3a2a1c",
+         "coat": "#4a4a3a",
+         "hair": "#8a8a8a",
+         "long": 0
+        },
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "woman57",
+        "x": 620,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "dress": "#5a3a4a"
+        },
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "easton",
+        "x": 860,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#2a2a30",
+         "hair": "#3a2a1c",
+         "beard": 1
+        },
+        "face": "happy"
+       }
+      ],
+      "wall": "#c8b08a",
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "But you're a single young man, a hired hand far from home. Of the fifteen people traveling without family, only two survived.",
+     "v": {
+      "bg": "maine",
+      "items": [
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "coat": "#4a4a3a",
+         "hatc": "#3a2e22",
+         "beard": 1,
+         "scarf": "#b8322a",
+         "hair": "#5a3a22"
+        },
+        "face": "sad"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "road": true,
+      "bubble": {
+       "text": "2 OF 15",
+       "x": 640,
+       "y": 220
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Women lived longer than men, too. Historians think smaller bodies needed less food, and the men did the hardest work.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "text",
+        "text": "WOMEN",
+        "fs": 110,
+        "y": 300,
+        "at": 0.3,
+        "c": "#e8c14a"
+       },
+       {
+        "k": "text",
+        "text": "LASTED LONGER",
+        "fs": 70,
+        "y": 420,
+        "at": "@longer"
+       }
+      ],
+      "color": "#2a2a30",
+      "focus": 640
+     }
+    },
+    {
+     "text": "And that wooden doll? Patty Reed lived until 1923. Her doll is still on display at Sutter's Fort, in Sacramento.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,520) scale(1.4)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-30 -6 L-38 30 M30 -6 L38 30\" stroke=\"#d8b890\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M-56 0 L-70 -120 L70 -120 L56 0Z\" fill=\"#2f5d8c\"/><path d=\"M-70 -120 L70 -120\" stroke=\"#f3efe6\" stroke-width=\"6\"/><path d=\"M-64 -112 L-100 -50 M64 -112 L100 -50\" stroke=\"#d8b890\" stroke-width=\"14\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"-166\" r=\"46\" fill=\"#e8c8a0\"/><path d=\"M-46 -170 Q-46 -218 0 -218 Q46 -218 46 -170 Q30 -196 0 -196 Q-30 -196 -46 -170Z\" fill=\"#2a2018\"/><circle cx=\"-16\" cy=\"-164\" r=\"5\" fill=\"#1a1a1a\"/><circle cx=\"16\" cy=\"-164\" r=\"5\" fill=\"#1a1a1a\"/><path d=\"M-10 -144 Q0 -138 10 -144\" fill=\"none\" stroke-width=\"3\"/><circle cx=\"-26\" cy=\"-150\" r=\"7\" fill=\"#e89a8a\" stroke=\"none\"/><circle cx=\"26\" cy=\"-150\" r=\"7\" fill=\"#e89a8a\" stroke=\"none\"/></g></g>"
+       }
+      ],
+      "color": "#3a2a22",
+      "badge": [
+       "SACRAMENTO",
+       "TODAY"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Would you take the shortcut? Walk out on snowshoes, or wait for rescue? Tell me in the comments. And subscribe, for a new true story every day.",
+     "v": {
+      "bg": "maine",
+      "items": [
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "coat": "#4a4a3a",
+         "hatc": "#3a2e22",
+         "beard": 1,
+         "scarf": "#b8322a",
+         "hair": "#5a3a22"
+        },
+        "face": "look"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "road": true,
+      "bubble": {
+       "text": "GO?",
+       "x": 540,
+       "y": 150
+      },
+      "bubble2": {
+       "text": "STAY?",
+       "x": 760,
+       "y": 290,
+       "at": 2.6,
+       "tail": "right"
+      },
+      "badge": [
+       "WINTER 1846",
+       "YOUR CHOICE"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "label": "6 DAYS",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+6%",
+   "title": "You Have 6 Days of Food to Cross the Sierra Nevada in Winter, 1846 #Shorts",
+   "description": "December 16, 1846: seventeen members of the trapped Donner Party tie on homemade snowshoes and walk into the Sierra Nevada with six days of food. Would you have gone? Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #POV #DonnerParty #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "with six days of food.",
+     "prompt": null,
+     "v": {
+      "bg": "maine",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,400) scale(1.1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-42 -110 L42 -110\" stroke=\"#c8a870\" stroke-width=\"5\"/><path d=\"M-53 -82 L53 -82\" stroke=\"#c8a870\" stroke-width=\"5\"/><path d=\"M-59 -54 L59 -54\" stroke=\"#c8a870\" stroke-width=\"5\"/><path d=\"M-63 -26 L63 -26\" stroke=\"#c8a870\" stroke-width=\"5\"/><path d=\"M-64 2 L64 2\" stroke=\"#c8a870\" stroke-width=\"5\"/><path d=\"M-63 30 L63 30\" stroke=\"#c8a870\" stroke-width=\"5\"/><path d=\"M-59 58 L59 58\" stroke=\"#c8a870\" stroke-width=\"5\"/><path d=\"M-51 86 L51 86\" stroke=\"#c8a870\" stroke-width=\"5\"/><path d=\"M-39 114 L39 114\" stroke=\"#c8a870\" stroke-width=\"5\"/><path d=\"M-50 -100 L50 100 M50 -100 L-50 100\" stroke=\"#c8a870\" stroke-width=\"5\"/><ellipse cx=\"0\" cy=\"0\" rx=\"70\" ry=\"150\" fill=\"none\" stroke=\"#7a4e2d\" stroke-width=\"14\"/><ellipse cx=\"0\" cy=\"0\" rx=\"70\" ry=\"150\" fill=\"none\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "6 DAYS",
+        "fs": 54,
+        "y": 150,
+        "at": 0,
+        "c": "#e8c14a"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "road": true,
+      "focus": 640
+     }
+    },
+    {
+     "text": "December 1846. You're trapped with the Donner Party, in cabins buried in snow, below a mountain pass.",
+     "prompt": null,
+     "src": 42
+    },
+    {
+     "text": "The cattle are gone. People are boiling cowhides to eat.",
+     "prompt": null,
+     "src": 40
+    },
+    {
+     "text": "Seventeen people make snowshoes from ox yokes and rawhide. Would you go with them, or stay and wait?",
+     "prompt": null,
+     "src": 48
+    },
+    {
+     "text": "Only seven reached help, thirty-three days later. All five women who kept going survived. Most of the men didn't.",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "text",
+        "text": "33 DAYS",
+        "fs": 54,
+        "y": 300,
+        "at": 0,
+        "c": "#e8c14a"
+       },
+       {
+        "k": "text",
+        "text": "7 MADE IT",
+        "fs": 44,
+        "y": 390,
+        "at": 0.6
+       }
+      ],
+      "color": "#1e2a3a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "But on December sixteenth, nobody knew that. They just tied on their snowshoes and walked out,",
+     "prompt": null,
+     "src": 0
+    }
+   ]
+  },
+  {
+   "label": "SHORTCUT",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+4%",
+   "title": "This Shortcut Was 125 Miles Longer and Trapped the Donner Party #Shorts",
+   "description": "July 1846: at Fort Bridger the Donner Party chose Lansford Hastings' untested shortcut. It added about 125 miles and nearly a month, and they reached the Sierra Nevada as the snow began. Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #POV #DonnerParty #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "a shortcut.",
+     "prompt": null,
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,620) scale(0.68)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-10\" y=\"-320\" width=\"20\" height=\"320\" fill=\"#7a4e2d\"/><path d=\"M0 -300 L240 -300 L280 -268 L240 -236 L0 -236Z\" fill=\"#c8a060\"/><path d=\"M0 -210 L-240 -210 L-280 -178 L-240 -146 L0 -146Z\" fill=\"#c8a060\"/><text x=\"128\" y=\"-257\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"bold\" fill=\"#1a1a1a\" stroke=\"none\">SHORTCUT</text><text x=\"-130\" y=\"-167\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"bold\" fill=\"#1a1a1a\" stroke=\"none\">OLD TRAIL</text></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "SHORTCUT?",
+        "fs": 50,
+        "y": 150,
+        "at": 0,
+        "c": "#e8c14a"
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "July 1846. Your wagon train has a choice: the old trail, or a new route no wagon has ever taken.",
+     "prompt": null,
+     "src": 11
+    },
+    {
+     "text": "A guidebook writer promises it'll save hundreds of miles. A mountain man warns you: never leave the trail.",
+     "prompt": null,
+     "src": 14
+    },
+    {
+     "text": "You take it. You cut your own road through mountains. A salt desert takes six days, not two.",
+     "prompt": null,
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><path d=\"M-20 462 Q300 452 640 460 Q980 468 1300 456 L1300 470 L-20 470Z\" fill=\"#8a8a96\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"-20\" y=\"468\" width=\"1320\" height=\"272\" fill=\"#f2efe6\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M60 520 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M130 580 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M60 640 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M210 520 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M280 580 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M210 640 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M360 520 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M430 580 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M360 640 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M510 520 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M580 580 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M510 640 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M660 520 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M730 580 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M660 640 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M810 520 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M880 580 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M810 640 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M960 520 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M1030 580 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M960 640 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M1110 520 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M1180 580 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M1110 640 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M1260 520 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M1330 580 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/><path d=\"M1260 640 l40 -10 l40 12 l-10 30 l-50 6Z\" fill=\"none\" stroke=\"#d8d2c2\" stroke-width=\"3\"/></g>"
+       },
+       {
+        "k": "p",
+        "role": "you57",
+        "x": 640,
+        "y": 650,
+        "s": 1.1,
+        "look": {
+         "coat": "#6a5a3a",
+         "hatc": "#4a3a2a",
+         "beard": 0,
+         "scarf": "#b8322a",
+         "hair": "#5a3a22"
+        },
+        "face": "worry"
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "The shortcut is about a hundred and twenty-five miles longer. You reach the Sierra Nevada just as the snow begins.",
+     "prompt": null,
+     "v": {
+      "bg": "andes",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,660) scale(0.7)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M150 -76 L260 -56\" stroke=\"#5a3a22\" stroke-width=\"11\"/><rect x=\"-160\" y=\"-140\" width=\"310\" height=\"70\" fill=\"#8a5a32\"/><path d=\"M-150 -140 Q-172 -280 -80 -272 L80 -272 Q172 -280 140 -140Z\" fill=\"#f3efe6\"/><path d=\"M-80 -272 L-92 -140 M0 -274 L0 -140 M80 -272 L82 -140\" stroke=\"#c8c0b0\" stroke-width=\"4\"/><circle cx=\"-100\" cy=\"-46\" r=\"46\" fill=\"none\" stroke-width=\"9\"/><path d=\"M-100 -46 L-60 -46\" stroke-width=\"4\"/><path d=\"M-100 -46 L-72 -18\" stroke-width=\"4\"/><path d=\"M-100 -46 L-100 -6\" stroke-width=\"4\"/><path d=\"M-100 -46 L-128 -18\" stroke-width=\"4\"/><path d=\"M-100 -46 L-140 -46\" stroke-width=\"4\"/><path d=\"M-100 -46 L-128 -74\" stroke-width=\"4\"/><path d=\"M-100 -46 L-100 -86\" stroke-width=\"4\"/><path d=\"M-100 -46 L-72 -74\" stroke-width=\"4\"/><circle cx=\"-100\" cy=\"-46\" r=\"9\" fill=\"#3a2a1c\"/><circle cx=\"95\" cy=\"-52\" r=\"52\" fill=\"none\" stroke-width=\"9\"/><path d=\"M95 -52 L141 -52\" stroke-width=\"4\"/><path d=\"M95 -52 L128 -19\" stroke-width=\"4\"/><path d=\"M95 -52 L95 -6\" stroke-width=\"4\"/><path d=\"M95 -52 L62 -19\" stroke-width=\"4\"/><path d=\"M95 -52 L49 -52\" stroke-width=\"4\"/><path d=\"M95 -52 L62 -85\" stroke-width=\"4\"/><path d=\"M95 -52 L95 -98\" stroke-width=\"4\"/><path d=\"M95 -52 L128 -85\" stroke-width=\"4\"/><circle cx=\"95\" cy=\"-52\" r=\"9\" fill=\"#3a2a1c\"/><path d=\"M-130 -262 Q0 -300 120 -262\" stroke=\"#ffffff\" stroke-width=\"18\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-200 6 Q-120 -50 0 -40 Q120 -56 220 6Z\" fill=\"#f4fafc\"/></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "+125 MILES",
+        "fs": 50,
+        "y": 160,
+        "at": 0,
+        "c": "#e8c14a"
+       }
+      ],
+      "time": "grey",
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "About half the Donner Party never came home. And it all began with",
+     "prompt": null,
+     "src": 37
+    }
+   ]
+  },
+  {
+   "label": "THE DOLL",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+4%",
+   "title": "Found in an 8-Year-Old's Dress: The Doll That Survived the Donner Party #Shorts",
+   "description": "Winter 1846-47: eight-year-old Patty Reed was trapped with the Donner Party in the Sierra Nevada. Only near safety did her family see the tiny wooden doll she had hidden all winter. Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #POV #DonnerParty #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "hidden in her dress.",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,520) scale(1.2)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-30 -6 L-38 30 M30 -6 L38 30\" stroke=\"#d8b890\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M-56 0 L-70 -120 L70 -120 L56 0Z\" fill=\"#2f5d8c\"/><path d=\"M-70 -120 L70 -120\" stroke=\"#f3efe6\" stroke-width=\"6\"/><path d=\"M-64 -112 L-100 -50 M64 -112 L100 -50\" stroke=\"#d8b890\" stroke-width=\"14\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"-166\" r=\"46\" fill=\"#e8c8a0\"/><path d=\"M-46 -170 Q-46 -218 0 -218 Q46 -218 46 -170 Q30 -196 0 -196 Q-30 -196 -46 -170Z\" fill=\"#2a2018\"/><circle cx=\"-16\" cy=\"-164\" r=\"5\" fill=\"#1a1a1a\"/><circle cx=\"16\" cy=\"-164\" r=\"5\" fill=\"#1a1a1a\"/><path d=\"M-10 -144 Q0 -138 10 -144\" fill=\"none\" stroke-width=\"3\"/><circle cx=\"-26\" cy=\"-150\" r=\"7\" fill=\"#e89a8a\" stroke=\"none\"/><circle cx=\"26\" cy=\"-150\" r=\"7\" fill=\"#e89a8a\" stroke=\"none\"/></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "HIDDEN",
+        "fs": 52,
+        "y": 140,
+        "at": 0,
+        "c": "#e8c14a"
+       }
+      ],
+      "color": "#3a2a22",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Winter 1846. Patty Reed is eight years old, trapped with the Donner Party in the snow of the Sierra Nevada.",
+     "prompt": null,
+     "src": 44,
+     "fx": 780
+    },
+    {
+     "text": "When rescuers come, she's too weak to cross the pass and is sent back. She tells her mother: if you never see me again, do the best you can.",
+     "prompt": null,
+     "src": 69
+    },
+    {
+     "text": "Days later, her own father reaches the cabins with the next rescue party. She's alive.",
+     "prompt": null,
+     "src": 71,
+     "fx": 800
+    },
+    {
+     "text": "Today it's in a museum at Sutter's Fort. A wooden doll, smaller than your hand, that she kept all winter,",
+     "prompt": null,
+     "src": 76
+    }
+   ]
+  },
+  {
+   "label": "LASCAUX",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+6%",
+   "style": "cartoon",
+   "title": "Found by 4 Teenagers: A Cave Painted 17,000 Years Ago #Shorts",
+   "description": "September 1940: four teenagers in the south of France slid down a hole on a wooded hill and found Lascaux, a cave covered in paintings about 17,000 years old. Newest long video: {LONG_URL}\n\nAnimated story based on historical accounts. Sources: French Ministry of Culture (archeologie.culture.gouv.fr/lascaux); World History Encyclopedia.\n\n#History #Lascaux #Archaeology #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "about seventeen thousand years old.",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#2a1e16\"/><path d=\"M-20 120 Q300 40 640 70 Q980 40 1300 130 L1300 560 Q960 620 640 600 Q300 620 -20 560Z\" fill=\"#c8a878\" stroke=\"#1a1a1a\" stroke-width=\"6\"/><path d=\"M80 200 Q300 150 520 190 M700 170 Q950 140 1180 210\" stroke=\"#b8946a\" stroke-width=\"8\" fill=\"none\"/><g transform=\"translate(330,300) scale(1)\"><g fill=\"#b8322a\" stroke=\"none\"><ellipse cx=\"0\" cy=\"0\" rx=\"120\" ry=\"48\"/><path d=\"M90 -30 Q140 -70 170 -50 L176 -24 Q150 -20 120 10Z\"/><path d=\"M150 -60 Q160 -110 200 -110 M160 -58 Q190 -90 220 -80\" stroke=\"#b8322a\" stroke-width=\"9\" fill=\"none\"/><path d=\"M-80 30 L-90 100 M-40 36 L-44 100 M50 36 L56 100 M90 30 L100 100\" stroke=\"#b8322a\" stroke-width=\"16\"/></g></g><g transform=\"translate(760,260) scale(1)\"><g fill=\"#2a1a12\" stroke=\"none\"><ellipse cx=\"0\" cy=\"0\" rx=\"90\" ry=\"38\"/><path d=\"M66 -22 Q108 -74 138 -62 L148 -40 Q118 -40 92 4Z\"/><path d=\"M-90 -10 Q-120 0 -128 40\" stroke=\"#2a1a12\" stroke-width=\"10\" fill=\"none\"/><path d=\"M-60 22 L-70 84 M-30 26 L-35 84 M40 26 L45 84 M65 22 L75 84\" stroke=\"#2a1a12\" stroke-width=\"12\"/></g></g><g transform=\"translate(1040,380) scale(0.8)\"><g fill=\"#8a4a22\" stroke=\"none\"><ellipse cx=\"0\" cy=\"0\" rx=\"90\" ry=\"38\"/><path d=\"M66 -22 Q108 -74 138 -62 L148 -40 Q118 -40 92 4Z\"/><path d=\"M-90 -10 Q-120 0 -128 40\" stroke=\"#8a4a22\" stroke-width=\"10\" fill=\"none\"/><path d=\"M-60 22 L-70 84 M-30 26 L-35 84 M40 26 L45 84 M65 22 L75 84\" stroke=\"#8a4a22\" stroke-width=\"12\"/></g></g><g transform=\"translate(600,430) scale(0.7)\"><g fill=\"#2a1a12\" stroke=\"none\"><ellipse cx=\"0\" cy=\"0\" rx=\"120\" ry=\"48\"/><path d=\"M90 -30 Q140 -70 170 -50 L176 -24 Q150 -20 120 10Z\"/><path d=\"M150 -60 Q160 -110 200 -110 M160 -58 Q190 -90 220 -80\" stroke=\"#2a1a12\" stroke-width=\"9\" fill=\"none\"/><path d=\"M-80 30 L-90 100 M-40 36 L-44 100 M50 36 L56 100 M90 30 L100 100\" stroke=\"#2a1a12\" stroke-width=\"16\"/></g></g><rect y=\"600\" width=\"1280\" height=\"120\" fill=\"#3a2a1e\"/></g>"
+       },
+       {
+        "k": "text",
+        "text": "17,000 YEARS",
+        "fs": 42,
+        "y": 140,
+        "at": 0,
+        "c": "#e8c14a"
+       }
+      ],
+      "color": "#2a1e16",
+      "focus": 640
+     }
+    },
+    {
+     "text": "1940, southern France. A teenager, Marcel Ravidat, finds a hole on a wooded hill. The story goes, his dog found it first.",
+     "prompt": null,
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "tree",
+        "x": 180,
+        "y": 600,
+        "s": 1.1
+       },
+       {
+        "k": "tree",
+        "x": 1120,
+        "y": 600,
+        "s": 1
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(680,620) scale(0.7)\"><ellipse cx=\"0\" cy=\"0\" rx=\"90\" ry=\"40\" fill=\"#1a1410\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M-120 10 Q-60 -40 0 -46 Q70 -40 120 10\" stroke=\"#5a4a2a\" stroke-width=\"10\" fill=\"none\"/></g>"
+       },
+       {
+        "k": "p",
+        "role": "modern",
+        "x": 530,
+        "y": 650,
+        "s": 0.9,
+        "look": {
+         "coat": "#5a4a3a",
+         "hair": "#3a2a1c"
+        },
+        "face": "look",
+        "pose": "point"
+       },
+       {
+        "k": "dog",
+        "x": 790,
+        "y": 650,
+        "s": 0.45,
+        "c": "#e8e0d0"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "SEPT 1940",
+       "MONTIGNAC, FRANCE"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "He comes back with three friends. They widen it, and slide down into the dark.",
+     "prompt": null,
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "tree",
+        "x": 180,
+        "y": 600,
+        "s": 1.1
+       },
+       {
+        "k": "tree",
+        "x": 1120,
+        "y": 600,
+        "s": 1
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,620) scale(0.7)\"><ellipse cx=\"0\" cy=\"0\" rx=\"90\" ry=\"40\" fill=\"#1a1410\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M-120 10 Q-60 -40 0 -46 Q70 -40 120 10\" stroke=\"#5a4a2a\" stroke-width=\"10\" fill=\"none\"/></g>"
+       },
+       {
+        "k": "p",
+        "role": "modern",
+        "x": 530,
+        "y": 650,
+        "s": 0.85,
+        "look": {
+         "coat": "#5a4a3a",
+         "hair": "#3a2a1c"
+        },
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "modern",
+        "x": 760,
+        "y": 650,
+        "s": 0.8,
+        "look": {
+         "coat": "#3a4a6a",
+         "hair": "#6b4a2a"
+        },
+        "face": "worry"
+       }
+      ],
+      "time": "dusk",
+      "focus": 640
+     }
+    },
+    {
+     "text": "By lamplight, they see them. Horses, bulls and deer, painted across the walls, some longer than a car.",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#2a1e16\"/><path d=\"M-20 120 Q300 40 640 70 Q980 40 1300 130 L1300 560 Q960 620 640 600 Q300 620 -20 560Z\" fill=\"#c8a878\" stroke=\"#1a1a1a\" stroke-width=\"6\"/><path d=\"M80 200 Q300 150 520 190 M700 170 Q950 140 1180 210\" stroke=\"#b8946a\" stroke-width=\"8\" fill=\"none\"/><g transform=\"translate(330,300) scale(1)\"><g fill=\"#b8322a\" stroke=\"none\"><ellipse cx=\"0\" cy=\"0\" rx=\"120\" ry=\"48\"/><path d=\"M90 -30 Q140 -70 170 -50 L176 -24 Q150 -20 120 10Z\"/><path d=\"M150 -60 Q160 -110 200 -110 M160 -58 Q190 -90 220 -80\" stroke=\"#b8322a\" stroke-width=\"9\" fill=\"none\"/><path d=\"M-80 30 L-90 100 M-40 36 L-44 100 M50 36 L56 100 M90 30 L100 100\" stroke=\"#b8322a\" stroke-width=\"16\"/></g></g><g transform=\"translate(760,260) scale(1)\"><g fill=\"#2a1a12\" stroke=\"none\"><ellipse cx=\"0\" cy=\"0\" rx=\"90\" ry=\"38\"/><path d=\"M66 -22 Q108 -74 138 -62 L148 -40 Q118 -40 92 4Z\"/><path d=\"M-90 -10 Q-120 0 -128 40\" stroke=\"#2a1a12\" stroke-width=\"10\" fill=\"none\"/><path d=\"M-60 22 L-70 84 M-30 26 L-35 84 M40 26 L45 84 M65 22 L75 84\" stroke=\"#2a1a12\" stroke-width=\"12\"/></g></g><g transform=\"translate(1040,380) scale(0.8)\"><g fill=\"#8a4a22\" stroke=\"none\"><ellipse cx=\"0\" cy=\"0\" rx=\"90\" ry=\"38\"/><path d=\"M66 -22 Q108 -74 138 -62 L148 -40 Q118 -40 92 4Z\"/><path d=\"M-90 -10 Q-120 0 -128 40\" stroke=\"#8a4a22\" stroke-width=\"10\" fill=\"none\"/><path d=\"M-60 22 L-70 84 M-30 26 L-35 84 M40 26 L45 84 M65 22 L75 84\" stroke=\"#8a4a22\" stroke-width=\"12\"/></g></g><g transform=\"translate(600,430) scale(0.7)\"><g fill=\"#2a1a12\" stroke=\"none\"><ellipse cx=\"0\" cy=\"0\" rx=\"120\" ry=\"48\"/><path d=\"M90 -30 Q140 -70 170 -50 L176 -24 Q150 -20 120 10Z\"/><path d=\"M150 -60 Q160 -110 200 -110 M160 -58 Q190 -90 220 -80\" stroke=\"#2a1a12\" stroke-width=\"9\" fill=\"none\"/><path d=\"M-80 30 L-90 100 M-40 36 L-44 100 M50 36 L56 100 M90 30 L100 100\" stroke=\"#2a1a12\" stroke-width=\"16\"/></g></g><rect y=\"600\" width=\"1280\" height=\"120\" fill=\"#3a2a1e\"/></g>"
+       },
+       {
+        "k": "p",
+        "role": "modern",
+        "x": 860,
+        "y": 650,
+        "s": 0.8,
+        "look": {
+         "coat": "#5a4a3a",
+         "hair": "#3a2a1c"
+        },
+        "face": "shock"
+       },
+       {
+        "k": "lantern",
+        "x": 770,
+        "y": 520,
+        "s": 1
+       }
+      ],
+      "color": "#2a1e16",
+      "focus": 760
+     }
+    },
+    {
+     "text": "Experts come running. It's Lascaux, one of the greatest painted caves ever found.",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#2a1e16\"/><path d=\"M-20 120 Q300 40 640 70 Q980 40 1300 130 L1300 560 Q960 620 640 600 Q300 620 -20 560Z\" fill=\"#c8a878\" stroke=\"#1a1a1a\" stroke-width=\"6\"/><path d=\"M80 200 Q300 150 520 190 M700 170 Q950 140 1180 210\" stroke=\"#b8946a\" stroke-width=\"8\" fill=\"none\"/><g transform=\"translate(330,300) scale(1)\"><g fill=\"#b8322a\" stroke=\"none\"><ellipse cx=\"0\" cy=\"0\" rx=\"120\" ry=\"48\"/><path d=\"M90 -30 Q140 -70 170 -50 L176 -24 Q150 -20 120 10Z\"/><path d=\"M150 -60 Q160 -110 200 -110 M160 -58 Q190 -90 220 -80\" stroke=\"#b8322a\" stroke-width=\"9\" fill=\"none\"/><path d=\"M-80 30 L-90 100 M-40 36 L-44 100 M50 36 L56 100 M90 30 L100 100\" stroke=\"#b8322a\" stroke-width=\"16\"/></g></g><g transform=\"translate(760,260) scale(1)\"><g fill=\"#2a1a12\" stroke=\"none\"><ellipse cx=\"0\" cy=\"0\" rx=\"90\" ry=\"38\"/><path d=\"M66 -22 Q108 -74 138 -62 L148 -40 Q118 -40 92 4Z\"/><path d=\"M-90 -10 Q-120 0 -128 40\" stroke=\"#2a1a12\" stroke-width=\"10\" fill=\"none\"/><path d=\"M-60 22 L-70 84 M-30 26 L-35 84 M40 26 L45 84 M65 22 L75 84\" stroke=\"#2a1a12\" stroke-width=\"12\"/></g></g><g transform=\"translate(1040,380) scale(0.8)\"><g fill=\"#8a4a22\" stroke=\"none\"><ellipse cx=\"0\" cy=\"0\" rx=\"90\" ry=\"38\"/><path d=\"M66 -22 Q108 -74 138 -62 L148 -40 Q118 -40 92 4Z\"/><path d=\"M-90 -10 Q-120 0 -128 40\" stroke=\"#8a4a22\" stroke-width=\"10\" fill=\"none\"/><path d=\"M-60 22 L-70 84 M-30 26 L-35 84 M40 26 L45 84 M65 22 L75 84\" stroke=\"#8a4a22\" stroke-width=\"12\"/></g></g><g transform=\"translate(600,430) scale(0.7)\"><g fill=\"#2a1a12\" stroke=\"none\"><ellipse cx=\"0\" cy=\"0\" rx=\"120\" ry=\"48\"/><path d=\"M90 -30 Q140 -70 170 -50 L176 -24 Q150 -20 120 10Z\"/><path d=\"M150 -60 Q160 -110 200 -110 M160 -58 Q190 -90 220 -80\" stroke=\"#2a1a12\" stroke-width=\"9\" fill=\"none\"/><path d=\"M-80 30 L-90 100 M-40 36 L-44 100 M50 36 L56 100 M90 30 L100 100\" stroke=\"#2a1a12\" stroke-width=\"16\"/></g></g><rect y=\"600\" width=\"1280\" height=\"120\" fill=\"#3a2a1e\"/></g>"
+       },
+       {
+        "k": "p",
+        "role": "prof",
+        "x": 560,
+        "y": 650,
+        "s": 1,
+        "look": {
+         "coat": "#3a3a42",
+         "hair": "#6a6a6a"
+        },
+        "face": "shock"
+       },
+       {
+        "k": "p",
+        "role": "modern",
+        "x": 750,
+        "y": 650,
+        "s": 0.8,
+        "look": {
+         "coat": "#3a4a6a",
+         "hair": "#6b4a2a"
+        },
+        "face": "happy"
+       }
+      ],
+      "color": "#2a1e16",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Four boys had walked into an art gallery",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#2a1e16\"/><path d=\"M-20 120 Q300 40 640 70 Q980 40 1300 130 L1300 560 Q960 620 640 600 Q300 620 -20 560Z\" fill=\"#c8a878\" stroke=\"#1a1a1a\" stroke-width=\"6\"/><path d=\"M80 200 Q300 150 520 190 M700 170 Q950 140 1180 210\" stroke=\"#b8946a\" stroke-width=\"8\" fill=\"none\"/><g transform=\"translate(330,300) scale(1)\"><g fill=\"#b8322a\" stroke=\"none\"><ellipse cx=\"0\" cy=\"0\" rx=\"120\" ry=\"48\"/><path d=\"M90 -30 Q140 -70 170 -50 L176 -24 Q150 -20 120 10Z\"/><path d=\"M150 -60 Q160 -110 200 -110 M160 -58 Q190 -90 220 -80\" stroke=\"#b8322a\" stroke-width=\"9\" fill=\"none\"/><path d=\"M-80 30 L-90 100 M-40 36 L-44 100 M50 36 L56 100 M90 30 L100 100\" stroke=\"#b8322a\" stroke-width=\"16\"/></g></g><g transform=\"translate(760,260) scale(1)\"><g fill=\"#2a1a12\" stroke=\"none\"><ellipse cx=\"0\" cy=\"0\" rx=\"90\" ry=\"38\"/><path d=\"M66 -22 Q108 -74 138 -62 L148 -40 Q118 -40 92 4Z\"/><path d=\"M-90 -10 Q-120 0 -128 40\" stroke=\"#2a1a12\" stroke-width=\"10\" fill=\"none\"/><path d=\"M-60 22 L-70 84 M-30 26 L-35 84 M40 26 L45 84 M65 22 L75 84\" stroke=\"#2a1a12\" stroke-width=\"12\"/></g></g><g transform=\"translate(1040,380) scale(0.8)\"><g fill=\"#8a4a22\" stroke=\"none\"><ellipse cx=\"0\" cy=\"0\" rx=\"90\" ry=\"38\"/><path d=\"M66 -22 Q108 -74 138 -62 L148 -40 Q118 -40 92 4Z\"/><path d=\"M-90 -10 Q-120 0 -128 40\" stroke=\"#8a4a22\" stroke-width=\"10\" fill=\"none\"/><path d=\"M-60 22 L-70 84 M-30 26 L-35 84 M40 26 L45 84 M65 22 L75 84\" stroke=\"#8a4a22\" stroke-width=\"12\"/></g></g><g transform=\"translate(600,430) scale(0.7)\"><g fill=\"#2a1a12\" stroke=\"none\"><ellipse cx=\"0\" cy=\"0\" rx=\"120\" ry=\"48\"/><path d=\"M90 -30 Q140 -70 170 -50 L176 -24 Q150 -20 120 10Z\"/><path d=\"M150 -60 Q160 -110 200 -110 M160 -58 Q190 -90 220 -80\" stroke=\"#2a1a12\" stroke-width=\"9\" fill=\"none\"/><path d=\"M-80 30 L-90 100 M-40 36 L-44 100 M50 36 L56 100 M90 30 L100 100\" stroke=\"#2a1a12\" stroke-width=\"16\"/></g></g><rect y=\"600\" width=\"1280\" height=\"120\" fill=\"#3a2a1e\"/></g>"
+       }
+      ],
+      "color": "#2a1e16",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "label": "7 MULES",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+6%",
+   "title": "He Was Safe in California. He Went Back for the Donner Party With 7 Mules #Shorts",
+   "description": "Fall 1846: Charles Stanton reached safety at Sutter's Fort, then went back over the Sierra Nevada with seven mules of food and two Miwok guides to save the Donner Party. Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #POV #DonnerParty #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "with seven mules.",
+     "prompt": null,
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(450.0,650) scale(0.75)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-55 0 L-52 -66 M-28 0 L-28 -66 M38 0 L36 -66 M62 0 L58 -66\" stroke-width=\"11\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-92\" rx=\"84\" ry=\"42\" fill=\"#7a5a3a\"/><path d=\"M58 -112 L92 -168 L118 -176 L150 -150 L140 -134 L110 -138 L88 -100Z\" fill=\"#7a5a3a\"/><path d=\"M96 -170 L84 -214 L104 -176 M108 -174 L112 -218 L118 -178\" fill=\"#7a5a3a\"/><circle cx=\"126\" cy=\"-158\" r=\"4\" fill=\"#1a1a1a\"/><rect x=\"-70\" y=\"-160\" width=\"56\" height=\"46\" fill=\"#c8b48a\"/><rect x=\"-4\" y=\"-156\" width=\"56\" height=\"42\" fill=\"#b89a6a\"/><path d=\"M-84 -100 q-26 20 -20 62\" stroke-width=\"7\" fill=\"none\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(607.5,650) scale(0.75)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-55 0 L-52 -66 M-28 0 L-28 -66 M38 0 L36 -66 M62 0 L58 -66\" stroke-width=\"11\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-92\" rx=\"84\" ry=\"42\" fill=\"#7a5a3a\"/><path d=\"M58 -112 L92 -168 L118 -176 L150 -150 L140 -134 L110 -138 L88 -100Z\" fill=\"#7a5a3a\"/><path d=\"M96 -170 L84 -214 L104 -176 M108 -174 L112 -218 L118 -178\" fill=\"#7a5a3a\"/><circle cx=\"126\" cy=\"-158\" r=\"4\" fill=\"#1a1a1a\"/><rect x=\"-70\" y=\"-160\" width=\"56\" height=\"46\" fill=\"#c8b48a\"/><rect x=\"-4\" y=\"-156\" width=\"56\" height=\"42\" fill=\"#b89a6a\"/><path d=\"M-84 -100 q-26 20 -20 62\" stroke-width=\"7\" fill=\"none\"/></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "7 MULES",
+        "fs": 54,
+        "y": 150,
+        "at": 0,
+        "c": "#e8c14a"
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Fall 1846. Charles Stanton, a bachelor, rides ahead of the Donner Party to California.",
+     "prompt": null,
+     "src": 29
+    },
+    {
+     "text": "He's safe at Sutter's Fort. He could stay. Instead, he turns around, with food and two Miwok guides.",
+     "prompt": null,
+     "src": 31
+    },
+    {
+     "text": "In December, he joins the snowshoe party walking out for help. The glare off the snow blinds him.",
+     "prompt": null,
+     "src": 50
+    },
+    {
+     "text": "One morning he sits by the fire and says: I am coming soon. He never catches up.",
+     "prompt": null,
+     "src": 51
+    },
+    {
+     "text": "He died for people who weren't even his family. He had come back for them",
+     "prompt": null,
+     "src": 31
+    }
+   ]
+  },
+  {
+   "label": "CHRISTMAS",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+4%",
+   "title": "Your Christmas Dinner Is a 2-Inch Cube of Pork, Donner Party 1846 #Shorts",
+   "description": "Christmas Day 1846: trapped with the Donner Party, Margaret Reed brought out food she had hidden all winter: beans, rice, dried apples, tripe and a two-inch cube of pork. Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #POV #DonnerParty #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "two inches wide.",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(450,420) scale(1.3)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><ellipse cx=\"0\" cy=\"0\" rx=\"270\" ry=\"92\" fill=\"#d8d2c4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"210\" ry=\"66\" fill=\"#efeae0\" stroke-width=\"3\"/><ellipse cx=\"-150\" cy=\"-14\" rx=\"9\" ry=\"6\" fill=\"#e6dcc0\" stroke-width=\"2\"/><ellipse cx=\"-134\" cy=\"-14\" rx=\"9\" ry=\"6\" fill=\"#e6dcc0\" stroke-width=\"2\"/><ellipse cx=\"-118\" cy=\"-14\" rx=\"9\" ry=\"6\" fill=\"#e6dcc0\" stroke-width=\"2\"/><ellipse cx=\"-102\" cy=\"-14\" rx=\"9\" ry=\"6\" fill=\"#e6dcc0\" stroke-width=\"2\"/><ellipse cx=\"-150\" cy=\"-2\" rx=\"9\" ry=\"6\" fill=\"#e6dcc0\" stroke-width=\"2\"/><ellipse cx=\"-134\" cy=\"-2\" rx=\"9\" ry=\"6\" fill=\"#e6dcc0\" stroke-width=\"2\"/><ellipse cx=\"-118\" cy=\"-2\" rx=\"9\" ry=\"6\" fill=\"#e6dcc0\" stroke-width=\"2\"/><ellipse cx=\"-102\" cy=\"-2\" rx=\"9\" ry=\"6\" fill=\"#e6dcc0\" stroke-width=\"2\"/><ellipse cx=\"-150\" cy=\"10\" rx=\"9\" ry=\"6\" fill=\"#e6dcc0\" stroke-width=\"2\"/><ellipse cx=\"-134\" cy=\"10\" rx=\"9\" ry=\"6\" fill=\"#e6dcc0\" stroke-width=\"2\"/><ellipse cx=\"-118\" cy=\"10\" rx=\"9\" ry=\"6\" fill=\"#e6dcc0\" stroke-width=\"2\"/><ellipse cx=\"-102\" cy=\"10\" rx=\"9\" ry=\"6\" fill=\"#e6dcc0\" stroke-width=\"2\"/><ellipse cx=\"-60\" cy=\"20\" rx=\"5\" ry=\"3\" fill=\"#ffffff\" stroke-width=\"1.5\"/><ellipse cx=\"-50\" cy=\"20\" rx=\"5\" ry=\"3\" fill=\"#ffffff\" stroke-width=\"1.5\"/><ellipse cx=\"-40\" cy=\"20\" rx=\"5\" ry=\"3\" fill=\"#ffffff\" stroke-width=\"1.5\"/><ellipse cx=\"-30\" cy=\"20\" rx=\"5\" ry=\"3\" fill=\"#ffffff\" stroke-width=\"1.5\"/><ellipse cx=\"-20\" cy=\"20\" rx=\"5\" ry=\"3\" fill=\"#ffffff\" stroke-width=\"1.5\"/><ellipse cx=\"-60\" cy=\"28\" rx=\"5\" ry=\"3\" fill=\"#ffffff\" stroke-width=\"1.5\"/><ellipse cx=\"-50\" cy=\"28\" rx=\"5\" ry=\"3\" fill=\"#ffffff\" stroke-width=\"1.5\"/><ellipse cx=\"-40\" cy=\"28\" rx=\"5\" ry=\"3\" fill=\"#ffffff\" stroke-width=\"1.5\"/><ellipse cx=\"-30\" cy=\"28\" rx=\"5\" ry=\"3\" fill=\"#ffffff\" stroke-width=\"1.5\"/><ellipse cx=\"-20\" cy=\"28\" rx=\"5\" ry=\"3\" fill=\"#ffffff\" stroke-width=\"1.5\"/><ellipse cx=\"-60\" cy=\"36\" rx=\"5\" ry=\"3\" fill=\"#ffffff\" stroke-width=\"1.5\"/><ellipse cx=\"-50\" cy=\"36\" rx=\"5\" ry=\"3\" fill=\"#ffffff\" stroke-width=\"1.5\"/><ellipse cx=\"-40\" cy=\"36\" rx=\"5\" ry=\"3\" fill=\"#ffffff\" stroke-width=\"1.5\"/><ellipse cx=\"-30\" cy=\"36\" rx=\"5\" ry=\"3\" fill=\"#ffffff\" stroke-width=\"1.5\"/><ellipse cx=\"-20\" cy=\"36\" rx=\"5\" ry=\"3\" fill=\"#ffffff\" stroke-width=\"1.5\"/><path d=\"M70 -30 q14 16 0 32 q8 -16 0 -32Z\" fill=\"#c8862a\" stroke-width=\"2\"/><path d=\"M96 -30 q14 16 0 32 q8 -16 0 -32Z\" fill=\"#c8862a\" stroke-width=\"2\"/><path d=\"M122 -30 q14 16 0 32 q8 -16 0 -32Z\" fill=\"#c8862a\" stroke-width=\"2\"/><path d=\"M148 -30 q14 16 0 32 q8 -16 0 -32Z\" fill=\"#c8862a\" stroke-width=\"2\"/><g transform=\"translate(150,-6)\"><path d=\"M-26 -10 L10 -10 L26 -26 L-10 -26Z\" fill=\"#f6e2d4\"/><rect x=\"-26\" y=\"-10\" width=\"36\" height=\"36\" fill=\"#f0d0c0\"/><path d=\"M10 -10 L26 -26 L26 10 L10 26Z\" fill=\"#d8b0a0\"/></g><path d=\"M-30 -40 q30 -14 50 6 q-20 10 -50 -6Z\" fill=\"#e8dcc8\" stroke-width=\"2\"/></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "2 INCHES",
+        "fs": 54,
+        "y": 150,
+        "at": 0,
+        "c": "#e8c14a"
+       }
+      ],
+      "color": "#3a2a22",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Christmas Day, 1846. You're trapped in a snowed-in cabin with the Donner Party. For weeks, you've eaten boiled cowhide.",
+     "prompt": null,
+     "src": 59
+    },
+    {
+     "text": "Then Margaret Reed pulls out food she's hidden all winter. A teacup of white beans. Half a cup of rice. Dried apples.",
+     "prompt": null,
+     "src": 60,
+     "fx": 520
+    },
+    {
+     "text": "She tells her children: eat slowly. Next door, Patrick Breen writes: the prospect is appalling, but hope in God.",
+     "prompt": null,
+     "src": 62
+    },
+    {
+     "text": "The Reeds didn't lose a single person that winter. And their Christmas treat was a cube of pork,",
+     "prompt": null,
+     "src": 61
+    }
+   ]
+  }
+ ]
+}

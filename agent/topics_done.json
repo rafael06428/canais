@@ -1144,5 +1144,70 @@
   "pending": [],
   "copied_formula": "No 3-10-day winner with 500+ -> analyst rule 3 discovery mechanism (Terracotta Army standalone)",
   "research_next": "agent/research/donner-party-1846.md"
+ },
+ {
+  "date": "2026-12-16",
+  "slug": "donner-party-1846",
+  "title": "Trapped With the Donner Party, 1846: Would You Have Survived?",
+  "long_url": "https://youtu.be/iAEC8HxSVM8",
+  "thumb_test": true,
+  "thumb_text": "DONNER PARTY 22 FT OF SNOW",
+  "subtitles": "published",
+  "pinned_comment": true,
+  "source": "analyst queue 2026-12-13 (180th anniversary of the Forlorn Hope, 16 Dec 1846); research notes agent/research/donner-party-1846.md",
+  "shorts": [
+   {
+    "title": "You Have 6 Days of Food to Cross the Sierra Nevada in Winter, 1846",
+    "url": "https://youtube.com/shorts/qfbrufi8bXs",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-16 14:00",
+    "related_video": true
+   },
+   {
+    "title": "This Shortcut Was 125 Miles Longer and Trapped the Donner Party",
+    "url": "https://youtube.com/shorts/hw22n77IofI",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-16 17:30",
+    "related_video": true
+   },
+   {
+    "title": "Found in an 8-Year-Old's Dress: The Doll That Survived the Donner Party",
+    "url": "https://youtube.com/shorts/daipVKqTwa4",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-16 21:00",
+    "related_video": true
+   },
+   {
+    "title": "Found by 4 Teenagers: A Cave Painted 17,000 Years Ago",
+    "url": "https://youtube.com/shorts/rdgF9ZrEL4Q",
+    "style": "cartoon",
+    "kind": "standalone",
+    "publish_at": "2026-12-17 00:30",
+    "related_video": true,
+    "story": "Lascaux, Sept 1940: Marcel Ravidat (18) found a hole near Montignac (legend: his dog Robot found it first), came back on 12 Sept with 3 friends; ~17,000-year-old paintings; closed to the public to protect it",
+    "copied_formula": "analyst rule 3 (2026-12-13): discovery 'Found by [ordinary people]: [famous thing] [N] years' (no 3-10-day-old Short had 500+)"
+   },
+   {
+    "title": "He Was Safe in California. He Went Back for the Donner Party With 7 Mules",
+    "url": "https://youtube.com/shorts/1XcT54eVAyc",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-17 04:00",
+    "related_video": true
+   },
+   {
+    "title": "Your Christmas Dinner Is a 2-Inch Cube of Pork, Donner Party 1846",
+    "url": "https://youtube.com/shorts/NlWSDhwIaB8",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-17 07:30",
+    "related_video": true,
+    "copied_formula": "famous anchor (Christmas, Donner Party) + exact number"
+   }
+  ],
+  "pending": []
  }
 ]
