@@ -1,0 +1,10 @@
+Qualquer áudio ou vídeo vira texto — de graça e sem sair do seu computador. 🎙️➡️📝
+
+O Whisper (IA de transcrição da OpenAI) é código aberto.
+Sem terminal: o app Buzz (Windows, Mac e Linux) transcreve no seu PC e exporta TXT, SRT ou VTT.
+Com terminal: whisper video.mp4 --model turbo --language pt
+Revise nomes e palavras raras antes de usar.
+
+Qual áudio você transcreveria primeiro: aula, reunião ou entrevista?
+
+#inteligenciaartificial #ia #whisper #transcricao #produtividade
