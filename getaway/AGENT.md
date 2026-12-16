@@ -265,3 +265,11 @@ AI line, 3 hashtags (#Shorts #TrueCrime #<Topic>).
   world-atlas (`episodes/2026-12-15-banco-central-fortaleza/map_gen.mjs`, horizontal BRH + vertical BRV), tunnel cross-sections `TUNB()` (16:9) and
   `TUNV()` (vertical, shorts/vert.js), icons R$50 note/stack, grass shop, cap, jackhammer, diamond disc, pulley, drum, car carrier, mole, armadillo, bell.
   Long 8:24 rendered in ~25 min at 2 workers with 3 Shorts in parallel. Page = build_page.sh (GTR head + Antwerp icons + map.js + scenes + tail).
+- 2026-12-16 (Flannan Isles run): all 5 scheduled on the first try (gcPrep -> screenshot -> gcFinish, same tab, next item via Criar > Enviar vídeos). Question
+  comment posted and pinned on the Banco Central long at ~8:15, Studio switched back right after; uploads ~8:55-9:05. Took Flannan Isles (mystery) before
+  Victor Lustig and the heists (analyst rule 2). The cartoon style test ended 12-15, so the D+1 12:00 POV was native motion (AGENT rule). Analyst 12-13 rules
+  (in project doc claude/analista/2026-12-13.md, not delivered to the repo): case name in the first 3 words of titles, re-cut titled with the real quote + case name:
+  followed. Icons (lighthouse with beam `I.lh(h,id)` + `beam()`, coat, boots, slate, rocket, lens, book, chair, plate, steamer, flagpole, register), schematic
+  Lewis map `HMAP()` and Eilean Mor cross-section `ISLE()` with animated `wave()` are in `episodes/2026-12-16-flannan-isles-1900/scenes_long.js`
+  (vertical `ISLEV()` = the 16:9 SVG scaled .5625 in shorts/flv.js). Shorts common.js lacks I.rain/door/wave/person: flv.js adds them as fallbacks.
+  Long 8:12 rendered in ~27 min at 2 workers with 3 Shorts rendering in sequence alongside.
