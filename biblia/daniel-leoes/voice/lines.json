@@ -1,0 +1,115 @@
+[
+ {
+  "id": "01",
+  "say": "Trinta dias. Quem orasse a qualquer deus ou homem, além do rei, seria lançado na cova dos leões.",
+  "sub": [
+   "30 dias.",
+   "Quem orasse a qualquer deus ou homem, além do rei,",
+   "seria lançado na cova dos leões."
+  ],
+  "gap": 0.5
+ },
+ {
+  "id": "02",
+  "say": "Era uma armadilha. Os príncipes não acharam nenhuma falta em Daniel. Então usaram contra ele a lei do seu Deus.",
+  "sub": [
+   "Era uma armadilha.",
+   "Os príncipes não acharam nenhuma falta em Daniel.",
+   "Então usaram contra ele a lei do seu Deus."
+  ],
+  "gap": 0.7
+ },
+ {
+  "id": "03",
+  "say": "E o rei Dario assinou o decreto. Uma lei dos medos e persas, que não podia ser revogada.",
+  "sub": [
+   "E o rei Dario assinou o decreto.",
+   "Lei dos medos e persas: não podia ser revogada."
+  ]
+ },
+ {
+  "id": "04",
+  "say": "Daniel soube. Foi para casa, abriu as janelas voltadas para Jerusalém, e ajoelhou-se, três vezes por dia, como sempre fazia.",
+  "sub": [
+   "Daniel soube. Foi para casa,",
+   "abriu as janelas voltadas para Jerusalém,",
+   "e ajoelhou-se, 3 vezes por dia, como sempre fazia."
+  ],
+  "gap": 1.0
+ },
+ {
+  "id": "05",
+  "say": "Os homens o viram orando, e correram ao rei.",
+  "sub": [
+   "Os homens o viram orando, e correram ao rei."
+  ]
+ },
+ {
+  "id": "06",
+  "say": "O rei ficou muito triste, e até o pôr do sol tentou salvá-lo. Mas a lei não podia ser mudada.",
+  "sub": [
+   "O rei ficou muito triste,",
+   "e até o pôr do sol tentou salvá-lo.",
+   "Mas a lei não podia ser mudada."
+  ],
+  "gap": 0.8
+ },
+ {
+  "id": "07",
+  "say": "Daniel foi lançado na cova. E o rei lhe disse: O teu Deus, a quem tu serves sempre, ele te livrará.",
+  "sub": [
+   "Daniel foi lançado na cova. E o rei lhe disse:",
+   "“O teu Deus, a quem tu serves sempre,",
+   "ele te livrará.”"
+  ],
+  "gap": 1.0
+ },
+ {
+  "id": "08",
+  "say": "Uma pedra fechou a cova, selada com o anel do rei. Naquela noite, o rei não comeu, e não dormiu.",
+  "sub": [
+   "Uma pedra fechou a cova, selada com o anel do rei.",
+   "Naquela noite, o rei não comeu, e não dormiu."
+  ],
+  "gap": 1.0
+ },
+ {
+  "id": "09",
+  "say": "De madrugada, ele correu até a cova e gritou: Daniel, servo do Deus vivo! O teu Deus pôde te livrar dos leões?",
+  "sub": [
+   "De madrugada, ele correu até a cova e gritou:",
+   "“Daniel, servo do Deus vivo!",
+   "O teu Deus pôde te livrar dos leões?”"
+  ],
+  "gap": 1.5
+ },
+ {
+  "id": "10",
+  "say": "Ó rei, vive para sempre! O meu Deus enviou o seu anjo, e fechou a boca dos leões.",
+  "sub": [
+   "“Ó rei, vive para sempre!",
+   "O meu Deus enviou o seu anjo,",
+   "e fechou a boca dos leões.”"
+  ],
+  "gap": 2.0
+ },
+ {
+  "id": "11",
+  "say": "Tiraram Daniel da cova, sem nenhum ferimento, porque ele confiou no seu Deus.",
+  "sub": [
+   "Tiraram Daniel da cova, sem nenhum ferimento,",
+   "porque ele confiou no seu Deus."
+  ],
+  "gap": 1.3
+ },
+ {
+  "id": "12",
+  "say": "E o rei escreveu a todos os povos: O Deus de Daniel é o Deus vivo, e permanece para sempre.",
+  "sub": [
+   "E o rei escreveu a todos os povos:",
+   "“O Deus de Daniel é o Deus vivo,",
+   "e permanece para sempre.”"
+  ],
+  "gap": 1.0
+ }
+]

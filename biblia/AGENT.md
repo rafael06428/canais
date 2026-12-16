@@ -76,6 +76,10 @@ part of the page and check `document.hasFocus()`, then run `ytUpload` for:
 - Short (vertical.mp4), `publish_at` today 18:00 (Programar, see gcSchedule notes in the file): title `<Título> em 1 minuto #shorts`,
   description with the main video link.
 Captions: YouTube's automatic Portuguese captions appear on their own; nothing to upload.
+Note (2026-12-16): `set()` (execCommand) left the title as the file name and the description/tags empty ("title did not stick"); the upload itself
+continued in the open dialog. Fix that worked: click the title box, ctrl+a, type with the `computer` tool; click the description and type;
+click the tags field, type the tags with commas, press Return; thumbnail via `#file-loader` in JS; then Next ×3 in JS and PUBLIC / `gcSchedule`
+(take a screenshot when gcSchedule says the month list is empty, then call it again).
 Poll `window.__state + ' | ' + window.__res` every ~45 s. Never navigate away before "Envio em X%" ends. If the daily limit hits,
 leave it as a draft and record it in `state.pending`.
 **Always switch Studio back to You Were There POV at the end, even after an error** (the other agents expect it).
