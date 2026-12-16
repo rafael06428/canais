@@ -18,4 +18,4 @@ Publicados:
 - 2026-12-14 Davi e Golias (1 Samuel 17): https://youtu.be/LzTJ7PgQg-4
 - 2026-12-14 Moisés e o Mar Vermelho (Êxodo 14): https://youtu.be/wZxb8d6k5x0 · Short https://youtube.com/shorts/bKkI0lrQmNk
 
-Agente: tarefa agendada "Escrituras Iluminadas: 3 histórias por semana" (seg/qua/sex 10:29), instruções em biblia/AGENT.md.
+Agente: tarefa agendada "Escrituras Iluminadas: 3 histórias por semana" (todo dia 10:29), instruções em biblia/AGENT.md.

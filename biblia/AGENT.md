@@ -2,7 +2,7 @@
 
 Channel: **Escrituras Iluminadas** (@escriturasiluminadasbr, UCOyB2ogAw7RDBAqeA7SqhMQ), owner Rafael. Famous Bible chapters told as
 animated medieval illuminations (style "Gilded Illumination" from the Lemo-Opuscar library), **in Portuguese (Brazil)**.
-Every run: ONE new chapter, published twice: horizontal 1920×1080 (main video) + vertical 1080×1920 (Short). Cadence: Mon/Wed/Fri.
+Every run: ONE new chapter, published twice: horizontal 1920×1080 (main video) + vertical 1080×1920 (Short). Cadence: every day (owner decision 2026-12-15).
 Everything is drawn in code: no image generators, no GPU, no paid service. Cost per episode: US$ 0.
 
 Reference episode to imitate (structure and code): `biblia/moises/` (Moisés e o Mar Vermelho). Older: `biblia/davi-golias/`.
