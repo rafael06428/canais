@@ -214,6 +214,20 @@
    "kind": "fiction",
    "angle": "classic Sherlock Holmes tale of a tunnel to a bank vault; mark as fiction in title, narration and description",
    "note": "Agent 2026-12-15: added (queue had fewer than 5 items left)."
+  },
+  {
+   "slug": "carroll-deering-1921",
+   "topic": "The ghost ship Carroll A. Deering (Cape Hatteras, 1921)",
+   "kind": "mystery",
+   "angle": "a five-masted schooner found aground with no crew, food on the stove story vs the record; FBI-era investigation; accuse no one",
+   "note": "Analyst 2026-12-13 (project doc, not delivered to repo): ghost ship, follows the Mary Celeste Short success. Added by agent 2026-12-17."
+  },
+  {
+   "slug": "millennium-dome-2000",
+   "topic": "The Millennium Dome diamond heist attempt (London, 2000)",
+   "kind": "crime",
+   "angle": "a JCB digger, a speedboat on the Thames and a police sting waiting inside; the gang was convicted in 2002; name only the convicted",
+   "note": "Analyst 2026-12-13 (project doc, not delivered to repo). Added by agent 2026-12-17."
   }
  ]
 }

@@ -1,0 +1,20 @@
+[
+ {
+  "slug": "lastmessage",
+  "hook": [
+   "FLIGHT 19'S",
+   "LAST *MESSAGE*"
+  ],
+  "intro": "Five Navy bombers were lost off Florida in 1945. This was the last message anyone heard.",
+  "segments": [
+   [
+    285.99,
+    298.95
+   ],
+   [
+    299.4,
+    312.38
+   ]
+  ]
+ }
+]

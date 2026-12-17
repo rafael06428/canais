@@ -273,3 +273,11 @@ AI line, 3 hashtags (#Shorts #TrueCrime #<Topic>).
   Lewis map `HMAP()` and Eilean Mor cross-section `ISLE()` with animated `wave()` are in `episodes/2026-12-16-flannan-isles-1900/scenes_long.js`
   (vertical `ISLEV()` = the 16:9 SVG scaled .5625 in shorts/flv.js). Shorts common.js lacks I.rain/door/wave/person: flv.js adds them as fallbacks.
   Long 8:12 rendered in ~27 min at 2 workers with 3 Shorts rendering in sequence alongside.
+- 2026-12-17 (Flight 19 run): all 5 scheduled on the first try (gcPrep -> screenshot -> gcFinish, same tab, next item via Criar > Enviar vídeos; after a Short the
+  "Processando vídeo" dialog stays open: click Fechar before Criar, or the menu ref is off-screen and gcPrep finds no file input). Question comment posted and
+  pinned on the Flannan Isles long at ~8:20, Studio switched back right after; uploads 8:58-9:06, back on You Were There POV at 9:07. Took Flight 19 (mystery)
+  ahead of the heists (analyst rule 2); added the analyst's Carroll A. Deering and Millennium Dome to topics.json (from project doc claude/analista/2026-12-13.md).
+  Florida-Bahamas map from d3-geo + world-atlas 10m with `clipExtent` (without it the US outline makes map.js 880 KB; with it 50 KB): `mapgen/map_gen.mjs`
+  (horizontal FLH, vertical FLV; route, fix point + 100 nm radius in px). Icons: Avenger top/side, PBM Mariner, compass with id'd needle, gauge, frequency dial,
+  flame, carrier, sun, shoal target. Shorts: the shared `SVG()` helper is 1920x1080, so a vertical map needs its own 1080x1920 svg (`VMAP` in shorts/fl19v.js).
+  First voice pass was 7:50: added ~70 words in 5 blocks to reach 8:13. Long render 8:13 at 2 workers took ~35 min with the 3 Shorts rendering alongside.

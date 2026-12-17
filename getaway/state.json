@@ -1,5 +1,5 @@
 {
- "last_long": "2026-12-16",
+ "last_long": "2026-12-17",
  "keep_media": [],
  "videos": [
   {
@@ -792,6 +792,51 @@
    "title": "POV: You Open the Flannan Isles Lighthouse Door #Shorts",
    "url": "https://youtube.com/shorts/pRSzvhukPno",
    "publish_at": "2026-12-17 12:00",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-17",
+   "slug": "flight-19-1945",
+   "kind": "long",
+   "title": "Flight 19: The Navy Had a Fix on Them. Nobody Told the Pilots",
+   "url": "https://youtu.be/cKy41oWBP2s",
+   "publish_at": "2026-12-17 15:00",
+   "thumb_ok": true
+  },
+  {
+   "date": "2026-12-17",
+   "slug": "flight-19-1945",
+   "kind": "short-native",
+   "title": "Flight 19's Only Proven Triangle Was Its Flight Plan #Shorts",
+   "url": "https://youtube.com/shorts/JEmrHmv8gIA",
+   "publish_at": "2026-12-17 18:00",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-17",
+   "slug": "flight-19-1945",
+   "kind": "cut",
+   "title": "Flight 19's Last Message: \"We All Go Down Together\" #Shorts",
+   "url": "https://youtube.com/shorts/wkTeX3NJacc",
+   "publish_at": "2026-12-17 21:00",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-18",
+   "slug": "flight-19-1945",
+   "kind": "short-native",
+   "title": "Flight 19: 5 Facts That Sound Made Up #Shorts",
+   "url": "https://youtube.com/shorts/rR9J2Ez6cL8",
+   "publish_at": "2026-12-18 09:00",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-18",
+   "slug": "flight-19-1945",
+   "kind": "short-native",
+   "title": "Flight 19's Position Was Known at 5:50. Why Wasn't It Sent? #Shorts",
+   "url": "https://youtube.com/shorts/Vfsu8iEskkI",
+   "publish_at": "2026-12-18 12:00",
    "style": "motion"
   }
  ]
