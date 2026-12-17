@@ -1,0 +1,26 @@
+[
+ {
+  "say": "Essa voz que você tá ouvindo não é de gente. É inteligência artificial, e de graça."
+ },
+ {
+  "say": "O nome é Edge TTS: um programa gratuito que usa as vozes neurais da Microsoft."
+ },
+ {
+  "say": "Instala com um comando só, pip install edge-tts. Sem cadastro e sem chave de API."
+ },
+ {
+  "say": "Em português, você escolhe entre três vozes: Antônio, Francisca e Thalita."
+ },
+ {
+  "say": "Depois, um comando: a voz, o seu texto, e ele salva o MP3."
+ },
+ {
+  "say": "Quer legenda junto? Uma opção a mais, e ele gera o arquivo SRT, já sincronizado."
+ },
+ {
+  "say": "Só quer ouvir? No navegador Edge, botão direito, Ler em voz alta. Lê até PDF."
+ },
+ {
+  "say": "Essa voz que você tá ouvindo não é de gente. É inteligência artificial, e de graça."
+ }
+]
