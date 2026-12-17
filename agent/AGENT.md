@@ -505,6 +505,16 @@ In the **built-in browser** (`mcp__remote-devices__Claude_Browser__*`), tab on `
 - Related video: after picking the first tile, check `ytcp-button#save` has `aria-disabled="true"` (= saved); reading the field right after
   navigation can say "Nenhum" before it renders, so take a screenshot first. Two of six needed a second try.
 
+**Notes from 2026-12-17 (fourth Shorts day: 5 new Donner cuts + Hoxne Hoard standalone, everything worked in ~1.5 h):**
+- Builder: `episodes/2026-12-17-donner-shorts-day.py` (runpy pattern). New raw helpers: `PIT` (snow pit for Starved Camp), `HAMMER`, `DETECTOR`
+  (metal detector), `SPOONS`, `CHAIN`; 1990s English farmers = role `modern` with `look` (+ `glasses`). `count` with `to: 14865` prints "14,865".
+  Next long topic researched in `agent/research/uss-cyclops-1918.md` (first undated queue item for Fri 12-18).
+- Shorts list (12-17): no Short 3-10 days old with 500+; recent Shorts (12-15/16) sit at 0-70 views, much lower than late November.
+- All 6 Shorts "Programado" on the first try, no drafts: per Short, real-click Criar (703,23) → `find "Enviar vídeos"` → click ref →
+  `runJob(i, when)` → screenshots at 4/7/10 s → screenshot at `need-screenshot` → `__shot = true` → 3 screenshots → `finishShort()` + screenshots
+  every 10 s (checks took 1-3 min). Related video: pencil at (772, 320) after JS scrollIntoView; option ref stayed `ref_400` (once `ref_401`
+  when the picker loaded slowly: wait 5 s and `find` again).
+
 The thumbnail upload is skipped automatically until the channel is phone-verified. Once it is verified, the custom thumbnail goes up with the long video.
 
 ### 5. Wrap up

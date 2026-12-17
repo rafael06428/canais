@@ -1209,5 +1209,39 @@
    }
   ],
   "pending": []
+ },
+ {
+  "date": "2026-12-17",
+  "kind": "shorts_day",
+  "cuts_from": "Trapped With the Donner Party, 1846: Would You Have Survived?",
+  "long_url": "https://youtu.be/iAEC8HxSVM8",
+  "shorts": [
+   "You Rest One Night Below the Pass. Then It Snows for 8 Days",
+   "Rescuers Can Carry Out 23 People. You're Starving. Go or Wait?",
+   "Found While Looking for a Lost Hammer: Nearly 15,000 Roman Coins",
+   "This Monument Is 22 Feet Tall. That's How Deep the Snow Was",
+   "He Carried Starving Children Out of the Snow, 2 at a Time",
+   "Found After 157 Years in the Sierra Nevada: The Donner Family's Hearth"
+  ],
+  "short_ids": [
+   "df_75ko1Xtw",
+   "5EzeKK1Hp4U",
+   "tgtHHD2DqRY",
+   "U5-EGRc4Yo0",
+   "KlirFv2wQs8",
+   "poXMTg4vl_I"
+  ],
+  "schedule": [
+   "12-17 12:00",
+   "12-17 14:30",
+   "12-17 17:00",
+   "12-17 19:30",
+   "12-17 22:00",
+   "12-18 00:30"
+  ],
+  "pending": [],
+  "style": "cartoon",
+  "copied_formula": "No 3-10-day winner with 500+ -> analyst rule 3 discovery mechanism (Hoxne Hoard 'found while looking for a lost hammer' standalone)",
+  "research_next": "agent/research/uss-cyclops-1918.md"
  }
 ]
