@@ -1,0 +1,9 @@
+Essa voz que você tá ouvindo não é de gente. É IA, e de graça. 🎙️
+
+O Edge TTS é um programa gratuito que usa as vozes neurais da Microsoft: instala com "pip install edge-tts", sem cadastro e sem chave de API.
+Em português tem Antônio, Francisca e Thalita. Um comando gera o MP3, e com --write-subtitles ele ainda cria a legenda .srt sincronizada.
+Só quer ouvir? No navegador Edge: botão direito → "Ler em voz alta" (funciona até em PDF).
+
+Você usaria voz de IA nos seus vídeos ou prefere gravar a sua? 👇
+
+#inteligenciaartificial #ianapratica #textoparafala #criadordeconteudo #dicasdetecnologia
