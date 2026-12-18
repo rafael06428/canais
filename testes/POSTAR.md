@@ -28,3 +28,7 @@ Confira em Conteúdo > Shorts que cada um está Público ou Programado (nada em 
 - Preencha os `channel_id`/`handle` dos dois canais em `analista/canais.json` (entradas "Bichinhos de Coração" e "Arquivo Sombrio") e os links dos vídeos em `testes/state.json`; commit e push no main.
 - Volte o Studio para o You Were There POV e confira.
 - UMA notificação push em português: os 2 canais (links), os 6 Shorts e horários. Se algo travar, diga o que travou e o que ficou pronto.
+
+## Dica de troca de canal (testado em 18/12/2026)
+Clicar no canal em youtube.com/channel_switcher nem sempre troca o canal do Studio. O jeito que funciona: abra `https://studio.youtube.com/channel/<ID do canal desejado>` → página "Ops" (403) → clique em "Mudar de conta" → espere a lista renderizar → clique (clique real, por coordenada da captura de tela) no canal desejado. O Studio abre já no canal certo.
+Canais: Bichinhos de Coração UC69gKz59_oVuHVdyKwQ2Dsw (@bichinhosdecoracao) · Arquivo Sombrio UCIGxQSqWvGFY9QGYLwjweTA (@arquivo.sombrio-u9f) · You Were There POV UCqNclACz0xvuvrYg3RP6BkQ. Foto, banner e descrição dos dois canais de teste já estão publicados.
