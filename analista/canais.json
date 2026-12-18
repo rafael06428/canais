@@ -53,8 +53,8 @@
  },
  {
   "name": "Bichinhos de Coração",
-  "handle": null,
-  "channel_id": null,
+  "handle": "@bichinhosdecoracao",
+  "channel_id": "UC69gKz59_oVuHVdyKwQ2Dsw",
   "language": "Português (Brasil)",
   "niche": "TESTE 18/12: histórias emocionantes de bichinhos em animação 3D de IA (Shorts de ~16 s, Wan 2.2 na RunPod). Comparar com Arquivo Sombrio em 27/12: views por Short, % que continuaram assistindo, inscritos.",
   "agent_dir": "testes",
@@ -66,8 +66,8 @@
  },
  {
   "name": "Arquivo Sombrio",
-  "handle": null,
-  "channel_id": null,
+  "handle": "@arquivo.sombrio-u9f",
+  "channel_id": "UCIGxQSqWvGFY9QGYLwjweTA",
   "language": "Português (Brasil)",
   "niche": "TESTE 18/12: mistérios reais em PT-BR com fontes (Shorts de ~40 s, motor do Getaway). Comparar com Bichinhos de Coração em 27/12.",
   "agent_dir": "testes",
