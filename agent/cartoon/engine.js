@@ -8,7 +8,7 @@ const ease = x => { x = clamp(x); return x < .5 ? 2 * x * x : 1 - Math.pow(-2 * 
 const back = x => { x = clamp(x); const c = 1.9; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
 const rnd = i => { const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
-const INDOOR = ['radio', 'engine', 'saloon', 'museum', 'below', 'cellar', 'room', 'desk', 'church', 'plain', 'black', 'underwater', 'club', 'lounge', 'foyer', 'kitchen', 'hospital', 'office', 'depot'];
+const INDOOR = ['cbridge', 'radio', 'engine', 'saloon', 'museum', 'below', 'cellar', 'room', 'desk', 'church', 'plain', 'black', 'underwater', 'club', 'lounge', 'foyer', 'kitchen', 'hospital', 'office', 'depot'];
 const K = '#1a1a1a';
 let SHORT = null;   // set while drawing a vertical Short: {x0}      // outline colour
 const SW = 4;             // outline width
@@ -124,6 +124,11 @@ const ROLES = {
   owner76:  { coat: '#5a3d2a', hat: 'top', hatc: '#2a2a30', hair: '#3a2a1c', lapel: 1, long: 1, tie: '#b8a040' },
   tar76:    { coat: '#3b4a5a', cap: 'knit', capc: '#b8322a', beard: 1, hair: '#5a4030' },
   wife76:   { dress: '#3a3a52', bonnet: '#f3efe6' },
+  // 1918 USS Cyclops
+  you18:    { coat: '#8fa3b5', hat: 'dixie', navy: 1, hair: '#8a4a22' },
+  bluej:    { coat: '#1f2c4a', hat: 'dixie', navy: 1, hair: '#3a2a1c' },
+  worley:   { coat: '#e9e2d0', hat: 'derby', hatc: '#1f1f24', beard: 1, hair: '#8a8a8a', buttons: 1 },
+  woman18:  { dress: '#4a3a5a', hair: '#5a3a22', bob: 1 },
   // 1945 Flight 19 / naval aviation
   you45:    { coat: '#8a7a52', hat: 'flight', hatc: '#6b4226', zip: 1, hair: '#4a2f1c' },
   flyer45:  { coat: '#5a4632', hat: 'flight', hatc: '#4a3222', zip: 1, hair: '#2b2018' },
@@ -234,6 +239,7 @@ function person(it, t, lt, wind) {
   if (R.hat === 'brodie') front += `<path d="M-72 -14 Q0 -2 72 -14 Q60 -24 40 -26 Q30 -66 0 -66 Q-30 -66 -40 -26 Q-60 -24 -72 -14Z" fill="${R.hatc}" stroke="${K}" stroke-width="3.5"/>`;
   if (R.hat === 'hood') { back += `<circle r="60" fill="${R.hatc}" stroke="${K}" stroke-width="4"/>`; front += `<path d="M-58 -2 Q-56 -60 0 -62 Q56 -60 58 -2 Q46 -40 0 -42 Q-46 -40 -58 -2Z" fill="${R.hatc}" stroke="${K}" stroke-width="3"/>`; }
   if (R.hat === 'brim') front += `<path d="M-74 -14 Q0 -34 74 -14 Q62 -2 0 -10 Q-62 -2 -74 -14Z" fill="${R.hatc}" stroke="${K}" stroke-width="3.5"/><path d="M-34 -20 L-30 -64 Q0 -74 30 -64 L34 -20 Z" fill="${R.hatc}" stroke="${K}" stroke-width="3.5"/><path d="M-33 -28 L33 -28" stroke="#5a4a2a" stroke-width="5"/>` + (R.feather ? `<path d="M24 -30 Q70 -80 40 -96 Q50 -60 18 -36Z" fill="${R.feather}" stroke="${K}" stroke-width="3"/>` : '');
+  if (R.hat === 'derby') front += `<path d="M-60 -18 Q0 -32 60 -18 Q56 -6 0 -13 Q-56 -6 -60 -18Z" fill="${R.hatc}" stroke="${K}" stroke-width="3.5"/><path d="M-37 -20 Q-40 -74 0 -75 Q40 -74 37 -20 Q0 -30 -37 -20Z" fill="${R.hatc}" stroke="${K}" stroke-width="3.5"/>`;
   if (R.hat === 'top') front += `<path d="M-60 -16 Q0 -28 60 -16 Q56 -6 0 -12 Q-56 -6 -60 -16Z" fill="${R.hatc}" stroke="${K}" stroke-width="3.5"/><rect x="-34" y="-100" width="68" height="86" rx="4" fill="${R.hatc}" stroke="${K}" stroke-width="3.5"/><path d="M-33 -28 L33 -28" stroke="#5a4a5a" stroke-width="8"/>`;
   if (R.hat === 'peak') front += `<path d="M-50 -38 Q0 -70 50 -38 L42 -22 L-42 -22Z" fill="${R.hatc}" stroke="${K}" stroke-width="3.5"/><rect x="-42" y="-32" width="84" height="12" fill="#151518" stroke="${K}" stroke-width="3"/><path d="M-42 -20 Q-6 -2 40 -16 L42 -20Z" fill="#151518" stroke="${K}" stroke-width="3"/><circle cx="0" cy="-44" r="6" fill="#e2bd4e" stroke="${K}" stroke-width="2"/>`;
   if (R.hat === 'hard') front += `<path d="M-60 -14 L60 -14 L56 -6 L-56 -6Z" fill="${R.hatc}" stroke="${K}" stroke-width="3.5"/><path d="M-42 -14 Q-40 -62 0 -62 Q40 -62 42 -14 Z" fill="${R.hatc}" stroke="${K}" stroke-width="3.5"/>`;
@@ -771,7 +777,60 @@ function oilfire(it, t, lt) {   // burning oil spreading on the water: x, y (wat
   return o;
 }
 
+// ---------- 1918 USS Cyclops pieces ----------
+function collier(it, t, lt) {   // Navy collier, side view, nose right: bridge on stilts, a row of coaling towers, two funnels aft.
+  // rock (deg, slow roll) | tilt/tiltAt/tiltDur | sink/sinkAt/sinkDur | dx/dxDur | waterY (clip + foam) | lights | smoke | name | flex (deg: the hull works) | snap/snapAt (deg: breaks amidships)
+  const s = it.s || 1, flip = it.flip ? -1 : 1;
+  const roll = (it.tilt || 0) * ease(clamp((lt - (it.tiltAt || 0)) / (it.tiltDur || .01))) + (it.rock || 0) * Math.sin(t * 1.1 + (it.x || 0));
+  const sink = (it.sink || 0) * ease(clamp((lt - (it.sinkAt || 0)) / (it.sinkDur || 4)));
+  const x = (it.x || 640) + (it.dx || 0) * ease(clamp(lt / (it.dxDur || 6))), y = (it.y || 470) + (it.rock ? Math.sin(t * 1.5) * it.rock * 1.6 : 0) + sink * 170 * s;
+  const hc = it.hullc || '#3a3f48', tw = it.towerc || '#b9a878', w = it.lights ? '#ffd27a' : '#2b3040';
+  const bend = (it.flex || 0) * Math.sin(t * 1.4) + (it.snap || 0) * ease(clamp((lt - (it.snapAt || 0)) / 1.6));
+  const tower = tx => `<path d="M${tx - 20} -58 L${tx - 9} -196 L${tx + 9} -196 L${tx + 20} -58 M${tx - 17} -96 L${tx + 14} -126 M${tx + 17} -96 L${tx - 14} -126 M${tx - 13} -140 L${tx + 10} -170" stroke="${K}" stroke-width="10" fill="none"/><path d="M${tx - 20} -58 L${tx - 9} -196 L${tx + 9} -196 L${tx + 20} -58 M${tx - 17} -96 L${tx + 14} -126 M${tx + 17} -96 L${tx - 14} -126 M${tx - 13} -140 L${tx + 10} -170" stroke="${tw}" stroke-width="5" fill="none"/><path d="M${tx} -186 L${tx + 44} -112" stroke="${K}" stroke-width="5"/>`;
+  const aft = `<path d="M-350 -66 L-336 10 Q-330 34 -300 36 L0 40 L0 -56 L-240 -56 L-250 -70Z" fill="${hc}" stroke="${K}" stroke-width="${SW}" stroke-linejoin="round"/><path d="M-334 12 L0 14 L0 40 L-300 36 Q-328 34 -334 12Z" fill="#8a3a2a"/>
+    ${it.smoke === false || sink >= .9 ? '' : `<g opacity="${1 - sink / .9}">${smokeCol(-246, -190, t, .55, 2, '#4a4a50')}</g>`}
+    <rect x="-282" y="-186" width="32" height="90" fill="#c9b98a" stroke="${K}" stroke-width="${SW}"/><rect x="-282" y="-186" width="32" height="16" fill="#1f1f24" stroke="${K}" stroke-width="3"/><rect x="-240" y="-186" width="32" height="90" fill="#c9b98a" stroke="${K}" stroke-width="${SW}"/><rect x="-240" y="-186" width="32" height="16" fill="#1f1f24" stroke="${K}" stroke-width="3"/>
+    <rect x="-312" y="-104" width="130" height="50" fill="#d8d2c0" stroke="${K}" stroke-width="${SW}"/>${[-300, -272, -244, -216].map(a => `<rect x="${a}" y="-90" width="16" height="14" fill="${w}"/>`).join('')}
+    ${[-150, -90, -30].map(tower).join('')}<path d="M-166 -196 L0 -196" stroke="${K}" stroke-width="12"/><path d="M-166 -196 L0 -196" stroke="${tw}" stroke-width="6"/>
+    <path d="M-340 -66 L-340 -124" stroke="${K}" stroke-width="3"/><g transform="translate(-340,-124)">${[0, 1, 2, 3, 4].map(i => `<rect x="${-44 - Math.sin(t * 6 + i) * 2}" y="${i * 6}" width="44" height="6" fill="${i % 2 ? '#f3efe6' : '#b8322a'}"/>`).join('')}<rect x="-20" y="0" width="20" height="16" fill="#2f4a8c"/></g>`;
+  const fore = `<path d="M0 -56 L0 40 L290 36 Q320 30 330 0 L352 -84 L268 -84 L262 -56Z" fill="${hc}" stroke="${K}" stroke-width="${SW}" stroke-linejoin="round"/><path d="M0 14 L326 10 Q318 32 290 36 L0 40Z" fill="#8a3a2a"/>
+    ${[30, 90, 150].map(tower).join('')}<path d="M0 -196 L166 -196" stroke="${K}" stroke-width="12"/><path d="M0 -196 L166 -196" stroke="${tw}" stroke-width="6"/>
+    <path d="M196 -56 L196 -120 M252 -56 L252 -120 M196 -60 L252 -116" stroke="${K}" stroke-width="7"/><rect x="182" y="-172" width="84" height="56" fill="#d8d2c0" stroke="${K}" stroke-width="${SW}"/><rect x="176" y="-182" width="96" height="12" fill="#8a8272" stroke="${K}" stroke-width="3"/>${[192, 216, 240].map(a => `<rect x="${a}" y="-158" width="16" height="16" fill="${w}"/>`).join('')}<path d="M224 -182 L224 -250 M204 -230 L244 -230" stroke="${K}" stroke-width="5"/>`;
+  const nm = it.name ? `<text x="${flip * 130}" y="-14" text-anchor="middle" font-size="34" font-weight="bold" fill="#f3efe6" transform="scale(${flip},1)">${esc(it.name)}</text>` : '';
+  let g = `<g transform="translate(${x},${y}) rotate(${roll * flip}) scale(${flip * s},${s})"><g transform="rotate(${-bend} 0 ${it.snap ? 40 : -10})">${aft}</g><g transform="rotate(${bend} 0 ${it.snap ? 40 : -10})">${fore}${nm}</g></g>`;
+  if (it.waterY != null) {
+    const id = `cw${Math.round(it.x || 640)}_${Math.round(it.waterY)}`;
+    g = `<clipPath id="${id}"><rect x="-900" y="-1000" width="3100" height="${it.waterY + 1000}"/></clipPath><g clip-path="url(#${id})">${g}</g>` + (sink > .9 ? '' : `<path d="M${x - 350 * s} ${it.waterY} Q${x} ${it.waterY + 6 + Math.sin(t * 3) * 3} ${x + 350 * s} ${it.waterY}" stroke="#e8f4f8" stroke-width="6" fill="none" opacity=".8"/>`);
+  }
+  return g;
+}
+
+function xsec(it, t, lt) {   // ship's hull seen end-on, floating in a cutaway sea: the ore inside slides as she rolls (roll deg, at, dur); fill 0-1
+  const s = it.s || 1, k = ease(clamp((lt - (it.at || 0)) / (it.dur || 3))), x = it.x || 640, y = (it.y || 400) + k * (it.drop || 0), idle = 4 * Math.sin(t * 1.1) * (1 - k), a = (it.roll || 60) * k + idle;
+  const ta = Math.tan(clamp(a * .75, -40, 40) * Math.PI / 180), h = 40 - 150 * (it.fill || .45) + 60, L = h + ta * 150, Rr = h - ta * 150;
+  const id = `xs${Math.round(x)}`;
+  return `<clipPath id="${id}"><path d="M-150 -120 L-150 80 Q-146 116 -110 120 L110 120 Q146 116 150 80 L150 -120Z"/></clipPath><g transform="translate(${x},${y}) rotate(${a}) scale(${s})"><path d="M-170 -130 L-170 90 Q-166 136 -120 140 L120 140 Q166 136 170 90 L170 -130 L120 -130 L120 -116 L-120 -116 L-120 -130Z" fill="#3a3f48" stroke="${K}" stroke-width="6"/><path d="M-150 -116 L-150 80 Q-146 116 -110 120 L110 120 Q146 116 150 80 L150 -116Z" fill="#8a96a0" stroke="${K}" stroke-width="4"/>
+   <g clip-path="url(#${id})"><path d="M-160 ${L} L-80 ${L + (Rr - L) * .25 - 12} L-20 ${L + (Rr - L) * .45 + 8} L50 ${L + (Rr - L) * .66 - 10} L160 ${Rr} L160 140 L-160 140Z" fill="#2c2b30" stroke="${K}" stroke-width="5"/></g>
+   <path d="M-60 -130 L-24 -280 L24 -280 L60 -130 M-50 -176 L40 -226 M50 -176 L-40 -226" stroke="${K}" stroke-width="12" fill="none"/><path d="M-60 -130 L-24 -280 L24 -280 L60 -130 M-50 -176 L40 -226 M50 -176 L-40 -226" stroke="#b9a878" stroke-width="6" fill="none"/></g>`;
+}
 const BG = {
+  cdeck(v, t) {   // steel deck of a WWI collier: grey plates, hatch covers, coaling towers against the sky; rolls with v.roll (deg)
+    const key = skyKey(v), st = v.storm || 0, roll = (v.roll ?? 1) * Math.sin(t * 1.1) + st * 3 * Math.sin(t * 1.2);
+    const tw = x => `<path d="M${x - 60} 480 L${x - 26} -30 M${x + 60} 480 L${x + 26} -30 M${x - 54} 400 L${x + 44} 270 M${x + 54} 400 L${x - 44} 270 M${x - 42} 230 L${x + 32} 110 M${x + 42} 230 L${x - 32} 110" stroke="${K}" stroke-width="16"/><path d="M${x - 60} 480 L${x - 26} -30 M${x + 60} 480 L${x + 26} -30 M${x - 54} 400 L${x + 44} 270 M${x + 54} 400 L${x - 44} 270 M${x - 42} 230 L${x + 32} 110 M${x + 42} 230 L${x - 32} 110" stroke="#a8986a" stroke-width="9"/>`;
+    return `<g transform="rotate(${roll} 640 360)">${skyBg(v, t, 400)}<rect x="-200" y="400" width="1680" height="400" fill="${SEA[key]}"/>${waves(t, 430, st, '#d6eef8')}</g>
+     ${tw(150)}${tw(1130)}<path d="M-20 60 L1300 60" stroke="${K}" stroke-width="22"/><path d="M-20 60 L1300 60" stroke="#a8986a" stroke-width="14"/><path d="M150 60 L420 250 M1130 60 L860 250" stroke="${K}" stroke-width="5"/>
+     <rect x="-20" y="480" width="1320" height="260" fill="#5f666c" stroke="${K}" stroke-width="${SW}"/>${Array.from({ length: 5 }, (_, i) => `<path d="M-20 ${520 + i * 44} L1300 ${520 + i * 44}" stroke="#4c5258" stroke-width="3"/>`).join('')}${Array.from({ length: 9 }, (_, i) => `<path d="M${i * 160 - 20} 480 L${i * 190 - 140} 740" stroke="#4c5258" stroke-width="3"/>`).join('')}
+     <path d="M-20 440 L1300 440 M-20 462 L1300 462" stroke="${K}" stroke-width="5"/>${Array.from({ length: 12 }, (_, i) => `<path d="M${i * 116} 436 L${i * 116} 482" stroke="${K}" stroke-width="6"/>`).join('')}`;
+  },
+  cbridge(v, t) {   // inside a ship's bridge, 1918: wooden walls, wide windows on the sea, wheel and engine telegraph at the sides
+    const key = skyKey(v), st = v.storm || 0, roll = (v.roll ?? 1) * Math.sin(t * 1.1) + st * 2 * Math.sin(t * 1.2);
+    let o = `<rect width="1280" height="720" fill="#7a5a3a"/><g transform="rotate(${roll} 640 300)">${`<rect x="-200" y="60" width="1700" height="380" fill="${SKY[key][0]}"/>`}<rect x="-200" y="290" width="1700" height="200" fill="${SEA[key]}"/>${waves(t, 310, st, '#d6eef8')}${key === 'night' ? Array.from({ length: 26 }, (_, i) => `<circle cx="${rnd(i) * 1280}" cy="${110 + rnd(i + 30) * 160}" r="2" fill="#fff"/>`).join('') : ''}</g>`;
+    o += `<path d="M-20 -20 L1300 -20 L1300 110 L-20 110Z M-20 420 L1300 420 L1300 580 L-20 580Z" fill="#8a6a44" stroke="${K}" stroke-width="${SW}"/>${[0, 256, 512, 768, 1024, 1280].map(x => `<rect x="${x - 14}" y="100" width="28" height="330" fill="#8a6a44" stroke="${K}" stroke-width="${SW}"/>`).join('')}${Array.from({ length: 14 }, (_, i) => `<path d="M${i * 100} 424 L${i * 100} 578" stroke="#6a4e30" stroke-width="3"/>`).join('')}
+     <rect x="-20" y="576" width="1320" height="160" fill="#5a3e26" stroke="${K}" stroke-width="${SW}"/>`;
+    o += `<g transform="translate(1120,470)"><rect x="-16" y="0" width="32" height="130" fill="#c9a54a" stroke="${K}" stroke-width="4"/><circle cy="-30" r="52" fill="#c9a54a" stroke="${K}" stroke-width="5"/><circle cy="-30" r="36" fill="#f3efe6" stroke="${K}" stroke-width="3"/><path d="M0 -30 L22 -56" stroke="#b8322a" stroke-width="7"/></g>`;
+    o += `<g transform="translate(160,500) rotate(${Math.sin(t * .8) * 12})"><circle r="62" fill="none" stroke="#5a3418" stroke-width="14"/>${Array.from({ length: 8 }, (_, i) => `<path d="M0 0 L${Math.cos(i * .785) * 84} ${Math.sin(i * .785) * 84}" stroke="#5a3418" stroke-width="8"/>`).join('')}<circle r="14" fill="#c9a54a" stroke="${K}" stroke-width="3"/></g>`;
+    return o;
+  },
   pearl(v, t) {   // Pearl Harbor 1941: green Ko'olau ridges, harbor water; ford: Ford Island strip with hangars; shore: sandy foreground; smoke: [x...]
     const key = skyKey(v), hz = v.horizon || 330, night = key === 'night';
     let o = skyBg(v, t, hz);
@@ -1155,6 +1214,8 @@ function items(v, t, lt) {
       case 'volcano': return volcano(it, t, ilt);
       case 'swell': return swell(it, t, ilt);
       case 'surge': return surge(it, t, ilt);
+      case 'collier': return collier(it, t, ilt);
+      case 'xsec': return xsec(it, t, ilt);
       case 'bship': return bship(it, t, ilt);
       case 'bbfront': return bbfront(it, t, ilt);
       case 'hull': return hull(it, t, ilt);
@@ -1284,7 +1345,7 @@ function captionSvg(t, vertical, words) {
 }
 function badgeSvg(text, sub, a, vertical) {
   if (!text || a <= 0) return '';
-  const w = Math.max(text.length * 17 + 40, 150);
+  const w = Math.max(text.length * 17 + 40, sub ? sub.length * 15 + 34 : 0, 150);
   const x = vertical ? 540 : 1240 - w / 2, y = vertical ? 330 : 58;
   return `<g opacity="${a}" transform="translate(${x},${y})"><rect x="${-w / 2}" y="-34" width="${w}" height="${sub ? 78 : 64}" rx="8" fill="rgba(15,15,20,.9)" stroke="rgba(255,255,255,.3)" stroke-width="2"/>
    <text y="${sub ? -4 : 8}" text-anchor="middle" fill="#fff" font-size="28" font-weight="bold">${esc(text)}</text>${sub ? `<text y="28" text-anchor="middle" fill="#ffd21f" font-size="19" font-weight="bold" letter-spacing="2">${esc(sub)}</text>` : ''}</g>`;
