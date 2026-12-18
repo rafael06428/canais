@@ -20,8 +20,13 @@
   {
    "slug": "noe",
    "date": "2026-12-17",
-   "url": "https://youtu.be/DU1R38kIFBA",
-   "short_url": "https://youtube.com/shorts/QJebEOaYbjs"
+   "url": "https://youtu.be/RRveWD7Mrqo",
+   "short_url": "https://youtube.com/shorts/qzzbCjmVpx8",
+   "v1_unlisted": [
+    "https://youtu.be/DU1R38kIFBA",
+    "https://youtube.com/shorts/QJebEOaYbjs"
+   ],
+   "note": "v2 2026-12-18: more shots (~37); v1 set to unlisted"
   }
  ],
  "last": "2026-12-17"

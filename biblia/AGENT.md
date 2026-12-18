@@ -9,6 +9,7 @@ Reference episode to imitate (structure and code): `biblia/moises/` (Moisés e o
 
 ## Owner's rules (do not change)
 - Faithful to the biblical text; no invented doctrine; no mockery; reverent but dramatic. Quote words from a public-domain or plainly paraphrased wording.
+- **More shots (owner decision 2026-12-18):** a cut every 2–3.5 s, about 30–40 shots per episode (never one shot per line). Inside each line cut between wide, medium and close/insert shots (a hand, a face, a prop, a detail of the gold, an animal, the fire), tracking shots that follow a moving figure, and a cut on every key action. Reference: `biblia/noe/shots.js` (`insert()` table).
 - 65–90 s; hook in the first 3 s (a striking image + a striking first sentence); one native move at the peak; end on a line that echoes (a quote or the hero's name) and the **holy card** (quatrefoil on gold, title plaque in Uncial + book/chapter plaque).
 - Voice: Microsoft Edge `pt-BR-AntonioNeural`, rate +8%, pitch -4Hz (`kit/gen_voice.py`). Subtitles: the vellum speech scroll (in the engine), digits on screen, numbers spelled out in the voice.
 - Style rules: `STYLE.md` of gilded-illumination in the Opuscar library (flat pigment + firm ink + white-lead dots, real gold leaf that only shines where a light in the picture touches it, ultramarine skies, medieval rock spires). Read it every run.
@@ -42,7 +43,7 @@ Convert to `timing.js` (`const TIMING = <timing.json>;`).
 ### 3. Treatment and picture
 Write `films/<slug>/TREATMENT.md` (3 candidate structures, choice, shot list tied to the lines). The film must not repeat the previous
 episode's opening or signature shot. Copy `biblia/kit/{lib.js,paint.js,engine.js,fonts,index.template.html→index.html}`.
-Write `world.js` (layout, `buildWorld()` filling `WD` with `skyBits()` stars, spires, the cast; `drawWorld(g, st)`) and `shots.js`
+Plan the shot list with 30–40 shots (see the owner's rule above); put the extra close/insert/tracking shots in an `insert(t, ...)` table like `biblia/noe/shots.js`. Write `world.js` (layout, `buildWorld()` filling `WD` with `skyBits()` stars, spires, the cast; `drawWorld(g, st)`) and `shots.js`
 (`EP = {title, ref, dur}`, `shot(t)` returning camera/state/lights, `episodeEvents()`), copying the patterns of `biblia/moises/`.
 Reuse `drawFig` (cast: tunic colours, hair, beard, staff, crown, nemes, tambourine, shield, spear, kneel, step), `drawChariot`, `drawHorse`,
 `drawWheel`, `drawPillar`, `drawTent`, `drawSheep`, `drawSpire`, `drawCloud`. Add new props to the episode's world.js (lions, a boat, a fish,

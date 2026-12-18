@@ -18,6 +18,6 @@ Publicados:
 - 2026-12-14 Davi e Golias (1 Samuel 17): https://youtu.be/LzTJ7PgQg-4
 - 2026-12-14 Moisés e o Mar Vermelho (Êxodo 14): https://youtu.be/wZxb8d6k5x0 · Short https://youtube.com/shorts/bKkI0lrQmNk
 - 2026-12-16 Daniel na cova dos leões (Daniel 6): https://youtu.be/IeKZ0z9rOB8 · Short https://youtube.com/shorts/1sA4G2aCjDY (18:00)
-- 2026-12-17 Noé e o dilúvio (Gênesis 6–8): https://youtu.be/DU1R38kIFBA · Short https://youtube.com/shorts/QJebEOaYbjs (18:00)
+- 2026-12-18 Noé e o dilúvio (Gênesis 6–8), v2 com mais planos: https://youtu.be/RRveWD7Mrqo · Short https://youtube.com/shorts/qzzbCjmVpx8 (18:00). A v1 de 17/12 ficou não listada.
 
 Agente: tarefa agendada "Escrituras Iluminadas: 3 histórias por semana" (todo dia 10:29), instruções em biblia/AGENT.md.

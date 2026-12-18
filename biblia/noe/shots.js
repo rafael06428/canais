@@ -91,6 +91,50 @@ function doveFlight(t) {
   return null;
 }
 
+
+// ---------------------------------------------------------------- inserts: extra shots cut inside the lines (more planos)
+function qpos(k, t) { const P = [[ARK0.x + 2000, GY + 10], [ARK0.x + 830, GY], [ARK0.x + 470, GY - 40], [ARK0.x + 250, GY - 40]], d = 1672 + (t - (L(3).s + .3)) * 300 - queue()[k].o; return d < 0 ? [P[0][0] - d, P[0][1]] : along(P, d); }
+const lz = (a, b, u) => Math.exp(lerp(Math.log(a), Math.log(b), u));
+function insert(t, st, A, lights) {
+  const I = (a, b) => t >= a && t < b, u = (a, b) => seg(t, a, b);
+  // L1: a tower's flames close
+  if (I(0, 1.9)) return { x: 762, y: HOR - 20, z: lz(2.3, 2.7, u(0, 1.9)), r: 0 };
+  // L2: the hand of God close; Noah's face looking up; then the two together
+  if (I(L(1).s, L(1).s + 2.0)) return { x: NOE0.x + 230, y: 1130, z: lz(1.5, 1.7, u(L(1).s, L(1).s + 2)), r: 0 };
+  if (I(L(1).s + 2.0, L(1).s + 3.6)) return { x: NOE0.x + 30, y: NOE0.y - 150, z: lz(2.4, 2.6, u(L(1).s + 2, L(1).s + 3.6)), r: 0 };
+  // L3: a son with the mallet; the house rising; the roof and the gold; Noah and the finished ark
+  if (I(L(2).s + 2.0, L(2).s + 3.6)) return { x: 2150, y: GY - 60, z: lz(1.9, 2.1, u(L(2).s + 2, L(2).s + 3.6)), r: 0 };
+  if (I(L(2).s + 3.6, L(2).s + 5.1)) return { x: ARK0.x - 40, y: GY - 420, z: lz(1.25, 1.35, u(L(2).s + 3.6, L(2).s + 5.1)), r: 0 };
+  if (I(L(2).s + 5.1, L(2).s + 6.4)) return { x: lerp(ARK0.x - 300, ARK0.x + 300, u(L(2).s + 5.1, L(2).s + 6.4)), y: GY - 640, z: 1.15, r: 0 };
+  if (I(L(2).s + 6.4, L(3).s)) return { x: 3050, y: GY - 260, z: lz(.95, 1.0, u(L(2).s + 6.4, L(3).s)), r: 0 };
+  // L4: the family on the gangplank; the lions; the elephants
+  if (I(L(3).s, L(3).s + 2.3)) return { x: ARK0.x + 640, y: GY - 120, z: lz(1.3, 1.4, u(L(3).s, L(3).s + 2.3)), r: 0 };
+  if (I(L(3).s + 2.3, L(3).s + 4.5)) { const p = qpos(8, t); return { x: p[0] - 60, y: p[1] - 110, z: 1.55, r: 0 }; }
+  if (I(L(3).s + 4.5, L(3).s + 6.6)) { const p = qpos(12, t); return { x: Math.max(p[0] - 40, ARK0.x + 700), y: p[1] - 130, z: 1.3, r: 0 }; }
+  // L5 → L6: the shut ark under the gathering storm
+  if (I(L(4).e + .3, L(5).s)) return { x: ARK0.x + 100, y: GY - 420, z: lz(.62, .56, u(L(4).e + .3, L(5).s)), r: 0 };
+  // L6: a fountain bursts; the sky opens; rain on the roof
+  if (I(L(5).s, L(5).s + 1.8)) return { x: 3080, y: GY - 230, z: lz(1.25, 1.1, u(L(5).s, L(5).s + 1.8)), r: 0 };
+  if (I(L(5).s + 1.8, L(5).s + 3.8)) { const w = eio(u(L(5).s + 1.8, L(5).s + 3.8)); return { x: 2500, y: lerp(720, 1250, w), z: lz(1.0, .8, w), r: 0 }; }
+  if (I(L(5).s + 3.8, L(5).s + 5.4)) return { x: ARK0.x + 60, y: A.y - 420, z: lz(1.1, 1.2, u(L(5).s + 3.8, L(5).s + 5.4)), r: 0 };
+  // L7: a mountain top goes under; the ark riding the waves
+  if (I(L(6).s + 2.1, L(6).s + 4.1)) return { x: 3900, y: lerp(1180, 1120, u(L(6).s + 2.1, L(6).s + 4.1)), z: 1.15, r: 0 };
+  if (I(L(6).s + 4.1, L(7).s)) return { x: A.x + 60, y: A.y - 380, z: lz(.95, 1.05, u(L(6).s + 4.1, L(7).s)), r: A.rot * .5 };
+  // L8: the light breaks; the wind on the water; the keel touches the summit
+  if (I(L(7).s, L(7).s + 2.5)) { lights.push({ type: 'b', x: lerp(-800, 7600, seg(t, L(7).s, L(7).s + 4.5)), y: 1000, nx: .92, ny: .38, w: 520, a: 1.0 * T(L(7).s - .2, L(7).s + 2.4, t) }); return { x: A.x - 200, y: 950, z: lz(.48, .44, u(L(7).s, L(7).s + 2.5)), r: 0 }; }
+  if (I(L(7).s + 2.5, TOUCH() - 1.0)) return { x: lerp(A.x - 900, A.x - 600, u(L(7).s + 2.5, TOUCH() - 1)), y: st.wl + 40, z: 1.1, r: 0 };
+  if (I(TOUCH() - 1.0, TOUCH() + 1.5)) { const th = seg(t, TOUCH() - .1, TOUCH() + .5); if (th > 0 && th < 1) lights.push({ type: 'o', x: ARK1.x, y: ARY, rad: 40 + 1100 * eo(th), w: 70, a: 1.1 * (1 - th) });
+    return { x: ARK1.x + 150, y: ARY - 160, z: lz(1.15, 1.25, u(TOUCH() - 1, TOUCH() + 1.5)), r: 0 }; }
+  // L10: the door opens; out on the mountain; the altar; Noah kneels
+  if (I(OPEN() + .1, L(9).s)) return { x: ARK1.x + 460, y: ARY - 200, z: lz(1.45, 1.35, u(OPEN(), L(9).s)), r: 0 };
+  if (I(L(9).s, L(9).s + 2.0)) return { x: ARK1.x + 760, y: ARY - 150, z: 1.25, r: 0 };
+  if (I(L(9).s + 2.0, L(9).s + 3.8)) return { x: ALTAR.x - 20, y: ARY - 160, z: lz(1.8, 1.95, u(L(9).s + 2, L(9).s + 3.8)), r: 0 };
+  if (I(L(9).s + 3.8, L(10).s)) return { x: ALTAR.x - 120, y: ARY - 170, z: lz(1.35, 1.45, u(L(9).s + 3.8, L(10).s)), r: 0 };
+  // L11: the sun; then the whole painting (main code)
+  if (I(L(10).s, L(10).s + 1.7)) { const S_ = st.sun || { x: 6200, y: 500 }; return { x: S_.x - 60, y: S_.y + 90, z: lz(1.5, 1.7, u(L(10).s, L(10).s + 1.7)), r: 0 }; }
+  return null;
+}
+
 // ---------------------------------------------------------------- shots
 function shot(t) {
   const A = arkAt(t), wl = waterLevel(t), pp = people(t);
@@ -116,8 +160,9 @@ function shot(t) {
   const amb = lerp(.36, .14, night / .55);
   const fitV = c => { if (!VERT) return c; const z = c.z * (1 + .3 * (1 - ss(seg(c.z, .6, .9)))); return { ...c, z, y: Math.max(c.y, -1050 + 960 / (z * ZV)) }; };
   const S = (c, extra = {}) => ({ c: fitV(c), st, amb, lights, pools, night, ...extra });
+  const ins = insert(t, st, A, lights); if (ins) return S(ins);
   // 1 (hook): the burning city at night; the camera finds one man on the hill
-  if (t < L(1).s) { const u = eio(seg(t, .4, 3.4)), c0 = { x: 760, y: HOR - 120, z: 1.3 }, c1 = { x: NOE0.x + 40, y: NOE0.y - 210, z: 1.3 };
+  if (t < L(1).s) { const u = eio(seg(t, 1.9, 3.4)), c0 = { x: 760, y: HOR - 120, z: 1.3 }, c1 = { x: NOE0.x + 40, y: NOE0.y - 210, z: 1.3 };
     if (t > 2.6) lights.push({ type: 'b', x: lerp(NOE0.x - 500, NOE0.x + 500, seg(t, 2.6, 5.4)), y: NOE0.y - 200, nx: .94, ny: -.34, w: 90, a: 1.1 });
     return S({ x: lerp(c0.x, c1.x, u), y: lerp(c0.y, c1.y, u), z: Math.exp(lerp(Math.log(c0.z), Math.log(c1.z), u)) * (1 + .05 * seg(t, 3.4, L(1).s)), r: 0 }); }
   // 2: God speaks: a hand from the cloud, gold rays on Noah
@@ -156,7 +201,7 @@ function shot(t) {
   if (t < L(10).s) { const u = seg(t, L(9).s, L(10).s); return S({ x: lerp(5520, 5700, eio(u)), y: lerp(1170, 1180, u), z: lerp(.74, .7, u), r: 0 }); }
   // 11: seedtime and harvest, summer and winter, day and night; then the holy card on Noah at the altar
   const N = pp.figs.find(f => f.tun === WD.fam[0].tun) || { x: ALTAR.x - 110, y: ARY };
-  const pf = eio(seg(t, H0, H0 + 1.1)), w = eio(seg(t, L(10).s, L(10).s + 3.2));
+  const pf = eio(seg(t, H0, H0 + 1.1)), w = eio(seg(t, L(10).s + 1.7, L(10).s + 3.5));
   const ca = { x: lerp(5700, 4300, w), y: lerp(1180, 1450, w), z: Math.exp(lerp(Math.log(.7), Math.log(.31), w)) }, cb = { x: N.x + 40, y: N.y - 150, z: lerp(1.95, 2.05, seg(t, H0 + 1.1, EP.dur)) };
   const c = { x: lerp(ca.x, cb.x, pf), y: lerp(ca.y, cb.y, pf), z: Math.exp(lerp(Math.log(ca.z), Math.log(cb.z), pf)), r: 0 };
   if (t < H0) lights.push({ type: 'b', x: lerp(-600, 7600, seg(t, L(10).s + .3, H0)), y: 1500, nx: .92, ny: .38, w: 520, a: 1.0 });
@@ -174,6 +219,7 @@ function episodeEvents() {
   E(L(8).s - 1.6, 'silence'); E(REL(), 'flutter'); E(BACK0(), 'evening'); E(L(8).s + 4.1, 'leaf'); E(LAND(), 'flutter');
   E(OPEN(), 'door_swing'); E(OPEN() + 1.1, 'procession'); E(OPEN() + 2.2, 'stones'); E(L(9).s + 2.4, 'altar_fire');
   E(L(10).s, 'promise'); E(H0, 'push_frame'); E(H0 + 1.75, 'write'); E(H0 + 2.3, 'gild'); E(H0 + 2.6, 'band');
-  for (const s of [L(1).s, L(2).s, L(3).s, L(4).s, L(4).e + .3, L(6).s, L(7).s, L(8).s, BACK0(), L(9).s]) E(s, 'cut');
+  for (const s of [1.9, L(1).s, L(1).s + 2, L(1).s + 3.6, L(2).s, L(2).s + 2, L(2).s + 3.6, L(2).s + 5.1, L(2).s + 6.4, L(3).s, L(3).s + 2.3, L(3).s + 4.5, L(3).s + 6.6, L(4).s, L(4).e + .3, L(5).s, L(5).s + 1.8, L(5).s + 3.8, L(5).s + 5.4,
+    L(6).s, L(6).s + 2.1, L(6).s + 4.1, L(7).s, L(7).s + 2.5, TOUCH() - 1, TOUCH() + 1.5, L(8).s, BACK0(), L(8).s + 3.75, LAND(), OPEN() + .1, L(9).s, L(9).s + 2, L(9).s + 3.8, L(10).s, L(10).s + 1.7, H0]) E(s, 'cut');
   return ev;
 }
