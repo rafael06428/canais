@@ -515,6 +515,17 @@ In the **built-in browser** (`mcp__remote-devices__Claude_Browser__*`), tab on `
   every 10 s (checks took 1-3 min). Related video: pencil at (772, 320) after JS scrollIntoView; option ref stayed `ref_400` (once `ref_401`
   when the picker loaded slowly: wait 5 s and `find` again).
 
+**Notes from 2026-12-18 (USS Cyclops 1918, from the 12-17 research notes):**
+- New 1918 pieces (engine.js): item `collier` (Navy collier side view, nose right: coaling towers, bridge on stilts, two funnels; `name`, `hullc`, `lights`,
+  `rock` slow roll, `flex` hull bending, `snap`/`snapAt` breaks amidships, `sink` >= 2.4 goes fully under, `waterY`, `dx`), `xsec` (hull end-on, ore
+  slides as she rolls: `roll`, `at`, `dur`, `drop`); backgrounds `cdeck` (steel deck with towers), `cbridge` (ship's bridge with windows, wheel, telegraph);
+  roles you18, bluej, worley (hat `derby`), woman18. Raw helpers (`ORE`, `HOLD(fill)`, `CYL`, `LOADL`, `BUOY`, `ENV`, `IBEAM`, `REEL`, `OCT`, Atlantic
+  `MAP(stage, tri, q, search)`) in `episodes/2026-12-18-uss-cyclops-1918.build.py`; T. rex `SKULL`/`REX`, `TIRE`, `TRUCK`, `BLUFF` in `*-cyclops-standalone.py`.
+- The date badge now widens for long sub-lines. In Shorts, a ship at s >= .95 is cropped: give the block its own `"v"` with s ~.54.
+- Thumbnail made in a scratch copy with its own scene (`thumb_text` accepts 3 lines).
+- Primary source found late: Nervig's 1969 memoir is free on usni.org (Proceedings). Search usni.org early for any naval topic.
+- Short narrations can be voiced in parallel with the long voice (same voice_in.json format as cartoon.py's data step): voices done in ~15 min in all.
+
 The thumbnail upload is skipped automatically until the channel is phone-verified. Once it is verified, the custom thumbnail goes up with the long video.
 
 ### 5. Wrap up

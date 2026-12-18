@@ -1243,5 +1243,90 @@
   "style": "cartoon",
   "copied_formula": "No 3-10-day winner with 500+ -> analyst rule 3 discovery mechanism (Hoxne Hoard 'found while looking for a lost hammer' standalone)",
   "research_next": "agent/research/uss-cyclops-1918.md"
+ },
+ {
+  "date": "2026-12-18",
+  "slug": "uss-cyclops-1918",
+  "title": "24 Hours on the USS Cyclops, 1918: Would You Have Survived?",
+  "long_url": "https://youtu.be/kXZcjYncHoM",
+  "thumb_test": true,
+  "thumb_text": "BERMUDA TRIANGLE 306 GONE",
+  "subtitles": "published",
+  "pinned_comment": false,
+  "source": "analyst queue 2026-12-13; research notes agent/research/uss-cyclops-1918.md + Nervig memoir (USNI Proceedings, July 1969)",
+  "shorts": [
+   {
+    "title": "You Have 1 Working Engine and 10,800 Tons of Rock in the Bermuda Triangle",
+    "url": "https://youtube.com/shorts/P1dPRHVSrBk",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-18 16:30",
+    "related_video": false
+   },
+   {
+    "title": "This Captain Came on Watch in Underwear and a Derby Hat. Then His Ship Vanished",
+    "url": "https://youtube.com/shorts/H2XbbH5lDyw",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-18 20:00",
+    "related_video": false
+   },
+   {
+    "title": "Found Because of a Flat Tire: A 40-Foot T. Rex",
+    "url": "https://youtube.com/shorts/SOPHOrQx-HI",
+    "style": "cartoon",
+    "kind": "standalone",
+    "publish_at": "2026-12-18 23:30",
+    "related_video": false,
+    "story": "Sue the T. rex: 12 Aug 1990, near Faith, South Dakota; flat tire, Sue Hendrickson walked to an unexplored cliff; ~90% complete by bulk; Field Museum paid $8.36M in 1997",
+    "copied_formula": "no Short 3-10 days old with 500+ -> analyst rule 3 discovery formula ('Found because of [ordinary thing]')"
+   },
+   {
+    "title": "3 Sister Ships Vanished in the Same Waters, 23 Years Apart",
+    "url": "https://youtube.com/shorts/bZbLF3JH4b4",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-19 03:00",
+    "related_video": false
+   },
+   {
+    "title": "He Walked Off a Ship That Vanished, Then Won the First Oscar for Film Editing",
+    "url": "https://youtube.com/shorts/8pnHB4_CDrs",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-19 06:30",
+    "related_video": false
+   },
+   {
+    "title": "\"Weather Fair, All Well\": Then 306 People Vanished in the Bermuda Triangle",
+    "url": "https://youtube.com/shorts/3qCFGBgGcdY",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-19 10:00",
+    "related_video": false
+   }
+  ],
+  "pending": [
+   {
+    "id": "P1dPRHVSrBk",
+    "title": "You Have 1 Working Engine and 10,800 Tons of Rock in the Bermuda Triangle",
+    "publish_at": "2026-12-18 16:30"
+   },
+   {
+    "id": "SOPHOrQx-HI",
+    "title": "Found Because of a Flat Tire: A 40-Foot T. Rex",
+    "publish_at": "2026-12-18 23:30"
+   },
+   {
+    "id": "bZbLF3JH4b4",
+    "title": "3 Sister Ships Vanished in the Same Waters, 23 Years Apart",
+    "publish_at": "2026-12-19 03:00"
+   },
+   {
+    "id": "3qCFGBgGcdY",
+    "title": "\"Weather Fair, All Well\": Then 306 People Vanished in the Bermuda Triangle",
+    "publish_at": "2026-12-19 10:00"
+   }
+  ]
  }
 ]
