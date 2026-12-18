@@ -1,0 +1,59 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Anton,122,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,2,0,1,8,3,2,80,80,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:00.54,Cap,,0,0,0,,{\c&H3DE0FF&}TODO{\c&HFFFFFF&} MUNDO ACHOU
+Dialogue: 0,0:00:00.54,0:00:00.79,Cap,,0,0,0,,TODO {\c&H3DE0FF&}MUNDO{\c&HFFFFFF&} ACHOU
+Dialogue: 0,0:00:00.79,0:00:01.10,Cap,,0,0,0,,TODO MUNDO {\c&H3DE0FF&}ACHOU{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.10,0:00:01.18,Cap,,0,0,0,,{\c&H3DE0FF&}QUE{\c&HFFFFFF&} ESSE GATINHO
+Dialogue: 0,0:00:01.18,0:00:01.34,Cap,,0,0,0,,QUE {\c&H3DE0FF&}ESSE{\c&HFFFFFF&} GATINHO
+Dialogue: 0,0:00:01.34,0:00:01.80,Cap,,0,0,0,,QUE ESSE {\c&H3DE0FF&}GATINHO{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.80,0:00:01.91,Cap,,0,0,0,,{\c&H3DE0FF&}IA{\c&HFFFFFF&} ATACAR O
+Dialogue: 0,0:00:01.91,0:00:02.28,Cap,,0,0,0,,IA {\c&H3DE0FF&}ATACAR{\c&HFFFFFF&} O
+Dialogue: 0,0:00:02.28,0:00:02.34,Cap,,0,0,0,,IA ATACAR {\c&H3DE0FF&}O{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.34,0:00:03.19,Cap,,0,0,0,,{\c&H3DE0FF&}PASSARINHO{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.19,0:00:03.33,Cap,,0,0,0,,{\c&H3DE0FF&}MAS{\c&HFFFFFF&} ELE FEZ
+Dialogue: 0,0:00:03.33,0:00:03.56,Cap,,0,0,0,,MAS {\c&H3DE0FF&}ELE{\c&HFFFFFF&} FEZ
+Dialogue: 0,0:00:03.56,0:00:03.73,Cap,,0,0,0,,MAS ELE {\c&H3DE0FF&}FEZ{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.73,0:00:03.96,Cap,,0,0,0,,{\c&H3DE0FF&}UMA{\c&HFFFFFF&} COISA QUE
+Dialogue: 0,0:00:03.96,0:00:04.30,Cap,,0,0,0,,UMA {\c&H3DE0FF&}COISA{\c&HFFFFFF&} QUE
+Dialogue: 0,0:00:04.30,0:00:04.40,Cap,,0,0,0,,UMA COISA {\c&H3DE0FF&}QUE{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.40,0:00:04.70,Cap,,0,0,0,,{\c&H3DE0FF&}NINGUÉM{\c&HFFFFFF&} ESPERAVA
+Dialogue: 0,0:00:04.70,0:00:05.56,Cap,,0,0,0,,NINGUÉM {\c&H3DE0FF&}ESPERAVA{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.56,0:00:05.71,Cap,,0,0,0,,{\c&H3DE0FF&}ELE{\c&HFFFFFF&} ESQUENTOU O
+Dialogue: 0,0:00:05.71,0:00:06.14,Cap,,0,0,0,,ELE {\c&H3DE0FF&}ESQUENTOU{\c&HFFFFFF&} O
+Dialogue: 0,0:00:06.14,0:00:06.18,Cap,,0,0,0,,ELE ESQUENTOU {\c&H3DE0FF&}O{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.18,0:00:06.62,Cap,,0,0,0,,{\c&H3DE0FF&}FILHOTE{\c&HFFFFFF&} A NOITE
+Dialogue: 0,0:00:06.62,0:00:06.65,Cap,,0,0,0,,FILHOTE {\c&H3DE0FF&}A{\c&HFFFFFF&} NOITE
+Dialogue: 0,0:00:06.65,0:00:06.95,Cap,,0,0,0,,FILHOTE A {\c&H3DE0FF&}NOITE{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.95,0:00:07.39,Cap,,0,0,0,,{\c&H3DE0FF&}INTEIRA{\c&HFFFFFF&} ATÉ A
+Dialogue: 0,0:00:07.39,0:00:07.58,Cap,,0,0,0,,INTEIRA {\c&H3DE0FF&}ATÉ{\c&HFFFFFF&} A
+Dialogue: 0,0:00:07.58,0:00:07.63,Cap,,0,0,0,,INTEIRA ATÉ {\c&H3DE0FF&}A{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.63,0:00:07.86,Cap,,0,0,0,,{\c&H3DE0FF&}MÃE{\c&HFFFFFF&} VOLTAR
+Dialogue: 0,0:00:07.86,0:00:08.53,Cap,,0,0,0,,MÃE {\c&H3DE0FF&}VOLTAR{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.53,0:00:08.63,Cap,,0,0,0,,{\c&H3DE0FF&}E{\c&HFFFFFF&} DESDE AQUELE
+Dialogue: 0,0:00:08.63,0:00:08.94,Cap,,0,0,0,,E {\c&H3DE0FF&}DESDE{\c&HFFFFFF&} AQUELE
+Dialogue: 0,0:00:08.94,0:00:09.21,Cap,,0,0,0,,E DESDE {\c&H3DE0FF&}AQUELE{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.21,0:00:09.63,Cap,,0,0,0,,{\c&H3DE0FF&}DIA{\c&HFFFFFF&} TODA MANHÃ
+Dialogue: 0,0:00:09.63,0:00:09.88,Cap,,0,0,0,,DIA {\c&H3DE0FF&}TODA{\c&HFFFFFF&} MANHÃ
+Dialogue: 0,0:00:09.88,0:00:10.43,Cap,,0,0,0,,DIA TODA {\c&H3DE0FF&}MANHÃ{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.43,0:00:10.60,Cap,,0,0,0,,{\c&H3DE0FF&}ELA{\c&HFFFFFF&} CANTA NA
+Dialogue: 0,0:00:10.60,0:00:10.93,Cap,,0,0,0,,ELA {\c&H3DE0FF&}CANTA{\c&HFFFFFF&} NA
+Dialogue: 0,0:00:10.93,0:00:11.03,Cap,,0,0,0,,ELA CANTA {\c&H3DE0FF&}NA{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.03,0:00:11.42,Cap,,0,0,0,,{\c&H3DE0FF&}JANELA{\c&HFFFFFF&} DELE ATÉ
+Dialogue: 0,0:00:11.42,0:00:12.01,Cap,,0,0,0,,JANELA {\c&H3DE0FF&}DELE{\c&HFFFFFF&} ATÉ
+Dialogue: 0,0:00:12.01,0:00:12.27,Cap,,0,0,0,,JANELA DELE {\c&H3DE0FF&}ATÉ{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.27,0:00:12.59,Cap,,0,0,0,,{\c&H3DE0FF&}HOJE{\c&HFFFFFF&} O BAIRRO
+Dialogue: 0,0:00:12.59,0:00:12.65,Cap,,0,0,0,,HOJE {\c&H3DE0FF&}O{\c&HFFFFFF&} BAIRRO
+Dialogue: 0,0:00:12.65,0:00:12.99,Cap,,0,0,0,,HOJE O {\c&H3DE0FF&}BAIRRO{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.99,0:00:13.24,Cap,,0,0,0,,{\c&H3DE0FF&}CONTA{\c&HFFFFFF&} ESSA HISTÓRIA
+Dialogue: 0,0:00:13.24,0:00:13.39,Cap,,0,0,0,,CONTA {\c&H3DE0FF&}ESSA{\c&HFFFFFF&} HISTÓRIA
+Dialogue: 0,0:00:13.39,0:00:13.85,Cap,,0,0,0,,CONTA ESSA {\c&H3DE0FF&}HISTÓRIA{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.85,0:00:14.57,Cap,,0,0,0,,{\c&H3DE0FF&}PORQUE{\c&HFFFFFF&}

@@ -1,0 +1,71 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Anton,122,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,2,0,1,8,3,2,80,80,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:00.52,Cap,,0,0,0,,{\c&H3DE0FF&}ESSE{\c&HFFFFFF&} FILHOTE SE
+Dialogue: 0,0:00:00.52,0:00:00.97,Cap,,0,0,0,,ESSE {\c&H3DE0FF&}FILHOTE{\c&HFFFFFF&} SE
+Dialogue: 0,0:00:00.97,0:00:01.09,Cap,,0,0,0,,ESSE FILHOTE {\c&H3DE0FF&}SE{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.09,0:00:01.42,Cap,,0,0,0,,{\c&H3DE0FF&}PERDEU{\c&HFFFFFF&} NA TEMPESTADE
+Dialogue: 0,0:00:01.42,0:00:01.54,Cap,,0,0,0,,PERDEU {\c&H3DE0FF&}NA{\c&HFFFFFF&} TEMPESTADE
+Dialogue: 0,0:00:01.54,0:00:02.29,Cap,,0,0,0,,PERDEU NA {\c&H3DE0FF&}TEMPESTADE{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.29,0:00:02.36,Cap,,0,0,0,,{\c&H3DE0FF&}E{\c&HFFFFFF&} NINGUÉM PAROU
+Dialogue: 0,0:00:02.36,0:00:02.71,Cap,,0,0,0,,E {\c&H3DE0FF&}NINGUÉM{\c&HFFFFFF&} PAROU
+Dialogue: 0,0:00:02.71,0:00:03.00,Cap,,0,0,0,,E NINGUÉM {\c&H3DE0FF&}PAROU{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.00,0:00:03.12,Cap,,0,0,0,,{\c&H3DE0FF&}PRA{\c&HFFFFFF&} AJUDAR
+Dialogue: 0,0:00:03.12,0:00:03.81,Cap,,0,0,0,,PRA {\c&H3DE0FF&}AJUDAR{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.81,0:00:04.07,Cap,,0,0,0,,{\c&H3DE0FF&}ATÉ{\c&HFFFFFF&} QUE ELE
+Dialogue: 0,0:00:04.07,0:00:04.16,Cap,,0,0,0,,ATÉ {\c&H3DE0FF&}QUE{\c&HFFFFFF&} ELE
+Dialogue: 0,0:00:04.16,0:00:04.27,Cap,,0,0,0,,ATÉ QUE {\c&H3DE0FF&}ELE{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.27,0:00:04.62,Cap,,0,0,0,,{\c&H3DE0FF&}SENTIU{\c&HFFFFFF&} UM CHEIRO
+Dialogue: 0,0:00:04.62,0:00:04.70,Cap,,0,0,0,,SENTIU {\c&H3DE0FF&}UM{\c&HFFFFFF&} CHEIRO
+Dialogue: 0,0:00:04.70,0:00:05.01,Cap,,0,0,0,,SENTIU UM {\c&H3DE0FF&}CHEIRO{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.01,0:00:05.84,Cap,,0,0,0,,{\c&H3DE0FF&}CONHECIDO{\c&HFFFFFF&} O BOLO
+Dialogue: 0,0:00:05.84,0:00:05.92,Cap,,0,0,0,,CONHECIDO {\c&H3DE0FF&}O{\c&HFFFFFF&} BOLO
+Dialogue: 0,0:00:05.92,0:00:06.17,Cap,,0,0,0,,CONHECIDO O {\c&H3DE0FF&}BOLO{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.17,0:00:06.26,Cap,,0,0,0,,{\c&H3DE0FF&}DE{\c&HFFFFFF&} BANANA DA
+Dialogue: 0,0:00:06.26,0:00:06.68,Cap,,0,0,0,,DE {\c&H3DE0FF&}BANANA{\c&HFFFFFF&} DA
+Dialogue: 0,0:00:06.68,0:00:06.81,Cap,,0,0,0,,DE BANANA {\c&H3DE0FF&}DA{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.81,0:00:07.43,Cap,,0,0,0,,{\c&H3DE0FF&}VOVÓ{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.43,0:00:07.61,Cap,,0,0,0,,{\c&H3DE0FF&}ELE{\c&HFFFFFF&} CORREU TRÊS
+Dialogue: 0,0:00:07.61,0:00:07.92,Cap,,0,0,0,,ELE {\c&H3DE0FF&}CORREU{\c&HFFFFFF&} TRÊS
+Dialogue: 0,0:00:07.92,0:00:08.21,Cap,,0,0,0,,ELE CORREU {\c&H3DE0FF&}TRÊS{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.21,0:00:08.79,Cap,,0,0,0,,{\c&H3DE0FF&}QUARTEIRÕES{\c&HFFFFFF&} SEGUINDO AQUELE
+Dialogue: 0,0:00:08.79,0:00:09.19,Cap,,0,0,0,,QUARTEIRÕES {\c&H3DE0FF&}SEGUINDO{\c&HFFFFFF&} AQUELE
+Dialogue: 0,0:00:09.19,0:00:09.43,Cap,,0,0,0,,QUARTEIRÕES SEGUINDO {\c&H3DE0FF&}AQUELE{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.43,0:00:09.86,Cap,,0,0,0,,{\c&H3DE0FF&}CHEIRO{\c&HFFFFFF&} SEM PARAR
+Dialogue: 0,0:00:09.86,0:00:10.06,Cap,,0,0,0,,CHEIRO {\c&H3DE0FF&}SEM{\c&HFFFFFF&} PARAR
+Dialogue: 0,0:00:10.06,0:00:10.68,Cap,,0,0,0,,CHEIRO SEM {\c&H3DE0FF&}PARAR{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.68,0:00:10.78,Cap,,0,0,0,,{\c&H3DE0FF&}E{\c&HFFFFFF&} QUANDO A
+Dialogue: 0,0:00:10.78,0:00:11.04,Cap,,0,0,0,,E {\c&H3DE0FF&}QUANDO{\c&HFFFFFF&} A
+Dialogue: 0,0:00:11.04,0:00:11.11,Cap,,0,0,0,,E QUANDO {\c&H3DE0FF&}A{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.11,0:00:11.41,Cap,,0,0,0,,{\c&H3DE0FF&}PORTA{\c&HFFFFFF&} ABRIU A
+Dialogue: 0,0:00:11.41,0:00:11.90,Cap,,0,0,0,,PORTA {\c&H3DE0FF&}ABRIU{\c&HFFFFFF&} A
+Dialogue: 0,0:00:11.90,0:00:11.97,Cap,,0,0,0,,PORTA ABRIU {\c&H3DE0FF&}A{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.97,0:00:12.23,Cap,,0,0,0,,{\c&H3DE0FF&}VOVÓ{\c&HFFFFFF&} SÓ DISSE
+Dialogue: 0,0:00:12.23,0:00:12.42,Cap,,0,0,0,,VOVÓ {\c&H3DE0FF&}SÓ{\c&HFFFFFF&} DISSE
+Dialogue: 0,0:00:12.42,0:00:13.03,Cap,,0,0,0,,VOVÓ SÓ {\c&H3DE0FF&}DISSE{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.03,0:00:13.12,Cap,,0,0,0,,{\c&H3DE0FF&}EU{\c&HFFFFFF&} SABIA QUE
+Dialogue: 0,0:00:13.12,0:00:13.55,Cap,,0,0,0,,EU {\c&H3DE0FF&}SABIA{\c&HFFFFFF&} QUE
+Dialogue: 0,0:00:13.55,0:00:13.66,Cap,,0,0,0,,EU SABIA {\c&H3DE0FF&}QUE{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.66,0:00:13.91,Cap,,0,0,0,,{\c&H3DE0FF&}VOCÊ{\c&HFFFFFF&} IA VOLTAR
+Dialogue: 0,0:00:13.91,0:00:14.07,Cap,,0,0,0,,VOCÊ {\c&H3DE0FF&}IA{\c&HFFFFFF&} VOLTAR
+Dialogue: 0,0:00:14.07,0:00:14.72,Cap,,0,0,0,,VOCÊ IA {\c&H3DE0FF&}VOLTAR{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.72,0:00:14.81,Cap,,0,0,0,,{\c&H3DE0FF&}E{\c&HFFFFFF&} É POR
+Dialogue: 0,0:00:14.81,0:00:14.88,Cap,,0,0,0,,E {\c&H3DE0FF&}É{\c&HFFFFFF&} POR
+Dialogue: 0,0:00:14.88,0:00:15.05,Cap,,0,0,0,,E É {\c&H3DE0FF&}POR{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.05,0:00:15.33,Cap,,0,0,0,,{\c&H3DE0FF&}ISSO{\c&HFFFFFF&} QUE ELA
+Dialogue: 0,0:00:15.33,0:00:15.42,Cap,,0,0,0,,ISSO {\c&H3DE0FF&}QUE{\c&HFFFFFF&} ELA
+Dialogue: 0,0:00:15.42,0:00:15.57,Cap,,0,0,0,,ISSO QUE {\c&H3DE0FF&}ELA{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.57,0:00:15.86,Cap,,0,0,0,,{\c&H3DE0FF&}NUNCA{\c&HFFFFFF&} ESQUECE O
+Dialogue: 0,0:00:15.86,0:00:16.27,Cap,,0,0,0,,NUNCA {\c&H3DE0FF&}ESQUECE{\c&HFFFFFF&} O
+Dialogue: 0,0:00:16.27,0:00:16.33,Cap,,0,0,0,,NUNCA ESQUECE {\c&H3DE0FF&}O{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.33,0:00:16.57,Cap,,0,0,0,,{\c&H3DE0FF&}DIA{\c&HFFFFFF&} EM QUE
+Dialogue: 0,0:00:16.57,0:00:16.68,Cap,,0,0,0,,DIA {\c&H3DE0FF&}EM{\c&HFFFFFF&} QUE
+Dialogue: 0,0:00:16.68,0:00:17.25,Cap,,0,0,0,,DIA EM {\c&H3DE0FF&}QUE{\c&HFFFFFF&}

@@ -1,0 +1,27 @@
+{
+ "style": "3D animated family film still, cute stylized characters with big expressive eyes, soft cinematic lighting, rich colors, detailed fur, shallow depth of field, vertical composition",
+ "neg": "text, watermark, logo, extra legs, deformed, blurry, ugly, realistic photo, human face close-up",
+ "stories": [
+  {"slug": "filhote-chuva", "title": "O filhote que achou o caminho de casa pelo cheiro do bolo",
+   "scenes": [
+    {"say": "Esse filhote se perdeu na tempestade, e ninguém parou pra ajudar.", "img": "a tiny soaked beagle puppy alone on a rainy city sidewalk at night, puddles, streetlights, people with umbrellas walking past blurred", "mov": "rain falling, the puppy shivers and looks around sadly, umbrellas pass by"},
+    {"say": "Até que ele sentiu um cheiro conhecido: o bolo de banana da vovó.", "img": "the same tiny wet beagle puppy lifting its nose and sniffing the air, a faint warm golden glowing trail of smell in the rainy street", "mov": "the puppy sniffs the air, ears perk up, tail starts wagging"},
+    {"say": "Ele correu três quarteirões seguindo aquele cheiro, sem parar.", "img": "the tiny wet beagle puppy running joyfully through puddles on a rainy night street toward a small cozy house with a warm lit window", "mov": "the puppy runs toward the camera splashing through puddles, rain falling"},
+    {"say": "E quando a porta abriu, a vovó só disse: eu sabia que você ia voltar. E é por isso que ela nunca esquece o dia em que", "img": "a kind elderly grandmother kneeling at the open door of a cozy warm house hugging the tiny wet beagle puppy wrapped in a soft blanket, warm light", "mov": "the grandmother hugs the puppy and gently rocks, the puppy licks her cheek, warm light"}
+   ]},
+  {"slug": "gatinho-passarinho", "title": "Todo mundo achou que o gatinho ia atacar o passarinho",
+   "scenes": [
+    {"say": "Todo mundo achou que esse gatinho ia atacar o passarinho.", "img": "a small fluffy orange kitten crouching in green grass staring at a tiny baby bird that fell from its nest, tree above, morning light", "mov": "the kitten slowly creeps closer to the tiny bird, tail swishing"},
+    {"say": "Mas ele fez uma coisa que ninguém esperava.", "img": "the small fluffy orange kitten gently curling its body around the tiny shivering baby bird to keep it warm in the grass, tender moment", "mov": "the kitten curls around the baby bird and gently nuzzles it, the bird snuggles in"},
+    {"say": "Ele esquentou o filhote a noite inteira, até a mãe voltar.", "img": "night scene, the orange kitten sleeping curled around the baby bird under a tree, moonlight, a mother bird landing on a branch above", "mov": "the mother bird flies down and lands near them, the kitten opens its eyes and steps back softly"},
+    {"say": "E desde aquele dia, toda manhã, ela canta na janela dele. Até hoje o bairro conta essa história, porque", "img": "sunrise, a little bird singing on a windowsill while the orange kitten sits inside the window looking happily at it, flowers, warm light", "mov": "the bird sings and hops on the windowsill, the kitten blinks happily and tilts its head"}
+   ]},
+  {"slug": "elefantinho-lama", "title": "A manada inteira voltou pra salvar o elefantinho",
+   "scenes": [
+    {"say": "Esse elefantinho ficou preso na lama, e a mãe sozinha não conseguia puxar.", "img": "a cute baby elephant stuck up to its belly in a muddy pit in the African savanna, its mother elephant trying to pull it with her trunk, golden afternoon", "mov": "the baby elephant struggles in the mud, the mother pulls with her trunk"},
+    {"say": "Então ela chamou. E a manada inteira voltou.", "img": "a mother elephant raising her trunk and calling out, a whole herd of elephants turning around and walking back across the savanna toward her, dust, golden light", "mov": "the herd walks toward the camera, dust rising"},
+    {"say": "Cada um empurrou com a tromba, devagarinho, todos juntos.", "img": "a group of elephants around the muddy pit gently pushing and lifting the baby elephant with their trunks together, teamwork, golden light", "mov": "the elephants push together with their trunks and the baby starts to rise out of the mud"},
+    {"say": "Ele saiu sujo da cabeça aos pés, e a primeira coisa que fez foi brincar. Porque ninguém fica pra trás, nem quando", "img": "the muddy baby elephant happily splashing water with its trunk in a river at sunset, the herd around it, joyful", "mov": "the baby elephant splashes water playfully, the herd watches, sunset"}
+   ]}
+ ]
+}

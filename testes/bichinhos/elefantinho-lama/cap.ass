@@ -1,0 +1,63 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Anton,122,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,2,0,1,8,3,2,80,80,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:00.52,Cap,,0,0,0,,{\c&H3DE0FF&}ESSE{\c&HFFFFFF&} ELEFANTINHO FICOU
+Dialogue: 0,0:00:00.52,0:00:01.13,Cap,,0,0,0,,ESSE {\c&H3DE0FF&}ELEFANTINHO{\c&HFFFFFF&} FICOU
+Dialogue: 0,0:00:01.13,0:00:01.43,Cap,,0,0,0,,ESSE ELEFANTINHO {\c&H3DE0FF&}FICOU{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.43,0:00:01.74,Cap,,0,0,0,,{\c&H3DE0FF&}PRESO{\c&HFFFFFF&} NA LAMA
+Dialogue: 0,0:00:01.74,0:00:01.84,Cap,,0,0,0,,PRESO {\c&H3DE0FF&}NA{\c&HFFFFFF&} LAMA
+Dialogue: 0,0:00:01.84,0:00:02.33,Cap,,0,0,0,,PRESO NA {\c&H3DE0FF&}LAMA{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.33,0:00:02.43,Cap,,0,0,0,,{\c&H3DE0FF&}E{\c&HFFFFFF&} A MÃE
+Dialogue: 0,0:00:02.43,0:00:02.51,Cap,,0,0,0,,E {\c&H3DE0FF&}A{\c&HFFFFFF&} MÃE
+Dialogue: 0,0:00:02.51,0:00:02.70,Cap,,0,0,0,,E A {\c&H3DE0FF&}MÃE{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.70,0:00:03.16,Cap,,0,0,0,,{\c&H3DE0FF&}SOZINHA{\c&HFFFFFF&} NÃO CONSEGUIA
+Dialogue: 0,0:00:03.16,0:00:03.34,Cap,,0,0,0,,SOZINHA {\c&H3DE0FF&}NÃO{\c&HFFFFFF&} CONSEGUIA
+Dialogue: 0,0:00:03.34,0:00:03.81,Cap,,0,0,0,,SOZINHA NÃO {\c&H3DE0FF&}CONSEGUIA{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.81,0:00:04.48,Cap,,0,0,0,,{\c&H3DE0FF&}PUXAR{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.48,0:00:04.84,Cap,,0,0,0,,{\c&H3DE0FF&}ENTÃO{\c&HFFFFFF&} ELA CHAMOU
+Dialogue: 0,0:00:04.84,0:00:04.98,Cap,,0,0,0,,ENTÃO {\c&H3DE0FF&}ELA{\c&HFFFFFF&} CHAMOU
+Dialogue: 0,0:00:04.98,0:00:05.64,Cap,,0,0,0,,ENTÃO ELA {\c&H3DE0FF&}CHAMOU{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.64,0:00:05.72,Cap,,0,0,0,,{\c&H3DE0FF&}E{\c&HFFFFFF&} A MANADA
+Dialogue: 0,0:00:05.72,0:00:05.79,Cap,,0,0,0,,E {\c&H3DE0FF&}A{\c&HFFFFFF&} MANADA
+Dialogue: 0,0:00:05.79,0:00:06.17,Cap,,0,0,0,,E A {\c&H3DE0FF&}MANADA{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.17,0:00:06.53,Cap,,0,0,0,,{\c&H3DE0FF&}INTEIRA{\c&HFFFFFF&} VOLTOU
+Dialogue: 0,0:00:06.53,0:00:07.24,Cap,,0,0,0,,INTEIRA {\c&H3DE0FF&}VOLTOU{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.24,0:00:07.49,Cap,,0,0,0,,{\c&H3DE0FF&}CADA{\c&HFFFFFF&} UM EMPURROU
+Dialogue: 0,0:00:07.49,0:00:07.60,Cap,,0,0,0,,CADA {\c&H3DE0FF&}UM{\c&HFFFFFF&} EMPURROU
+Dialogue: 0,0:00:07.60,0:00:07.97,Cap,,0,0,0,,CADA UM {\c&H3DE0FF&}EMPURROU{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.97,0:00:08.11,Cap,,0,0,0,,{\c&H3DE0FF&}COM{\c&HFFFFFF&} A TROMBA
+Dialogue: 0,0:00:08.11,0:00:08.18,Cap,,0,0,0,,COM {\c&H3DE0FF&}A{\c&HFFFFFF&} TROMBA
+Dialogue: 0,0:00:08.18,0:00:08.57,Cap,,0,0,0,,COM A {\c&H3DE0FF&}TROMBA{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.57,0:00:09.27,Cap,,0,0,0,,{\c&H3DE0FF&}DEVAGARINHO{\c&HFFFFFF&} TODOS JUNTOS
+Dialogue: 0,0:00:09.27,0:00:09.63,Cap,,0,0,0,,DEVAGARINHO {\c&H3DE0FF&}TODOS{\c&HFFFFFF&} JUNTOS
+Dialogue: 0,0:00:09.63,0:00:10.39,Cap,,0,0,0,,DEVAGARINHO TODOS {\c&H3DE0FF&}JUNTOS{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.39,0:00:10.56,Cap,,0,0,0,,{\c&H3DE0FF&}ELE{\c&HFFFFFF&} SAIU SUJO
+Dialogue: 0,0:00:10.56,0:00:10.85,Cap,,0,0,0,,ELE {\c&H3DE0FF&}SAIU{\c&HFFFFFF&} SUJO
+Dialogue: 0,0:00:10.85,0:00:11.16,Cap,,0,0,0,,ELE SAIU {\c&H3DE0FF&}SUJO{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.16,0:00:11.28,Cap,,0,0,0,,{\c&H3DE0FF&}DA{\c&HFFFFFF&} CABEÇA AOS
+Dialogue: 0,0:00:11.28,0:00:11.66,Cap,,0,0,0,,DA {\c&H3DE0FF&}CABEÇA{\c&HFFFFFF&} AOS
+Dialogue: 0,0:00:11.66,0:00:11.81,Cap,,0,0,0,,DA CABEÇA {\c&H3DE0FF&}AOS{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.81,0:00:12.41,Cap,,0,0,0,,{\c&H3DE0FF&}PÉS{\c&HFFFFFF&} E A
+Dialogue: 0,0:00:12.41,0:00:12.48,Cap,,0,0,0,,PÉS {\c&H3DE0FF&}E{\c&HFFFFFF&} A
+Dialogue: 0,0:00:12.48,0:00:12.55,Cap,,0,0,0,,PÉS E {\c&H3DE0FF&}A{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.55,0:00:12.92,Cap,,0,0,0,,{\c&H3DE0FF&}PRIMEIRA{\c&HFFFFFF&} COISA QUE
+Dialogue: 0,0:00:12.92,0:00:13.26,Cap,,0,0,0,,PRIMEIRA {\c&H3DE0FF&}COISA{\c&HFFFFFF&} QUE
+Dialogue: 0,0:00:13.26,0:00:13.38,Cap,,0,0,0,,PRIMEIRA COISA {\c&H3DE0FF&}QUE{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.38,0:00:13.58,Cap,,0,0,0,,{\c&H3DE0FF&}FEZ{\c&HFFFFFF&} FOI BRINCAR
+Dialogue: 0,0:00:13.58,0:00:13.72,Cap,,0,0,0,,FEZ {\c&H3DE0FF&}FOI{\c&HFFFFFF&} BRINCAR
+Dialogue: 0,0:00:13.72,0:00:14.38,Cap,,0,0,0,,FEZ FOI {\c&H3DE0FF&}BRINCAR{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.38,0:00:14.63,Cap,,0,0,0,,{\c&H3DE0FF&}PORQUE{\c&HFFFFFF&} NINGUÉM FICA
+Dialogue: 0,0:00:14.63,0:00:14.96,Cap,,0,0,0,,PORQUE {\c&H3DE0FF&}NINGUÉM{\c&HFFFFFF&} FICA
+Dialogue: 0,0:00:14.96,0:00:15.21,Cap,,0,0,0,,PORQUE NINGUÉM {\c&H3DE0FF&}FICA{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.21,0:00:15.38,Cap,,0,0,0,,{\c&H3DE0FF&}PRA{\c&HFFFFFF&} TRÁS NEM
+Dialogue: 0,0:00:15.38,0:00:15.78,Cap,,0,0,0,,PRA {\c&H3DE0FF&}TRÁS{\c&HFFFFFF&} NEM
+Dialogue: 0,0:00:15.78,0:00:15.96,Cap,,0,0,0,,PRA TRÁS {\c&H3DE0FF&}NEM{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.96,0:00:16.68,Cap,,0,0,0,,{\c&H3DE0FF&}QUANDO{\c&HFFFFFF&}

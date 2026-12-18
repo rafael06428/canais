@@ -1,0 +1,26 @@
+{
+ "bichinhos": {
+  "channel_name": ["Bichinhos de Coração", "Bichinhos de Coração BR", "Histórias de Bichinhos"],
+  "channel_desc": "Histórias curtas e emocionantes de bichinhos, animadas com inteligência artificial. Personagens e cenas são fictícios. Uma história nova por dia.",
+  "avatar": "avatar_bichinhos.png",
+  "shorts": [
+   {"slug": "filhote-chuva", "title": "O filhote que achou o caminho de casa pelo cheiro do bolo da vovó #shorts", "tags": ["filhote", "cachorro", "historia emocionante", "animacao", "animais"]},
+   {"slug": "gatinho-passarinho", "title": "Todo mundo achou que o gatinho ia atacar o passarinho #shorts", "tags": ["gatinho", "passarinho", "historia emocionante", "animacao", "animais"]},
+   {"slug": "elefantinho-lama", "title": "A manada inteira voltou para salvar o elefantinho #shorts", "tags": ["elefante", "elefantinho", "historia emocionante", "animacao", "animais"]}
+  ],
+  "desc": "Uma história animada feita com inteligência artificial (imagens, movimento e narração). Personagens e cenas são fictícios.\n\n#shorts #animais #historias"
+ },
+ "arquivo": {
+  "channel_name": ["Arquivo Sombrio", "Arquivo Sombrio BR", "Arquivo Sombrio Mistérios"],
+  "channel_desc": "Mistérios reais contados em menos de um minuto, com fontes. Casos que nunca foram totalmente explicados. Narração e animações feitas com IA e código.",
+  "avatar": "avatar_arquivo.png",
+  "shorts": [
+   {"slug": "mascaras", "title": "Dois homens de terno, máscaras de chumbo e um bilhete: o caso nunca resolvido #shorts", "tags": ["mascaras de chumbo", "misterio", "caso real", "niteroi", "misterios brasileiros"],
+    "desc": "Niterói, 1966: o caso das máscaras de chumbo, que nunca foi esclarecido.\n\nFontes:\n- Linha Direta Justiça, Máscaras de Chumbo (TV Globo, 2004)\n- Wikipedia, Lead masks case: https://en.wikipedia.org/wiki/Lead_masks_case\n- Skeptoid, Solving the Lead Masks of Vintem Hill (Brian Dunning)\n\nNarração com voz de IA e animação feita com código.\n#shorts #misterio #casoreal"},
+   {"slug": "dyatlov", "title": "Nove fugiram da barraca de meias a -25°C: o mistério do Passo Dyatlov #shorts", "tags": ["passo dyatlov", "misterio", "caso real", "avalanche", "russia"],
+    "desc": "Montes Urais, 1959: o que aconteceu no Passo Dyatlov.\n\nFontes:\n- Gaume e Puzrin, Communications Earth & Environment (2021): https://www.nature.com/articles/s43247-022-00393-x\n- EPFL: https://actu.epfl.ch/news/intense-press-coverage-prompts-new-expeditions-to-\n- National Geographic: https://www.nationalgeographic.com/science/article/has-science-solved-history-greatest-adventure-mystery-dyatlov\n\nNarração com voz de IA e animação feita com código.\n#shorts #misterio #dyatlov"},
+   {"slug": "voo19", "title": "5 aviões sumiram, e o avião de busca também: o Voo 19 #shorts", "tags": ["voo 19", "triangulo das bermudas", "misterio", "caso real", "aviacao"],
+    "desc": "Flórida, 1945: o desaparecimento do Voo 19.\n\nFontes:\n- Naval History and Heritage Command: https://history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-057/h-057-4.html\n- National Archives (Prologue): https://prologue.blogs.archives.gov/2017/10/16/uncertain-as-to-in-what-position-lay-the-peninsula-of-florida-the-official-record-and-the-loss-of-flight-19/\n- Smithsonian Magazine\n\nNarração com voz de IA e animação feita com código.\n#shorts #misterio #triangulodasbermudas"}
+  ]
+ }
+}
