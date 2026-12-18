@@ -281,3 +281,10 @@ AI line, 3 hashtags (#Shorts #TrueCrime #<Topic>).
   (horizontal FLH, vertical FLV; route, fix point + 100 nm radius in px). Icons: Avenger top/side, PBM Mariner, compass with id'd needle, gauge, frequency dial,
   flame, carrier, sun, shoal target. Shorts: the shared `SVG()` helper is 1920x1080, so a vertical map needs its own 1080x1920 svg (`VMAP` in shorts/fl19v.js).
   First voice pass was 7:50: added ~70 words in 5 blocks to reach 8:13. Long render 8:13 at 2 workers took ~35 min with the 3 Shorts rendering alongside.
+- 2026-12-18 (Carroll A. Deering run): the run fired late (11:23) and still made every slot: all 5 scheduled on the first try (gcPrep -> screenshot -> gcFinish, same tab,
+  next item via Criar > Enviar vídeos at ~(905,32) then (846,78) in the 1024x768 pane; the success dialog closed by itself after each Short). Question comment posted and pinned on
+  the Flight 19 long at ~11:40, Studio switched back right after; uploads 12:05-12:17. Took the Carroll A. Deering (ghost ship) ahead of the heists (analyst rule 2).
+  **Descriptions: never write "#" + a number in the sources ("Skeptoid #417" became the first hashtag of the Flight 19 long): write "no. 417".**
+  Icons: five-masted schooner `I.deer(w, {torn, red, men})`, lightship, cat, bottle with note, megaphone, whole/smashed wheel, sledgehammer, stove, tug, steamer, 1920s wireless,
+  Capitol, bell, jail (`deer_icons.js`, `I.bars` is gold bars: use `I.jail`); `WAVES()`/`wv()` animated sea; North Carolina map from us-atlas (npm) + Atlantic map from world-atlas
+  (`mapgen/map_gen.mjs`, horizontal NCH/ATH, vertical NCV/ATV). 1,535 words = 9:03. Voice in 4-8 workers ~2 min. Long render at 2 workers took ~26 min with the 3 Shorts alongside.

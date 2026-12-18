@@ -1,0 +1,10 @@
+const MG = W0 => [...Array(Math.ceil(W0 / 80))].map((_, i) => `<line x1="${i * 80}" y1="0" x2="${i * 80}" y2="1920" stroke="#0e2638" stroke-width="2"/>`).join('');
+const LNDP = (m, sw = 3) => m.d.map(d => `<path d="${d}" fill="${LANDD}" stroke="#5d8aa3" stroke-width="${sw}"/>`).join('');
+const N = NCH.pts, A = ATH.pts;
+const SHOAL = (pt, k = 1) => `<g transform="translate(${pt[0]} ${pt[1]}) scale(${k})"><path d="M-34 -30 Q-6 -34 20 -8 Q46 14 70 22 Q40 34 8 18 Q-26 4 -34 -30Z" fill="${SANDC}" opacity=".6" stroke="${SANDC}" stroke-width="3" stroke-dasharray="8 6"/></g>`;
+const NMAP = (q, inner = '') => SVG(`<rect width="1920" height="1080" fill="${SEAD}"/>` + MG(1920) + LNDP(NCH) + SHOAL(N.diamond) + inner) + CAP(q + 'cp', 70, 1014, 'SCHEMATIC MAP · ROUTE APPROXIMATE · US ATLAS DATA');
+const AMAPD = (q, inner = '') => SVG(`<rect width="1920" height="1080" fill="${SEAD}"/>` + MG(1920) + LNDP(ATH, 2) + `<defs><linearGradient id="${q}gr" x1="0" x2="1"><stop offset="0" stop-color="${SEAD}" stop-opacity="0"/><stop offset="1" stop-color="#06131f" stop-opacity=".95"/></linearGradient></defs><rect x="880" y="0" width="180" height="1080" fill="url(#${q}gr)"/><rect x="1059" y="0" width="861" height="1080" fill="#06131f" opacity=".95"/>` + inner) + CAP(q + 'cp', 70, 1014, 'SCHEMATIC MAP · ROUTE APPROXIMATE · NATURAL EARTH DATA');
+const RT1 = `M${A.norfolk} Q${A.norfolk[0] + 40} ${A.norfolk[1] - 10} ${A.lewes} Q${A.c2[0] + 60} ${A.c2[1] - 160} ${A.cr[0] + 20} ${A.cr[1]} Q${A.cr[0] - 10} ${A.rio[1] - 60} ${A.rio}`;
+const RT2 = `M${A.rio} Q${A.cr[0] + 20} ${A.rio[1] - 50} ${A.cr[0] + 14} ${A.cr[1]} Q${A.c2[0] + 50} ${A.c2[1] + 40} ${A.barb}`;
+const RT3 = `M${A.barb} Q${A.barb[0] - 60} ${A.barb[1] - 160} ${A.hat}`;
+const TRK = `M${N.fear[0] - 60} ${N.fear[1] + 110} L${N.fear} Q${N.fear[0] + 130} ${N.fear[1] - 90} ${N.ls} Q${N.ls[0] + 90} ${N.ls[1] - 60} ${N.elon} L${N.diamond}`;

@@ -1,0 +1,1 @@
+E=/home/claude/canais/getaway/episodes; { sed -n 1,278p $E/2026-12-17-flight-19-1945/index.html | sed 's#CASE FILE · ATLANTIC · 5 DEC 1945#CASE FILE · CAPE HATTERAS · 1921#'; cat mapgen/map.js deer_icons.js deer_maps.js scenes_long.js; sed -n '/^\/\/ ---- build DOM/,$p' $E/2026-12-17-flight-19-1945/index.html; } > index.html
