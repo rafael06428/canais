@@ -524,6 +524,14 @@ In the **built-in browser** (`mcp__remote-devices__Claude_Browser__*`), tab on `
 - The date badge now widens for long sub-lines. In Shorts, a ship at s >= .95 is cropped: give the block its own `"v"` with s ~.54.
 - Thumbnail made in a scratch copy with its own scene (`thumb_text` accepts 3 lines).
 - Primary source found late: Nervig's 1969 memoir is free on usni.org (Proceedings). Search usni.org early for any naval topic.
+- **Slow-checks day:** YouTube's "Verificação inicial" took 30-60+ min per video (footer "As verificações estão demorando mais que o esperado"). What worked:
+  upload all 7 one after another with `leave_open` and no `publish_at`, close each dialog with X (bytes done → saved as Rascunho with title, description,
+  AI = Sim, language, category kept), do subtitles meanwhile (they can be published while the video is still a draft), then every ~8 min click the Vídeos tab
+  and the Shorts tab (no reload, helpers stay) and read the "Avisos" column: "—" = checks done. Open that draft (Editar rascunho) → next ×3 → `gcSchedule` → `finishShort()`.
+  Give the earliest slots to the Shorts whose checks finish first. If `gcSchedule` says the time didn't stick (00:00, happens when the date is today):
+  real click on the time field, ctrl+a, type, Return, click outside, check the scheduler `model`, then `finishShort()`.
+- Related video: after scrollIntoView, click the "Vídeo relacionado" box at (900, 424) in a 1024x768 frame; the newest long is the first tile (148, 260).
+- browser_batch has a 50 s limit: keep the waits in one batch under ~40 s.
 - Short narrations can be voiced in parallel with the long voice (same voice_in.json format as cartoon.py's data step): voices done in ~15 min in all.
 
 The thumbnail upload is skipped automatically until the channel is phone-verified. Once it is verified, the custom thumbnail goes up with the long video.

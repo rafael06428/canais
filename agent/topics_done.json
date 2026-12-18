@@ -1252,7 +1252,7 @@
   "thumb_test": true,
   "thumb_text": "BERMUDA TRIANGLE 306 GONE",
   "subtitles": "published",
-  "pinned_comment": false,
+  "pinned_comment": true,
   "source": "analyst queue 2026-12-13; research notes agent/research/uss-cyclops-1918.md + Nervig memoir (USNI Proceedings, July 1969)",
   "shorts": [
    {
@@ -1260,7 +1260,7 @@
     "url": "https://youtube.com/shorts/P1dPRHVSrBk",
     "style": "cartoon",
     "kind": "cut",
-    "publish_at": "2026-12-18 16:30",
+    "publish_at": "2026-12-19 10:00",
     "related_video": false
    },
    {
@@ -1269,7 +1269,7 @@
     "style": "cartoon",
     "kind": "cut",
     "publish_at": "2026-12-18 20:00",
-    "related_video": false
+    "related_video": true
    },
    {
     "title": "Found Because of a Flat Tire: A 40-Foot T. Rex",
@@ -1287,7 +1287,7 @@
     "style": "cartoon",
     "kind": "cut",
     "publish_at": "2026-12-19 03:00",
-    "related_video": false
+    "related_video": true
    },
    {
     "title": "He Walked Off a Ship That Vanished, Then Won the First Oscar for Film Editing",
@@ -1295,36 +1295,26 @@
     "style": "cartoon",
     "kind": "cut",
     "publish_at": "2026-12-19 06:30",
-    "related_video": false
+    "related_video": true
    },
    {
     "title": "\"Weather Fair, All Well\": Then 306 People Vanished in the Bermuda Triangle",
     "url": "https://youtube.com/shorts/3qCFGBgGcdY",
     "style": "cartoon",
     "kind": "cut",
-    "publish_at": "2026-12-19 10:00",
-    "related_video": false
+    "publish_at": "2026-12-18 16:30",
+    "related_video": true
    }
   ],
   "pending": [
-   {
-    "id": "P1dPRHVSrBk",
-    "title": "You Have 1 Working Engine and 10,800 Tons of Rock in the Bermuda Triangle",
-    "publish_at": "2026-12-18 16:30"
-   },
    {
     "id": "SOPHOrQx-HI",
     "title": "Found Because of a Flat Tire: A 40-Foot T. Rex",
     "publish_at": "2026-12-18 23:30"
    },
    {
-    "id": "bZbLF3JH4b4",
-    "title": "3 Sister Ships Vanished in the Same Waters, 23 Years Apart",
-    "publish_at": "2026-12-19 03:00"
-   },
-   {
-    "id": "3qCFGBgGcdY",
-    "title": "\"Weather Fair, All Well\": Then 306 People Vanished in the Bermuda Triangle",
+    "id": "P1dPRHVSrBk",
+    "title": "You Have 1 Working Engine and 10,800 Tons of Rock in the Bermuda Triangle",
     "publish_at": "2026-12-19 10:00"
    }
   ]
