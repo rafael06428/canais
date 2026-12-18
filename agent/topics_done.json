@@ -1256,12 +1256,12 @@
   "source": "analyst queue 2026-12-13; research notes agent/research/uss-cyclops-1918.md + Nervig memoir (USNI Proceedings, July 1969)",
   "shorts": [
    {
-    "title": "You Have 1 Working Engine and 10,800 Tons of Rock in the Bermuda Triangle",
-    "url": "https://youtube.com/shorts/P1dPRHVSrBk",
+    "title": "\"Weather Fair, All Well\": Then 306 People Vanished in the Bermuda Triangle",
+    "url": "https://youtube.com/shorts/3qCFGBgGcdY",
     "style": "cartoon",
     "kind": "cut",
-    "publish_at": "2026-12-19 10:00",
-    "related_video": false
+    "publish_at": "2026-12-18 16:30",
+    "related_video": true
    },
    {
     "title": "This Captain Came on Watch in Underwear and a Derby Hat. Then His Ship Vanished",
@@ -1272,14 +1272,12 @@
     "related_video": true
    },
    {
-    "title": "Found Because of a Flat Tire: A 40-Foot T. Rex",
-    "url": "https://youtube.com/shorts/SOPHOrQx-HI",
+    "title": "You Have 1 Working Engine and 10,800 Tons of Rock in the Bermuda Triangle",
+    "url": "https://youtube.com/shorts/P1dPRHVSrBk",
     "style": "cartoon",
-    "kind": "standalone",
+    "kind": "cut",
     "publish_at": "2026-12-18 23:30",
-    "related_video": false,
-    "story": "Sue the T. rex: 12 Aug 1990, near Faith, South Dakota; flat tire, Sue Hendrickson walked to an unexplored cliff; ~90% complete by bulk; Field Museum paid $8.36M in 1997",
-    "copied_formula": "no Short 3-10 days old with 500+ -> analyst rule 3 discovery formula ('Found because of [ordinary thing]')"
+    "related_video": true
    },
    {
     "title": "3 Sister Ships Vanished in the Same Waters, 23 Years Apart",
@@ -1298,25 +1296,16 @@
     "related_video": true
    },
    {
-    "title": "\"Weather Fair, All Well\": Then 306 People Vanished in the Bermuda Triangle",
-    "url": "https://youtube.com/shorts/3qCFGBgGcdY",
+    "title": "Found Because of a Flat Tire: A 40-Foot T. Rex",
+    "url": "https://youtube.com/shorts/SOPHOrQx-HI",
     "style": "cartoon",
-    "kind": "cut",
-    "publish_at": "2026-12-18 16:30",
-    "related_video": true
+    "kind": "standalone",
+    "publish_at": "2026-12-19 10:00",
+    "related_video": true,
+    "story": "Sue the T. rex: 12 Aug 1990, near Faith, South Dakota; flat tire, Sue Hendrickson walked to an unexplored cliff; ~90% complete by bulk; Field Museum paid $8.36M in 1997",
+    "copied_formula": "no Short 3-10 days old with 500+ -> analyst rule 3 discovery formula ('Found because of [ordinary thing]')"
    }
   ],
-  "pending": [
-   {
-    "id": "SOPHOrQx-HI",
-    "title": "Found Because of a Flat Tire: A 40-Foot T. Rex",
-    "publish_at": "2026-12-18 23:30"
-   },
-   {
-    "id": "P1dPRHVSrBk",
-    "title": "You Have 1 Working Engine and 10,800 Tons of Rock in the Bermuda Triangle",
-    "publish_at": "2026-12-19 10:00"
-   }
-  ]
+  "pending": []
  }
 ]
