@@ -1,0 +1,9 @@
+Esse fundo sumiu em segundos. De graça, com IA. ☕✂️
+
+📱 iPhone (XS/XR em diante): abre a foto, segura o dedo no objeto → Copiar ou Compartilhar. Nos Galaxy mais novos, a Galeria faz igual.
+💻 Windows 11: Paint → "Remover tela de fundo" → salva em PNG (em JPG o fundo volta branco).
+📂 Muita foto? rembg, gratuito: pip install "rembg[cpu,cli]" e depois rembg p fotos/ prontas/ — pra uso comercial, troque o modelo padrão com -m birefnet-general (licença MIT).
+
+Você usaria isso pra foto de produto, figurinha ou perfil? 👇
+
+#inteligenciaartificial #ianapratica #removerfundo #fotodeproduto #dicasdetecnologia
