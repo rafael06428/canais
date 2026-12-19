@@ -1,0 +1,1 @@
+Native Shorts: common.js = shortcommon.js (Gardner) + helpers_base.js (Banco Central) + ../icj_icons.js + icj_v.js (build.sh, run from a work dir laid out like /home/claude/gc/shorts). myth = D 18:00, facts = D+1 09:00, question = D+1 12:00. Re-cut D 21:00 = cuts.json 'denial'.

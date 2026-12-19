@@ -288,3 +288,10 @@ AI line, 3 hashtags (#Shorts #TrueCrime #<Topic>).
   Icons: five-masted schooner `I.deer(w, {torn, red, men})`, lightship, cat, bottle with note, megaphone, whole/smashed wheel, sledgehammer, stove, tug, steamer, 1920s wireless,
   Capitol, bell, jail (`deer_icons.js`, `I.bars` is gold bars: use `I.jail`); `WAVES()`/`wv()` animated sea; North Carolina map from us-atlas (npm) + Atlantic map from world-atlas
   (`mapgen/map_gen.mjs`, horizontal NCH/ATH, vertical NCV/ATV). 1,535 words = 9:03. Voice in 4-8 workers ~2 min. Long render at 2 workers took ~26 min with the 3 Shorts alongside.
+- 2026-12-19 (Irish Crown Jewels run): all 5 scheduled on the first try by 9:00 (gcPrep -> screenshot -> gcFinish, same tab, next item via Criar > Enviar vídeos at (905,32) then (846,78);
+  `gcRun(k)` reads localStorage('gcU')/('gcLong')). Question comment posted and pinned on the Carroll A. Deering long at ~8:15, Studio switched back right after (the avatar needs a real click at
+  ~(982,32): the JS `#avatar-btn` click sometimes opens nothing after a fresh load). Took the Irish Crown Jewels ahead of Victor Lustig and the heists (analyst rule 2).
+  **voice.json joins "In 1928" into one word: use `w('in 1928')`, not `w('1928')`.** For a native Short over 40 s, drop one block (rename b<i>.* files) instead of speeding up.
+  Icons in `episodes/2026-12-19-irish-crown-jewels-1907/icj_icons.js` (shared by long and Shorts): jewelled star/badge/collar, `I.safe(w,{id})` with hinged door (`swing(id+'dr',…)`), arched door `I.adoor`,
+  strong-room gate `I.sdoor`, jewel box full/empty with ghost outline `I.jbox(w,false,id)`, closed box, parcel, crown, graves, candle, bowler, whisky glass, bookshelf, sentry, mountains, floorboards; `WARN()` timeline strip.
+  `mkthumb.cjs` builds thumb.html from the same icons. Long 8:33 rendered in ~22 min at 2 workers with the 3 Shorts alongside (Shorts ~8 min).
