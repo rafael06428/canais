@@ -1,0 +1,56 @@
+{
+ "style": "3D animated family film still, cute stylized characters with big expressive eyes, soft cinematic lighting, rich colors, detailed fur, shallow depth of field, vertical composition",
+ "pup": "a tiny beagle puppy with floppy brown ears, a white chest and a small red collar",
+ "granny": "a kind elderly grandmother with white hair in a bun, round glasses and a blue cardigan",
+ "hook": "3 DIAS PERDIDO\\NNA CHUVA",
+ "scenes": [
+  {
+   "say": "Esse filhote passou três dias perdido na chuva.",
+   "img": "PUP sitting alone on a rainy city sidewalk at night, soaking wet, puddles reflecting streetlights",
+   "mov": "rain falling hard, the puppy shivers and looks up sadly",
+   "fx": "rain"
+  },
+  {
+   "say": "Centenas de pessoas passaram por ele. Ninguém parou.",
+   "img": "low angle, PUP small in the foreground while blurred people with umbrellas walk past him on a rainy night street",
+   "mov": "people with umbrellas walk past quickly, the puppy watches them",
+   "fx": "rain"
+  },
+  {
+   "say": "Ele estava com fome, com frio, e já nem latia mais.",
+   "img": "PUP curled up shivering under a wooden park bench in the rain at night, sad eyes, close-up",
+   "mov": "the puppy shivers and slowly closes its eyes, rain drips from the bench",
+   "fx": "rain"
+  },
+  {
+   "say": "Até que o vento trouxe um cheiro que ele conhecia: bolo de banana.",
+   "img": "PUP lifting its nose and sniffing the air, a faint warm golden glowing ribbon of smell floating through the rainy street, hopeful face",
+   "mov": "the puppy sniffs the air, ears perk up, the golden glow drifts past",
+   "fx": "rain"
+  },
+  {
+   "say": "Ele correu três quarteirões, sem parar, seguindo aquele cheiro.",
+   "img": "PUP running joyfully through puddles on a rainy night street toward the camera, water splashing, motion",
+   "mov": "the puppy runs toward the camera splashing through puddles",
+   "fx": "run"
+  },
+  {
+   "say": "Parou em frente a uma porta azul e arranhou, bem baixinho.",
+   "img": "PUP standing on the doorstep of a small cozy house with a blue wooden door and a warm lit window, scratching the door with one paw, rain",
+   "mov": "the puppy scratches the blue door gently with its paw, warm light from the window",
+   "fx": "door"
+  },
+  {
+   "say": "A porta abriu. E a vovó, que fazia aquele bolo todo dia desde que ele sumiu, só disse:",
+   "img": "GRANNY opening the blue door with surprise and tears of joy, warm golden light from inside the house, PUP at her feet on the doorstep",
+   "mov": "the grandmother opens the door and kneels down with joy, warm light spills out",
+   "fx": "door"
+  },
+  {
+   "say": "Eu sabia que você ia voltar. E é por isso que ela nunca esquece que",
+   "img": "GRANNY kneeling and hugging PUP wrapped in a soft yellow blanket in a warm cozy kitchen, a banana cake on the table, warm light",
+   "mov": "the grandmother hugs the puppy and gently rocks, the puppy licks her cheek",
+   "fx": "home"
+  }
+ ]
+}
