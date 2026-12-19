@@ -1,0 +1,11 @@
+[
+ {"say": "Esse PDF tem quatrocentas páginas, eu não li nenhuma, a IA leu por mim."},
+ {"say": "É o Gemini Notebook, antigo NotebookLM, do Google, com plano gratuito."},
+ {"say": "Entra em notebook.google.com e sobe o seu PDF."},
+ {"say": "Cabe até quinhentas mil palavras por arquivo, sem limite de páginas."},
+ {"say": "O resumo sai sozinho, e você ainda pede: prazos, valores, pontos principais."},
+ {"say": "Cada resposta vem com um número: clicou, abre o trecho original do documento."},
+ {"say": "No Estúdio, toca em Resumo em Áudio: vira podcast, em português."},
+ {"say": "Mas confere o trecho, porque IA erra. E PDF protegido contra cópia não entra."},
+ {"say": "Pronto: quatrocentas páginas, não li nenhuma, a IA leu por mim."}
+]
