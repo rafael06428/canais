@@ -113,7 +113,8 @@ function goldPat(g) { if (!g.__gp) { g.__gp = g.createPattern(GOLDC, 'repeat'); 
 function maskPath(g, path, rule) { if (!MK) return; MK.g.setTransform(MK.pre.multiply(g.getTransform())); MK.g.fillStyle = MK.col || '#fff'; MK.g.fill(path, rule || 'nonzero'); }
 function maskStroke(g, path, lw) { if (!MK) return; MK.g.setTransform(MK.pre.multiply(g.getTransform())); MK.g.strokeStyle = MK.col || '#fff'; MK.g.lineWidth = lw; MK.g.lineCap = 'round'; MK.g.lineJoin = 'round'; MK.g.stroke(path); }
 function maskErase(g, path) { if (!MK) return; MK.g.save(); MK.g.setTransform(MK.pre.multiply(g.getTransform())); MK.g.globalCompositeOperation = 'destination-out'; MK.g.fillStyle = '#000'; MK.g.fill(path); MK.g.restore(); }
-function gpush(x, y, r, k = 1) { GP.push({ x, y, r, k }); }
+let GPM = null;   // when set, gold points are given in the local space of this matrix (a ship, a fish)
+function gpush(x, y, r, k = 1) { if (GPM) { const q = new DOMPoint(x, y).matrixTransform(GPM); x = q.x; y = q.y; } GP.push({ x, y, r, k }); }
 
 // squares, seams and bole inside box (current user space = leaf space)
 function leafSquares(g, box, d, scale = 1) {

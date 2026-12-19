@@ -84,6 +84,10 @@ click the tags field, type the tags with commas, press Return; thumbnail via `#f
 Note (2026-12-18): with `document.hasFocus()` true (one real click on an empty spot right before `ytUpload`), title, description, tags, language and category all stuck on the first try.
 Keep each mp4 under 100 MB (GitHub's limit): horizontal 2-pass at 8.3 Mbps, vertical crf 23. New reusable props in `biblia/jonas/world.js`: sea in section with storm/calm (`drawSea`), ship with crew and hold
 (`drawShip`), the great fish (`drawFish`), the arc of heaven with rays (`drawHeaven`), a walled city, palms, splash; `shots.js` there is one table `SH` of [start, camera] (easier than `insert()`).
+New in the kit (2026-12-19, `kit/paint.js`): each body part is inked as it is painted (no lines showing through robes); `drawFig` options `bare` (feet), `hem`, `longhair`, `aureole` (Jesus), `blow`+`flap` (cloak in the wind),
+`wide` + `brow:'fear'`. Reusable in `biblia/jesus-aguas/world.js`: fishing boat with oars (`drawBoat`), two rows of waves and crests (`drawSeaBack`, `drawCrest`, big=1 for a great wave), wind scrolls (`drawWind`), stars mirrored in
+still water (`drawMirror`), gold footsteps (`drawRing`), a half-sunk figure (`waterOver`), two clasped hands (`drawGrip`); `ik()` in its `shots.js` makes an arm reach a point.
+Encode the finals only after both renders end (2-pass with `-preset fast`): running them together made the encode time out.
 Poll `window.__state + ' | ' + window.__res` every ~45 s. Never navigate away before "Envio em X%" ends. If the daily limit hits,
 leave it as a draft and record it in `state.pending`.
 **Always switch Studio back to You Were There POV at the end, even after an error** (the other agents expect it).

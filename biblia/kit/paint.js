@@ -98,7 +98,7 @@ function drawFig(g, F) {
   const s = F.s || 1, lay = F.lay ?? 1, la = clamp(lay * 3), lb = clamp(lay * 3 - 1), lc = clamp(lay * 3 - 2);
   if (lay <= 0) return null;
   const kneel = F.kneel || 0, step = F.step || 0, hipY = lerp(-100, -52, kneel), shY = hipY - 72, dy = hipY + 100, gs = F.goldScale || 1;
-  const T = F.tun, inks = [];
+  const T = F.tun, inks = { push: (...ps) => { if (lc > 0) for (const p of ps) if (p) { g.save(); g.globalAlpha = lc; ink(g, p, 2.4); g.restore(); } } };
   g.save(); g.translate(F.x, F.y + (F.bob || 0)); if (F.rot) g.rotate(F.rot); g.scale(F.dir * s, s);
   const legW = 13;
   let legB, legF;
@@ -106,37 +106,41 @@ function drawFig(g, F) {
   else { const kx = 4; legB = tubePath([[-6, hipY], [-8 - 8 * step + kx, hipY / 2], [-10 - 16 * step, 0]], [legW, legW, 11]); legF = tubePath([[6, hipY], [8 + 8 * step + kx, hipY / 2], [10 + 16 * step, 0]], [legW, legW, 11]); }
   const sh = [0, shY], aB = armPts([-6, shY + 4], ...(F.armB || [-.15, .2])), aF = armPts([6, shY + 4], ...(F.armF || [.15, .2]));
   const armBP = tubePath(aB, [15, 13, 11]), armFP = tubePath(aF, [15, 13, 11]);
-  const hem = F.long ? -4 : hipY + 44, hw = F.long ? 46 : 32;
+  const hem = F.hem ?? (F.long ? -4 : hipY + 44), hw = F.long ? 46 : 32;
   const tunic = P2(q => { q.moveTo(-22, shY - 6); q.bezierCurveTo(-8, shY - 12, 8, shY - 12, 22, shY - 6); q.bezierCurveTo(26, shY + 30, 22, hipY - 10, hw + step * 5, hem); q.bezierCurveTo(hw * .4, hem + 6, -hw * .4, hem + 6, -hw - step * 4, hem); q.bezierCurveTo(-24, hipY - 10, -26, shY + 30, -22, shY - 6); q.closePath(); });
   const hx = 4 + (F.headX || 0), hy = shY - 36, tilt = F.tilt || 0;
   const face = P2(q => q.ellipse(hx, hy, 18, 21, tilt, 0, TAU)), neck = P2(q => q.rect(hx - 8, hy + 12, 14, 18));
   const handF = P2(q => q.arc(aF[2][0], aF[2][1], 7, 0, TAU)), handB = P2(q => q.arc(aB[2][0], aB[2][1], 7, 0, TAU));
   const legCol = F.legs || SKIN, legColD = F.legs ? mixHex(F.legs, '#000000', .3) : SKIN_D;
+  if (F.aureole) { const r = 41, d = P2(q => q.arc(hx - 1, hy - 1, r, 0, TAU)); leaf(g, d, [hx - 1 - r, hy - 1 - r, 2 * r, 2 * r], { lw: 2.2, rimW: 3, dim: F.auDim ?? .1, scale: .34 });
+    g.strokeStyle = VERM; g.lineWidth = 5; g.lineCap = 'butt'; for (const a of [-Math.PI / 2, 0, Math.PI]) { g.beginPath(); g.moveTo(hx - 1 + Math.cos(a) * 18, hy - 1 + Math.sin(a) * 18); g.lineTo(hx - 1 + Math.cos(a) * (r - 5), hy - 1 + Math.sin(a) * (r - 5)); g.stroke(); } pearls(g, hx - 1, hy - 1, r - 4, 26, 1.7, .95);
+    const q = new DOMPoint(hx - 1, hy - 1).matrixTransform(new DOMMatrix().translate(F.x, F.y + (F.bob || 0)).rotate((F.rot || 0) * 180 / Math.PI).scale(F.dir * s, s)); gpush(q.x - 22 * s, q.y - 24 * s, 46 * s, .8); }
   if (lb > 0) {
     g.save(); g.globalAlpha = lb;
-    if (F.cloak) { const ck = P2(q => { q.moveTo(-4, shY - 8); q.bezierCurveTo(-30, shY, -40, hipY, -54 - step * 6, hem + 2); q.bezierCurveTo(-40, hem + 4, -30, hem, -18, hem - 4); q.bezierCurveTo(-16, hipY, -12, shY + 20, -4, shY - 8); q.closePath(); }); paint(g, ck, F.cloak[0], F.cloak[1], 8); inks.push(ck); }
+    if (F.cloak) { const ck = P2(q => { const B = F.blow || 0, fl = B * 12 * Math.sin(F.flap || 0), f2 = B * 12 * Math.sin((F.flap || 0) + 1.3); q.moveTo(8, shY - 10); q.bezierCurveTo(-30, shY - 4, -40 - B * 34, hipY - B * 30 + fl, -54 - step * 6 - B * 76, hem + 2 - B * 62 + f2); q.quadraticCurveTo(-52 - B * 40, hem - B * 14 + fl, -40 - B * 44, hem + 2 - B * 16); q.bezierCurveTo(-30 - B * 12, hem + 2, -24, hem, -18, hem - 4); q.bezierCurveTo(-16, hipY, -12, shY + 20, 8, shY - 10); q.closePath(); }); paint(g, ck, F.cloak[0], F.cloak[1], 8); inks.push(ck); }
     if (F.spear === 'back') drawSpearShaft(g, aB[2], F);
     paint(g, armBP, mixHex(T[0], '#000000', .15), T[1], 5); paint(g, handB, SKIN, null); inks.push(armBP, handB);
     paint(g, legB, legCol, legColD, 4); paint(g, legF, legCol, legColD, 4); inks.push(legB, legF);
-    for (const fx of kneel > .5 ? [44, -52] : [-10 - 16 * step, 10 + 16 * step]) { const sh2 = P2(q => q.ellipse(fx + 4, -2, 12, 5, 0, 0, TAU)); g.fillStyle = INK; g.fill(sh2); }
-    paint(g, tunic, T[0], T[1], 9); inks.push(tunic);
+    if (F.bare) for (const fx of kneel > .5 ? [44, -52] : [-10 - 16 * step, 10 + 16 * step]) { const ft = P2(q => { q.moveTo(fx - 6, -13); q.lineTo(fx + 6, -13); q.bezierCurveTo(fx + 8, -8, fx + 20, -8, fx + 23, -2); q.quadraticCurveTo(fx + 23, 2, fx + 17, 2); q.lineTo(fx - 8, 2); q.quadraticCurveTo(fx - 12, -3, fx - 6, -13); q.closePath(); }); paint(g, ft, SKIN, SKIN_D, 2.5); inks.push(ft); g.strokeStyle = INK; g.lineWidth = 1; for (const d of [13, 17]) { g.beginPath(); g.moveTo(fx + d, 1.5); g.lineTo(fx + d + 1.5, -2); g.stroke(); } }
+    else for (const fx of kneel > .5 ? [44, -52] : [-10 - 16 * step, 10 + 16 * step]) { const sh2 = P2(q => q.ellipse(fx + 4, -2, 12, 5, 0, 0, TAU)); g.fillStyle = INK; g.fill(sh2); }
+    paint(g, tunic, T[0], T[1], 9); inks.push(tunic); if (F.long) { g.save(); g.clip(tunic); g.strokeStyle = T[1]; g.lineWidth = 3; g.lineCap = 'round'; for (const u of [-.55, -.1, .4]) { g.beginPath(); g.moveTo(u * 30, hipY + 2); g.quadraticCurveTo(u * 34, (hipY + hem) / 2, u * (hw + 16) + step * 3, hem - 12); g.stroke(); } g.restore(); }
     if (F.armor > 0) drawArmorOn(g, F.armor, shY, hipY, hx, hy, inks);
+    if (F.longhair) { const lh = P2(q => { q.moveTo(hx - 12, hy - 16); q.bezierCurveTo(hx - 28, hy, hx - 26, hy + 26, hx - 30, hy + 46); q.bezierCurveTo(hx - 20, hy + 54, hx - 8, hy + 48, hx - 2, hy + 34); q.lineTo(hx + 2, hy); q.closePath(); }); paint(g, lh, F.hair, mixHex(F.hair, '#000000', .35), 4); inks.push(lh); }
     paint(g, neck, SKIN, null); paint(g, face, SKIN, SKIN_D, 3.5); inks.push(face);
     // hair and beard
     g.save(); g.translate(hx, hy); g.rotate(tilt);
-    if (F.hair) { const hr = P2(q => { q.moveTo(-18, -2); q.bezierCurveTo(-22, -28, 10, -32, 18, -14); q.bezierCurveTo(10, -18, 0, -16, -6, -12); q.bezierCurveTo(-8, -6, -10, 2, -14, 8); q.closePath(); }); paint(g, hr, F.hair, mixHex(F.hair, '#000000', .35), 4); inks.push(null);
+    if (F.hair) { const hr = P2(q => { q.moveTo(-18, -2); q.bezierCurveTo(-22, -28, 10, -32, 18, -14); q.bezierCurveTo(10, -18, 0, -16, -6, -12); q.bezierCurveTo(-8, -6, -10, 2, -14, 8); q.closePath(); }); paint(g, hr, F.hair, mixHex(F.hair, '#000000', .35), 4); inks.push(hr);
       if (F.curls) { g.fillStyle = F.hair; for (const [cx, cy] of [[-18, 2], [-14, -20], [-4, -24], [8, -22], [-20, -10]]) { g.beginPath(); g.arc(cx, cy, 6, 0, TAU); g.fill(); g.strokeStyle = INK; g.lineWidth = 1.4; g.stroke(); } } }
-    if (F.beard) { const bd = P2(q => { q.moveTo(-14, 4); q.bezierCurveTo(-12, 26, 4, 34, 14, 26); q.bezierCurveTo(20, 18, 18, 10, 17, 6); q.bezierCurveTo(10, 12, -2, 12, -14, 4); q.closePath(); }); paint(g, bd, F.beard, mixHex(F.beard, '#000000', .35), 4); }
+    if (F.beard) { const bd = P2(q => { q.moveTo(-14, 4); q.bezierCurveTo(-12, 26, 4, 34, 14, 26); q.bezierCurveTo(20, 18, 18, 10, 17, 6); q.bezierCurveTo(10, 12, -2, 12, -14, 4); q.closePath(); }); paint(g, bd, F.beard, mixHex(F.beard, '#000000', .35), 4); inks.push(bd); }
     g.restore();
     paint(g, armFP, T[0], T[1], 5); paint(g, handF, SKIN, null); inks.push(armFP, handF);
     g.restore();
   }
   if (lc > 0) { g.save(); g.globalAlpha = lc;
-    for (const p of inks) if (p) ink(g, p, 2.4);
     // face: eye, brow, mouth
     g.save(); g.translate(hx, hy); g.rotate(tilt);
-    g.fillStyle = '#2f1d12'; g.beginPath(); g.ellipse(9, -2, 2.2, 2.8, 0, 0, TAU); g.fill();
-    g.strokeStyle = '#4a2c16'; g.lineWidth = 1.9; g.beginPath(); if (F.brow === 'angry') { g.moveTo(3, -10); g.lineTo(14, -7); } else { g.moveTo(3, -8); g.quadraticCurveTo(8, -11, 13, -8); } g.stroke();
+    if (F.sleep) { g.strokeStyle = '#2f1d12'; g.lineWidth = 2; g.beginPath(); g.moveTo(5, -2); g.quadraticCurveTo(9, 1, 13, -2); g.stroke(); } else { if (F.wide) { g.fillStyle = WHITE; g.beginPath(); g.ellipse(8.5, -2, 4.6, 4.4, 0, 0, TAU); g.fill(); g.strokeStyle = '#2f1d12'; g.lineWidth = 1; g.stroke(); } g.fillStyle = '#2f1d12'; g.beginPath(); g.ellipse(9.5, -2, 2.2, 2.8, 0, 0, TAU); g.fill(); }
+    g.strokeStyle = '#4a2c16'; g.lineWidth = 1.9; g.beginPath(); if (F.brow === 'angry') { g.moveTo(3, -10); g.lineTo(14, -7); } else if (F.brow === 'fear') { g.moveTo(1, -9); g.quadraticCurveTo(8, -12, 14, -14); } else { g.moveTo(3, -8); g.quadraticCurveTo(8, -11, 13, -8); } g.stroke();
     g.beginPath(); g.moveTo(16, -3); g.quadraticCurveTo(20, 4, 16, 6); g.stroke();
     const m = F.mouth || 0;
     if (m > .05) { g.fillStyle = '#5a1a12'; g.beginPath(); g.ellipse(11, 12, 4.5, 2 + 5 * m, 0, 0, TAU); g.fill(); g.lineWidth = 1.4; g.stroke(); }
