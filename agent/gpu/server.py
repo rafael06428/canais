@@ -27,7 +27,7 @@ T2I = {"zimage": (9, 0.0), "klein": (4, 1.0), "schnell": (4, 0.0)}   # default s
 def load(model):
     import torch
     if STATE["loaded"] == model: return PIPE[model]
-    PIPE.clear(); torch.cuda.empty_cache(); log("loading", model)
+    import gc; PIPE.clear(); gc.collect(); torch.cuda.empty_cache(); log("loading", model)
     if model == "wan5b":
         from diffusers import WanImageToVideoPipeline, AutoencoderKLWan
         vae = AutoencoderKLWan.from_pretrained("Wan-AI/Wan2.2-TI2V-5B-Diffusers", subfolder="vae", torch_dtype=torch.float32)
@@ -41,7 +41,8 @@ def load(model):
     elif model == "ltx":
         from diffusers import LTXImageToVideoPipeline
         p = LTXImageToVideoPipeline.from_pretrained("Lightricks/LTX-Video", torch_dtype=torch.bfloat16)
-        p.to("cuda")
+        if torch.cuda.get_device_properties(0).total_memory > 40 * 2**30: p.to("cuda")
+        else: p.enable_model_cpu_offload()   # 24GB cards: the T5 text encoder alone is ~9.5GB
         try: p.vae.enable_tiling()
         except Exception: pass
     elif model == "zimage":      # text-to-image, open weights (Apache 2.0)
