@@ -1,0 +1,4081 @@
+{
+ "slug": "gallipoli-1915",
+ "title": "The Last Night at Gallipoli, 1915",
+ "title_yt": "The Last Night at Gallipoli, 1915: Would You Have Survived?",
+ "description": "December 19-20, 1915. Forty-one thousand men once held the hills above Anzac Cove. Tonight there are ten thousand left, then two thousand, then thirty-seven. You're one of the last, with blankets around your boots and the enemy five yards away. This is how an army vanished in one night, with silence, a game of cricket, and two empty tins.\n\n{CHAPTERS}\n\nSources: C. E. W. Bean, Official History of Australia in the War of 1914-1918, vol. II, ch. XXXI \"The Final Stage\"; Australian War Memorial, articles on the preliminary and final stages of the evacuation (battalion war diaries) and the William Scurry case study; Anzac Portal, Department of Veterans' Affairs, \"Evacuation from Gallipoli 1915\"; NZHistory, \"The end of the campaign\" and \"Drip rifle\"; letters of John Monash (AWM); The Strategist, \"Twelve days at Anzac\"; Libraries ACT (Fred Pollack); cricket.com.au (Shell Green, 1915).\n\nHistorians disagree on how much the self-firing rifles mattered; the silences, the weather and Brudenell White's plan did most of the work. Numbers for men present and for casualties vary a little between sources. The main character is fictional; the named people are real. Told with restraint.\n\nAnimated story: visuals and narration are computer-generated, based on historical accounts.\n\n#History #Gallipoli #WW1",
+ "tags": [
+  "gallipoli",
+  "anzac cove",
+  "gallipoli evacuation",
+  "drip rifle",
+  "william scurry",
+  "ww1",
+  "world war 1",
+  "ww1 history",
+  "anzac",
+  "lone pine",
+  "great escape",
+  "military history",
+  "1915",
+  "would you survive",
+  "animated history"
+ ],
+ "voice": "en-US-AndrewMultilingualNeural",
+ "thumb_text": "5 YARDS\nAWAY",
+ "thumb_scene": 2,
+ "thumb_t": 2,
+ "thumb_dx": 300,
+ "title_card": {
+  "after_scene": 5,
+  "lines": [
+   "THE LAST NIGHT AT GALLIPOLI",
+   "WOULD YOU HAVE SURVIVED?"
+  ]
+ },
+ "style": "cartoon",
+ "chapters": [
+  {
+   "title": "",
+   "yt_chapter": "Intro",
+   "scenes": [
+    {
+     "text": "December twentieth, 1915. Half past two in the morning. You're in a trench at Gallipoli, and there's almost nobody left.",
+     "v": {
+      "bg": "trench",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 640,
+        "y": 655,
+        "s": 1.15,
+        "look": {
+         "coat": "#8a8a5c",
+         "hat": "slouch",
+         "hatc": "#b09a6e",
+         "hair": "#6b4a2a",
+         "scarf": "#b8322a"
+        },
+        "face": "worry"
+       }
+      ],
+      "time": "night",
+      "badge": [
+       "DEC 20, 1915",
+       "2:30 AM"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Two weeks ago, forty-one thousand men held this place. Tonight, the last of them are slipping away in the dark.",
+     "v": {
+      "bg": "trench",
+      "items": [
+       {
+        "k": "count",
+        "to": 41000,
+        "fs": 130,
+        "y": 140,
+        "at": 0.1,
+        "dur": 1.2
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 820,
+        "y": 655,
+        "s": 1,
+        "look": {
+         "coat": "#8a8a5c",
+         "hat": "slouch",
+         "hatc": "#b09a6e",
+         "hair": "#6b4a2a",
+         "scarf": "#b8322a"
+        },
+        "face": "look"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 330,
+        "y": 655,
+        "s": 0.95,
+        "look": {
+         "coat": "#7c7c54",
+         "hat": "slouch",
+         "hatc": "#a08a60",
+         "hair": "#2a2018"
+        },
+        "pose": "walk",
+        "dx": -300,
+        "dxDur": 8,
+        "flip": true
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 560,
+        "y": 655,
+        "s": 0.95,
+        "look": {
+         "coat": "#94906a",
+         "hat": "slouch",
+         "hatc": "#bca878",
+         "hair": "#b8864a",
+         "beard": 1
+        },
+        "pose": "walk",
+        "dx": -300,
+        "dxDur": 8,
+        "flip": true
+       }
+      ],
+      "time": "night",
+      "focus": 700
+     }
+    },
+    {
+     "text": "The enemy's so close you can hear them digging. If they find out, they can be on your back before you reach the boats.",
+     "v": {
+      "bg": "trench",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 430,
+        "y": 250,
+        "s": 0.8,
+        "look": {
+         "coat": "#8a7f62",
+         "hat": "kabalak",
+         "hatc": "#8f8668",
+         "hair": "#1f1a14"
+        },
+        "face": "look"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 850,
+        "y": 250,
+        "s": 0.8,
+        "look": {
+         "coat": "#7a7560",
+         "hat": "kabalak",
+         "hatc": "#7f7a60",
+         "hair": "#2a2018",
+         "beard": 1
+        },
+        "face": "look"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 640,
+        "y": 655,
+        "s": 1.1,
+        "look": {
+         "coat": "#8a8a5c",
+         "hat": "slouch",
+         "hatc": "#b09a6e",
+         "hair": "#6b4a2a",
+         "scarf": "#b8322a"
+        },
+        "face": "shock"
+       }
+      ],
+      "time": "night",
+      "focus": 640,
+      "bubble": {
+       "text": "CHK... CHK...",
+       "x": 640,
+       "y": 130
+      }
+     }
+    },
+    {
+     "text": "Remember one thing. Two empty tins, and a piece of string.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,440) scale(1.8)\"><g transform=\"translate(-92,0) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-52.0 -130 L-52.0 0 L52.0 0 L52.0 -130Z\" fill=\"#b8bec4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"52.0\" ry=\"11\" fill=\"#b8bec4\"/><ellipse cx=\"0\" cy=\"-130\" rx=\"52.0\" ry=\"14\" fill=\"#4a5058\"/><path d=\"M-47.0 -91 L47.0 -91 M-47.0 -39 L47.0 -39\" stroke-width=\"3\" opacity=\".5\"/></g></g><g transform=\"translate(84,8) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-48.0 -116 L-48.0 0 L48.0 0 L48.0 -116Z\" fill=\"#c9a86a\"/><ellipse cx=\"0\" cy=\"0\" rx=\"48.0\" ry=\"11\" fill=\"#c9a86a\"/><ellipse cx=\"0\" cy=\"-116\" rx=\"48.0\" ry=\"12\" fill=\"#4a5058\"/><path d=\"M-43.0 -81 L43.0 -81 M-43.0 -35 L43.0 -35\" stroke-width=\"3\" opacity=\".5\"/></g></g><g transform=\"translate(4,62) scale(1)\"><path d=\"M-150 10 Q-110 -40 -60 0 T40 0 T130 -10\" fill=\"none\" stroke=\"#1a1a1a\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M-150 10 Q-110 -40 -60 0 T40 0 T130 -10\" fill=\"none\" stroke=\"#f3e6c0\" stroke-width=\"7\" stroke-linecap=\"round\"/></g></g>"
+       }
+      ],
+      "color": "#4a3a32",
+      "focus": 640
+     }
+    },
+    {
+     "text": "By the end, you'll know how an army vanished in one night, and whether you would've made it to the beach.",
+     "v": {
+      "bg": "anzacsea",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 760,
+        "y": 660,
+        "s": 1.05,
+        "look": {
+         "coat": "#8a8a5c",
+         "hat": "slouch",
+         "hatc": "#b09a6e",
+         "hair": "#6b4a2a",
+         "scarf": "#b8322a"
+        },
+        "face": "look"
+       }
+      ],
+      "time": "night",
+      "focus": 740
+     }
+    }
+   ]
+  },
+  {
+   "title": "NOVEMBER 1915  ·  41,000 MEN",
+   "yt_chapter": "November: 41,000 men",
+   "scenes": [
+    {
+     "text": "Go back one month. You're twenty years old, from Melbourne, and you've just landed at Anzac Cove, on the coast of Turkey.",
+     "v": {
+      "bg": "anzac",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 640,
+        "y": 660,
+        "s": 1.15,
+        "look": {
+         "coat": "#8a8a5c",
+         "hat": "slouch",
+         "hatc": "#b09a6e",
+         "hair": "#6b4a2a",
+         "scarf": "#b8322a"
+        },
+        "face": "happy"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(980,650) scale(1)\"><g transform=\"translate(-70,0) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"-64\" y=\"-60\" width=\"128\" height=\"60\" fill=\"#a8763e\"/><path d=\"M-64 -40 L64 -40 M-64 -20 L64 -20\" stroke-width=\"3\"/></g></g><g transform=\"translate(70,0) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"-64\" y=\"-60\" width=\"128\" height=\"60\" fill=\"#a8763e\"/><path d=\"M-64 -40 L64 -40 M-64 -20 L64 -20\" stroke-width=\"3\"/></g></g><g transform=\"translate(0,-60) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"-64\" y=\"-60\" width=\"128\" height=\"60\" fill=\"#a8763e\"/><path d=\"M-64 -40 L64 -40 M-64 -20 L64 -20\" stroke-width=\"3\"/></g></g></g>"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "NOV 1915",
+       "ANZAC COVE"
+      ],
+      "focus": 660
+     }
+    },
+    {
+     "text": "The plan was to open the sea road to Constantinople. That was in April. Seven months later, the front line's barely moved.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#3a7fa8\"/><g fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M1060 -20 L960 40 L880 70 L800 130 L690 170 L610 214 L632 262 L590 300 L584 350 L540 430 L490 500 L466 560 L500 580 L560 530 L640 450 L690 390 L720 330 L800 270 L900 210 L1000 170 L1100 150 L1300 110 L1300 -20Z\"/><path d=\"M1300 200 L1120 230 L980 260 L880 320 L800 380 L760 440 L700 500 L640 560 L560 610 L560 660 L520 740 L1300 740Z\" fill=\"#c9b988\"/></g><text x=\"900\" y=\"560\" text-anchor=\"middle\" font-size=\"44\" font-weight=\"bold\" fill=\"#f3efe6\" stroke=\"#1a1a1a\" stroke-width=\"8\" paint-order=\"stroke\">TURKEY</text><text x=\"250\" y=\"250\" text-anchor=\"middle\" font-size=\"32\" font-weight=\"bold\" fill=\"#d6eef8\" stroke=\"#1a1a1a\" stroke-width=\"8\" paint-order=\"stroke\">AEGEAN SEA</text><path d=\"M300 660 Q470 640 540 590 Q660 500 760 400 Q880 280 1100 200\" fill=\"none\" stroke=\"#e8c14a\" stroke-width=\"11\" stroke-dasharray=\"24 14\"/><text x=\"1040\" y=\"318\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"bold\" fill=\"#e8c14a\" stroke=\"#1a1a1a\" stroke-width=\"8\" paint-order=\"stroke\">TO CONSTANTINOPLE</text><circle cx=\"586\" cy=\"330\" r=\"13\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><text x=\"566\" y=\"340\" text-anchor=\"end\" font-size=\"34\" font-weight=\"bold\" fill=\"#f3efe6\" stroke=\"#1a1a1a\" stroke-width=\"8\" paint-order=\"stroke\">ANZAC</text><circle cx=\"470\" cy=\"566\" r=\"13\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><text x=\"452\" y=\"588\" text-anchor=\"end\" font-size=\"34\" font-weight=\"bold\" fill=\"#f3efe6\" stroke=\"#1a1a1a\" stroke-width=\"8\" paint-order=\"stroke\">HELLES</text></g>"
+       }
+      ],
+      "color": "#3a7fa8",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Your whole world is a few steep hills, with the enemy on top, and the sea at your back.",
+     "v": {
+      "bg": "anzac",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 520,
+        "y": 250,
+        "s": 0.5,
+        "look": {
+         "coat": "#8a7f62",
+         "hat": "kabalak",
+         "hatc": "#8f8668",
+         "hair": "#1f1a14"
+        }
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 760,
+        "y": 206,
+        "s": 0.5,
+        "look": {
+         "coat": "#7a7560",
+         "hat": "kabalak",
+         "hatc": "#7f7a60",
+         "hair": "#2a2018",
+         "beard": 1
+        }
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 640,
+        "y": 660,
+        "s": 1.1,
+        "look": {
+         "coat": "#8a8a5c",
+         "hat": "slouch",
+         "hatc": "#b09a6e",
+         "hair": "#6b4a2a",
+         "scarf": "#b8322a"
+        },
+        "face": "worry"
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "There's no safe place here. Shells land on the beach, on the paths, even on the kitchens.",
+     "v": {
+      "bg": "anzac",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 430,
+        "y": 655,
+        "s": 1,
+        "look": {
+         "coat": "#7c7c54",
+         "hat": "slouch",
+         "hatc": "#a08a60",
+         "hair": "#2a2018"
+        },
+        "pose": "cover",
+        "face": "shock"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 760,
+        "y": 655,
+        "s": 1.05,
+        "look": {
+         "coat": "#8a8a5c",
+         "hat": "slouch",
+         "hatc": "#b09a6e",
+         "hair": "#6b4a2a",
+         "scarf": "#b8322a"
+        },
+        "pose": "cover",
+        "face": "shock"
+       },
+       {
+        "k": "campfire",
+        "x": 1010,
+        "y": 650,
+        "s": 0.8
+       }
+      ],
+      "time": "day",
+      "shakeAt": 1.2,
+      "focus": 640
+     }
+    },
+    {
+     "text": "And there's never enough water. You get about a pint a day. Remember that, too.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,470) scale(2.2)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-50 -90 L-42 0 L42 0 L50 -90Z\" fill=\"#8a9aa4\"/><ellipse cx=\"0\" cy=\"-90\" rx=\"50\" ry=\"12\" fill=\"#5fb4dc\"/><path d=\"M48 -76 Q92 -66 46 -24\" fill=\"none\" stroke-width=\"9\"/></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "1 PINT A DAY",
+        "fs": 76,
+        "y": 150,
+        "at": "@pint"
+       }
+      ],
+      "color": "#8a6a42",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Along the trench is another new arrival. William Scurry. He's twenty as well, and back home, he builds models for architects.",
+     "v": {
+      "bg": "trench",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 520,
+        "y": 655,
+        "s": 1.15,
+        "look": {
+         "coat": "#8a8a5c",
+         "hat": "peak",
+         "hatc": "#8a8a5c",
+         "hair": "#2a2018"
+        },
+        "face": "happy"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(820,640) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-110 0 L-110 -90 L0 -160 L110 -90 L110 0Z\" fill=\"#f3efe6\"/><path d=\"M-124 -84 L0 -166 L124 -84\" fill=\"none\" stroke-width=\"12\"/><rect x=\"-24\" y=\"-60\" width=\"48\" height=\"60\" fill=\"#8a6a44\"/><rect x=\"-86\" y=\"-66\" width=\"40\" height=\"36\" fill=\"#bfe3f2\"/><rect x=\"46\" y=\"-66\" width=\"40\" height=\"36\" fill=\"#bfe3f2\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 1080,
+        "y": 655,
+        "s": 0.9,
+        "look": {
+         "coat": "#8a8a5c",
+         "hat": "slouch",
+         "hatc": "#b09a6e",
+         "hair": "#6b4a2a",
+         "scarf": "#b8322a"
+        },
+        "face": "look",
+        "flip": true
+       }
+      ],
+      "time": "day",
+      "focus": 620
+     }
+    }
+   ]
+  },
+  {
+   "title": "NOVEMBER 24  ·  THE SILENCE",
+   "yt_chapter": "November 24: The silence",
+   "scenes": [
+    {
+     "text": "November twenty-fourth. A strange order comes down the line. Don't fire. Not one shot. For days.",
+     "v": {
+      "bg": "trench",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 430,
+        "y": 655,
+        "s": 1.05,
+        "look": {
+         "coat": "#7c7c54",
+         "hat": "slouch",
+         "hatc": "#a08a60",
+         "hair": "#2a2018"
+        },
+        "face": "worry"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 820,
+        "y": 655,
+        "s": 1.1,
+        "look": {
+         "coat": "#8a8a5c",
+         "hat": "slouch",
+         "hatc": "#b09a6e",
+         "hair": "#6b4a2a",
+         "scarf": "#b8322a"
+        },
+        "face": "shock"
+       }
+      ],
+      "time": "dusk",
+      "badge": [
+       "NOV 24, 1915",
+       "THE ORDER"
+      ],
+      "bubble": {
+       "text": "DON'T FIRE",
+       "x": 450,
+       "y": 150,
+       "at": "@don't"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Nobody tells you why. For the first time in seven months, the whole hillside goes quiet.",
+     "v": {
+      "bg": "trench",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 640,
+        "y": 655,
+        "s": 1.1,
+        "look": {
+         "coat": "#8a8a5c",
+         "hat": "slouch",
+         "hatc": "#b09a6e",
+         "hair": "#6b4a2a",
+         "scarf": "#b8322a"
+        },
+        "face": "look"
+       }
+      ],
+      "time": "night",
+      "bubble": {
+       "text": ". . .",
+       "x": 640,
+       "y": 180
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Across the way, the Ottoman soldiers are just as confused. After two nights, small patrols creep out to take a look.",
+     "v": {
+      "bg": "trench",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 470,
+        "y": 640,
+        "s": 1,
+        "look": {
+         "coat": "#8a7f62",
+         "hat": "kabalak",
+         "hatc": "#8f8668",
+         "hair": "#1f1a14"
+        },
+        "face": "look",
+        "pose": "walk"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 760,
+        "y": 640,
+        "s": 1,
+        "look": {
+         "coat": "#7a7560",
+         "hat": "kabalak",
+         "hatc": "#7f7a60",
+         "hair": "#2a2018",
+         "beard": 1
+        },
+        "face": "worry",
+        "pose": "walk"
+       }
+      ],
+      "time": "night",
+      "bubble": {
+       "text": "ARE THEY GONE?",
+       "x": 560,
+       "y": 160
+      },
+      "focus": 610
+     }
+    },
+    {
+     "text": "And they find out that the trenches are still full. So they learn a lesson. A quiet Anzac isn't an empty Anzac.",
+     "v": {
+      "bg": "trench",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 400,
+        "y": 655,
+        "s": 1,
+        "look": {
+         "coat": "#7c7c54",
+         "hat": "slouch",
+         "hatc": "#a08a60",
+         "hair": "#2a2018"
+        },
+        "face": "stern"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 640,
+        "y": 655,
+        "s": 1.05,
+        "look": {
+         "coat": "#8a8a5c",
+         "hat": "slouch",
+         "hatc": "#b09a6e",
+         "hair": "#6b4a2a",
+         "scarf": "#b8322a"
+        },
+        "face": "stern"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 880,
+        "y": 655,
+        "s": 1,
+        "look": {
+         "coat": "#94906a",
+         "hat": "slouch",
+         "hatc": "#bca878",
+         "hair": "#b8864a",
+         "beard": 1
+        },
+        "face": "stern"
+       },
+       {
+        "k": "text",
+        "text": "QUIET = NORMAL",
+        "fs": 66,
+        "y": 130,
+        "at": "@quiet"
+       }
+      ],
+      "time": "night",
+      "focus": 640
+     }
+    },
+    {
+     "text": "That's exactly the idea. It belongs to an Australian staff officer, Brudenell White. He's teaching the enemy to ignore silence.",
+     "v": {
+      "bg": "office",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 640,
+        "y": 655,
+        "s": 1.25,
+        "look": {
+         "coat": "#7a7448",
+         "hat": "peak",
+         "hatc": "#7a7448",
+         "sash": "#5a4a2a",
+         "tie": "#5a5230",
+         "hair": "#4a3626"
+        },
+        "face": "calm"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "LET THEM GET BORED",
+       "x": 640,
+       "y": 160,
+       "at": "@teaching"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Then the weather attacks both sides. On November twenty-seventh, it snows. A lot of the Australians have never seen snow before.",
+     "v": {
+      "bg": "trench",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 520,
+        "y": 655,
+        "s": 1.1,
+        "look": {
+         "coat": "#8a8a5c",
+         "hat": "slouch",
+         "hatc": "#b09a6e",
+         "hair": "#6b4a2a",
+         "scarf": "#b8322a"
+        },
+        "face": "happy",
+        "pose": "armsup"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 820,
+        "y": 655,
+        "s": 1.05,
+        "look": {
+         "coat": "#7c7c54",
+         "hat": "slouch",
+         "hatc": "#a08a60",
+         "hair": "#2a2018"
+        },
+        "face": "shock"
+       }
+      ],
+      "time": "grey",
+      "snow": true,
+      "fx": [
+       "snow"
+      ],
+      "badge": [
+       "NOV 27, 1915",
+       "THE STORM"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Up the coast, at Suvla, the trenches flood. Then they freeze. Sixteen thousand men are treated for frostbite and exposure.",
+     "v": {
+      "bg": "trench",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 480,
+        "y": 690,
+        "s": 1.05,
+        "look": {
+         "coat": "#94906a",
+         "hat": "slouch",
+         "hatc": "#bca878",
+         "hair": "#b8864a",
+         "beard": 1
+        },
+        "face": "sad",
+        "shiver": 1
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 800,
+        "y": 690,
+        "s": 1.05,
+        "look": {
+         "coat": "#7c7c54",
+         "hat": "slouch",
+         "hatc": "#a08a60",
+         "hair": "#2a2018"
+        },
+        "face": "worry",
+        "shiver": 1
+       },
+       {
+        "k": "text",
+        "text": "16,000 MEN",
+        "x": 520,
+        "fs": 70,
+        "y": 130,
+        "at": "@sixteen"
+       }
+      ],
+      "time": "grey",
+      "flood": 0.35,
+      "fx": [
+       "snow"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "About two hundred and eighty die. And now everyone can see it. Nobody can hold this place through a winter.",
+     "v": {
+      "bg": "anzac",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,620) scale(1)\"><g transform=\"translate(-225,0)\"><path d=\"M0 0 L0 -150 M-44 -104 L44 -104\" stroke=\"#1a1a1a\" stroke-width=\"25\"/><path d=\"M0 -3 L0 -147 M-41 -104 L41 -104\" stroke=\"#efe6cc\" stroke-width=\"15\"/><ellipse cx=\"0\" cy=\"8\" rx=\"62\" ry=\"14\" fill=\"#8a6a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/></g><g transform=\"translate(-75,22)\"><path d=\"M0 0 L0 -150 M-44 -104 L44 -104\" stroke=\"#1a1a1a\" stroke-width=\"25\"/><path d=\"M0 -3 L0 -147 M-41 -104 L41 -104\" stroke=\"#efe6cc\" stroke-width=\"15\"/><ellipse cx=\"0\" cy=\"8\" rx=\"62\" ry=\"14\" fill=\"#8a6a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/></g><g transform=\"translate(75,0)\"><path d=\"M0 0 L0 -150 M-44 -104 L44 -104\" stroke=\"#1a1a1a\" stroke-width=\"25\"/><path d=\"M0 -3 L0 -147 M-41 -104 L41 -104\" stroke=\"#efe6cc\" stroke-width=\"15\"/><ellipse cx=\"0\" cy=\"8\" rx=\"62\" ry=\"14\" fill=\"#8a6a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/></g><g transform=\"translate(225,22)\"><path d=\"M0 0 L0 -150 M-44 -104 L44 -104\" stroke=\"#1a1a1a\" stroke-width=\"25\"/><path d=\"M0 -3 L0 -147 M-41 -104 L41 -104\" stroke=\"#efe6cc\" stroke-width=\"15\"/><ellipse cx=\"0\" cy=\"8\" rx=\"62\" ry=\"14\" fill=\"#8a6a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/></g></g>"
+       }
+      ],
+      "time": "grey",
+      "snow": true,
+      "fx": [
+       "snow"
+      ],
+      "tents": true,
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "DECEMBER 12  ·  THE SECRET",
+   "yt_chapter": "December 12: The secret",
+   "scenes": [
+    {
+     "text": "Lord Kitchener himself has been here to look. He's the face on the recruiting posters. And even he says: get them out.",
+     "v": {
+      "bg": "anzac",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 640,
+        "y": 660,
+        "s": 1.25,
+        "look": {
+         "coat": "#6f6a40",
+         "hat": "peak",
+         "hatc": "#6f6a40",
+         "sash": "#5a4a2a",
+         "tie": "#5a5230",
+         "hair": "#8a7a6a",
+         "cuffs": "#b8322a",
+         "long": 1
+        },
+        "face": "stern",
+        "pose": "point"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "NOV 13, 1915",
+       "THE VISITOR"
+      ],
+      "bubble": {
+       "text": "GET THEM OUT",
+       "x": 560,
+       "y": 150,
+       "at": "@get"
+      },
+      "focus": 660
+     }
+    },
+    {
+     "text": "But how? The beach is in range of Turkish guns. Some generals expect to lose a third of the army, maybe even half.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "text",
+        "text": "EXPECTED LOSSES",
+        "fs": 56,
+        "y": 200,
+        "at": 0.2,
+        "c": "#f3efe6"
+       },
+       {
+        "k": "text",
+        "text": "30% - 50%",
+        "fs": 130,
+        "y": 360,
+        "at": "@third",
+        "c": "#ff6a5a"
+       }
+      ],
+      "color": "#22303a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "December twelfth. The men are told officially. You're leaving. And if the secret gets out, you may never reach the boats.",
+     "v": {
+      "bg": "anzac",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 420,
+        "y": 655,
+        "s": 1.05,
+        "look": {
+         "coat": "#7a7448",
+         "hat": "peak",
+         "hatc": "#7a7448",
+         "sash": "#5a4a2a",
+         "tie": "#5a5230",
+         "hair": "#4a3626"
+        },
+        "face": "stern"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 760,
+        "y": 655,
+        "s": 1.1,
+        "look": {
+         "coat": "#8a8a5c",
+         "hat": "slouch",
+         "hatc": "#b09a6e",
+         "hair": "#6b4a2a",
+         "scarf": "#b8322a"
+        },
+        "face": "shock"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 960,
+        "y": 655,
+        "s": 1,
+        "look": {
+         "coat": "#7c7c54",
+         "hat": "slouch",
+         "hatc": "#a08a60",
+         "hair": "#2a2018"
+        },
+        "face": "shock"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "DEC 12, 1915",
+       "THE SECRET"
+      ],
+      "bubble": {
+       "text": "WE'RE LEAVING",
+       "x": 430,
+       "y": 150,
+       "at": "@leaving"
+      },
+      "focus": 700
+     }
+    },
+    {
+     "text": "Nobody cheers. You look at the little cemeteries. Going home means leaving your friends behind.",
+     "v": {
+      "bg": "anzac",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(420,640) scale(1)\"><g transform=\"translate(-150,0)\"><path d=\"M0 0 L0 -150 M-44 -104 L44 -104\" stroke=\"#1a1a1a\" stroke-width=\"25\"/><path d=\"M0 -3 L0 -147 M-41 -104 L41 -104\" stroke=\"#efe6cc\" stroke-width=\"15\"/><ellipse cx=\"0\" cy=\"8\" rx=\"62\" ry=\"14\" fill=\"#8a6a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/></g><g transform=\"translate(0,22)\"><path d=\"M0 0 L0 -150 M-44 -104 L44 -104\" stroke=\"#1a1a1a\" stroke-width=\"25\"/><path d=\"M0 -3 L0 -147 M-41 -104 L41 -104\" stroke=\"#efe6cc\" stroke-width=\"15\"/><ellipse cx=\"0\" cy=\"8\" rx=\"62\" ry=\"14\" fill=\"#8a6a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/></g><g transform=\"translate(150,0)\"><path d=\"M0 0 L0 -150 M-44 -104 L44 -104\" stroke=\"#1a1a1a\" stroke-width=\"25\"/><path d=\"M0 -3 L0 -147 M-41 -104 L41 -104\" stroke=\"#efe6cc\" stroke-width=\"15\"/><ellipse cx=\"0\" cy=\"8\" rx=\"62\" ry=\"14\" fill=\"#8a6a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 820,
+        "y": 655,
+        "s": 1.15,
+        "look": {
+         "coat": "#8a8a5c",
+         "hat": "slouch",
+         "hatc": "#b09a6e",
+         "hair": "#6b4a2a",
+         "scarf": "#b8322a"
+        },
+        "face": "sad",
+        "flip": true
+       }
+      ],
+      "time": "dusk",
+      "focus": 700
+     }
+    },
+    {
+     "text": "White has one rule. Everything must look perfectly normal. So, all day long, the army pretends to stay.",
+     "v": {
+      "bg": "anzac",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 400,
+        "y": 655,
+        "s": 1,
+        "look": {
+         "coat": "#7c7c54",
+         "hat": "slouch",
+         "hatc": "#a08a60",
+         "hair": "#2a2018"
+        },
+        "face": "happy",
+        "pose": "wave"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 640,
+        "y": 655,
+        "s": 1.05,
+        "look": {
+         "coat": "#8a8a5c",
+         "hat": "slouch",
+         "hatc": "#b09a6e",
+         "hair": "#6b4a2a",
+         "scarf": "#b8322a"
+        },
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 880,
+        "y": 655,
+        "s": 1,
+        "look": {
+         "coat": "#94906a",
+         "hat": "slouch",
+         "hatc": "#bca878",
+         "hair": "#b8864a",
+         "beard": 1
+        },
+        "face": "calm"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "ACT NORMAL",
+       "x": 640,
+       "y": 160,
+       "at": "@normal"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Extra fires get lit in the mornings. Men land on the beach in daylight, sneak off, and then land all over again.",
+     "v": {
+      "bg": "anzacsea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(420,610) scale(0.85)\"><g transform=\"translate(-250,-66)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-27 70 L-25 34 Q0 22 25 34 L27 70Z\" fill=\"#8a8a5c\"/><circle r=\"27\" fill=\"#fff\"/><path d=\"M-44 -8 Q0 -20 46 -8 Q36 2 0 -4 Q-36 2 -44 -8Z\" fill=\"#b09a6e\"/><path d=\"M-22 -11 L-19 -36 Q0 -42 19 -36 L22 -11Z\" fill=\"#b09a6e\"/><ellipse cx=\"-8\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/><ellipse cx=\"9\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/></g><g transform=\"translate(-167,-82)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-27 70 L-25 34 Q0 22 25 34 L27 70Z\" fill=\"#7c7c54\"/><circle r=\"27\" fill=\"#fff\"/><path d=\"M-44 -8 Q0 -20 46 -8 Q36 2 0 -4 Q-36 2 -44 -8Z\" fill=\"#b09a6e\"/><path d=\"M-22 -11 L-19 -36 Q0 -42 19 -36 L22 -11Z\" fill=\"#b09a6e\"/><ellipse cx=\"-8\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/><ellipse cx=\"9\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/></g><g transform=\"translate(-83,-66)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-27 70 L-25 34 Q0 22 25 34 L27 70Z\" fill=\"#94906a\"/><circle r=\"27\" fill=\"#fff\"/><path d=\"M-44 -8 Q0 -20 46 -8 Q36 2 0 -4 Q-36 2 -44 -8Z\" fill=\"#b09a6e\"/><path d=\"M-22 -11 L-19 -36 Q0 -42 19 -36 L22 -11Z\" fill=\"#b09a6e\"/><ellipse cx=\"-8\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/><ellipse cx=\"9\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/></g><g transform=\"translate(0,-82)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-27 70 L-25 34 Q0 22 25 34 L27 70Z\" fill=\"#7a7448\"/><circle r=\"27\" fill=\"#fff\"/><path d=\"M-44 -8 Q0 -20 46 -8 Q36 2 0 -4 Q-36 2 -44 -8Z\" fill=\"#b09a6e\"/><path d=\"M-22 -11 L-19 -36 Q0 -42 19 -36 L22 -11Z\" fill=\"#b09a6e\"/><ellipse cx=\"-8\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/><ellipse cx=\"9\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/></g><g transform=\"translate(83,-66)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-27 70 L-25 34 Q0 22 25 34 L27 70Z\" fill=\"#8a8a5c\"/><circle r=\"27\" fill=\"#fff\"/><path d=\"M-44 -8 Q0 -20 46 -8 Q36 2 0 -4 Q-36 2 -44 -8Z\" fill=\"#b09a6e\"/><path d=\"M-22 -11 L-19 -36 Q0 -42 19 -36 L22 -11Z\" fill=\"#b09a6e\"/><ellipse cx=\"-8\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/><ellipse cx=\"9\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/></g><g transform=\"translate(167,-82)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-27 70 L-25 34 Q0 22 25 34 L27 70Z\" fill=\"#7c7c54\"/><circle r=\"27\" fill=\"#fff\"/><path d=\"M-44 -8 Q0 -20 46 -8 Q36 2 0 -4 Q-36 2 -44 -8Z\" fill=\"#b09a6e\"/><path d=\"M-22 -11 L-19 -36 Q0 -42 19 -36 L22 -11Z\" fill=\"#b09a6e\"/><ellipse cx=\"-8\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/><ellipse cx=\"9\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/></g><g transform=\"translate(250,-66)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-27 70 L-25 34 Q0 22 25 34 L27 70Z\" fill=\"#94906a\"/><circle r=\"27\" fill=\"#fff\"/><path d=\"M-44 -8 Q0 -20 46 -8 Q36 2 0 -4 Q-36 2 -44 -8Z\" fill=\"#b09a6e\"/><path d=\"M-22 -11 L-19 -36 Q0 -42 19 -36 L22 -11Z\" fill=\"#b09a6e\"/><ellipse cx=\"-8\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/><ellipse cx=\"9\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/></g><path d=\"M-330 -34 L330 -34 L292 40 Q0 56 -292 40Z\" fill=\"#3a3f46\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M-316 -12 L316 -12\" stroke=\"#5a6068\" stroke-width=\"6\"/></g>"
+       },
+       {
+        "k": "campfire",
+        "x": 1060,
+        "y": 660,
+        "s": 0.9
+       }
+      ],
+      "time": "day",
+      "ships": 2,
+      "pier": false,
+      "focus": 440
+     }
+    },
+    {
+     "text": "And every night, after dark, the real boats come in. By sunrise, a few thousand more men are gone.",
+     "v": {
+      "bg": "anzacsea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(800,600) scale(0.9)\"><g transform=\"translate(-250,-66)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-27 70 L-25 34 Q0 22 25 34 L27 70Z\" fill=\"#8a8a5c\"/><circle r=\"27\" fill=\"#fff\"/><path d=\"M-44 -8 Q0 -20 46 -8 Q36 2 0 -4 Q-36 2 -44 -8Z\" fill=\"#b09a6e\"/><path d=\"M-22 -11 L-19 -36 Q0 -42 19 -36 L22 -11Z\" fill=\"#b09a6e\"/><ellipse cx=\"-8\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/><ellipse cx=\"9\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/></g><g transform=\"translate(-188,-82)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-27 70 L-25 34 Q0 22 25 34 L27 70Z\" fill=\"#7c7c54\"/><circle r=\"27\" fill=\"#fff\"/><path d=\"M-44 -8 Q0 -20 46 -8 Q36 2 0 -4 Q-36 2 -44 -8Z\" fill=\"#b09a6e\"/><path d=\"M-22 -11 L-19 -36 Q0 -42 19 -36 L22 -11Z\" fill=\"#b09a6e\"/><ellipse cx=\"-8\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/><ellipse cx=\"9\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/></g><g transform=\"translate(-125,-66)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-27 70 L-25 34 Q0 22 25 34 L27 70Z\" fill=\"#94906a\"/><circle r=\"27\" fill=\"#fff\"/><path d=\"M-44 -8 Q0 -20 46 -8 Q36 2 0 -4 Q-36 2 -44 -8Z\" fill=\"#b09a6e\"/><path d=\"M-22 -11 L-19 -36 Q0 -42 19 -36 L22 -11Z\" fill=\"#b09a6e\"/><ellipse cx=\"-8\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/><ellipse cx=\"9\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/></g><g transform=\"translate(-62,-82)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-27 70 L-25 34 Q0 22 25 34 L27 70Z\" fill=\"#7a7448\"/><circle r=\"27\" fill=\"#fff\"/><path d=\"M-44 -8 Q0 -20 46 -8 Q36 2 0 -4 Q-36 2 -44 -8Z\" fill=\"#b09a6e\"/><path d=\"M-22 -11 L-19 -36 Q0 -42 19 -36 L22 -11Z\" fill=\"#b09a6e\"/><ellipse cx=\"-8\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/><ellipse cx=\"9\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/></g><g transform=\"translate(0,-66)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-27 70 L-25 34 Q0 22 25 34 L27 70Z\" fill=\"#8a8a5c\"/><circle r=\"27\" fill=\"#fff\"/><path d=\"M-44 -8 Q0 -20 46 -8 Q36 2 0 -4 Q-36 2 -44 -8Z\" fill=\"#b09a6e\"/><path d=\"M-22 -11 L-19 -36 Q0 -42 19 -36 L22 -11Z\" fill=\"#b09a6e\"/><ellipse cx=\"-8\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/><ellipse cx=\"9\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/></g><g transform=\"translate(62,-82)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-27 70 L-25 34 Q0 22 25 34 L27 70Z\" fill=\"#7c7c54\"/><circle r=\"27\" fill=\"#fff\"/><path d=\"M-44 -8 Q0 -20 46 -8 Q36 2 0 -4 Q-36 2 -44 -8Z\" fill=\"#b09a6e\"/><path d=\"M-22 -11 L-19 -36 Q0 -42 19 -36 L22 -11Z\" fill=\"#b09a6e\"/><ellipse cx=\"-8\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/><ellipse cx=\"9\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/></g><g transform=\"translate(125,-66)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-27 70 L-25 34 Q0 22 25 34 L27 70Z\" fill=\"#94906a\"/><circle r=\"27\" fill=\"#fff\"/><path d=\"M-44 -8 Q0 -20 46 -8 Q36 2 0 -4 Q-36 2 -44 -8Z\" fill=\"#b09a6e\"/><path d=\"M-22 -11 L-19 -36 Q0 -42 19 -36 L22 -11Z\" fill=\"#b09a6e\"/><ellipse cx=\"-8\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/><ellipse cx=\"9\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/></g><g transform=\"translate(188,-82)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-27 70 L-25 34 Q0 22 25 34 L27 70Z\" fill=\"#7a7448\"/><circle r=\"27\" fill=\"#fff\"/><path d=\"M-44 -8 Q0 -20 46 -8 Q36 2 0 -4 Q-36 2 -44 -8Z\" fill=\"#b09a6e\"/><path d=\"M-22 -11 L-19 -36 Q0 -42 19 -36 L22 -11Z\" fill=\"#b09a6e\"/><ellipse cx=\"-8\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/><ellipse cx=\"9\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/></g><g transform=\"translate(250,-66)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-27 70 L-25 34 Q0 22 25 34 L27 70Z\" fill=\"#8a8a5c\"/><circle r=\"27\" fill=\"#fff\"/><path d=\"M-44 -8 Q0 -20 46 -8 Q36 2 0 -4 Q-36 2 -44 -8Z\" fill=\"#b09a6e\"/><path d=\"M-22 -11 L-19 -36 Q0 -42 19 -36 L22 -11Z\" fill=\"#b09a6e\"/><ellipse cx=\"-8\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/><ellipse cx=\"9\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/></g><path d=\"M-330 -34 L330 -34 L292 40 Q0 56 -292 40Z\" fill=\"#3a3f46\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M-316 -12 L316 -12\" stroke=\"#5a6068\" stroke-width=\"6\"/></g>"
+       }
+      ],
+      "time": "night",
+      "blankets": false,
+      "badge": [
+       "DEC 1915",
+       "EVERY NIGHT"
+      ],
+      "focus": 800
+     }
+    },
+    {
+     "text": "Mule drivers from India bring the loads down to the pier. One witness doubts anyone could've heard the slightest noise.",
+     "v": {
+      "bg": "anzac",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(420,655) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-55 0 L-52 -66 M-28 0 L-28 -66 M38 0 L36 -66 M62 0 L58 -66\" stroke-width=\"11\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-92\" rx=\"84\" ry=\"42\" fill=\"#7a5a3a\"/><path d=\"M58 -112 L92 -168 L118 -176 L150 -150 L140 -134 L110 -138 L88 -100Z\" fill=\"#7a5a3a\"/><path d=\"M96 -170 L84 -214 L104 -176 M108 -174 L112 -218 L118 -178\" fill=\"#7a5a3a\"/><circle cx=\"126\" cy=\"-158\" r=\"4\" fill=\"#1a1a1a\"/><rect x=\"-70\" y=\"-160\" width=\"56\" height=\"46\" fill=\"#c8b48a\"/><rect x=\"-4\" y=\"-156\" width=\"56\" height=\"42\" fill=\"#b89a6a\"/><path d=\"M-84 -100 q-26 20 -20 62\" stroke-width=\"7\" fill=\"none\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(700,655) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-55 0 L-52 -66 M-28 0 L-28 -66 M38 0 L36 -66 M62 0 L58 -66\" stroke-width=\"11\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-92\" rx=\"84\" ry=\"42\" fill=\"#7a5a3a\"/><path d=\"M58 -112 L92 -168 L118 -176 L150 -150 L140 -134 L110 -138 L88 -100Z\" fill=\"#7a5a3a\"/><path d=\"M96 -170 L84 -214 L104 -176 M108 -174 L112 -218 L118 -178\" fill=\"#7a5a3a\"/><circle cx=\"126\" cy=\"-158\" r=\"4\" fill=\"#1a1a1a\"/><rect x=\"-70\" y=\"-160\" width=\"56\" height=\"46\" fill=\"#c8b48a\"/><rect x=\"-4\" y=\"-156\" width=\"56\" height=\"42\" fill=\"#b89a6a\"/><path d=\"M-84 -100 q-26 20 -20 62\" stroke-width=\"7\" fill=\"none\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 960,
+        "y": 655,
+        "s": 1,
+        "face": "calm",
+        "look": {
+         "coat": "#8a8a5c",
+         "hat": "kabalak",
+         "hatc": "#c8b890",
+         "hair": "#1f1a14",
+         "beard": 1
+        }
+       }
+      ],
+      "time": "night",
+      "trail": false,
+      "focus": 640
+     }
+    },
+    {
+     "text": "December seventeenth. Somebody decides to play cricket. On the only flat bit of ground, right under the Turkish guns.",
+     "v": {
+      "bg": "anzac",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(420,655) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-43\" y=\"-170\" width=\"14\" height=\"170\" fill=\"#e2c084\"/><rect x=\"-7\" y=\"-170\" width=\"14\" height=\"170\" fill=\"#e2c084\"/><rect x=\"29\" y=\"-170\" width=\"14\" height=\"170\" fill=\"#e2c084\"/><rect x=\"-44\" y=\"-180\" width=\"88\" height=\"12\" rx=\"5\" fill=\"#c9a06a\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 560,
+        "y": 655,
+        "s": 1.1,
+        "look": {
+         "coat": "#7c7c54",
+         "hat": "slouch",
+         "hatc": "#a08a60",
+         "hair": "#2a2018"
+        },
+        "face": "happy"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(648,628) scale(0.62)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-12\" y=\"-250\" width=\"24\" height=\"90\" rx=\"8\" fill=\"#3a3a3e\"/><path d=\"M-34 -160 L34 -160 L38 20 Q0 44 -38 20Z\" fill=\"#e2c084\"/><path d=\"M0 -156 L0 26\" stroke=\"#b8925a\" stroke-width=\"4\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 960,
+        "y": 655,
+        "s": 1,
+        "look": {
+         "coat": "#94906a",
+         "hat": "slouch",
+         "hatc": "#bca878",
+         "hair": "#b8864a",
+         "beard": 1
+        },
+        "face": "happy",
+        "pose": "armsup"
+       }
+      ],
+      "time": "day",
+      "tents": false,
+      "badge": [
+       "DEC 17, 1915",
+       "SHELL GREEN"
+      ],
+      "focus": 560
+     }
+    },
+    {
+     "text": "The batsman's a major, George Macarthur-Onslow. Shells fly over the players. They keep going for a few minutes, until it gets too hot.",
+     "v": {
+      "bg": "anzac",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 520,
+        "y": 655,
+        "s": 1.15,
+        "look": {
+         "coat": "#7a7448",
+         "hat": "peak",
+         "hatc": "#7a7448",
+         "sash": null,
+         "tie": "#5a5230",
+         "hair": "#4a3626"
+        },
+        "face": "stern"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(616,626) scale(0.68)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-12\" y=\"-250\" width=\"24\" height=\"90\" rx=\"8\" fill=\"#3a3a3e\"/><path d=\"M-34 -160 L34 -160 L38 20 Q0 44 -38 20Z\" fill=\"#e2c084\"/><path d=\"M0 -156 L0 26\" stroke=\"#b8925a\" stroke-width=\"4\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(800,420) scale(0.9)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><circle r=\"34\" fill=\"#b8322a\"/><path d=\"M-22 -26 Q4 0 -20 28 M-12 -31 Q16 0 -10 32\" fill=\"none\" stroke=\"#f3efe6\" stroke-width=\"4\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 980,
+        "y": 655,
+        "s": 1,
+        "look": {
+         "coat": "#7c7c54",
+         "hat": "slouch",
+         "hatc": "#a08a60",
+         "hair": "#2a2018"
+        },
+        "face": "shock",
+        "pose": "cover"
+       }
+      ],
+      "time": "day",
+      "tents": false,
+      "shakeAt": "@shells",
+      "focus": 600
+     }
+    },
+    {
+     "text": "Then, the disaster. One in the morning, December eighteenth. A pile of stores catches fire by accident, and lights up the whole beach.",
+     "v": {
+      "bg": "anzac",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,640) scale(1.3)\"><g transform=\"translate(-70,0) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"-64\" y=\"-60\" width=\"128\" height=\"60\" fill=\"#a8763e\"/><path d=\"M-64 -40 L64 -40 M-64 -20 L64 -20\" stroke-width=\"3\"/></g></g><g transform=\"translate(70,0) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"-64\" y=\"-60\" width=\"128\" height=\"60\" fill=\"#a8763e\"/><path d=\"M-64 -40 L64 -40 M-64 -20 L64 -20\" stroke-width=\"3\"/></g></g><g transform=\"translate(0,-60) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"-64\" y=\"-60\" width=\"128\" height=\"60\" fill=\"#a8763e\"/><path d=\"M-64 -40 L64 -40 M-64 -20 L64 -20\" stroke-width=\"3\"/></g></g></g>"
+       },
+       {
+        "k": "campfire",
+        "x": 560,
+        "y": 620,
+        "s": 1.7
+       },
+       {
+        "k": "campfire",
+        "x": 730,
+        "y": 630,
+        "s": 1.6
+       },
+       {
+        "k": "campfire",
+        "x": 645,
+        "y": 560,
+        "s": 1.5
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 1010,
+        "y": 655,
+        "s": 1,
+        "look": {
+         "coat": "#8a8a5c",
+         "hat": "slouch",
+         "hatc": "#b09a6e",
+         "hair": "#6b4a2a",
+         "scarf": "#b8322a"
+        },
+        "face": "shock"
+       }
+      ],
+      "time": "night",
+      "fx": [
+       "embers",
+       "glow"
+      ],
+      "badge": [
+       "DEC 18, 1915",
+       "1:00 AM"
+      ],
+      "focus": 680
+     }
+    },
+    {
+     "text": "You hold your breath. A few shells come in. But no attack. And that night, ten thousand more men slip away.",
+     "v": {
+      "bg": "anzacsea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(800,600) scale(0.9)\"><g transform=\"translate(-250,-66)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-27 70 L-25 34 Q0 22 25 34 L27 70Z\" fill=\"#8a8a5c\"/><circle r=\"27\" fill=\"#fff\"/><path d=\"M-44 -8 Q0 -20 46 -8 Q36 2 0 -4 Q-36 2 -44 -8Z\" fill=\"#b09a6e\"/><path d=\"M-22 -11 L-19 -36 Q0 -42 19 -36 L22 -11Z\" fill=\"#b09a6e\"/><ellipse cx=\"-8\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/><ellipse cx=\"9\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/></g><g transform=\"translate(-188,-82)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-27 70 L-25 34 Q0 22 25 34 L27 70Z\" fill=\"#7c7c54\"/><circle r=\"27\" fill=\"#fff\"/><path d=\"M-44 -8 Q0 -20 46 -8 Q36 2 0 -4 Q-36 2 -44 -8Z\" fill=\"#b09a6e\"/><path d=\"M-22 -11 L-19 -36 Q0 -42 19 -36 L22 -11Z\" fill=\"#b09a6e\"/><ellipse cx=\"-8\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/><ellipse cx=\"9\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/></g><g transform=\"translate(-125,-66)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-27 70 L-25 34 Q0 22 25 34 L27 70Z\" fill=\"#94906a\"/><circle r=\"27\" fill=\"#fff\"/><path d=\"M-44 -8 Q0 -20 46 -8 Q36 2 0 -4 Q-36 2 -44 -8Z\" fill=\"#b09a6e\"/><path d=\"M-22 -11 L-19 -36 Q0 -42 19 -36 L22 -11Z\" fill=\"#b09a6e\"/><ellipse cx=\"-8\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/><ellipse cx=\"9\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/></g><g transform=\"translate(-62,-82)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-27 70 L-25 34 Q0 22 25 34 L27 70Z\" fill=\"#7a7448\"/><circle r=\"27\" fill=\"#fff\"/><path d=\"M-44 -8 Q0 -20 46 -8 Q36 2 0 -4 Q-36 2 -44 -8Z\" fill=\"#b09a6e\"/><path d=\"M-22 -11 L-19 -36 Q0 -42 19 -36 L22 -11Z\" fill=\"#b09a6e\"/><ellipse cx=\"-8\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/><ellipse cx=\"9\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/></g><g transform=\"translate(0,-66)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-27 70 L-25 34 Q0 22 25 34 L27 70Z\" fill=\"#8a8a5c\"/><circle r=\"27\" fill=\"#fff\"/><path d=\"M-44 -8 Q0 -20 46 -8 Q36 2 0 -4 Q-36 2 -44 -8Z\" fill=\"#b09a6e\"/><path d=\"M-22 -11 L-19 -36 Q0 -42 19 -36 L22 -11Z\" fill=\"#b09a6e\"/><ellipse cx=\"-8\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/><ellipse cx=\"9\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/></g><g transform=\"translate(62,-82)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-27 70 L-25 34 Q0 22 25 34 L27 70Z\" fill=\"#7c7c54\"/><circle r=\"27\" fill=\"#fff\"/><path d=\"M-44 -8 Q0 -20 46 -8 Q36 2 0 -4 Q-36 2 -44 -8Z\" fill=\"#b09a6e\"/><path d=\"M-22 -11 L-19 -36 Q0 -42 19 -36 L22 -11Z\" fill=\"#b09a6e\"/><ellipse cx=\"-8\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/><ellipse cx=\"9\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/></g><g transform=\"translate(125,-66)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-27 70 L-25 34 Q0 22 25 34 L27 70Z\" fill=\"#94906a\"/><circle r=\"27\" fill=\"#fff\"/><path d=\"M-44 -8 Q0 -20 46 -8 Q36 2 0 -4 Q-36 2 -44 -8Z\" fill=\"#b09a6e\"/><path d=\"M-22 -11 L-19 -36 Q0 -42 19 -36 L22 -11Z\" fill=\"#b09a6e\"/><ellipse cx=\"-8\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/><ellipse cx=\"9\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/></g><g transform=\"translate(188,-82)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-27 70 L-25 34 Q0 22 25 34 L27 70Z\" fill=\"#7a7448\"/><circle r=\"27\" fill=\"#fff\"/><path d=\"M-44 -8 Q0 -20 46 -8 Q36 2 0 -4 Q-36 2 -44 -8Z\" fill=\"#b09a6e\"/><path d=\"M-22 -11 L-19 -36 Q0 -42 19 -36 L22 -11Z\" fill=\"#b09a6e\"/><ellipse cx=\"-8\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/><ellipse cx=\"9\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/></g><g transform=\"translate(250,-66)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-27 70 L-25 34 Q0 22 25 34 L27 70Z\" fill=\"#8a8a5c\"/><circle r=\"27\" fill=\"#fff\"/><path d=\"M-44 -8 Q0 -20 46 -8 Q36 2 0 -4 Q-36 2 -44 -8Z\" fill=\"#b09a6e\"/><path d=\"M-22 -11 L-19 -36 Q0 -42 19 -36 L22 -11Z\" fill=\"#b09a6e\"/><ellipse cx=\"-8\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/><ellipse cx=\"9\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/></g><path d=\"M-330 -34 L330 -34 L292 40 Q0 56 -292 40Z\" fill=\"#3a3f46\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M-316 -12 L316 -12\" stroke=\"#5a6068\" stroke-width=\"6\"/></g>"
+       },
+       {
+        "k": "text",
+        "text": "-10,000",
+        "fs": 96,
+        "y": 150,
+        "at": "@ten"
+       }
+      ],
+      "time": "night",
+      "focus": 800
+     }
+    }
+   ]
+  },
+  {
+   "title": "DECEMBER 19, MORNING  ·  10,000 LEFT",
+   "yt_chapter": "December 19, morning: 10,000 left",
+   "scenes": [
+    {
+     "text": "Sunday, December nineteenth. The last day. There were forty-one thousand of you. This morning, there are ten.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "text",
+        "text": "10,000",
+        "fs": 150,
+        "y": 330,
+        "at": 0.1
+       },
+       {
+        "k": "text",
+        "text": "MEN LEFT",
+        "fs": 64,
+        "y": 440,
+        "c": "#f3efe6",
+        "at": 0.35
+       }
+      ],
+      "color": "#22303a",
+      "focus": 640,
+      "badge": [
+       "DEC 19, 1915",
+       "MORNING"
+      ]
+     }
+    },
+    {
+     "text": "Ten thousand men, pretending to be an army. Your orders are to walk around, smoke, and be seen.",
+     "v": {
+      "bg": "anzac",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 420,
+        "y": 655,
+        "s": 1.05,
+        "look": {
+         "coat": "#8a8a5c",
+         "hat": "slouch",
+         "hatc": "#b09a6e",
+         "hair": "#6b4a2a",
+         "scarf": "#b8322a"
+        },
+        "face": "happy",
+        "pose": "walk",
+        "dx": 120,
+        "dxDur": 7
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 760,
+        "y": 655,
+        "s": 1,
+        "look": {
+         "coat": "#7c7c54",
+         "hat": "slouch",
+         "hatc": "#a08a60",
+         "hair": "#2a2018"
+        },
+        "face": "calm"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 960,
+        "y": 655,
+        "s": 1,
+        "look": {
+         "coat": "#94906a",
+         "hat": "slouch",
+         "hatc": "#bca878",
+         "hair": "#b8864a",
+         "beard": 1
+        },
+        "face": "happy",
+        "pose": "wave"
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Your friends bury ammunition, smash tins of food, and saw through the wheels of the carts. Nothing useful stays behind.",
+     "v": {
+      "bg": "anzac",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 430,
+        "y": 655,
+        "s": 1.05,
+        "look": {
+         "coat": "#7c7c54",
+         "hat": "slouch",
+         "hatc": "#a08a60",
+         "hair": "#2a2018"
+        },
+        "face": "stern",
+        "pose": "bucket"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(700,650) scale(0.9)\"><g transform=\"translate(-70,0) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"-64\" y=\"-60\" width=\"128\" height=\"60\" fill=\"#a8763e\"/><path d=\"M-64 -40 L64 -40 M-64 -20 L64 -20\" stroke-width=\"3\"/></g></g><g transform=\"translate(70,0) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"-64\" y=\"-60\" width=\"128\" height=\"60\" fill=\"#a8763e\"/><path d=\"M-64 -40 L64 -40 M-64 -20 L64 -20\" stroke-width=\"3\"/></g></g><g transform=\"translate(0,-60) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"4\"><rect x=\"-64\" y=\"-60\" width=\"128\" height=\"60\" fill=\"#a8763e\"/><path d=\"M-64 -40 L64 -40 M-64 -20 L64 -20\" stroke-width=\"3\"/></g></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 960,
+        "y": 655,
+        "s": 1.05,
+        "look": {
+         "coat": "#94906a",
+         "hat": "slouch",
+         "hatc": "#bca878",
+         "hair": "#b8864a",
+         "beard": 1
+        },
+        "face": "stern",
+        "pose": "bucket"
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "There are two ways off this hill tonight. Early, with the first parties. Or last, with the C party.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "text",
+        "text": "EARLY",
+        "x": 640,
+        "fs": 110,
+        "y": 260,
+        "at": "@early"
+       },
+       {
+        "k": "text",
+        "text": "OR LAST",
+        "x": 640,
+        "fs": 110,
+        "y": 420,
+        "at": "@last",
+        "c": "#ff6a5a"
+       }
+      ],
+      "color": "#22303a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "The C party stays until the end, to cover everyone else. If anything goes wrong, they're the ones who won't get home.",
+     "v": {
+      "bg": "trench",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 420,
+        "y": 655,
+        "s": 1,
+        "look": {
+         "coat": "#7c7c54",
+         "hat": "slouch",
+         "hatc": "#a08a60",
+         "hair": "#2a2018"
+        },
+        "face": "stern"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 640,
+        "y": 655,
+        "s": 1.05,
+        "look": {
+         "coat": "#8a8a5c",
+         "hat": "peak",
+         "hatc": "#8a8a5c",
+         "hair": "#2a2018"
+        },
+        "face": "stern"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 860,
+        "y": 655,
+        "s": 1,
+        "look": {
+         "coat": "#94906a",
+         "hat": "slouch",
+         "hatc": "#bca878",
+         "hair": "#b8864a",
+         "beard": 1
+        },
+        "face": "stern"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "THE DIE-HARDS",
+       "x": 640,
+       "y": 160
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "And the strange thing is, men argue to be in it. Some were here on the very first day. They want to be the last to leave.",
+     "v": {
+      "bg": "trench",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 480,
+        "y": 655,
+        "s": 1.1,
+        "look": {
+         "coat": "#94906a",
+         "hat": "slouch",
+         "hatc": "#bca878",
+         "hair": "#b8864a",
+         "beard": 1
+        },
+        "face": "stern",
+        "pose": "point"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 820,
+        "y": 655,
+        "s": 1.1,
+        "look": {
+         "coat": "#7a7448",
+         "hat": "peak",
+         "hatc": "#7a7448",
+         "sash": "#5a4a2a",
+         "tie": "#5a5230",
+         "hair": "#4a3626"
+        },
+        "face": "worry"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "PICK ME",
+       "x": 470,
+       "y": 160
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Your choice. Go early, and be safe? Or stay, so that the others can go?",
+     "v": {
+      "bg": "trench",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 640,
+        "y": 655,
+        "s": 1.2,
+        "look": {
+         "coat": "#8a8a5c",
+         "hat": "slouch",
+         "hatc": "#b09a6e",
+         "hair": "#6b4a2a",
+         "scarf": "#b8322a"
+        },
+        "face": "worry"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "GO EARLY?",
+       "x": 520,
+       "y": 140,
+       "at": "@early"
+      },
+      "bubble2": {
+       "text": "STAY?",
+       "x": 780,
+       "y": 270,
+       "at": "@stay",
+       "tail": "right"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "You stay. And Scurry's staying too. He's got something to finish.",
+     "v": {
+      "bg": "trench",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 460,
+        "y": 655,
+        "s": 1.1,
+        "look": {
+         "coat": "#8a8a5c",
+         "hat": "slouch",
+         "hatc": "#b09a6e",
+         "hair": "#6b4a2a",
+         "scarf": "#b8322a"
+        },
+        "face": "calm"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 800,
+        "y": 655,
+        "s": 1.15,
+        "look": {
+         "coat": "#8a8a5c",
+         "hat": "peak",
+         "hatc": "#8a8a5c",
+         "hair": "#2a2018"
+        },
+        "face": "happy"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(880,600) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-27.0 -64 L-27.0 0 L27.0 0 L27.0 -64Z\" fill=\"#b8bec4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"27.0\" ry=\"6\" fill=\"#b8bec4\"/><ellipse cx=\"0\" cy=\"-64\" rx=\"27.0\" ry=\"7\" fill=\"#4a5058\"/><path d=\"M-22.0 -45 L22.0 -45 M-22.0 -19 L22.0 -19\" stroke-width=\"3\" opacity=\".5\"/></g></g>"
+       }
+      ],
+      "time": "day",
+      "focus": 660
+     }
+    }
+   ]
+  },
+  {
+   "title": "AFTERNOON  ·  TWO TINS AND A STRING",
+   "yt_chapter": "Afternoon: Two tins and a string",
+   "scenes": [
+    {
+     "text": "For days, he's been stuck on one problem. How do you fire a rifle after you've already gone?",
+     "v": {
+      "bg": "trench",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 640,
+        "y": 655,
+        "s": 1.2,
+        "look": {
+         "coat": "#8a8a5c",
+         "hat": "peak",
+         "hatc": "#8a8a5c",
+         "hair": "#2a2018"
+        },
+        "face": "worry"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "DEC 1915",
+       "THE INVENTION"
+      ],
+      "bubble": {
+       "text": "HOW?",
+       "x": 640,
+       "y": 160,
+       "at": "@how"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "He takes two old ration tins. One goes up high, full of water. The other hangs from the trigger, empty.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "drip",
+        "x": 640,
+        "y": 380,
+        "s": 0.95,
+        "dripAt": 99
+       }
+      ],
+      "color": "#8a6a42",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Punch a tiny hole in the top one. Drip. Drip. Drip. The bottom tin gets heavier, and heavier.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "drip",
+        "x": 640,
+        "y": 380,
+        "s": 0.95,
+        "dripAt": "@hole",
+        "dur": 9
+       }
+      ],
+      "color": "#8a6a42",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Until it's heavy enough. And the rifle fires, all by itself.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "drip",
+        "x": 640,
+        "y": 380,
+        "s": 0.95,
+        "fill0": 0.8,
+        "dur": 12,
+        "at": "@fires"
+       },
+       {
+        "k": "text",
+        "text": "BANG!",
+        "x": 900,
+        "fs": 90,
+        "y": 210,
+        "at": "@fires"
+       }
+      ],
+      "color": "#8a6a42",
+      "focus": 700
+     }
+    },
+    {
+     "text": "But he needs water to test it. He gets one pint a day. He asks for salt water from the beach, and the answer is no.",
+     "v": {
+      "bg": "trench",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 560,
+        "y": 655,
+        "s": 1.15,
+        "look": {
+         "coat": "#8a8a5c",
+         "hat": "peak",
+         "hatc": "#8a8a5c",
+         "hair": "#2a2018"
+        },
+        "face": "sad"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(780,620) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-50 -90 L-42 0 L42 0 L50 -90Z\" fill=\"#8a9aa4\"/><ellipse cx=\"0\" cy=\"-90\" rx=\"50\" ry=\"12\" fill=\"#5fb4dc\"/><path d=\"M48 -76 Q92 -66 46 -24\" fill=\"none\" stroke-width=\"9\"/></g></g>"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "DENIED",
+       "x": 740,
+       "y": 160,
+       "at": "@no"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "So his friend, Bunty Lawrence, hands over his own. A whole quart. Two days of drinking water, for an idea.",
+     "v": {
+      "bg": "trench",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 480,
+        "y": 655,
+        "s": 1.15,
+        "look": {
+         "coat": "#94906a",
+         "hat": "slouch",
+         "hatc": "#b09a6e",
+         "hair": "#b8642a"
+        },
+        "face": "happy"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 820,
+        "y": 655,
+        "s": 1.15,
+        "look": {
+         "coat": "#8a8a5c",
+         "hat": "peak",
+         "hatc": "#8a8a5c",
+         "hair": "#2a2018"
+        },
+        "face": "shock"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(650,560) scale(0.8)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-50 -90 L-42 0 L42 0 L50 -90Z\" fill=\"#8a9aa4\"/><ellipse cx=\"0\" cy=\"-90\" rx=\"50\" ry=\"12\" fill=\"#5fb4dc\"/><path d=\"M48 -76 Q92 -66 46 -24\" fill=\"none\" stroke-width=\"9\"/></g></g>"
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "The smaller the hole, the slower the drip. Done right, a rifle can wait almost half an hour, and then shoot.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,380) scale(1.5)\"><g stroke=\"#1a1a1a\" stroke-width=\"6\"><path d=\"M-18 -160 L18 -160 L14 -128 L-14 -128Z\" fill=\"#c9a54a\"/><circle cy=\"-176\" r=\"20\" fill=\"none\" stroke-width=\"8\"/><circle r=\"130\" fill=\"#c9a54a\"/><circle r=\"108\" fill=\"#f7f3e6\"/><path d=\"M90 0 L102 0\" stroke-width=\"7\"/><path d=\"M78 45 L88 51\" stroke-width=\"7\"/><path d=\"M45 78 L51 88\" stroke-width=\"7\"/><path d=\"M0 90 L0 102\" stroke-width=\"7\"/><path d=\"M-45 78 L-51 88\" stroke-width=\"7\"/><path d=\"M-78 45 L-88 51\" stroke-width=\"7\"/><path d=\"M-90 0 L-102 0\" stroke-width=\"7\"/><path d=\"M-78 -45 L-88 -51\" stroke-width=\"7\"/><path d=\"M-45 -78 L-51 -88\" stroke-width=\"7\"/><path d=\"M-0 -90 L-0 -102\" stroke-width=\"7\"/><path d=\"M45 -78 L51 -88\" stroke-width=\"7\"/><path d=\"M78 -45 L88 -51\" stroke-width=\"7\"/><path d=\"M0 0 L52 -14\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M0 0 L0 84\" stroke-width=\"8\" stroke-linecap=\"round\"/><circle r=\"9\" fill=\"#1a1a1a\"/></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "UP TO 30 MIN",
+        "fs": 64,
+        "y": 590,
+        "at": "@half"
+       }
+      ],
+      "color": "#4a3a32",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Other men build their own versions, with candles, and fuses, and falling bricks. All along the line, rifles are learning to lie.",
+     "v": {
+      "bg": "trench",
+      "items": [
+       {
+        "k": "drip",
+        "x": 330,
+        "y": 430,
+        "s": 0.5,
+        "dripAt": 99
+       },
+       {
+        "k": "drip",
+        "x": 700,
+        "y": 430,
+        "s": 0.5,
+        "dripAt": 99
+       },
+       {
+        "k": "drip",
+        "x": 1070,
+        "y": 430,
+        "s": 0.5,
+        "dripAt": 99
+       }
+      ],
+      "time": "day",
+      "focus": 700
+     }
+    }
+   ]
+  },
+  {
+   "title": "DUSK  ·  THE HILL EMPTIES",
+   "yt_chapter": "Dusk: The hill empties",
+   "scenes": [
+    {
+     "text": "Quarter past five. Dusk. The first parties start down to the beach. You shake hands. Nobody says much.",
+     "v": {
+      "bg": "trench",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 520,
+        "y": 655,
+        "s": 1.1,
+        "look": {
+         "coat": "#8a8a5c",
+         "hat": "slouch",
+         "hatc": "#b09a6e",
+         "hair": "#6b4a2a",
+         "scarf": "#b8322a"
+        },
+        "face": "sad"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 760,
+        "y": 655,
+        "s": 1.1,
+        "look": {
+         "coat": "#7c7c54",
+         "hat": "slouch",
+         "hatc": "#a08a60",
+         "hair": "#2a2018"
+        },
+        "face": "sad",
+        "flip": true
+       }
+      ],
+      "time": "dusk",
+      "blankets": true,
+      "badge": [
+       "DEC 19, 1915",
+       "5:15 PM"
+      ],
+      "bubble": {
+       "text": "SEE YOU ON LEMNOS",
+       "x": 760,
+       "y": 150
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "They've wrapped their boots in sacking and old blankets. There are torn blankets on the trench floor too, like a carpet.",
+     "v": {
+      "bg": "trench",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(660,640) scale(1.2)\"><g transform=\"translate(-130,0) scale(1)\"><g transform=\"scale(1,1)\" stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-46 -190 L-50 -30 Q-52 0 -20 0 L120 0 Q140 -34 96 -52 L46 -70 L44 -190Z\" fill=\"#b8a070\"/><path d=\"M-50 -150 L46 -134 M-52 -110 L46 -92 M-52 -64 L60 -58 M20 -70 L30 -2 M76 -58 L84 -2\" stroke=\"#7a6440\" stroke-width=\"11\"/><path d=\"M-46 -190 L44 -190 L46 -214 L-48 -212Z\" fill=\"#5a4632\"/></g></g><g transform=\"translate(80,14) scale(1)\"><g transform=\"scale(1,1)\" stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-46 -190 L-50 -30 Q-52 0 -20 0 L120 0 Q140 -34 96 -52 L46 -70 L44 -190Z\" fill=\"#b8a070\"/><path d=\"M-50 -150 L46 -134 M-52 -110 L46 -92 M-52 -64 L60 -58 M20 -70 L30 -2 M76 -58 L84 -2\" stroke=\"#7a6440\" stroke-width=\"11\"/><path d=\"M-46 -190 L44 -190 L46 -214 L-48 -212Z\" fill=\"#5a4632\"/></g></g></g>"
+       }
+      ],
+      "time": "dusk",
+      "blankets": true,
+      "focus": 660
+     }
+    },
+    {
+     "text": "The paths are marked with lines of flour, salt, and sugar, so men can find the sea in the dark.",
+     "v": {
+      "bg": "anzac",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 820,
+        "y": 655,
+        "s": 0.95,
+        "look": {
+         "coat": "#7c7c54",
+         "hat": "slouch",
+         "hatc": "#a08a60",
+         "hair": "#2a2018"
+        },
+        "pose": "walk",
+        "dx": -160,
+        "dxDur": 7,
+        "flip": true
+       }
+      ],
+      "time": "night",
+      "trail": true,
+      "focus": 680
+     }
+    },
+    {
+     "text": "Out on the water, ships creep in, and let their anchors down without a rattle.",
+     "v": {
+      "bg": "anzacsea",
+      "items": [],
+      "time": "night",
+      "ships": 4,
+      "focus": 640,
+      "badge": [
+       "DEC 19, 1915",
+       "EVENING"
+      ]
+     }
+    },
+    {
+     "text": "For hours, thousands of men file past you. And the loudest thing you can hear is your own breathing.",
+     "v": {
+      "bg": "trench",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 200,
+        "y": 655,
+        "s": 1,
+        "look": {
+         "coat": "#7c7c54",
+         "hat": "slouch",
+         "hatc": "#a08a60",
+         "hair": "#2a2018"
+        },
+        "pose": "walk",
+        "dx": -300,
+        "dxDur": 7,
+        "flip": true
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 460,
+        "y": 655,
+        "s": 1,
+        "look": {
+         "coat": "#94906a",
+         "hat": "slouch",
+         "hatc": "#bca878",
+         "hair": "#b8864a",
+         "beard": 1
+        },
+        "pose": "walk",
+        "dx": -300,
+        "dxDur": 7,
+        "flip": true
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 1180,
+        "y": 655,
+        "s": 1,
+        "look": {
+         "coat": "#94906a",
+         "hat": "slouch",
+         "hatc": "#b09a6e",
+         "hair": "#b8642a"
+        },
+        "pose": "walk",
+        "dx": -300,
+        "dxDur": 7,
+        "flip": true
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 760,
+        "y": 655,
+        "s": 1.15,
+        "look": {
+         "coat": "#8a8a5c",
+         "hat": "slouch",
+         "hatc": "#b09a6e",
+         "hair": "#6b4a2a",
+         "scarf": "#b8322a"
+        },
+        "face": "worry"
+       }
+      ],
+      "time": "night",
+      "blankets": true,
+      "focus": 760
+     }
+    },
+    {
+     "text": "By eleven o'clock, fewer than two thousand men are holding the whole of Anzac. Facing them is an army.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "text",
+        "text": "< 2,000",
+        "fs": 150,
+        "y": 330,
+        "at": 0.1
+       },
+       {
+        "k": "text",
+        "text": "MEN LEFT",
+        "fs": 64,
+        "y": 440,
+        "c": "#f3efe6",
+        "at": 0.35
+       }
+      ],
+      "color": "#22303a",
+      "focus": 640,
+      "badge": [
+       "DEC 19, 1915",
+       "11:00 PM"
+      ]
+     }
+    },
+    {
+     "text": "So you do the work of ten. Fire one shot here. Run twelve yards. Fire one shot there.",
+     "v": {
+      "bg": "trench",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 340,
+        "y": 655,
+        "s": 1.1,
+        "look": {
+         "coat": "#8a8a5c",
+         "hat": "slouch",
+         "hatc": "#b09a6e",
+         "hair": "#6b4a2a",
+         "scarf": "#b8322a"
+        },
+        "face": "stern",
+        "pose": "run",
+        "dx": 560,
+        "dxDur": 5
+       },
+       {
+        "k": "text",
+        "text": "POP!",
+        "x": 840,
+        "fs": 80,
+        "y": 140,
+        "at": "@there"
+       },
+       {
+        "k": "text",
+        "text": "POP!",
+        "x": 420,
+        "fs": 80,
+        "y": 140,
+        "at": "@here"
+       }
+      ],
+      "time": "night",
+      "blankets": true,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Ten past eleven. A message goes out. The Turks are busy, digging, and putting up wire. Against men who are already at sea.",
+     "v": {
+      "bg": "trench",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 440,
+        "y": 640,
+        "s": 1.05,
+        "look": {
+         "coat": "#8a7f62",
+         "hat": "kabalak",
+         "hatc": "#8f8668",
+         "hair": "#1f1a14"
+        },
+        "face": "stern",
+        "pose": "bucket"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 820,
+        "y": 640,
+        "s": 1.05,
+        "look": {
+         "coat": "#7a7560",
+         "hat": "kabalak",
+         "hatc": "#7f7a60",
+         "hair": "#2a2018",
+         "beard": 1
+        },
+        "face": "calm"
+       }
+      ],
+      "time": "night",
+      "badge": [
+       "DEC 19, 1915",
+       "11:10 PM"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "1:30 AM  ·  THE DIE-HARDS",
+   "yt_chapter": "1:30 AM: The die-hards",
+   "scenes": [
+    {
+     "text": "Half past one. There's a full moon, but a thin mist has slid across it. After eight months here, it's a first bit of luck.",
+     "v": {
+      "bg": "anzac",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 640,
+        "y": 655,
+        "s": 1.1,
+        "look": {
+         "coat": "#8a8a5c",
+         "hat": "slouch",
+         "hatc": "#b09a6e",
+         "hair": "#6b4a2a",
+         "scarf": "#b8322a"
+        },
+        "face": "look"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><ellipse cx=\"1060\" cy=\"116\" rx=\"150\" ry=\"26\" fill=\"#8a96b0\" opacity=\".75\"/><ellipse cx=\"980\" cy=\"140\" rx=\"180\" ry=\"20\" fill=\"#8a96b0\" opacity=\".55\"/></g>"
+       }
+      ],
+      "time": "night",
+      "badge": [
+       "DEC 20, 1915",
+       "1:30 AM"
+      ],
+      "focus": 700
+     }
+    },
+    {
+     "text": "From both ends, the line peels away. Suvla first, then one hill after another.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#3a7fa8\"/><g fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M1060 -20 L960 40 L880 70 L800 130 L690 170 L610 214 L632 262 L590 300 L584 350 L540 430 L490 500 L466 560 L500 580 L560 530 L640 450 L690 390 L720 330 L800 270 L900 210 L1000 170 L1100 150 L1300 110 L1300 -20Z\"/><path d=\"M1300 200 L1120 230 L980 260 L880 320 L800 380 L760 440 L700 500 L640 560 L560 610 L560 660 L520 740 L1300 740Z\" fill=\"#c9b988\"/></g><text x=\"900\" y=\"560\" text-anchor=\"middle\" font-size=\"44\" font-weight=\"bold\" fill=\"#f3efe6\" stroke=\"#1a1a1a\" stroke-width=\"8\" paint-order=\"stroke\">TURKEY</text><text x=\"250\" y=\"250\" text-anchor=\"middle\" font-size=\"32\" font-weight=\"bold\" fill=\"#d6eef8\" stroke=\"#1a1a1a\" stroke-width=\"8\" paint-order=\"stroke\">AEGEAN SEA</text><circle cx=\"620\" cy=\"246\" r=\"13\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><text x=\"600\" y=\"248\" text-anchor=\"end\" font-size=\"34\" font-weight=\"bold\" fill=\"#f3efe6\" stroke=\"#1a1a1a\" stroke-width=\"8\" paint-order=\"stroke\">SUVLA</text><circle cx=\"586\" cy=\"330\" r=\"13\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><text x=\"566\" y=\"340\" text-anchor=\"end\" font-size=\"34\" font-weight=\"bold\" fill=\"#f3efe6\" stroke=\"#1a1a1a\" stroke-width=\"8\" paint-order=\"stroke\">ANZAC</text></g>"
+       }
+      ],
+      "color": "#3a7fa8",
+      "focus": 620
+     }
+    },
+    {
+     "text": "One soldier lays the table in his dugout. Jam, beef, biscuits, cheese. Four places. Dinner for the enemy.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect x=\"-60\" y=\"-60\" width=\"1400\" height=\"840\" fill=\"#8a6a44\"/><ellipse cx=\"0\" cy=\"130\" rx=\"14\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"197\" cy=\"213\" rx=\"19\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"394\" cy=\"296\" rx=\"24\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"591\" cy=\"379\" rx=\"29\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"788\" cy=\"462\" rx=\"34\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"985\" cy=\"145\" rx=\"14\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"1182\" cy=\"228\" rx=\"19\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"99\" cy=\"311\" rx=\"24\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"296\" cy=\"394\" rx=\"29\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"493\" cy=\"477\" rx=\"34\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"690\" cy=\"160\" rx=\"14\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"887\" cy=\"243\" rx=\"19\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"1084\" cy=\"326\" rx=\"24\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"1\" cy=\"409\" rx=\"29\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"198\" cy=\"492\" rx=\"34\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"395\" cy=\"175\" rx=\"14\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"592\" cy=\"258\" rx=\"19\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"789\" cy=\"341\" rx=\"24\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"986\" cy=\"424\" rx=\"29\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"1183\" cy=\"507\" rx=\"34\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"100\" cy=\"190\" rx=\"14\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"297\" cy=\"273\" rx=\"19\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"494\" cy=\"356\" rx=\"24\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"691\" cy=\"439\" rx=\"29\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"888\" cy=\"522\" rx=\"34\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"1085\" cy=\"205\" rx=\"14\" ry=\"12\" fill=\"#75583a\"/><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-60\" y=\"-60\" width=\"1400\" height=\"130\" fill=\"#5a3e26\"/><path d=\"M-60 24 L1340 24\" stroke-width=\"4\"/><rect x=\"70\" y=\"60\" width=\"46\" height=\"560\" fill=\"#6e4a2c\"/><rect x=\"1164\" y=\"60\" width=\"46\" height=\"560\" fill=\"#6e4a2c\"/><rect x=\"430\" y=\"60\" width=\"38\" height=\"540\" fill=\"#6e4a2c\"/><rect x=\"812\" y=\"60\" width=\"38\" height=\"540\" fill=\"#6e4a2c\"/><rect x=\"-60\" y=\"600\" width=\"1400\" height=\"200\" fill=\"#5f4630\"/></g></g>"
+       },
+       {
+        "k": "table",
+        "x": 640,
+        "y": 500,
+        "w": 620
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,490) scale(1)\"><g transform=\"translate(-210,0)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><ellipse rx=\"62\" ry=\"17\" fill=\"#d8dee2\"/><ellipse cy=\"-6\" rx=\"34\" ry=\"12\" fill=\"#8a3a2a\"/></g><g transform=\"translate(-70,0)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><ellipse rx=\"62\" ry=\"17\" fill=\"#d8dee2\"/><ellipse cy=\"-6\" rx=\"34\" ry=\"12\" fill=\"#e2c084\"/></g><g transform=\"translate(70,0)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><ellipse rx=\"62\" ry=\"17\" fill=\"#d8dee2\"/><ellipse cy=\"-6\" rx=\"34\" ry=\"12\" fill=\"#8a3a2a\"/></g><g transform=\"translate(210,0)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><ellipse rx=\"62\" ry=\"17\" fill=\"#d8dee2\"/><ellipse cy=\"-6\" rx=\"34\" ry=\"12\" fill=\"#e8c14a\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,470) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-35.0 -84 L-35.0 0 L35.0 0 L35.0 -84Z\" fill=\"#b8bec4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"35.0\" ry=\"8\" fill=\"#b8bec4\"/><ellipse cx=\"0\" cy=\"-84\" rx=\"35.0\" ry=\"9\" fill=\"#4a5058\"/><path d=\"M-30.0 -59 L30.0 -59 M-30.0 -25 L30.0 -25\" stroke-width=\"3\" opacity=\".5\"/><rect x=\"-31.0\" y=\"-57\" width=\"62\" height=\"30\" fill=\"#b8322a\" stroke-width=\"3\"/><text x=\"0\" y=\"-35\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"bold\" fill=\"#f3efe6\" stroke=\"none\">JAM</text></g></g>"
+       },
+       {
+        "k": "candle",
+        "x": 850,
+        "y": 440,
+        "s": 1
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 220,
+        "y": 655,
+        "s": 1,
+        "look": {
+         "coat": "#7c7c54",
+         "hat": "slouch",
+         "hatc": "#a08a60",
+         "hair": "#2a2018"
+        },
+        "face": "happy"
+       }
+      ],
+      "color": "#8a6a44",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Another one leaves a note. You didn't push us off, Jacko. We just left.",
+     "v": {
+      "bg": "trench",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,380) scale(1.25)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-230\" y=\"-140\" width=\"460\" height=\"280\" fill=\"#f3ead0\" transform=\"rotate(-3)\"/></g><g font-weight=\"bold\" fill=\"#2a2a30\" text-anchor=\"middle\" transform=\"rotate(-3)\"><text y=\"-62\" font-size=\"44\">YOU DIDN'T</text><text y=\"-6\" font-size=\"44\">PUSH US OFF.</text><text y=\"72\" font-size=\"44\" fill=\"#8a2a22\">WE JUST LEFT.</text></g><circle cx=\"4\" cy=\"-134\" r=\"11\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/></g>"
+       }
+      ],
+      "time": "night",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Up at Lone Pine, there are thirty-seven men. In places, the enemy's trench is five yards away.",
+     "v": {
+      "bg": "trench",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 420,
+        "y": 655,
+        "s": 1.05,
+        "look": {
+         "coat": "#7c7c54",
+         "hat": "slouch",
+         "hatc": "#a08a60",
+         "hair": "#2a2018"
+        },
+        "face": "worry"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 860,
+        "y": 655,
+        "s": 1.05,
+        "look": {
+         "coat": "#94906a",
+         "hat": "slouch",
+         "hatc": "#bca878",
+         "hair": "#b8864a",
+         "beard": 1
+        },
+        "face": "worry"
+       },
+       {
+        "k": "text",
+        "text": "37 MEN",
+        "fs": 110,
+        "y": 150,
+        "at": "@thirty-seven"
+       }
+      ],
+      "time": "night",
+      "blankets": true,
+      "badge": [
+       "DEC 20, 1915",
+       "LONE PINE"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Five yards. That's the length of a car. They can't cough. They can't drop a cup.",
+     "v": {
+      "bg": "trench",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 640,
+        "y": 655,
+        "s": 1.2,
+        "look": {
+         "coat": "#7c7c54",
+         "hat": "slouch",
+         "hatc": "#a08a60",
+         "hair": "#2a2018"
+        },
+        "face": "shock",
+        "pose": "cover"
+       },
+       {
+        "k": "text",
+        "text": "5 YARDS",
+        "fs": 84,
+        "y": 140,
+        "at": 0.1
+       }
+      ],
+      "time": "night",
+      "blankets": true,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Two forty in the morning. They turn around, and go.",
+     "v": {
+      "bg": "trench",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 520,
+        "y": 655,
+        "s": 1.05,
+        "look": {
+         "coat": "#7c7c54",
+         "hat": "slouch",
+         "hatc": "#a08a60",
+         "hair": "#2a2018"
+        },
+        "pose": "walk",
+        "dx": -460,
+        "dxDur": 5,
+        "flip": true
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 800,
+        "y": 655,
+        "s": 1.05,
+        "look": {
+         "coat": "#94906a",
+         "hat": "slouch",
+         "hatc": "#bca878",
+         "hair": "#b8864a",
+         "beard": 1
+        },
+        "pose": "walk",
+        "dx": -460,
+        "dxDur": 5,
+        "flip": true
+       }
+      ],
+      "time": "night",
+      "blankets": true,
+      "badge": [
+       "DEC 20, 1915",
+       "2:40 AM"
+      ],
+      "focus": 560
+     }
+    },
+    {
+     "text": "And it's your turn. Along your trench, men fill the top tins, and punch the holes. Drip. Drip. Drip.",
+     "v": {
+      "bg": "trench",
+      "items": [
+       {
+        "k": "drip",
+        "x": 420,
+        "y": 410,
+        "s": 0.72,
+        "dripAt": "@holes",
+        "dur": 14
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 900,
+        "y": 655,
+        "s": 1.1,
+        "look": {
+         "coat": "#8a8a5c",
+         "hat": "peak",
+         "hatc": "#8a8a5c",
+         "hair": "#2a2018"
+        },
+        "face": "stern"
+       }
+      ],
+      "time": "night",
+      "focus": 560
+     }
+    },
+    {
+     "text": "You look back, once. A row of rifles, pointing at the enemy, and nobody behind them.",
+     "v": {
+      "bg": "trench",
+      "items": [
+       {
+        "k": "drip",
+        "x": 330,
+        "y": 430,
+        "s": 0.5,
+        "dripAt": 0,
+        "dur": 30
+       },
+       {
+        "k": "drip",
+        "x": 700,
+        "y": 430,
+        "s": 0.5,
+        "dripAt": 0,
+        "dur": 30
+       },
+       {
+        "k": "drip",
+        "x": 1070,
+        "y": 430,
+        "s": 0.5,
+        "dripAt": 0,
+        "dur": 30
+       }
+      ],
+      "time": "night",
+      "blankets": true,
+      "focus": 700
+     }
+    },
+    {
+     "text": "Now walk. Don't run. It's more than a mile of dark paths to the beach.",
+     "v": {
+      "bg": "anzac",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 700,
+        "y": 655,
+        "s": 1.1,
+        "look": {
+         "coat": "#8a8a5c",
+         "hat": "slouch",
+         "hatc": "#b09a6e",
+         "hair": "#6b4a2a",
+         "scarf": "#b8322a"
+        },
+        "face": "worry",
+        "pose": "walk",
+        "dx": -120,
+        "dxDur": 6,
+        "flip": true
+       }
+      ],
+      "time": "night",
+      "trail": true,
+      "bubble": {
+       "text": "DON'T RUN",
+       "x": 640,
+       "y": 160,
+       "at": "@don't"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Pop. You freeze. Pop, pop. It's coming from behind you. It's the empty trench, still fighting the war.",
+     "v": {
+      "bg": "trench",
+      "items": [
+       {
+        "k": "drip",
+        "x": 400,
+        "y": 420,
+        "s": 0.72,
+        "fill0": 1,
+        "at": 0.25
+       },
+       {
+        "k": "drip",
+        "x": 920,
+        "y": 420,
+        "s": 0.72,
+        "fill0": 1,
+        "at": 2.4
+       },
+       {
+        "k": "text",
+        "text": "POP",
+        "x": 640,
+        "fs": 70,
+        "y": 130,
+        "at": 0.25
+       }
+      ],
+      "time": "night",
+      "blankets": true,
+      "focus": 520
+     }
+    },
+    {
+     "text": "You pass the cemetery. One sergeant said he thought of the men lying there, and would rather have stuck it out.",
+     "v": {
+      "bg": "anzac",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(560,630) scale(0.9)\"><g transform=\"translate(-225,0)\"><path d=\"M0 0 L0 -150 M-44 -104 L44 -104\" stroke=\"#1a1a1a\" stroke-width=\"25\"/><path d=\"M0 -3 L0 -147 M-41 -104 L41 -104\" stroke=\"#a8a49a\" stroke-width=\"15\"/><ellipse cx=\"0\" cy=\"8\" rx=\"62\" ry=\"14\" fill=\"#8a6a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/></g><g transform=\"translate(-75,22)\"><path d=\"M0 0 L0 -150 M-44 -104 L44 -104\" stroke=\"#1a1a1a\" stroke-width=\"25\"/><path d=\"M0 -3 L0 -147 M-41 -104 L41 -104\" stroke=\"#a8a49a\" stroke-width=\"15\"/><ellipse cx=\"0\" cy=\"8\" rx=\"62\" ry=\"14\" fill=\"#8a6a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/></g><g transform=\"translate(75,0)\"><path d=\"M0 0 L0 -150 M-44 -104 L44 -104\" stroke=\"#1a1a1a\" stroke-width=\"25\"/><path d=\"M0 -3 L0 -147 M-41 -104 L41 -104\" stroke=\"#a8a49a\" stroke-width=\"15\"/><ellipse cx=\"0\" cy=\"8\" rx=\"62\" ry=\"14\" fill=\"#8a6a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/></g><g transform=\"translate(225,22)\"><path d=\"M0 0 L0 -150 M-44 -104 L44 -104\" stroke=\"#1a1a1a\" stroke-width=\"25\"/><path d=\"M0 -3 L0 -147 M-41 -104 L41 -104\" stroke=\"#a8a49a\" stroke-width=\"15\"/><ellipse cx=\"0\" cy=\"8\" rx=\"62\" ry=\"14\" fill=\"#8a6a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 1000,
+        "y": 655,
+        "s": 1.05,
+        "look": {
+         "coat": "#8a8a5c",
+         "hat": "slouch",
+         "hatc": "#b09a6e",
+         "hair": "#6b4a2a",
+         "scarf": "#b8322a"
+        },
+        "face": "sad",
+        "flip": true
+       }
+      ],
+      "time": "night",
+      "focus": 760
+     }
+    }
+   ]
+  },
+  {
+   "title": "3:30 AM  ·  THE LAST BOATS",
+   "yt_chapter": "3:30 AM: The last boats",
+   "scenes": [
+    {
+     "text": "Half past three. You're almost at the pier when the whole hill jumps. Engineers have fired the mines under a ridge called the Nek.",
+     "v": {
+      "bg": "anzac",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(800,250) scale(0.75)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-330 60 L-250 -110 L-190 -60 L-150 -250 L-70 -130 L-10 -330 L50 -140 L140 -270 L170 -80 L260 -140 L330 60Z\" fill=\"#6a5038\"/><path d=\"M-230 60 L-170 -50 L-110 -20 L-70 -150 L-10 -70 L40 -190 L80 -50 L160 -90 L220 60Z\" fill=\"#ff9a3a\" stroke-width=\"4\"/><path d=\"M-120 60 L-70 -20 L-10 -80 L60 -10 L120 60Z\" fill=\"#ffd86a\" stroke=\"none\"/><path d=\"M-300 -180 l22 -10 l14 20 l-24 14Z\" fill=\"#4a3a2a\" stroke-width=\"3\"/><path d=\"M-200 -290 l22 -10 l14 20 l-24 14Z\" fill=\"#4a3a2a\" stroke-width=\"3\"/><path d=\"M-60 -380 l22 -10 l14 20 l-24 14Z\" fill=\"#4a3a2a\" stroke-width=\"3\"/><path d=\"M90 -350 l22 -10 l14 20 l-24 14Z\" fill=\"#4a3a2a\" stroke-width=\"3\"/><path d=\"M230 -260 l22 -10 l14 20 l-24 14Z\" fill=\"#4a3a2a\" stroke-width=\"3\"/><path d=\"M320 -160 l22 -10 l14 20 l-24 14Z\" fill=\"#4a3a2a\" stroke-width=\"3\"/><path d=\"M170 -330 l22 -10 l14 20 l-24 14Z\" fill=\"#4a3a2a\" stroke-width=\"3\"/></g><g fill=\"#7a6048\" stroke=\"#1a1a1a\" stroke-width=\"4\"><circle cx=\"-330\" cy=\"60\" r=\"50\"/><circle cx=\"330\" cy=\"60\" r=\"50\"/><circle cx=\"-220\" cy=\"76\" r=\"62\"/><circle cx=\"220\" cy=\"76\" r=\"62\"/><circle cx=\"-110\" cy=\"70\" r=\"56\"/><circle cx=\"110\" cy=\"70\" r=\"56\"/><circle cx=\"0\" cy=\"80\" r=\"66\"/></g></g>",
+        "from": "@jumps"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 540,
+        "y": 655,
+        "s": 1.1,
+        "look": {
+         "coat": "#8a8a5c",
+         "hat": "slouch",
+         "hatc": "#b09a6e",
+         "hair": "#6b4a2a",
+         "scarf": "#b8322a"
+        },
+        "face": "shock"
+       }
+      ],
+      "time": "night",
+      "shakeAt": "@jumps",
+      "badge": [
+       "DEC 20, 1915",
+       "3:30 AM"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "About seventy Turkish soldiers die up there, at the very end. It's the part of this night that's hard to call clever.",
+     "v": {
+      "bg": "anzac",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,630) scale(1)\"><g transform=\"translate(-150,0)\"><path d=\"M0 0 L0 -150 M-44 -104 L44 -104\" stroke=\"#1a1a1a\" stroke-width=\"25\"/><path d=\"M0 -3 L0 -147 M-41 -104 L41 -104\" stroke=\"#a8a49a\" stroke-width=\"15\"/><ellipse cx=\"0\" cy=\"8\" rx=\"62\" ry=\"14\" fill=\"#8a6a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/></g><g transform=\"translate(0,22)\"><path d=\"M0 0 L0 -150 M-44 -104 L44 -104\" stroke=\"#1a1a1a\" stroke-width=\"25\"/><path d=\"M0 -3 L0 -147 M-41 -104 L41 -104\" stroke=\"#a8a49a\" stroke-width=\"15\"/><ellipse cx=\"0\" cy=\"8\" rx=\"62\" ry=\"14\" fill=\"#8a6a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/></g><g transform=\"translate(150,0)\"><path d=\"M0 0 L0 -150 M-44 -104 L44 -104\" stroke=\"#1a1a1a\" stroke-width=\"25\"/><path d=\"M0 -3 L0 -147 M-41 -104 L41 -104\" stroke=\"#a8a49a\" stroke-width=\"15\"/><ellipse cx=\"0\" cy=\"8\" rx=\"62\" ry=\"14\" fill=\"#8a6a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/></g></g>"
+       }
+      ],
+      "time": "night",
+      "tents": false,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Every rifle on the Turkish side opens up, all along the ridge. At trenches with nobody in them.",
+     "v": {
+      "bg": "trench",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 440,
+        "y": 640,
+        "s": 1.05,
+        "look": {
+         "coat": "#8a7f62",
+         "hat": "kabalak",
+         "hatc": "#8f8668",
+         "hair": "#1f1a14"
+        },
+        "face": "shock",
+        "pose": "point"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 820,
+        "y": 640,
+        "s": 1.05,
+        "look": {
+         "coat": "#7a7560",
+         "hat": "kabalak",
+         "hatc": "#7f7a60",
+         "hair": "#2a2018",
+         "beard": 1
+        },
+        "face": "shock",
+        "pose": "point"
+       },
+       {
+        "k": "text",
+        "text": "NOBODY THERE",
+        "fs": 70,
+        "y": 140,
+        "at": "@nobody"
+       }
+      ],
+      "time": "night",
+      "shakeAt": 0.2,
+      "focus": 640
+     }
+    },
+    {
+     "text": "You step onto a pier covered in blankets, and into a crowded barge. Your legs won't stop shaking.",
+     "v": {
+      "bg": "anzacsea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(820,560) scale(0.85)\"><g transform=\"translate(-250,-66)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-27 70 L-25 34 Q0 22 25 34 L27 70Z\" fill=\"#8a8a5c\"/><circle r=\"27\" fill=\"#fff\"/><path d=\"M-44 -8 Q0 -20 46 -8 Q36 2 0 -4 Q-36 2 -44 -8Z\" fill=\"#b09a6e\"/><path d=\"M-22 -11 L-19 -36 Q0 -42 19 -36 L22 -11Z\" fill=\"#b09a6e\"/><ellipse cx=\"-8\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/><ellipse cx=\"9\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/></g><g transform=\"translate(-188,-82)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-27 70 L-25 34 Q0 22 25 34 L27 70Z\" fill=\"#7c7c54\"/><circle r=\"27\" fill=\"#fff\"/><path d=\"M-44 -8 Q0 -20 46 -8 Q36 2 0 -4 Q-36 2 -44 -8Z\" fill=\"#b09a6e\"/><path d=\"M-22 -11 L-19 -36 Q0 -42 19 -36 L22 -11Z\" fill=\"#b09a6e\"/><ellipse cx=\"-8\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/><ellipse cx=\"9\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/></g><g transform=\"translate(-125,-66)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-27 70 L-25 34 Q0 22 25 34 L27 70Z\" fill=\"#94906a\"/><circle r=\"27\" fill=\"#fff\"/><path d=\"M-44 -8 Q0 -20 46 -8 Q36 2 0 -4 Q-36 2 -44 -8Z\" fill=\"#b09a6e\"/><path d=\"M-22 -11 L-19 -36 Q0 -42 19 -36 L22 -11Z\" fill=\"#b09a6e\"/><ellipse cx=\"-8\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/><ellipse cx=\"9\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/></g><g transform=\"translate(-62,-82)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-27 70 L-25 34 Q0 22 25 34 L27 70Z\" fill=\"#7a7448\"/><circle r=\"27\" fill=\"#fff\"/><path d=\"M-44 -8 Q0 -20 46 -8 Q36 2 0 -4 Q-36 2 -44 -8Z\" fill=\"#b09a6e\"/><path d=\"M-22 -11 L-19 -36 Q0 -42 19 -36 L22 -11Z\" fill=\"#b09a6e\"/><ellipse cx=\"-8\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/><ellipse cx=\"9\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/></g><g transform=\"translate(0,-66)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-27 70 L-25 34 Q0 22 25 34 L27 70Z\" fill=\"#8a8a5c\"/><circle r=\"27\" fill=\"#fff\"/><path d=\"M-44 -8 Q0 -20 46 -8 Q36 2 0 -4 Q-36 2 -44 -8Z\" fill=\"#b09a6e\"/><path d=\"M-22 -11 L-19 -36 Q0 -42 19 -36 L22 -11Z\" fill=\"#b09a6e\"/><ellipse cx=\"-8\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/><ellipse cx=\"9\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/></g><g transform=\"translate(62,-82)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-27 70 L-25 34 Q0 22 25 34 L27 70Z\" fill=\"#7c7c54\"/><circle r=\"27\" fill=\"#fff\"/><path d=\"M-44 -8 Q0 -20 46 -8 Q36 2 0 -4 Q-36 2 -44 -8Z\" fill=\"#b09a6e\"/><path d=\"M-22 -11 L-19 -36 Q0 -42 19 -36 L22 -11Z\" fill=\"#b09a6e\"/><ellipse cx=\"-8\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/><ellipse cx=\"9\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/></g><g transform=\"translate(125,-66)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-27 70 L-25 34 Q0 22 25 34 L27 70Z\" fill=\"#94906a\"/><circle r=\"27\" fill=\"#fff\"/><path d=\"M-44 -8 Q0 -20 46 -8 Q36 2 0 -4 Q-36 2 -44 -8Z\" fill=\"#b09a6e\"/><path d=\"M-22 -11 L-19 -36 Q0 -42 19 -36 L22 -11Z\" fill=\"#b09a6e\"/><ellipse cx=\"-8\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/><ellipse cx=\"9\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/></g><g transform=\"translate(188,-82)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-27 70 L-25 34 Q0 22 25 34 L27 70Z\" fill=\"#7a7448\"/><circle r=\"27\" fill=\"#fff\"/><path d=\"M-44 -8 Q0 -20 46 -8 Q36 2 0 -4 Q-36 2 -44 -8Z\" fill=\"#b09a6e\"/><path d=\"M-22 -11 L-19 -36 Q0 -42 19 -36 L22 -11Z\" fill=\"#b09a6e\"/><ellipse cx=\"-8\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/><ellipse cx=\"9\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/></g><g transform=\"translate(250,-66)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-27 70 L-25 34 Q0 22 25 34 L27 70Z\" fill=\"#8a8a5c\"/><circle r=\"27\" fill=\"#fff\"/><path d=\"M-44 -8 Q0 -20 46 -8 Q36 2 0 -4 Q-36 2 -44 -8Z\" fill=\"#b09a6e\"/><path d=\"M-22 -11 L-19 -36 Q0 -42 19 -36 L22 -11Z\" fill=\"#b09a6e\"/><ellipse cx=\"-8\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/><ellipse cx=\"9\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/></g><path d=\"M-330 -34 L330 -34 L292 40 Q0 56 -292 40Z\" fill=\"#3a3f46\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M-316 -12 L316 -12\" stroke=\"#5a6068\" stroke-width=\"6\"/></g>"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 440,
+        "y": 600,
+        "s": 0.95,
+        "look": {
+         "coat": "#8a8a5c",
+         "hat": "slouch",
+         "hatc": "#b09a6e",
+         "hair": "#6b4a2a",
+         "scarf": "#b8322a"
+        },
+        "face": "worry",
+        "shiver": 1
+       }
+      ],
+      "time": "night",
+      "blankets": true,
+      "ships": 2,
+      "focus": 680
+     }
+    },
+    {
+     "text": "But somebody's missing. Fred Pollack, of the Thirteenth Battalion, is still up there. Asleep.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect x=\"-60\" y=\"-60\" width=\"1400\" height=\"840\" fill=\"#8a6a44\"/><ellipse cx=\"0\" cy=\"130\" rx=\"14\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"197\" cy=\"213\" rx=\"19\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"394\" cy=\"296\" rx=\"24\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"591\" cy=\"379\" rx=\"29\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"788\" cy=\"462\" rx=\"34\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"985\" cy=\"145\" rx=\"14\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"1182\" cy=\"228\" rx=\"19\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"99\" cy=\"311\" rx=\"24\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"296\" cy=\"394\" rx=\"29\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"493\" cy=\"477\" rx=\"34\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"690\" cy=\"160\" rx=\"14\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"887\" cy=\"243\" rx=\"19\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"1084\" cy=\"326\" rx=\"24\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"1\" cy=\"409\" rx=\"29\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"198\" cy=\"492\" rx=\"34\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"395\" cy=\"175\" rx=\"14\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"592\" cy=\"258\" rx=\"19\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"789\" cy=\"341\" rx=\"24\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"986\" cy=\"424\" rx=\"29\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"1183\" cy=\"507\" rx=\"34\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"100\" cy=\"190\" rx=\"14\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"297\" cy=\"273\" rx=\"19\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"494\" cy=\"356\" rx=\"24\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"691\" cy=\"439\" rx=\"29\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"888\" cy=\"522\" rx=\"34\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"1085\" cy=\"205\" rx=\"14\" ry=\"12\" fill=\"#75583a\"/><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-60\" y=\"-60\" width=\"1400\" height=\"130\" fill=\"#5a3e26\"/><path d=\"M-60 24 L1340 24\" stroke-width=\"4\"/><rect x=\"70\" y=\"60\" width=\"46\" height=\"560\" fill=\"#6e4a2c\"/><rect x=\"1164\" y=\"60\" width=\"46\" height=\"560\" fill=\"#6e4a2c\"/><rect x=\"430\" y=\"60\" width=\"38\" height=\"540\" fill=\"#6e4a2c\"/><rect x=\"812\" y=\"60\" width=\"38\" height=\"540\" fill=\"#6e4a2c\"/><rect x=\"-60\" y=\"600\" width=\"1400\" height=\"200\" fill=\"#5f4630\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,610) scale(1.15)\"><g transform=\"translate(0,0) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-260 10 L-260 -60 L260 -60 L260 10Z\" fill=\"#7a5232\"/><path d=\"M-250 -60 Q-100 -130 60 -112 Q220 -116 250 -60Z\" fill=\"#8a8478\"/><path d=\"M-240 -76 Q-90 -110 250 -84\" stroke=\"#c9bca0\" stroke-width=\"7\" fill=\"none\"/></g></g><g transform=\"translate(-190,-104)\"><circle r=\"44\" fill=\"#fff\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M-41 -12 Q-38 -48 0 -47 Q38 -48 41 -12 Q22 -30 0 -28 Q-22 -30 -41 -12Z\" fill=\"#c89a4a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M-19 0 Q-13 6 -7 0 M7 0 Q13 6 19 0\" stroke=\"#1a1a1a\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cy=\"20\" rx=\"6\" ry=\"5\" fill=\"#1a1a1a\"/></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "Z Z Z",
+        "x": 560,
+        "fs": 70,
+        "y": 300,
+        "at": "@asleep",
+        "c": "#f3efe6"
+       }
+      ],
+      "color": "#8a6a44",
+      "badge": [
+       "DEC 20, 1915",
+       "PRIVATE POLLACK"
+      ],
+      "focus": 560
+     }
+    },
+    {
+     "text": "He'd asked his mates to wake him. They checked the wrong dugout. It was empty, so they figured he'd gone.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect x=\"-60\" y=\"-60\" width=\"1400\" height=\"840\" fill=\"#8a6a44\"/><ellipse cx=\"0\" cy=\"130\" rx=\"14\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"197\" cy=\"213\" rx=\"19\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"394\" cy=\"296\" rx=\"24\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"591\" cy=\"379\" rx=\"29\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"788\" cy=\"462\" rx=\"34\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"985\" cy=\"145\" rx=\"14\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"1182\" cy=\"228\" rx=\"19\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"99\" cy=\"311\" rx=\"24\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"296\" cy=\"394\" rx=\"29\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"493\" cy=\"477\" rx=\"34\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"690\" cy=\"160\" rx=\"14\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"887\" cy=\"243\" rx=\"19\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"1084\" cy=\"326\" rx=\"24\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"1\" cy=\"409\" rx=\"29\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"198\" cy=\"492\" rx=\"34\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"395\" cy=\"175\" rx=\"14\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"592\" cy=\"258\" rx=\"19\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"789\" cy=\"341\" rx=\"24\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"986\" cy=\"424\" rx=\"29\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"1183\" cy=\"507\" rx=\"34\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"100\" cy=\"190\" rx=\"14\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"297\" cy=\"273\" rx=\"19\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"494\" cy=\"356\" rx=\"24\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"691\" cy=\"439\" rx=\"29\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"888\" cy=\"522\" rx=\"34\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"1085\" cy=\"205\" rx=\"14\" ry=\"12\" fill=\"#75583a\"/><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-60\" y=\"-60\" width=\"1400\" height=\"130\" fill=\"#5a3e26\"/><path d=\"M-60 24 L1340 24\" stroke-width=\"4\"/><rect x=\"70\" y=\"60\" width=\"46\" height=\"560\" fill=\"#6e4a2c\"/><rect x=\"1164\" y=\"60\" width=\"46\" height=\"560\" fill=\"#6e4a2c\"/><rect x=\"430\" y=\"60\" width=\"38\" height=\"540\" fill=\"#6e4a2c\"/><rect x=\"812\" y=\"60\" width=\"38\" height=\"540\" fill=\"#6e4a2c\"/><rect x=\"-60\" y=\"600\" width=\"1400\" height=\"200\" fill=\"#5f4630\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 480,
+        "y": 655,
+        "s": 1.1,
+        "look": {
+         "coat": "#7c7c54",
+         "hat": "slouch",
+         "hatc": "#a08a60",
+         "hair": "#2a2018"
+        },
+        "face": "look"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 800,
+        "y": 655,
+        "s": 1.1,
+        "look": {
+         "coat": "#94906a",
+         "hat": "slouch",
+         "hatc": "#bca878",
+         "hair": "#b8864a",
+         "beard": 1
+        },
+        "face": "calm"
+       }
+      ],
+      "color": "#8a6a44",
+      "bubble": {
+       "text": "HE'S GONE AHEAD",
+       "x": 640,
+       "y": 160,
+       "at": "@figured"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "He wakes up, and it's silent. No voices, no boots. He walks through trench after trench. Nobody.",
+     "v": {
+      "bg": "trench",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 640,
+        "y": 655,
+        "s": 1.2,
+        "look": {
+         "coat": "#7c7c54",
+         "hat": "slouch",
+         "hatc": "#a08a60",
+         "hair": "#c89a4a"
+        },
+        "face": "shock"
+       }
+      ],
+      "time": "night",
+      "blankets": true,
+      "bubble": {
+       "text": "HELLO?",
+       "x": 640,
+       "y": 160,
+       "at": "@nobody"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "So he runs. All the way down to North Beach. And there, at the edge of the water, the very last men are climbing into a boat.",
+     "v": {
+      "bg": "anzacsea",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(860,590) scale(0.75)\"><g transform=\"translate(-250,-66)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-27 70 L-25 34 Q0 22 25 34 L27 70Z\" fill=\"#8a8a5c\"/><circle r=\"27\" fill=\"#fff\"/><path d=\"M-44 -8 Q0 -20 46 -8 Q36 2 0 -4 Q-36 2 -44 -8Z\" fill=\"#b09a6e\"/><path d=\"M-22 -11 L-19 -36 Q0 -42 19 -36 L22 -11Z\" fill=\"#b09a6e\"/><ellipse cx=\"-8\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/><ellipse cx=\"9\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/></g><g transform=\"translate(-167,-82)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-27 70 L-25 34 Q0 22 25 34 L27 70Z\" fill=\"#7c7c54\"/><circle r=\"27\" fill=\"#fff\"/><path d=\"M-44 -8 Q0 -20 46 -8 Q36 2 0 -4 Q-36 2 -44 -8Z\" fill=\"#b09a6e\"/><path d=\"M-22 -11 L-19 -36 Q0 -42 19 -36 L22 -11Z\" fill=\"#b09a6e\"/><ellipse cx=\"-8\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/><ellipse cx=\"9\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/></g><g transform=\"translate(-83,-66)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-27 70 L-25 34 Q0 22 25 34 L27 70Z\" fill=\"#94906a\"/><circle r=\"27\" fill=\"#fff\"/><path d=\"M-44 -8 Q0 -20 46 -8 Q36 2 0 -4 Q-36 2 -44 -8Z\" fill=\"#b09a6e\"/><path d=\"M-22 -11 L-19 -36 Q0 -42 19 -36 L22 -11Z\" fill=\"#b09a6e\"/><ellipse cx=\"-8\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/><ellipse cx=\"9\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/></g><g transform=\"translate(0,-82)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-27 70 L-25 34 Q0 22 25 34 L27 70Z\" fill=\"#7a7448\"/><circle r=\"27\" fill=\"#fff\"/><path d=\"M-44 -8 Q0 -20 46 -8 Q36 2 0 -4 Q-36 2 -44 -8Z\" fill=\"#b09a6e\"/><path d=\"M-22 -11 L-19 -36 Q0 -42 19 -36 L22 -11Z\" fill=\"#b09a6e\"/><ellipse cx=\"-8\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/><ellipse cx=\"9\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/></g><g transform=\"translate(83,-66)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-27 70 L-25 34 Q0 22 25 34 L27 70Z\" fill=\"#8a8a5c\"/><circle r=\"27\" fill=\"#fff\"/><path d=\"M-44 -8 Q0 -20 46 -8 Q36 2 0 -4 Q-36 2 -44 -8Z\" fill=\"#b09a6e\"/><path d=\"M-22 -11 L-19 -36 Q0 -42 19 -36 L22 -11Z\" fill=\"#b09a6e\"/><ellipse cx=\"-8\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/><ellipse cx=\"9\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/></g><g transform=\"translate(167,-82)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-27 70 L-25 34 Q0 22 25 34 L27 70Z\" fill=\"#7c7c54\"/><circle r=\"27\" fill=\"#fff\"/><path d=\"M-44 -8 Q0 -20 46 -8 Q36 2 0 -4 Q-36 2 -44 -8Z\" fill=\"#b09a6e\"/><path d=\"M-22 -11 L-19 -36 Q0 -42 19 -36 L22 -11Z\" fill=\"#b09a6e\"/><ellipse cx=\"-8\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/><ellipse cx=\"9\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/></g><g transform=\"translate(250,-66)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><path d=\"M-27 70 L-25 34 Q0 22 25 34 L27 70Z\" fill=\"#94906a\"/><circle r=\"27\" fill=\"#fff\"/><path d=\"M-44 -8 Q0 -20 46 -8 Q36 2 0 -4 Q-36 2 -44 -8Z\" fill=\"#b09a6e\"/><path d=\"M-22 -11 L-19 -36 Q0 -42 19 -36 L22 -11Z\" fill=\"#b09a6e\"/><ellipse cx=\"-8\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/><ellipse cx=\"9\" cy=\"5\" rx=\"3\" ry=\"4\" fill=\"#1a1a1a\" stroke=\"none\"/></g><path d=\"M-330 -34 L330 -34 L292 40 Q0 56 -292 40Z\" fill=\"#3a3f46\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M-316 -12 L316 -12\" stroke=\"#5a6068\" stroke-width=\"6\"/></g>"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 330,
+        "y": 655,
+        "s": 1.1,
+        "look": {
+         "coat": "#7c7c54",
+         "hat": "slouch",
+         "hatc": "#a08a60",
+         "hair": "#c89a4a"
+        },
+        "face": "shock",
+        "pose": "run",
+        "dx": 170,
+        "dxDur": 5
+       }
+      ],
+      "time": "night",
+      "pier": false,
+      "bubble": {
+       "text": "WAIT!",
+       "x": 480,
+       "y": 230,
+       "at": "@there"
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Four o'clock. Colonel John Paton, the commander of the rearguard, checks his watch. He'll wait ten more minutes, in case there's another Pollack.",
+     "v": {
+      "bg": "anzacsea",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 760,
+        "y": 660,
+        "s": 1.2,
+        "look": {
+         "coat": "#7a7448",
+         "hat": "peak",
+         "hatc": "#7a7448",
+         "sash": "#5a4a2a",
+         "hair": "#8a8a8a",
+         "long": 1
+        },
+        "face": "stern"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(1010,250) scale(0.8)\"><g stroke=\"#1a1a1a\" stroke-width=\"6\"><path d=\"M-18 -160 L18 -160 L14 -128 L-14 -128Z\" fill=\"#c9a54a\"/><circle cy=\"-176\" r=\"20\" fill=\"none\" stroke-width=\"8\"/><circle r=\"130\" fill=\"#c9a54a\"/><circle r=\"108\" fill=\"#f7f3e6\"/><path d=\"M90 0 L102 0\" stroke-width=\"7\"/><path d=\"M78 45 L88 51\" stroke-width=\"7\"/><path d=\"M45 78 L51 88\" stroke-width=\"7\"/><path d=\"M0 90 L0 102\" stroke-width=\"7\"/><path d=\"M-45 78 L-51 88\" stroke-width=\"7\"/><path d=\"M-78 45 L-88 51\" stroke-width=\"7\"/><path d=\"M-90 0 L-102 0\" stroke-width=\"7\"/><path d=\"M-78 -45 L-88 -51\" stroke-width=\"7\"/><path d=\"M-45 -78 L-51 -88\" stroke-width=\"7\"/><path d=\"M-0 -90 L-0 -102\" stroke-width=\"7\"/><path d=\"M45 -78 L51 -88\" stroke-width=\"7\"/><path d=\"M78 -45 L88 -51\" stroke-width=\"7\"/><path d=\"M0 0 L47 27\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M0 0 L0 -84\" stroke-width=\"8\" stroke-linecap=\"round\"/><circle r=\"9\" fill=\"#1a1a1a\"/></g></g>"
+       }
+      ],
+      "time": "night",
+      "ships": 2,
+      "badge": [
+       "DEC 20, 1915",
+       "4:00 AM"
+      ],
+      "focus": 860
+     }
+    },
+    {
+     "text": "Nobody comes. At ten past four, he steps aboard. Anzac Cove is empty.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "text",
+        "text": "0",
+        "fs": 230,
+        "y": 440,
+        "at": "@empty"
+       },
+       {
+        "k": "text",
+        "text": "MEN LEFT",
+        "fs": 64,
+        "y": 540,
+        "c": "#f3efe6",
+        "at": "@empty"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,150) scale(0.5)\"><g stroke=\"#1a1a1a\" stroke-width=\"6\"><path d=\"M-18 -160 L18 -160 L14 -128 L-14 -128Z\" fill=\"#c9a54a\"/><circle cy=\"-176\" r=\"20\" fill=\"none\" stroke-width=\"8\"/><circle r=\"130\" fill=\"#c9a54a\"/><circle r=\"108\" fill=\"#f7f3e6\"/><path d=\"M90 0 L102 0\" stroke-width=\"7\"/><path d=\"M78 45 L88 51\" stroke-width=\"7\"/><path d=\"M45 78 L51 88\" stroke-width=\"7\"/><path d=\"M0 90 L0 102\" stroke-width=\"7\"/><path d=\"M-45 78 L-51 88\" stroke-width=\"7\"/><path d=\"M-78 45 L-88 51\" stroke-width=\"7\"/><path d=\"M-90 0 L-102 0\" stroke-width=\"7\"/><path d=\"M-78 -45 L-88 -51\" stroke-width=\"7\"/><path d=\"M-45 -78 L-51 -88\" stroke-width=\"7\"/><path d=\"M-0 -90 L-0 -102\" stroke-width=\"7\"/><path d=\"M45 -78 L51 -88\" stroke-width=\"7\"/><path d=\"M78 -45 L88 -51\" stroke-width=\"7\"/><path d=\"M0 0 L44 31\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M0 0 L73 -42\" stroke-width=\"8\" stroke-linecap=\"round\"/><circle r=\"9\" fill=\"#1a1a1a\"/></g></g>"
+       }
+      ],
+      "color": "#22303a",
+      "badge": [
+       "DEC 20, 1915",
+       "4:10 AM"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "DECEMBER 20, MORNING  ·  NOBODY HOME",
+   "yt_chapter": "December 20, morning: Nobody home",
+   "scenes": [
+    {
+     "text": "Behind you, the tins have run dry. The sun comes up on an empty hill.",
+     "v": {
+      "bg": "trench",
+      "items": [
+       {
+        "k": "drip",
+        "x": 640,
+        "y": 410,
+        "s": 0.8,
+        "fill0": 1,
+        "dripAt": 99
+       }
+      ],
+      "time": "dawn",
+      "blankets": true,
+      "badge": [
+       "DEC 20, 1915",
+       "SUNRISE"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "It takes a while for the Turks to be sure. Around quarter past seven, they're seen walking into your old trenches.",
+     "v": {
+      "bg": "trench",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 480,
+        "y": 655,
+        "s": 1.1,
+        "look": {
+         "coat": "#8a7f62",
+         "hat": "kabalak",
+         "hatc": "#8f8668",
+         "hair": "#1f1a14"
+        },
+        "face": "look",
+        "pose": "walk",
+        "enter": "right"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 800,
+        "y": 655,
+        "s": 1.1,
+        "look": {
+         "coat": "#7a7560",
+         "hat": "kabalak",
+         "hatc": "#7f7a60",
+         "hair": "#2a2018",
+         "beard": 1
+        },
+        "face": "shock"
+       }
+      ],
+      "time": "dawn",
+      "blankets": true,
+      "bubble": {
+       "text": "WHERE ARE THEY?",
+       "x": 700,
+       "y": 150
+      },
+      "focus": 660
+     }
+    },
+    {
+     "text": "They find tents still standing, food on the tables, and a whole army gone.",
+     "v": {
+      "bg": "anzac",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 480,
+        "y": 655,
+        "s": 1.05,
+        "look": {
+         "coat": "#8a7f62",
+         "hat": "kabalak",
+         "hatc": "#8f8668",
+         "hair": "#1f1a14"
+        },
+        "face": "shock"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 780,
+        "y": 655,
+        "s": 1.05,
+        "look": {
+         "coat": "#7a7560",
+         "hat": "kabalak",
+         "hatc": "#7f7a60",
+         "hair": "#2a2018",
+         "beard": 1
+        },
+        "face": "shock"
+       }
+      ],
+      "time": "dawn",
+      "focus": 640
+     }
+    },
+    {
+     "text": "The generals had feared losing half the men. The number wounded at Anzac on that last night? Two.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "text",
+        "text": "FEARED: 50%",
+        "fs": 64,
+        "y": 200,
+        "at": 0.2,
+        "c": "#ff6a5a"
+       },
+       {
+        "k": "text",
+        "text": "2",
+        "fs": 230,
+        "y": 430,
+        "at": "@two"
+       },
+       {
+        "k": "text",
+        "text": "WOUNDED",
+        "fs": 60,
+        "y": 520,
+        "at": "@two",
+        "c": "#f3efe6"
+       }
+      ],
+      "color": "#22303a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "And the very next night, the weather breaks. If they'd waited one more day, General Birdwood said, three thousand men could've been trapped on the beach.",
+     "v": {
+      "bg": "anzacsea",
+      "items": [],
+      "time": "night",
+      "wreckpier": true,
+      "storm": 3,
+      "ships": 0,
+      "badge": [
+       "DEC 21, 1915",
+       "THE NEXT NIGHT"
+      ],
+      "focus": 440
+     }
+    },
+    {
+     "text": "In January, the last British soldiers leave the southern tip the same way. The campaign's over.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect width=\"1280\" height=\"720\" fill=\"#3a7fa8\"/><g fill=\"#d9c99a\" stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M1060 -20 L960 40 L880 70 L800 130 L690 170 L610 214 L632 262 L590 300 L584 350 L540 430 L490 500 L466 560 L500 580 L560 530 L640 450 L690 390 L720 330 L800 270 L900 210 L1000 170 L1100 150 L1300 110 L1300 -20Z\"/><path d=\"M1300 200 L1120 230 L980 260 L880 320 L800 380 L760 440 L700 500 L640 560 L560 610 L560 660 L520 740 L1300 740Z\" fill=\"#c9b988\"/></g><text x=\"900\" y=\"560\" text-anchor=\"middle\" font-size=\"44\" font-weight=\"bold\" fill=\"#f3efe6\" stroke=\"#1a1a1a\" stroke-width=\"8\" paint-order=\"stroke\">TURKEY</text><text x=\"250\" y=\"250\" text-anchor=\"middle\" font-size=\"32\" font-weight=\"bold\" fill=\"#d6eef8\" stroke=\"#1a1a1a\" stroke-width=\"8\" paint-order=\"stroke\">AEGEAN SEA</text><circle cx=\"620\" cy=\"246\" r=\"13\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><text x=\"600\" y=\"248\" text-anchor=\"end\" font-size=\"34\" font-weight=\"bold\" fill=\"#f3efe6\" stroke=\"#1a1a1a\" stroke-width=\"8\" paint-order=\"stroke\">SUVLA</text><circle cx=\"586\" cy=\"330\" r=\"13\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><text x=\"566\" y=\"340\" text-anchor=\"end\" font-size=\"34\" font-weight=\"bold\" fill=\"#f3efe6\" stroke=\"#1a1a1a\" stroke-width=\"8\" paint-order=\"stroke\">ANZAC</text><circle cx=\"470\" cy=\"566\" r=\"13\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><text x=\"452\" y=\"588\" text-anchor=\"end\" font-size=\"34\" font-weight=\"bold\" fill=\"#f3efe6\" stroke=\"#1a1a1a\" stroke-width=\"8\" paint-order=\"stroke\">HELLES</text></g>"
+       }
+      ],
+      "color": "#3a7fa8",
+      "badge": [
+       "JAN 9, 1916",
+       "THE END"
+      ],
+      "focus": 600
+     }
+    },
+    {
+     "text": "It had cost about forty-four thousand Allied lives, and at least eighty-seven thousand Ottoman ones. The best-planned part of it was leaving.",
+     "v": {
+      "bg": "anzac",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,630) scale(1)\"><g transform=\"translate(-300,0)\"><path d=\"M0 0 L0 -150 M-44 -104 L44 -104\" stroke=\"#1a1a1a\" stroke-width=\"25\"/><path d=\"M0 -3 L0 -147 M-41 -104 L41 -104\" stroke=\"#efe6cc\" stroke-width=\"15\"/><ellipse cx=\"0\" cy=\"8\" rx=\"62\" ry=\"14\" fill=\"#8a6a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/></g><g transform=\"translate(-150,22)\"><path d=\"M0 0 L0 -150 M-44 -104 L44 -104\" stroke=\"#1a1a1a\" stroke-width=\"25\"/><path d=\"M0 -3 L0 -147 M-41 -104 L41 -104\" stroke=\"#efe6cc\" stroke-width=\"15\"/><ellipse cx=\"0\" cy=\"8\" rx=\"62\" ry=\"14\" fill=\"#8a6a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/></g><g transform=\"translate(0,0)\"><path d=\"M0 0 L0 -150 M-44 -104 L44 -104\" stroke=\"#1a1a1a\" stroke-width=\"25\"/><path d=\"M0 -3 L0 -147 M-41 -104 L41 -104\" stroke=\"#efe6cc\" stroke-width=\"15\"/><ellipse cx=\"0\" cy=\"8\" rx=\"62\" ry=\"14\" fill=\"#8a6a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/></g><g transform=\"translate(150,22)\"><path d=\"M0 0 L0 -150 M-44 -104 L44 -104\" stroke=\"#1a1a1a\" stroke-width=\"25\"/><path d=\"M0 -3 L0 -147 M-41 -104 L41 -104\" stroke=\"#efe6cc\" stroke-width=\"15\"/><ellipse cx=\"0\" cy=\"8\" rx=\"62\" ry=\"14\" fill=\"#8a6a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/></g><g transform=\"translate(300,0)\"><path d=\"M0 0 L0 -150 M-44 -104 L44 -104\" stroke=\"#1a1a1a\" stroke-width=\"25\"/><path d=\"M0 -3 L0 -147 M-41 -104 L41 -104\" stroke=\"#efe6cc\" stroke-width=\"15\"/><ellipse cx=\"0\" cy=\"8\" rx=\"62\" ry=\"14\" fill=\"#8a6a42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/></g></g>"
+       }
+      ],
+      "time": "dusk",
+      "tents": false,
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "title": "AFTERWARDS  ·  THE TRIGGER FINGER",
+   "yt_chapter": "Afterwards: The trigger finger",
+   "scenes": [
+    {
+     "text": "So, would you have survived? That last night, almost certainly. Ten thousand men, and two wounded. The danger was every day before it.",
+     "v": {
+      "bg": "trench",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 640,
+        "y": 655,
+        "s": 1.2,
+        "look": {
+         "coat": "#8a8a5c",
+         "hat": "slouch",
+         "hatc": "#b09a6e",
+         "hair": "#6b4a2a",
+         "scarf": "#b8322a"
+        },
+        "face": "happy"
+       },
+       {
+        "k": "text",
+        "text": "YES",
+        "fs": 130,
+        "y": 170,
+        "at": "@certainly"
+       }
+      ],
+      "time": "dawn",
+      "badge": [
+       "1915",
+       "THE ANSWER"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "Did the tins save them? Historians still argue. The long silences, the mist, and White's planning did most of the work.",
+     "v": {
+      "bg": "office",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 440,
+        "y": 655,
+        "s": 1.15,
+        "look": {
+         "coat": "#7a7448",
+         "hat": "peak",
+         "hatc": "#7a7448",
+         "sash": "#5a4a2a",
+         "tie": "#5a5230",
+         "hair": "#4a3626"
+        },
+        "face": "calm"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(860,560) scale(0.9)\"><g transform=\"translate(-92,0) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-52.0 -130 L-52.0 0 L52.0 0 L52.0 -130Z\" fill=\"#b8bec4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"52.0\" ry=\"11\" fill=\"#b8bec4\"/><ellipse cx=\"0\" cy=\"-130\" rx=\"52.0\" ry=\"14\" fill=\"#4a5058\"/><path d=\"M-47.0 -91 L47.0 -91 M-47.0 -39 L47.0 -39\" stroke-width=\"3\" opacity=\".5\"/></g></g><g transform=\"translate(84,8) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-48.0 -116 L-48.0 0 L48.0 0 L48.0 -116Z\" fill=\"#c9a86a\"/><ellipse cx=\"0\" cy=\"0\" rx=\"48.0\" ry=\"11\" fill=\"#c9a86a\"/><ellipse cx=\"0\" cy=\"-116\" rx=\"48.0\" ry=\"12\" fill=\"#4a5058\"/><path d=\"M-43.0 -81 L43.0 -81 M-43.0 -35 L43.0 -35\" stroke-width=\"3\" opacity=\".5\"/></g></g><g transform=\"translate(4,62) scale(1)\"><path d=\"M-150 10 Q-110 -40 -60 0 T40 0 T130 -10\" fill=\"none\" stroke=\"#1a1a1a\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M-150 10 Q-110 -40 -60 0 T40 0 T130 -10\" fill=\"none\" stroke=\"#f3e6c0\" stroke-width=\"7\" stroke-linecap=\"round\"/></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "?",
+        "x": 860,
+        "fs": 130,
+        "y": 320,
+        "at": "@argue"
+       }
+      ],
+      "time": "day",
+      "focus": 640
+     }
+    },
+    {
+     "text": "But William Scurry got a medal for them, and he was made a sergeant. Then he was sent to France.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 470,
+        "y": 665,
+        "s": 1.35,
+        "look": {
+         "coat": "#8a8a5c",
+         "hat": "peak",
+         "hatc": "#8a8a5c",
+         "hair": "#2a2018"
+        },
+        "face": "happy"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(840,380) scale(1.5)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-46 -170 L46 -170 L40 -40 L-40 -40Z\" fill=\"#8a1f2a\"/><path d=\"M-14 -170 L14 -170 L12 -40 L-12 -40Z\" fill=\"#1f2c4a\" stroke-width=\"3\"/><circle cy=\"30\" r=\"72\" fill=\"#c9ced4\"/><circle cy=\"30\" r=\"56\" fill=\"none\" stroke=\"#8a929a\" stroke-width=\"5\"/><path d=\"M-30 14 L30 14 M-34 34 L34 34 M-24 54 L24 54\" stroke=\"#6a727a\" stroke-width=\"7\"/></g></g>"
+       }
+      ],
+      "color": "#4a5a4a",
+      "badge": [
+       "1916",
+       "WILLIAM SCURRY"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "In 1916, he was studying a new kind of fuse when it went off. He lost the sight in one eye, and one finger.",
+     "v": {
+      "bg": "hospital",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 640,
+        "y": 655,
+        "s": 1.3,
+        "look": {
+         "coat": "#8fa3b5",
+         "hat": null,
+         "hatc": "#8a8a5c",
+         "hair": "#2a2018"
+        },
+        "face": "sad"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,369) scale(1)\"><path d=\"M-58 -30 L58 6 L54 24 L-60 -12Z\" fill=\"#f7f3e6\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"2\" y=\"-18\" width=\"32\" height=\"30\" rx=\"6\" fill=\"#f7f3e6\" stroke=\"#1a1a1a\" stroke-width=\"4\"/></g>"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "1916",
+       "FRANCE"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "His right index finger. The man who taught a rifle to fire without a finger had lost his trigger finger.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "drip",
+        "x": 640,
+        "y": 400,
+        "s": 0.95,
+        "fill0": 1,
+        "dripAt": 99,
+        "at": "@trigger"
+       }
+      ],
+      "color": "#8a6a42",
+      "focus": 640
+     }
+    },
+    {
+     "text": "He couldn't build models anymore. He tried growing fruit, until his eyesight stopped that too. He died in 1963, at sixty-eight.",
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(360,640) scale(1.1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-16 0 L-12 -130 L12 -130 L18 0Z\" fill=\"#7a5232\"/><circle cx=\"0\" cy=\"-200\" r=\"104\" fill=\"#5d8a46\"/><circle cx=\"-56\" cy=\"-220\" r=\"15\" fill=\"#c8382a\" stroke-width=\"4\"/><circle cx=\"-10\" cy=\"-262\" r=\"15\" fill=\"#c8382a\" stroke-width=\"4\"/><circle cx=\"48\" cy=\"-230\" r=\"15\" fill=\"#c8382a\" stroke-width=\"4\"/><circle cx=\"20\" cy=\"-170\" r=\"15\" fill=\"#c8382a\" stroke-width=\"4\"/><circle cx=\"-44\" cy=\"-156\" r=\"15\" fill=\"#c8382a\" stroke-width=\"4\"/><circle cx=\"70\" cy=\"-180\" r=\"15\" fill=\"#c8382a\" stroke-width=\"4\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "modern",
+        "x": 640,
+        "y": 655,
+        "s": 1.15,
+        "look": {
+         "coat": "#5a6a4a",
+         "hair": "#b8b8b0",
+         "glasses": 1,
+         "hat": "brim",
+         "hatc": "#8a7a52"
+        },
+        "face": "calm"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(950,640) scale(1.1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-16 0 L-12 -130 L12 -130 L18 0Z\" fill=\"#7a5232\"/><circle cx=\"0\" cy=\"-200\" r=\"104\" fill=\"#5d8a46\"/><circle cx=\"-56\" cy=\"-220\" r=\"15\" fill=\"#c8382a\" stroke-width=\"4\"/><circle cx=\"-10\" cy=\"-262\" r=\"15\" fill=\"#c8382a\" stroke-width=\"4\"/><circle cx=\"48\" cy=\"-230\" r=\"15\" fill=\"#c8382a\" stroke-width=\"4\"/><circle cx=\"20\" cy=\"-170\" r=\"15\" fill=\"#c8382a\" stroke-width=\"4\"/><circle cx=\"-44\" cy=\"-156\" r=\"15\" fill=\"#c8382a\" stroke-width=\"4\"/><circle cx=\"70\" cy=\"-180\" r=\"15\" fill=\"#c8382a\" stroke-width=\"4\"/></g></g>"
+       }
+      ],
+      "time": "day",
+      "badge": [
+       "1963",
+       "AUSTRALIA"
+      ],
+      "focus": 640
+     }
+    },
+    {
+     "text": "And his little machine, two empty tins and a piece of string, is still the most famous trick of Gallipoli.",
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,440) scale(1.8)\"><g transform=\"translate(-92,0) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-52.0 -130 L-52.0 0 L52.0 0 L52.0 -130Z\" fill=\"#b8bec4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"52.0\" ry=\"11\" fill=\"#b8bec4\"/><ellipse cx=\"0\" cy=\"-130\" rx=\"52.0\" ry=\"14\" fill=\"#4a5058\"/><path d=\"M-47.0 -91 L47.0 -91 M-47.0 -39 L47.0 -39\" stroke-width=\"3\" opacity=\".5\"/></g></g><g transform=\"translate(84,8) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-48.0 -116 L-48.0 0 L48.0 0 L48.0 -116Z\" fill=\"#c9a86a\"/><ellipse cx=\"0\" cy=\"0\" rx=\"48.0\" ry=\"11\" fill=\"#c9a86a\"/><ellipse cx=\"0\" cy=\"-116\" rx=\"48.0\" ry=\"12\" fill=\"#4a5058\"/><path d=\"M-43.0 -81 L43.0 -81 M-43.0 -35 L43.0 -35\" stroke-width=\"3\" opacity=\".5\"/></g></g><g transform=\"translate(4,62) scale(1)\"><path d=\"M-150 10 Q-110 -40 -60 0 T40 0 T130 -10\" fill=\"none\" stroke=\"#1a1a1a\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M-150 10 Q-110 -40 -60 0 T40 0 T130 -10\" fill=\"none\" stroke=\"#f3e6c0\" stroke-width=\"7\" stroke-linecap=\"round\"/></g></g>"
+       }
+      ],
+      "color": "#4a3a32",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Would you have gone early, or stayed until the end? Tell me in the comments. And subscribe, for a new true story every day.",
+     "v": {
+      "bg": "trench",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 640,
+        "y": 655,
+        "s": 1.2,
+        "look": {
+         "coat": "#8a8a5c",
+         "hat": "slouch",
+         "hatc": "#b09a6e",
+         "hair": "#6b4a2a",
+         "scarf": "#b8322a"
+        },
+        "face": "look"
+       }
+      ],
+      "time": "dusk",
+      "bubble": {
+       "text": "GO EARLY?",
+       "x": 500,
+       "y": 150
+      },
+      "bubble2": {
+       "text": "STAY?",
+       "x": 790,
+       "y": 280,
+       "at": 2.4,
+       "tail": "right"
+      },
+      "badge": [
+       "1915",
+       "YOUR CHOICE"
+      ],
+      "focus": 640
+     }
+    }
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "label": "2 TINS",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+6%",
+   "title": "2 Old Tins Kept This Rifle Firing After Every Soldier Had Left #Shorts",
+   "description": "Gallipoli, December 1915: William Scurry, 20, hung an empty tin from a rifle's trigger and let water drip into it, so the trench kept shooting after the last men had gone. Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #Gallipoli #WW1 #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "two old tins and some string.",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,405) scale(1.08)\"><g transform=\"translate(-92,0) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-52.0 -130 L-52.0 0 L52.0 0 L52.0 -130Z\" fill=\"#b8bec4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"52.0\" ry=\"11\" fill=\"#b8bec4\"/><ellipse cx=\"0\" cy=\"-130\" rx=\"52.0\" ry=\"14\" fill=\"#4a5058\"/><path d=\"M-47.0 -91 L47.0 -91 M-47.0 -39 L47.0 -39\" stroke-width=\"3\" opacity=\".5\"/></g></g><g transform=\"translate(84,8) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-48.0 -116 L-48.0 0 L48.0 0 L48.0 -116Z\" fill=\"#c9a86a\"/><ellipse cx=\"0\" cy=\"0\" rx=\"48.0\" ry=\"11\" fill=\"#c9a86a\"/><ellipse cx=\"0\" cy=\"-116\" rx=\"48.0\" ry=\"12\" fill=\"#4a5058\"/><path d=\"M-43.0 -81 L43.0 -81 M-43.0 -35 L43.0 -35\" stroke-width=\"3\" opacity=\".5\"/></g></g><g transform=\"translate(4,62) scale(1)\"><path d=\"M-150 10 Q-110 -40 -60 0 T40 0 T130 -10\" fill=\"none\" stroke=\"#1a1a1a\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M-150 10 Q-110 -40 -60 0 T40 0 T130 -10\" fill=\"none\" stroke=\"#f3e6c0\" stroke-width=\"7\" stroke-linecap=\"round\"/></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "2 OLD TINS",
+        "fs": 50,
+        "y": 200,
+        "at": 0,
+        "c": "#e8c14a"
+       }
+      ],
+      "color": "#4a3a32",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Gallipoli, December 1915. The last soldiers have to leave their trenches without the enemy noticing.",
+     "prompt": null,
+     "src": 25,
+     "fx": 800
+    },
+    {
+     "text": "But if the shooting stops, the Turks will know. So William Scurry hangs an empty tin from a rifle's trigger.",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "drip",
+        "x": 640,
+        "y": 345,
+        "s": 0.62,
+        "dripAt": 99
+       }
+      ],
+      "color": "#8a6a42",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Above it goes another tin, full of water, with a tiny hole. Drip. Drip. Drip.",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "drip",
+        "x": 640,
+        "y": 345,
+        "s": 0.62,
+        "dripAt": 1,
+        "dur": 8
+       }
+      ],
+      "color": "#8a6a42",
+      "focus": 640
+     }
+    },
+    {
+     "text": "When the bottom tin's heavy enough, the rifle fires.",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "drip",
+        "x": 640,
+        "y": 345,
+        "s": 0.62,
+        "fill0": 0.8,
+        "dur": 12,
+        "at": 1.9
+       },
+       {
+        "k": "text",
+        "text": "BANG!",
+        "fs": 54,
+        "y": 200,
+        "at": 1.9
+       }
+      ],
+      "color": "#8a6a42",
+      "focus": 640
+     }
+    },
+    {
+     "text": "So the last men walked away, and behind them, the empty trench kept shooting.",
+     "prompt": null,
+     "src": 64,
+     "fx": 620
+    },
+    {
+     "text": "It's one of the most famous tricks of the war. And all it took was",
+     "prompt": null,
+     "src": 3
+    }
+   ]
+  },
+  {
+   "label": "5 YARDS",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+5%",
+   "title": "You're One of the Last 37 Men in the Trench. The Enemy Is 5 Yards Away #Shorts",
+   "description": "Lone Pine, Gallipoli, December 20, 1915, 2:40 AM: the last 37 men slipped out of trenches that were, in places, five yards from the enemy. Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #Gallipoli #WW1 #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "only thirty-seven of you.",
+     "prompt": null,
+     "v": {
+      "bg": "trench",
+      "items": [
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 640,
+        "y": 655,
+        "s": 1.25,
+        "look": {
+         "coat": "#8a8a5c",
+         "hat": "slouch",
+         "hatc": "#b09a6e",
+         "hair": "#6b4a2a",
+         "scarf": "#b8322a"
+        },
+        "face": "shock"
+       },
+       {
+        "k": "text",
+        "text": "37 MEN",
+        "fs": 64,
+        "y": 170,
+        "at": 0,
+        "c": "#e8c14a"
+       }
+      ],
+      "time": "night",
+      "blankets": true,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Lone Pine, Gallipoli, 1915. It's half past two in the morning. Two weeks ago, forty-one thousand men held these hills.",
+     "prompt": null,
+     "src": 51,
+     "fx": 760
+    },
+    {
+     "text": "In places, the enemy's trench is five yards away. That's the length of a car.",
+     "prompt": null,
+     "src": 2
+    },
+    {
+     "text": "Your boots are wrapped in blankets. You can't cough. You can't even drop a cup.",
+     "prompt": null,
+     "src": 48,
+     "fx": 680
+    },
+    {
+     "text": "Do you run for the boats, or walk? You walk. One loud step, and they'll know.",
+     "prompt": null,
+     "src": 64,
+     "fx": 620
+    },
+    {
+     "text": "Two forty. You turn around, and go. And behind a wall of sandbags, an army still has no idea that there are",
+     "prompt": null,
+     "src": 61
+    }
+   ]
+  },
+  {
+   "label": "$4 FRAME",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+9%",
+   "style": "cartoon",
+   "title": "Found Behind a $4 Painting: A First Printing of the Declaration of Independence #Shorts",
+   "description": "Adamstown, Pennsylvania, 1989: a man bought a torn painting for $4 because he liked the frame. Behind it was one of the first printed copies of the Declaration of Independence. Newest long video: {LONG_URL}\n\nAnimated story based on historical accounts. Sources: The Philadelphia Inquirer (April 3, 1991); Snopes; The Christian Science Monitor (July 3, 2000).\n\n#History #DeclarationOfIndependence #America #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "a four-dollar painting.",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,400) scale(0.98)\"><g stroke=\"#1a1a1a\" stroke-width=\"6\"><rect x=\"-190\" y=\"-150\" width=\"380\" height=\"300\" fill=\"#a8763e\"/><rect x=\"-170\" y=\"-130\" width=\"340\" height=\"260\" fill=\"none\" stroke=\"#e2bd4e\" stroke-width=\"7\"/><rect x=\"-146\" y=\"-106\" width=\"292\" height=\"212\" fill=\"#8aa8a0\"/><path d=\"M-146 40 Q-70 -20 0 30 Q80 -30 146 20 L146 106 L-146 106Z\" fill=\"#6f7a4a\" stroke-width=\"4\"/><path d=\"M40 30 l0 -50 l34 -24 l34 24 l0 50Z\" fill=\"#b8a080\" stroke-width=\"4\"/><path d=\"M-100 -60 L-70 -10 L-84 20\" fill=\"none\" stroke=\"#f3efe6\" stroke-width=\"5\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(730,560) scale(0.9)\"><g transform=\"rotate(12)\" stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-70 -44 L60 -44 L96 0 L60 44 L-70 44Z\" fill=\"#ffd21f\"/><circle cx=\"66\" cy=\"0\" r=\"9\" fill=\"#fff\"/><text x=\"-10\" y=\"24\" text-anchor=\"middle\" font-size=\"66\" font-weight=\"900\" fill=\"#1a1a1a\" stroke=\"none\">$4</text></g></g>"
+       }
+      ],
+      "color": "#3a4a5a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "1989, Pennsylvania. A man at a flea market buys a torn old painting. He only wants the frame.",
+     "prompt": null,
+     "v": {
+      "bg": "fields",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,560) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-330 -250 L-220 -250 L-210 -180 Q-265 -150 -340 -180Z\" fill=\"#f3efe6\"/><path d=\"M-220 -250 L-110 -250 L-100 -180 Q-155 -150 -230 -180Z\" fill=\"#b8322a\"/><path d=\"M-110 -250 L0 -250 L10 -180 Q-45 -150 -120 -180Z\" fill=\"#f3efe6\"/><path d=\"M0 -250 L110 -250 L120 -180 Q65 -150 -10 -180Z\" fill=\"#b8322a\"/><path d=\"M110 -250 L220 -250 L230 -180 Q175 -150 100 -180Z\" fill=\"#f3efe6\"/><path d=\"M220 -250 L330 -250 L340 -180 Q285 -150 210 -180Z\" fill=\"#b8322a\"/><path d=\"M-310 -180 L-310 60 M310 -180 L310 60\" stroke-width=\"14\"/><rect x=\"-330\" y=\"-10\" width=\"660\" height=\"80\" fill=\"#8a6a44\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(690,490) scale(0.42)\"><g stroke=\"#1a1a1a\" stroke-width=\"6\"><rect x=\"-190\" y=\"-150\" width=\"380\" height=\"300\" fill=\"#a8763e\"/><rect x=\"-170\" y=\"-130\" width=\"340\" height=\"260\" fill=\"none\" stroke=\"#e2bd4e\" stroke-width=\"7\"/><rect x=\"-146\" y=\"-106\" width=\"292\" height=\"212\" fill=\"#8aa8a0\"/><path d=\"M-146 40 Q-70 -20 0 30 Q80 -30 146 20 L146 106 L-146 106Z\" fill=\"#6f7a4a\" stroke-width=\"4\"/><path d=\"M40 30 l0 -50 l34 -24 l34 24 l0 50Z\" fill=\"#b8a080\" stroke-width=\"4\"/><path d=\"M-100 -60 L-70 -10 L-84 20\" fill=\"none\" stroke=\"#f3efe6\" stroke-width=\"5\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "modern",
+        "x": 560,
+        "y": 665,
+        "s": 1.15,
+        "look": {
+         "coat": "#3a5a7a",
+         "hair": "#5a4030",
+         "glasses": 1
+        },
+        "face": "happy"
+       }
+      ],
+      "time": "day",
+      "bubble": {
+       "text": "NICE FRAME",
+       "x": 600,
+       "y": 200,
+       "at": 2.6
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "At home, the frame comes apart in his hands. Behind the painting, there's a folded piece of paper.",
+     "prompt": null,
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,430) scale(0.85)\"><g stroke=\"#1a1a1a\" stroke-width=\"6\" fill=\"#a8763e\"><rect x=\"-190\" y=\"60\" width=\"300\" height=\"32\" transform=\"rotate(-9)\"/><rect x=\"60\" y=\"-90\" width=\"32\" height=\"240\" transform=\"rotate(16)\"/><rect x=\"-176\" y=\"-120\" width=\"32\" height=\"200\" transform=\"rotate(-14)\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,420) scale(1.1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-80 -56 L80 -62 L84 52 L-76 58Z\" fill=\"#f0e2bc\"/><path d=\"M-78 -4 L82 -8 M2 -58 L4 54\" stroke=\"#c9b484\" stroke-width=\"4\"/></g></g>",
+        "from": 2.6
+       }
+      ],
+      "wall": "#c8b08a",
+      "time": "day",
+      "winX": 110,
+      "focus": 640
+     }
+    },
+    {
+     "text": "He opens it. In Congress, July 4, 1776. It's the Declaration of Independence.",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,400) scale(1.05)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-150 -220 L150 -220 L150 220 L-150 220Z\" fill=\"#f0e2bc\"/><path d=\"M-150 -72 L150 -72 M-150 74 L150 74 M0 -220 L0 220\" stroke=\"#c9b484\" stroke-width=\"4\"/></g><g font-weight=\"bold\" fill=\"#2a2018\" text-anchor=\"middle\"><text y=\"-176\" font-size=\"22\">IN CONGRESS,</text><text y=\"-146\" font-size=\"24\">JULY 4, 1776</text><text y=\"-106\" font-size=\"26\">A DECLARATION</text></g><path d=\"M-122 -78 L90 -78\" stroke=\"#6a5a40\" stroke-width=\"5\"/><path d=\"M-122 -58 L120 -58\" stroke=\"#6a5a40\" stroke-width=\"5\"/><path d=\"M-122 -38 L116 -38\" stroke=\"#6a5a40\" stroke-width=\"5\"/><path d=\"M-122 -18 L112 -18\" stroke=\"#6a5a40\" stroke-width=\"5\"/><path d=\"M-122 2 L108 2\" stroke=\"#6a5a40\" stroke-width=\"5\"/><path d=\"M-122 22 L104 22\" stroke=\"#6a5a40\" stroke-width=\"5\"/><path d=\"M-122 42 L100 42\" stroke=\"#6a5a40\" stroke-width=\"5\"/><path d=\"M-122 62 L96 62\" stroke=\"#6a5a40\" stroke-width=\"5\"/><path d=\"M-122 82 L92 82\" stroke=\"#6a5a40\" stroke-width=\"5\"/><path d=\"M-122 102 L122 102\" stroke=\"#6a5a40\" stroke-width=\"5\"/><path d=\"M-122 122 L118 122\" stroke=\"#6a5a40\" stroke-width=\"5\"/><path d=\"M-122 142 L114 142\" stroke=\"#6a5a40\" stroke-width=\"5\"/><path d=\"M-122 162 L110 162\" stroke=\"#6a5a40\" stroke-width=\"5\"/><path d=\"M-122 182 L106 182\" stroke=\"#6a5a40\" stroke-width=\"5\"/></g>"
+       }
+      ],
+      "color": "#2a3a4a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "And it's real. One of the first copies ever printed. Only about two dozen were known.",
+     "prompt": null,
+     "v": {
+      "bg": "room",
+      "items": [
+       {
+        "k": "p",
+        "role": "modern",
+        "x": 640,
+        "y": 660,
+        "s": 1.35,
+        "look": {
+         "coat": "#3a5a7a",
+         "hair": "#5a4030",
+         "glasses": 1
+        },
+        "face": "shock"
+       }
+      ],
+      "wall": "#c8b08a",
+      "time": "day",
+      "winX": 110,
+      "bubble": {
+       "text": "IT'S REAL?!",
+       "x": 640,
+       "y": 190,
+       "at": 0.6
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "In 1991, it sold for two point four million dollars. Nine years later, for eight million.",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "text",
+        "text": "$2.4 MILLION",
+        "fs": 44,
+        "y": 290,
+        "at": 1
+       },
+       {
+        "k": "text",
+        "text": "$8.1 MILLION",
+        "fs": 48,
+        "y": 400,
+        "at": 3.6,
+        "c": "#7ad08a"
+       }
+      ],
+      "color": "#22303a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "One of the rarest papers in America had been hiding behind",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,400) scale(0.98)\"><g stroke=\"#1a1a1a\" stroke-width=\"6\"><rect x=\"-190\" y=\"-150\" width=\"380\" height=\"300\" fill=\"#a8763e\"/><rect x=\"-170\" y=\"-130\" width=\"340\" height=\"260\" fill=\"none\" stroke=\"#e2bd4e\" stroke-width=\"7\"/><rect x=\"-146\" y=\"-106\" width=\"292\" height=\"212\" fill=\"#8aa8a0\"/><path d=\"M-146 40 Q-70 -20 0 30 Q80 -30 146 20 L146 106 L-146 106Z\" fill=\"#6f7a4a\" stroke-width=\"4\"/><path d=\"M40 30 l0 -50 l34 -24 l34 24 l0 50Z\" fill=\"#b8a080\" stroke-width=\"4\"/><path d=\"M-100 -60 L-70 -10 L-84 20\" fill=\"none\" stroke=\"#f3efe6\" stroke-width=\"5\"/></g></g>"
+       }
+      ],
+      "color": "#3a4a5a",
+      "focus": 640
+     }
+    }
+   ]
+  },
+  {
+   "label": "LEFT BEHIND",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+6%",
+   "title": "He Overslept, and 10,000 Soldiers Left Gallipoli Without Him #Shorts",
+   "description": "December 20, 1915: Private Fred Pollack asked his mates to wake him for the secret evacuation of Anzac Cove. They checked the wrong dugout. Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #Gallipoli #WW1 #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "without him.",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect x=\"-60\" y=\"-60\" width=\"1400\" height=\"840\" fill=\"#8a6a44\"/><ellipse cx=\"0\" cy=\"130\" rx=\"14\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"197\" cy=\"213\" rx=\"19\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"394\" cy=\"296\" rx=\"24\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"591\" cy=\"379\" rx=\"29\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"788\" cy=\"462\" rx=\"34\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"985\" cy=\"145\" rx=\"14\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"1182\" cy=\"228\" rx=\"19\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"99\" cy=\"311\" rx=\"24\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"296\" cy=\"394\" rx=\"29\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"493\" cy=\"477\" rx=\"34\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"690\" cy=\"160\" rx=\"14\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"887\" cy=\"243\" rx=\"19\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"1084\" cy=\"326\" rx=\"24\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"1\" cy=\"409\" rx=\"29\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"198\" cy=\"492\" rx=\"34\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"395\" cy=\"175\" rx=\"14\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"592\" cy=\"258\" rx=\"19\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"789\" cy=\"341\" rx=\"24\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"986\" cy=\"424\" rx=\"29\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"1183\" cy=\"507\" rx=\"34\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"100\" cy=\"190\" rx=\"14\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"297\" cy=\"273\" rx=\"19\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"494\" cy=\"356\" rx=\"24\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"691\" cy=\"439\" rx=\"29\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"888\" cy=\"522\" rx=\"34\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"1085\" cy=\"205\" rx=\"14\" ry=\"12\" fill=\"#75583a\"/><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-60\" y=\"-60\" width=\"1400\" height=\"130\" fill=\"#5a3e26\"/><path d=\"M-60 24 L1340 24\" stroke-width=\"4\"/><rect x=\"70\" y=\"60\" width=\"46\" height=\"560\" fill=\"#6e4a2c\"/><rect x=\"1164\" y=\"60\" width=\"46\" height=\"560\" fill=\"#6e4a2c\"/><rect x=\"430\" y=\"60\" width=\"38\" height=\"540\" fill=\"#6e4a2c\"/><rect x=\"812\" y=\"60\" width=\"38\" height=\"540\" fill=\"#6e4a2c\"/><rect x=\"-60\" y=\"600\" width=\"1400\" height=\"200\" fill=\"#5f4630\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(722,520) scale(0.95)\"><g transform=\"translate(0,0) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-260 10 L-260 -60 L260 -60 L260 10Z\" fill=\"#7a5232\"/><path d=\"M-250 -60 Q-100 -130 60 -112 Q220 -116 250 -60Z\" fill=\"#8a8478\"/><path d=\"M-240 -76 Q-90 -110 250 -84\" stroke=\"#c9bca0\" stroke-width=\"7\" fill=\"none\"/></g></g><g transform=\"translate(-190,-104)\"><circle r=\"44\" fill=\"#fff\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M-41 -12 Q-38 -48 0 -47 Q38 -48 41 -12 Q22 -30 0 -28 Q-22 -30 -41 -12Z\" fill=\"#c89a4a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M-19 0 Q-13 6 -7 0 M7 0 Q13 6 19 0\" stroke=\"#1a1a1a\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cy=\"20\" rx=\"6\" ry=\"5\" fill=\"#1a1a1a\"/></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "Z Z Z",
+        "fs": 54,
+        "y": 290,
+        "at": 0,
+        "c": "#f3efe6"
+       },
+       {
+        "k": "text",
+        "text": "OVERSLEPT",
+        "fs": 44,
+        "y": 190,
+        "at": 0,
+        "c": "#e8c14a"
+       }
+      ],
+      "color": "#8a6a44",
+      "focus": 640
+     }
+    },
+    {
+     "text": "December 1915. The last ten thousand soldiers at Anzac Cove are sneaking away in the middle of the night.",
+     "prompt": null,
+     "src": 25,
+     "fx": 800
+    },
+    {
+     "text": "Fred Pollack gets permission to take a nap. He asks his mates to wake him up.",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect x=\"-60\" y=\"-60\" width=\"1400\" height=\"840\" fill=\"#8a6a44\"/><ellipse cx=\"0\" cy=\"130\" rx=\"14\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"197\" cy=\"213\" rx=\"19\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"394\" cy=\"296\" rx=\"24\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"591\" cy=\"379\" rx=\"29\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"788\" cy=\"462\" rx=\"34\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"985\" cy=\"145\" rx=\"14\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"1182\" cy=\"228\" rx=\"19\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"99\" cy=\"311\" rx=\"24\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"296\" cy=\"394\" rx=\"29\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"493\" cy=\"477\" rx=\"34\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"690\" cy=\"160\" rx=\"14\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"887\" cy=\"243\" rx=\"19\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"1084\" cy=\"326\" rx=\"24\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"1\" cy=\"409\" rx=\"29\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"198\" cy=\"492\" rx=\"34\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"395\" cy=\"175\" rx=\"14\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"592\" cy=\"258\" rx=\"19\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"789\" cy=\"341\" rx=\"24\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"986\" cy=\"424\" rx=\"29\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"1183\" cy=\"507\" rx=\"34\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"100\" cy=\"190\" rx=\"14\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"297\" cy=\"273\" rx=\"19\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"494\" cy=\"356\" rx=\"24\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"691\" cy=\"439\" rx=\"29\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"888\" cy=\"522\" rx=\"34\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"1085\" cy=\"205\" rx=\"14\" ry=\"12\" fill=\"#75583a\"/><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-60\" y=\"-60\" width=\"1400\" height=\"130\" fill=\"#5a3e26\"/><path d=\"M-60 24 L1340 24\" stroke-width=\"4\"/><rect x=\"70\" y=\"60\" width=\"46\" height=\"560\" fill=\"#6e4a2c\"/><rect x=\"1164\" y=\"60\" width=\"46\" height=\"560\" fill=\"#6e4a2c\"/><rect x=\"430\" y=\"60\" width=\"38\" height=\"540\" fill=\"#6e4a2c\"/><rect x=\"812\" y=\"60\" width=\"38\" height=\"540\" fill=\"#6e4a2c\"/><rect x=\"-60\" y=\"600\" width=\"1400\" height=\"200\" fill=\"#5f4630\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 540,
+        "y": 655,
+        "s": 1.1,
+        "look": {
+         "coat": "#7c7c54",
+         "hat": "slouch",
+         "hatc": "#a08a60",
+         "hair": "#c89a4a"
+        },
+        "face": "sleep"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 760,
+        "y": 655,
+        "s": 1.1,
+        "look": {
+         "coat": "#7c7c54",
+         "hat": "slouch",
+         "hatc": "#a08a60",
+         "hair": "#2a2018"
+        },
+        "face": "happy"
+       }
+      ],
+      "color": "#8a6a44",
+      "bubble": {
+       "text": "WAKE ME UP",
+       "x": 620,
+       "y": 190,
+       "at": 1.5
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "They check the wrong dugout. It's empty. So they figure he's already on the beach.",
+     "prompt": null,
+     "src": 72,
+     "fx": 500
+    },
+    {
+     "text": "He wakes up. No voices. No footsteps. He walks through trench after trench. Nobody.",
+     "prompt": null,
+     "src": 73
+    },
+    {
+     "text": "So he runs for the sea, and makes it onto one of the last boats.",
+     "prompt": null,
+     "src": 74,
+     "fx": 520
+    },
+    {
+     "text": "A few minutes more, and the whole army would've been gone",
+     "prompt": null,
+     "src": 71
+    }
+   ]
+  },
+  {
+   "label": "CRICKET",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+6%",
+   "title": "They Played Cricket Under Shellfire to Hide 36,000 Men Leaving #Shorts",
+   "description": "Shell Green, Gallipoli, December 17, 1915: with shells passing overhead, soldiers played cricket so the enemy would think nothing had changed. Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #Gallipoli #WW1 #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "a game of cricket.",
+     "prompt": null,
+     "v": {
+      "bg": "anzac",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(600,600) scale(1.15)\"><g transform=\"translate(-70,0) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-43\" y=\"-170\" width=\"14\" height=\"170\" fill=\"#e2c084\"/><rect x=\"-7\" y=\"-170\" width=\"14\" height=\"170\" fill=\"#e2c084\"/><rect x=\"29\" y=\"-170\" width=\"14\" height=\"170\" fill=\"#e2c084\"/><rect x=\"-44\" y=\"-180\" width=\"88\" height=\"12\" rx=\"5\" fill=\"#c9a06a\"/></g></g><g transform=\"translate(60,-14) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-12\" y=\"-250\" width=\"24\" height=\"90\" rx=\"8\" fill=\"#3a3a3e\"/><path d=\"M-34 -160 L34 -160 L38 20 Q0 44 -38 20Z\" fill=\"#e2c084\"/><path d=\"M0 -156 L0 26\" stroke=\"#b8925a\" stroke-width=\"4\"/></g></g><g transform=\"translate(150,-40) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><circle r=\"34\" fill=\"#b8322a\"/><path d=\"M-22 -26 Q4 0 -20 28 M-12 -31 Q16 0 -10 32\" fill=\"none\" stroke=\"#f3efe6\" stroke-width=\"4\"/></g></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "CRICKET",
+        "fs": 56,
+        "y": 180,
+        "at": 0,
+        "c": "#e8c14a"
+       }
+      ],
+      "time": "day",
+      "tents": false,
+      "focus": 640
+     }
+    },
+    {
+     "text": "Gallipoli, December 1915. Thirty-six thousand men have to disappear, and the enemy's watching from the hills.",
+     "prompt": null,
+     "src": 7,
+     "fx": 640
+    },
+    {
+     "text": "So the plan has one rule. Everything must look normal.",
+     "prompt": null,
+     "src": 23
+    },
+    {
+     "text": "On December seventeenth, an Australian major picks up a bat, on the only flat ground they've got.",
+     "prompt": null,
+     "src": 28,
+     "fx": 590
+    },
+    {
+     "text": "Shells fly right over the players. They keep going for a few minutes, until it gets too dangerous.",
+     "prompt": null,
+     "src": 8,
+     "fx": 700
+    },
+    {
+     "text": "Three nights later, the army was gone. On the last night at Anzac, two men were wounded.",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "text",
+        "text": "36,000 GONE",
+        "fs": 44,
+        "y": 290,
+        "at": 0.2
+       },
+       {
+        "k": "text",
+        "text": "2 WOUNDED",
+        "fs": 50,
+        "y": 390,
+        "at": 3.2,
+        "c": "#f3efe6"
+       }
+      ],
+      "color": "#22303a",
+      "focus": 640
+     }
+    },
+    {
+     "text": "The enemy had been fooled by silence, by empty tents, and by",
+     "prompt": null,
+     "src": 27
+    }
+   ]
+  },
+  {
+   "label": "THE NOTE",
+   "footer": "Subscribe: a new true story every day",
+   "rate": "+6%",
+   "title": "Found in an Empty Trench: Dinner for 4 and a Note From the Enemy #Shorts",
+   "description": "Gallipoli, December 1915: before slipping away at night, one soldier laid a table for four, and another left a note for the Turks. Full story: {LONG_URL}\n\nAnimated story based on historical accounts.\n\n#History #Gallipoli #WW1 #Shorts\n\nSubscribe for a new true story every day.",
+   "blocks": [
+    {
+     "text": "dinner for four.",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect x=\"-60\" y=\"-60\" width=\"1400\" height=\"840\" fill=\"#8a6a44\"/><ellipse cx=\"0\" cy=\"130\" rx=\"14\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"197\" cy=\"213\" rx=\"19\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"394\" cy=\"296\" rx=\"24\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"591\" cy=\"379\" rx=\"29\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"788\" cy=\"462\" rx=\"34\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"985\" cy=\"145\" rx=\"14\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"1182\" cy=\"228\" rx=\"19\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"99\" cy=\"311\" rx=\"24\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"296\" cy=\"394\" rx=\"29\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"493\" cy=\"477\" rx=\"34\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"690\" cy=\"160\" rx=\"14\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"887\" cy=\"243\" rx=\"19\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"1084\" cy=\"326\" rx=\"24\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"1\" cy=\"409\" rx=\"29\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"198\" cy=\"492\" rx=\"34\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"395\" cy=\"175\" rx=\"14\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"592\" cy=\"258\" rx=\"19\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"789\" cy=\"341\" rx=\"24\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"986\" cy=\"424\" rx=\"29\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"1183\" cy=\"507\" rx=\"34\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"100\" cy=\"190\" rx=\"14\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"297\" cy=\"273\" rx=\"19\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"494\" cy=\"356\" rx=\"24\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"691\" cy=\"439\" rx=\"29\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"888\" cy=\"522\" rx=\"34\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"1085\" cy=\"205\" rx=\"14\" ry=\"12\" fill=\"#75583a\"/><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-60\" y=\"-60\" width=\"1400\" height=\"130\" fill=\"#5a3e26\"/><path d=\"M-60 24 L1340 24\" stroke-width=\"4\"/><rect x=\"70\" y=\"60\" width=\"46\" height=\"560\" fill=\"#6e4a2c\"/><rect x=\"1164\" y=\"60\" width=\"46\" height=\"560\" fill=\"#6e4a2c\"/><rect x=\"430\" y=\"60\" width=\"38\" height=\"540\" fill=\"#6e4a2c\"/><rect x=\"812\" y=\"60\" width=\"38\" height=\"540\" fill=\"#6e4a2c\"/><rect x=\"-60\" y=\"600\" width=\"1400\" height=\"200\" fill=\"#5f4630\"/></g></g>"
+       },
+       {
+        "k": "table",
+        "x": 640,
+        "y": 440,
+        "w": 380
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,428) scale(0.72)\"><g transform=\"translate(-190,0)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><ellipse rx=\"62\" ry=\"17\" fill=\"#d8dee2\"/><ellipse cy=\"-6\" rx=\"34\" ry=\"12\" fill=\"#8a3a2a\"/></g><g transform=\"translate(-64,0)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><ellipse rx=\"62\" ry=\"17\" fill=\"#d8dee2\"/><ellipse cy=\"-6\" rx=\"34\" ry=\"12\" fill=\"#e2c084\"/></g><g transform=\"translate(64,0)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><ellipse rx=\"62\" ry=\"17\" fill=\"#d8dee2\"/><ellipse cy=\"-6\" rx=\"34\" ry=\"12\" fill=\"#8a3a2a\"/></g><g transform=\"translate(190,0)\" stroke=\"#1a1a1a\" stroke-width=\"4\"><ellipse rx=\"62\" ry=\"17\" fill=\"#d8dee2\"/><ellipse cy=\"-6\" rx=\"34\" ry=\"12\" fill=\"#e8c14a\"/></g></g>"
+       },
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,410) scale(1)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><path d=\"M-42.0 -100 L-42.0 0 L42.0 0 L42.0 -100Z\" fill=\"#b8bec4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"42.0\" ry=\"9\" fill=\"#b8bec4\"/><ellipse cx=\"0\" cy=\"-100\" rx=\"42.0\" ry=\"11\" fill=\"#4a5058\"/><path d=\"M-37.0 -70 L37.0 -70 M-37.0 -30 L37.0 -30\" stroke-width=\"3\" opacity=\".5\"/><rect x=\"-38.0\" y=\"-68\" width=\"76\" height=\"36\" fill=\"#b8322a\" stroke-width=\"3\"/><text x=\"0\" y=\"-42\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"bold\" fill=\"#f3efe6\" stroke=\"none\">JAM</text></g></g>"
+       },
+       {
+        "k": "text",
+        "text": "DINNER FOR 4",
+        "fs": 40,
+        "y": 200,
+        "at": 0,
+        "c": "#e8c14a"
+       }
+      ],
+      "color": "#8a6a44",
+      "focus": 640
+     }
+    },
+    {
+     "text": "Gallipoli, 1915. The Australians are leaving in secret. And one soldier lays the table in his dugout.",
+     "prompt": null,
+     "src": 57,
+     "fx": 330
+    },
+    {
+     "text": "Jam, beef, biscuits, cheese. And a friendly message: no booby traps.",
+     "prompt": null,
+     "src": 57,
+     "fx": 680
+    },
+    {
+     "text": "It's not quite true. He's mixed gunpowder into the tobacco.",
+     "prompt": null,
+     "v": {
+      "bg": "plain",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(0,0) scale(1)\"><rect x=\"-60\" y=\"-60\" width=\"1400\" height=\"840\" fill=\"#8a6a44\"/><ellipse cx=\"0\" cy=\"130\" rx=\"14\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"197\" cy=\"213\" rx=\"19\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"394\" cy=\"296\" rx=\"24\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"591\" cy=\"379\" rx=\"29\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"788\" cy=\"462\" rx=\"34\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"985\" cy=\"145\" rx=\"14\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"1182\" cy=\"228\" rx=\"19\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"99\" cy=\"311\" rx=\"24\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"296\" cy=\"394\" rx=\"29\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"493\" cy=\"477\" rx=\"34\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"690\" cy=\"160\" rx=\"14\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"887\" cy=\"243\" rx=\"19\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"1084\" cy=\"326\" rx=\"24\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"1\" cy=\"409\" rx=\"29\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"198\" cy=\"492\" rx=\"34\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"395\" cy=\"175\" rx=\"14\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"592\" cy=\"258\" rx=\"19\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"789\" cy=\"341\" rx=\"24\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"986\" cy=\"424\" rx=\"29\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"1183\" cy=\"507\" rx=\"34\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"100\" cy=\"190\" rx=\"14\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"297\" cy=\"273\" rx=\"19\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"494\" cy=\"356\" rx=\"24\" ry=\"12\" fill=\"#75583a\"/><ellipse cx=\"691\" cy=\"439\" rx=\"29\" ry=\"16\" fill=\"#75583a\"/><ellipse cx=\"888\" cy=\"522\" rx=\"34\" ry=\"8\" fill=\"#75583a\"/><ellipse cx=\"1085\" cy=\"205\" rx=\"14\" ry=\"12\" fill=\"#75583a\"/><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-60\" y=\"-60\" width=\"1400\" height=\"130\" fill=\"#5a3e26\"/><path d=\"M-60 24 L1340 24\" stroke-width=\"4\"/><rect x=\"70\" y=\"60\" width=\"46\" height=\"560\" fill=\"#6e4a2c\"/><rect x=\"1164\" y=\"60\" width=\"46\" height=\"560\" fill=\"#6e4a2c\"/><rect x=\"430\" y=\"60\" width=\"38\" height=\"540\" fill=\"#6e4a2c\"/><rect x=\"812\" y=\"60\" width=\"38\" height=\"540\" fill=\"#6e4a2c\"/><rect x=\"-60\" y=\"600\" width=\"1400\" height=\"200\" fill=\"#5f4630\"/></g></g>"
+       },
+       {
+        "k": "p",
+        "role": "doughboy",
+        "x": 640,
+        "y": 655,
+        "s": 1.3,
+        "look": {
+         "coat": "#7c7c54",
+         "hat": "slouch",
+         "hatc": "#a08a60",
+         "hair": "#2a2018"
+        },
+        "face": "happy"
+       }
+      ],
+      "color": "#8a6a44",
+      "bubble": {
+       "text": "HEH HEH",
+       "x": 640,
+       "y": 200,
+       "at": 1.6
+      },
+      "focus": 640
+     }
+    },
+    {
+     "text": "Another man pins up a note. You didn't push us off, Jacko. We just left.",
+     "prompt": null,
+     "v": {
+      "bg": "trench",
+      "items": [
+       {
+        "k": "raw",
+        "svg": "<g transform=\"translate(640,390) scale(0.78)\"><g stroke=\"#1a1a1a\" stroke-width=\"5\"><rect x=\"-230\" y=\"-140\" width=\"460\" height=\"280\" fill=\"#f3ead0\" transform=\"rotate(-3)\"/></g><g font-weight=\"bold\" fill=\"#2a2a30\" text-anchor=\"middle\" transform=\"rotate(-3)\"><text y=\"-62\" font-size=\"44\">YOU DIDN'T</text><text y=\"-6\" font-size=\"44\">PUSH US OFF.</text><text y=\"72\" font-size=\"44\" fill=\"#8a2a22\">WE JUST LEFT.</text></g><circle cx=\"4\" cy=\"-134\" r=\"11\" fill=\"#b8322a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/></g>"
+       }
+      ],
+      "time": "night",
+      "focus": 640
+     }
+    },
+    {
+     "text": "The next morning, Turkish soldiers walked into empty trenches. A whole army had gone, and left them",
+     "prompt": null,
+     "src": 78
+    }
+   ]
+  }
+ ]
+}
