@@ -1307,5 +1307,70 @@
    }
   ],
   "pending": []
+ },
+ {
+  "date": "2026-12-19",
+  "slug": "gallipoli-1915",
+  "title": "The Last Night at Gallipoli, 1915: Would You Have Survived?",
+  "long_url": "https://youtu.be/8XxYFQq_t8s",
+  "thumb_test": true,
+  "thumb_text": "5 YARDS AWAY",
+  "subtitles": "published",
+  "pinned_comment": true,
+  "source": "topic_queue (analyst 2026-12-07, dated 12-19); so the regular long day Sunday 2026-12-20 becomes a Shorts day",
+  "shorts": [
+   {
+    "title": "2 Old Tins Kept This Rifle Firing After Every Soldier Had Left",
+    "url": "https://youtube.com/shorts/aLNlqvnxSeY",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-19 14:00",
+    "related_video": true
+   },
+   {
+    "title": "You're One of the Last 37 Men in the Trench. The Enemy Is 5 Yards Away",
+    "url": "https://youtube.com/shorts/m8LxXK1dZWo",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-19 17:30",
+    "related_video": true
+   },
+   {
+    "title": "Found Behind a $4 Painting: A First Printing of the Declaration of Independence",
+    "url": "https://youtube.com/shorts/vLFd9zh7OkA",
+    "style": "cartoon",
+    "kind": "standalone",
+    "publish_at": "2026-12-19 21:00",
+    "related_video": true,
+    "story": "Adamstown, Pennsylvania, 1989: a Philadelphia financial analyst bought a torn painting for $4 for its frame; behind it was a Dunlap broadside (first printing, July 1776); sold $2.42M in 1991, $8.14M in 2000",
+    "copied_formula": "no Short 3-10 days old with 500+ -> analyst rule 3 discovery formula"
+   },
+   {
+    "title": "He Overslept, and 10,000 Soldiers Left Gallipoli Without Him",
+    "url": "https://youtube.com/shorts/tetvmFNuBPg",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-20 00:30",
+    "related_video": true
+   },
+   {
+    "title": "They Played Cricket Under Shellfire to Hide 36,000 Men Leaving",
+    "url": "https://youtube.com/shorts/ftQkKLqulFI",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-20 04:00",
+    "related_video": true
+   },
+   {
+    "title": "Found in an Empty Trench: Dinner for 4 and a Note From the Enemy",
+    "url": "https://youtube.com/shorts/pHmjfqD_Dd4",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-20 07:30",
+    "related_video": true,
+    "copied_formula": "discovery formula 'Found in ...'"
+   }
+  ],
+  "pending": []
  }
 ]

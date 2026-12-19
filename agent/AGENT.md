@@ -534,6 +534,21 @@ In the **built-in browser** (`mcp__remote-devices__Claude_Browser__*`), tab on `
 - browser_batch has a 50 s limit: keep the waits in one batch under ~40 s.
 - Short narrations can be voiced in parallel with the long voice (same voice_in.json format as cartoon.py's data step): voices done in ~15 min in all.
 
+**Notes from 2026-12-19 (Gallipoli evacuation 1915, owner-queued dated topic, so a Saturday became a long day and Sunday 12-20 becomes a Shorts day):**
+- New 1915 trench pieces (engine.js): backgrounds `trench` (sandbag parapet + timbered wall; `snow`, `flood` 0-1, `blankets` carpet on the floor),
+  `anzac` (cove looking inland, the Sphinx; `tents:false`, `snow`, `trail` flour line, `crosses`), `anzacsea` (looking out to sea: `ships` n, `pier:false`,
+  `blankets`, `wreckpier`); hats `slouch` (Australian) and `kabalak` (Ottoman); item `drip` (self-firing rifle: `dripAt`, `dur`, `fill0`, `at` = fires, `bags:false`).
+  Soldiers = role `doughboy` with `look`. Raw helpers in `episodes/2026-12-19-gallipoli-1915.build.py`: `TIN`, `TWOTINS`, `CUP`, `CLOCK(h, m)`, `BOOTS`, `BAT`/`BALL`/`STUMPS`,
+  `CROSSES(n)`, `CRATES`, `BARGE(n)`, `SLEEPER`, `NOTE`, `BURST`, `MEDAL`, `DUGBG` (dugout wall), Gallipoli `MAPG(dots, arrow)`. The trench pieces fit the Christmas Truce (12-23).
+- Cuts NOT used yet (for the 12-20 Shorts day): flour/sugar trail, ten-minute wait for the last boat, the November storm (16,000 frostbite cases), the beach fire at 1 AM,
+  Scurry's lost trigger finger, the three days of silence, Birdwood's "3,000 stranded" storm, men arguing to be last.
+- In the 9:16 crop the caption sits at world y ~500: keep a Short's key object above y 470.
+- Timing: voice ~15 min, long + 6 Shorts in parallel ~43 min, publish ~1 h (YouTube checks took ~5 min per video; everything worked on the first try, no drafts):
+  per Short two `browser_batch` calls (Criar (904,32) -> Enviar videos (846,76) -> guarded `runJob` + screenshots at 5/9/13/22 s; then `__shot = true` + 3 screenshots ->
+  `finishShort()`), then ~290 s of `sleep` in Bash, check `__fin` is 'done'. `runJob('long')` with `leave_open` + `finishShort()` also works for the long.
+- Related video in a 1024x768 frame: scrollIntoView -> click (900,431) -> wait 7 -> first tile (148,228) -> JS save. If the scroll returns 'none' the page hasn't rendered: wait 4 s more.
+- Shorts views (12-19): everything since 12-14 sits at 0-69 views (most under 25), no 3-10-day winner. Reach dropped for the whole channel, not for one format.
+
 The thumbnail upload is skipped automatically until the channel is phone-verified. Once it is verified, the custom thumbnail goes up with the long video.
 
 ### 5. Wrap up
