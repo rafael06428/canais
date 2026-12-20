@@ -1,0 +1,11 @@
+[
+ {"say": "Esse texto tem cara de robô, e a culpa é do seu prompt."},
+ {"say": "Três frases mudam isso, no ChatGPT, no Claude ou no Gemini.", "gap": 0.3},
+ {"say": "Primeira: antes de escrever, me faça cinco perguntas."},
+ {"say": "Aí ela para de chutar e pergunta: pra quem é, qual o objetivo, qual o tom."},
+ {"say": "Segunda: copie o estilo destes textos. E cola dois textos seus, de verdade.", "gap": 0.7},
+ {"say": "Mostrar um exemplo funciona melhor do que só pedir: seja mais natural."},
+ {"say": "Terceira: critique esse texto e reescreva, cortando o que sobra."},
+ {"say": "No final, confere nomes, datas e números, porque a IA ainda inventa."},
+ {"say": "Salva as três, porque texto com cara de robô é culpa do seu prompt.", "gap": 0.5}
+]
