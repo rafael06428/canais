@@ -1,5 +1,5 @@
 {
- "last_long": "2026-12-19",
+ "last_long": "2026-12-20",
  "keep_media": [],
  "videos": [
   {
@@ -927,6 +927,51 @@
    "title": "Irish Crown Jewels: Who Mailed Back the Empty Box? #Shorts",
    "url": "https://youtube.com/shorts/6uHZ1b9QVTU",
    "publish_at": "2026-12-20 12:00",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "oak-island",
+   "kind": "long",
+   "title": "Oak Island's Secret Code Was First Printed in a Sales Brochure",
+   "url": "https://youtu.be/N2_0squJvTc",
+   "publish_at": "2026-12-20 15:00",
+   "thumb_ok": true
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "oak-island",
+   "kind": "short-native",
+   "title": "Oak Island's Secret Code Came From a Sales Brochure #Shorts",
+   "url": "https://youtube.com/shorts/xp_M-4A56kc",
+   "publish_at": "2026-12-20 18:00",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "oak-island",
+   "kind": "cut",
+   "title": "\"There Was Not, and Never Was\": Oak Island, 1911 #Shorts",
+   "url": "https://youtube.com/shorts/gl1xwFZ8d2s",
+   "publish_at": "2026-12-20 21:00",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "oak-island",
+   "kind": "short-native",
+   "title": "Oak Island: 5 Facts That Sound Made Up #Shorts",
+   "url": "https://youtube.com/shorts/CGIYmikUkPg",
+   "publish_at": "2026-12-21 09:00",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "oak-island",
+   "kind": "short-native",
+   "title": "POV: You Hit Logs Under Oak Island #Shorts",
+   "url": "https://youtube.com/shorts/OaTW8VGiSTQ",
+   "publish_at": "2026-12-21 12:00",
    "style": "motion"
   }
  ]

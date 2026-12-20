@@ -295,3 +295,9 @@ AI line, 3 hashtags (#Shorts #TrueCrime #<Topic>).
   Icons in `episodes/2026-12-19-irish-crown-jewels-1907/icj_icons.js` (shared by long and Shorts): jewelled star/badge/collar, `I.safe(w,{id})` with hinged door (`swing(id+'dr',…)`), arched door `I.adoor`,
   strong-room gate `I.sdoor`, jewel box full/empty with ghost outline `I.jbox(w,false,id)`, closed box, parcel, crown, graves, candle, bowler, whisky glass, bookshelf, sentry, mountains, floorboards; `WARN()` timeline strip.
   `mkthumb.cjs` builds thumb.html from the same icons. Long 8:33 rendered in ~22 min at 2 workers with the 3 Shorts alongside (Shorts ~8 min).
+- 2026-12-20 (Oak Island run): all 5 scheduled on the first try by 9:15 (gcPrep -> screenshot -> gcFinish; next item via Criar > Enviar vídeos at (905,32) then (846,78); after the last Short
+  the "Vídeo programado" dialog stays open: click Fechar at (706,544)). Question comment posted and pinned on the Irish Crown Jewels long at ~8:25, Studio switched back right after. Took Oak Island
+  (mystery) ahead of Victor Lustig and the heists (analyst rule 2); Voynich is the last mystery left in the queue. Icons in `episodes/2026-12-20-oak-island/oak_icons.js`: pit cross-section
+  `PIT(w,id,{logs,stone,tree,q,scale})` + `water(id,t,a,d,ft)`, island cross-section `ISX(id,{tun,lens,deep})`, carved slab with INVENTED marks (the published cipher is not copied), brochure, share certificate, chest, drill,
+  chimney, boiler, dye flask, ox, salt. The Shorts' captions sit at y 1250: keep stamps/chips bottoms above ~1200. `vw.py` in 4 workers plus the Shorts' voices at once made voicing slow near the end (~5 min).
+  Long 8:32 rendered in ~20 min at 2 workers with the 3 Shorts alongside.
