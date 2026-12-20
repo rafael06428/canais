@@ -87,6 +87,9 @@ Keep each mp4 under 100 MB (GitHub's limit): horizontal 2-pass at 8.3 Mbps, vert
 New in the kit (2026-12-19, `kit/paint.js`): each body part is inked as it is painted (no lines showing through robes); `drawFig` options `bare` (feet), `hem`, `longhair`, `aureole` (Jesus), `blow`+`flap` (cloak in the wind),
 `wide` + `brow:'fear'`. Reusable in `biblia/jesus-aguas/world.js`: fishing boat with oars (`drawBoat`), two rows of waves and crests (`drawSeaBack`, `drawCrest`, big=1 for a great wave), wind scrolls (`drawWind`), stars mirrored in
 still water (`drawMirror`), gold footsteps (`drawRing`), a half-sunk figure (`waterOver`), two clasped hands (`drawGrip`); `ik()` in its `shots.js` makes an arm reach a point.
+Reusable in `biblia/jerico/world.js` (2026-12-20): a city wall built stone by stone that cracks and falls (`drawWall`, `brickAt`, `st.fall = {T0}`), dust (`puff`, `drawDust`), the city from above with people on rings (`drawPlan`, `planMarch`),
+a marching column (`march`), priests with ram's horns (`priest`, `hornShape`), the ark of the covenant on poles (`drawArk`), gold sound waves (`drawSound`), a city in a hand (`drawHandCity`). In `shots.js` each `SH` row is [start, camera, scene].
+Do not cull figures with `VR` inside `shot()` (it still holds the previous frame's view). `mix.py` there has a shofar, marching feet, a shout and a collapse.
 Encode the finals only after both renders end (2-pass with `-preset fast`): running them together made the encode time out.
 Poll `window.__state + ' | ' + window.__res` every ~45 s. Never navigate away before "Envio em X%" ends. If the daily limit hits,
 leave it as a draft and record it in `state.pending`.
