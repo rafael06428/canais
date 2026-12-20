@@ -1,0 +1,10 @@
+Esse texto tem cara de robô, e a culpa é do seu prompt 🤖
+
+1. "Antes de escrever, me faça 5 perguntas."
+2. "Copie o estilo destes textos:" + cole dois textos seus
+3. "Critique esse texto e reescreva, cortando o que sobra."
+Funciona no ChatGPT, no Claude e no Gemini. No final, confira nomes, datas e números: a IA ainda inventa.
+
+Qual dos três você vai testar primeiro?
+
+#IAnaPratica #InteligenciaArtificial #ChatGPT #Prompts #Escrita
