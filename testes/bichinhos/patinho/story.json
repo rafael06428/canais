@@ -1,0 +1,154 @@
+{
+ "titulo": "O patinho que tinha medo de água",
+ "style": "3D animated family film still, cute stylized characters with big expressive eyes, soft cinematic lighting, rich saturated colors, detailed soft feathers, shallow depth of field, vertical composition",
+ "duck": "a tiny fluffy yellow duckling with a small orange beak, big shiny dark eyes and a single tuft of feathers on top of its head",
+ "mom": "a white mother duck with a soft orange beak and gentle eyes",
+ "sibs": "three small yellow duckling siblings",
+ "hook": "ELE TINHA MEDO\\NDE ÁGUA",
+ "scenes": [
+  {
+   "say": "Esse patinho tinha um segredo: ele morria de medo de água.",
+   "img": "a tiny fluffy yellow duckling with a small orange beak, big shiny dark eyes and a single tuft of feathers on top of its head standing alone at the edge of a sunny pond, looking nervously at the water",
+   "mov": "the duckling shivers and takes a small step back from the water",
+   "fx": "birds"
+  },
+  {
+   "say": "Todos os irmãos dele já nadavam no lago desde o primeiro dia.",
+   "img": "three small yellow duckling siblings swimming happily in a sparkling pond, splashing, sunny morning",
+   "mov": "the ducklings paddle in circles, water ripples sparkle",
+   "fx": "water"
+  },
+  {
+   "say": "Mas o Pingo ficava na margem, tremendo só de olhar.",
+   "img": "close-up of a tiny fluffy yellow duckling with a small orange beak, big shiny dark eyes and a single tuft of feathers on top of its head hiding behind a tall reed at the shore, worried eyes",
+   "mov": "the duckling peeks out from behind the reed and trembles",
+   "fx": "birds"
+  },
+  {
+   "say": "A mamãe pata chamava: vem, filho, a água é quentinha!",
+   "img": "a white mother duck with a soft orange beak and gentle eyes floating on the pond, turning back and calling toward the shore with a warm smile",
+   "mov": "the mother duck gently waves a wing, calling her duckling",
+   "fx": "water"
+  },
+  {
+   "say": "Ele colocava a pontinha do pé... e corria de volta.",
+   "img": "a tiny fluffy yellow duckling with a small orange beak, big shiny dark eyes and a single tuft of feathers on top of its head touching the water surface with one tiny orange foot, ripples spreading",
+   "mov": "the duckling dips a foot in the water, gets scared and runs back",
+   "fx": "water"
+  },
+  {
+   "say": "Os irmãos riam e espirravam água nele.",
+   "img": "three small yellow duckling siblings in the water laughing and splashing water at a tiny fluffy yellow duckling with a small orange beak, big shiny dark eyes and a single tuft of feathers on top of its head on the shore",
+   "mov": "water splashes onto the duckling, the siblings giggle",
+   "fx": "splash"
+  },
+  {
+   "say": "Naquela noite, ele dormiu sozinho, longe de todos.",
+   "img": "a tiny fluffy yellow duckling with a small orange beak, big shiny dark eyes and a single tuft of feathers on top of its head sleeping alone curled up on a leaf at the pond shore at night, fireflies, moonlight",
+   "mov": "fireflies drift slowly, the duckling breathes softly in its sleep",
+   "fx": "night"
+  },
+  {
+   "say": "Ele olhou o reflexo da lua e pensou: eu nunca vou conseguir.",
+   "img": "a tiny fluffy yellow duckling with a small orange beak, big shiny dark eyes and a single tuft of feathers on top of its head looking at the reflection of the full moon on the dark pond water, sad",
+   "mov": "the moon reflection wobbles gently on the water, the duckling sighs",
+   "fx": "night"
+  },
+  {
+   "say": "De manhã, uma tempestade chegou de repente.",
+   "img": "dark storm clouds rolling over the pond, strong wind bending the reeds, a tiny fluffy yellow duckling with a small orange beak, big shiny dark eyes and a single tuft of feathers on top of its head looking up scared",
+   "mov": "clouds rush across the sky, reeds bend in the strong wind",
+   "fx": "storm"
+  },
+  {
+   "say": "O vento forte empurrou o menor irmão para dentro do lago.",
+   "img": "a strong gust of wind blowing a tiny yellow duckling sibling off the shore into choppy pond water",
+   "mov": "the wind pushes the small duckling into the water with a splash",
+   "fx": "storm"
+  },
+  {
+   "say": "O irmãozinho batia as asas, sem conseguir voltar.",
+   "img": "a tiny yellow duckling struggling in choppy dark pond water, flapping its little wings, rain",
+   "mov": "the little duckling flaps its wings in the waves, rain falling",
+   "fx": "storm"
+  },
+  {
+   "say": "A mamãe estava longe, do outro lado do lago.",
+   "img": "wide shot, a white mother duck with a soft orange beak and gentle eyes far away on the other side of a stormy pond, rain, looking worried",
+   "mov": "rain falls on the pond, the mother duck far away turns her head",
+   "fx": "storm"
+  },
+  {
+   "say": "Só o Pingo estava ali. E ele estava apavorado.",
+   "img": "close-up of a tiny fluffy yellow duckling with a small orange beak, big shiny dark eyes and a single tuft of feathers on top of its head on the shore in the rain, wide terrified eyes, wet feathers",
+   "mov": "rain drips on the duckling, its eyes tremble with fear",
+   "fx": "storm"
+  },
+  {
+   "say": "Ele fechou os olhos e lembrou da voz da mãe.",
+   "img": "a tiny fluffy yellow duckling with a small orange beak, big shiny dark eyes and a single tuft of feathers on top of its head with eyes closed in the rain, a soft warm golden glow around him, memory feeling",
+   "mov": "the duckling closes its eyes, a soft warm glow pulses around him",
+   "fx": "storm"
+  },
+  {
+   "say": "Então, respirou fundo... e pulou na água.",
+   "img": "a tiny fluffy yellow duckling with a small orange beak, big shiny dark eyes and a single tuft of feathers on top of its head jumping bravely from the shore into the pond, wings open, mid-air, rain",
+   "mov": "the duckling leaps into the water with a big splash",
+   "fx": "splash"
+  },
+  {
+   "say": "A água estava fria, mas os pezinhos dele começaram a mexer sozinhos.",
+   "img": "underwater view of tiny orange duckling feet paddling, bubbles, light rays",
+   "mov": "the little feet paddle quickly, bubbles rise",
+   "fx": "water"
+  },
+  {
+   "say": "Ele estava nadando! Pela primeira vez na vida!",
+   "img": "a tiny fluffy yellow duckling with a small orange beak, big shiny dark eyes and a single tuft of feathers on top of its head swimming forward through the pond with a surprised happy face, rain getting lighter",
+   "mov": "the duckling swims forward, leaving a small wake in the water",
+   "fx": "water"
+  },
+  {
+   "say": "Ele chegou até o irmão e o empurrou com o bico.",
+   "img": "a tiny fluffy yellow duckling with a small orange beak, big shiny dark eyes and a single tuft of feathers on top of its head pushing a smaller duckling sibling with its beak through the water",
+   "mov": "the duckling gently pushes its sibling forward through the water",
+   "fx": "water"
+  },
+  {
+   "say": "Juntos, eles voltaram devagarinho até a margem.",
+   "img": "two yellow ducklings swimming side by side toward the shore, storm clearing, sun rays",
+   "mov": "the two ducklings paddle together toward the shore, clouds part",
+   "fx": "water"
+  },
+  {
+   "say": "A mamãe chegou correndo e abraçou os dois com as asas.",
+   "img": "a white mother duck with a soft orange beak and gentle eyes hugging two yellow ducklings under her wings on the shore, sunlight, emotional",
+   "mov": "the mother duck wraps her wings around the ducklings and nuzzles them",
+   "fx": "birds"
+  },
+  {
+   "say": "Os irmãos, que antes riam, agora olhavam com admiração.",
+   "img": "three small yellow duckling siblings on the shore looking at a tiny fluffy yellow duckling with a small orange beak, big shiny dark eyes and a single tuft of feathers on top of its head with admiration and big smiles, sunny",
+   "mov": "the siblings smile and gather around the duckling",
+   "fx": "birds"
+  },
+  {
+   "say": "Naquela tarde, o Pingo nadou com todos pela primeira vez.",
+   "img": "a tiny fluffy yellow duckling with a small orange beak, big shiny dark eyes and a single tuft of feathers on top of its head swimming happily together with his siblings and a white mother duck with a soft orange beak and gentle eyes in a golden sunset pond",
+   "mov": "the duck family swims together across the glowing pond",
+   "fx": "water"
+  },
+  {
+   "say": "E descobriu que a água não era tão assustadora assim.",
+   "img": "a tiny fluffy yellow duckling with a small orange beak, big shiny dark eyes and a single tuft of feathers on top of its head floating and splashing joyfully, laughing, water droplets sparkling in sunlight",
+   "mov": "the duckling splashes playfully, droplets sparkle",
+   "fx": "splash"
+  },
+  {
+   "say": "Às vezes, a coragem aparece quando alguém que a gente ama precisa da gente.",
+   "img": "a white mother duck with a soft orange beak and gentle eyes and the ducklings sleeping together in a cozy nest at the pond at dusk, warm light",
+   "mov": "fireflies float, the family breathes softly in the warm dusk light",
+   "fx": "night"
+  }
+ ]
+}
