@@ -549,6 +549,17 @@ In the **built-in browser** (`mcp__remote-devices__Claude_Browser__*`), tab on `
 - Related video in a 1024x768 frame: scrollIntoView -> click (900,431) -> wait 7 -> first tile (148,228) -> JS save. If the scroll returns 'none' the page hasn't rendered: wait 4 s more.
 - Shorts views (12-19): everything since 12-14 sits at 0-69 views (most under 25), no 3-10-day winner. Reach dropped for the whole channel, not for one format.
 
+**Notes from 2026-12-20 (fifth Shorts day: 5 new Gallipoli cuts + George L. Newman shipwreck standalone, everything worked in ~1 h 15 min):**
+- Builder: `episodes/2026-12-20-gallipoli-shorts-day.py` (runpy pattern). New raw helpers: `SACK(label)`, `HAND` (finger pointing at the viewer), `BHAND` (bandaged
+  finger), `POSTER(head)`, `SONAR(inner)` with `OCTO`/`HULLS` (fish finder), `MOTORB` (small motorboat), `SMOKE`; role look `SAM` (Uncle Sam style top hat).
+- The last block always shows block 0's picture: split the loop sentence so the payoff visual sits in the block before it. 85-92 words at +6-10% = 28-32 s.
+- All 6 "Programado" on the first try, no drafts: per Short the two `browser_batch` calls of 12-19, then `sleep 200` (checks ~3-4 min), `__fin` = 'done'.
+- Related video: the picker lists every video by date; with 2 rows of newer Shorts the long was the 2nd tile of row 2 (316, 440 in a 1024x768 frame). Screenshot the picker on
+  the first Short, then reuse the position; save only if the page shows the long's title.
+- Shorts views (12-20): cricket 756 and 2 tins 326 (Gallipoli, 12-19/20) after a week at 0-69: a "They [did something absurd] to hide N men" title works. No 3-10-day winner.
+- Cuts NOT used from Gallipoli: 3 days of silence, the November storm, the 1 AM fire, Birdwood's storm, men arguing to be last.
+- Next longs: Mon 12-21 Lady Be Good (notes in `agent/research/lady-be-good-1943.md`), Wed 23, Thu 24, Fri 25 (dated queue) = 4, so **Sunday 12-27 becomes a Shorts day**.
+
 The thumbnail upload is skipped automatically until the channel is phone-verified. Once it is verified, the custom thumbnail goes up with the long video.
 
 ### 5. Wrap up

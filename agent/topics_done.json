@@ -1372,5 +1372,67 @@
    }
   ],
   "pending": []
+ },
+ {
+  "date": "2026-12-20",
+  "kind": "shorts_day",
+  "cuts_from": "The Last Night at Gallipoli, 1915: Would You Have Survived?",
+  "long_url": "https://youtu.be/8XxYFQq_t8s",
+  "shorts": [
+   {
+    "title": "They Landed the Same Soldiers Over and Over to Hide 36,000 Men Leaving",
+    "url": "https://youtube.com/shorts/eTI62-_ySlo",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-20 12:00",
+    "related_video": true,
+    "copied_formula": "12-19 cricket Short (756 views in its first hours): 'They [strange trick] to Hide 36,000 Men Leaving'"
+   },
+   {
+    "title": "You Have 10 Minutes Before the Last Boat Leaves Gallipoli",
+    "url": "https://youtube.com/shorts/OThFNBYcrKs",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-20 14:30",
+    "related_video": true
+   },
+   {
+    "title": "Found by a Little Girl Who Thought It Was an Octopus: A 152-Year-Old Shipwreck",
+    "url": "https://youtube.com/shorts/F0t0wHCd2hs",
+    "style": "cartoon",
+    "kind": "standalone",
+    "publish_at": "2026-12-20 17:00",
+    "related_video": true,
+    "story": "August 2023, Green Bay off Green Island, Wisconsin: Tim Wollak and his young daughter saw a shape on their fish finder (she guessed an octopus); the Wisconsin Historical Society identified it as the barkentine George L. Newman, aground in the smoke of the Peshtigo fire on 8 Oct 1871; keeper Samuel Drew took in the crew",
+    "copied_formula": "analyst rule 3 (2026-12-13): discovery 'Found by [ordinary person]: [ship] lost for N years' (no 3-10-day-old Short with 500+ on 12-20)"
+   },
+   {
+    "title": "A Trail of Flour and Sugar Led an Army Out of Gallipoli in the Dark",
+    "url": "https://youtube.com/shorts/lsNMg5VBEvE",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-20 19:30",
+    "related_video": true
+   },
+   {
+    "title": "Uncle Sam's Pointing Finger Was Copied From This British Lord",
+    "url": "https://youtube.com/shorts/IrQVzYFVltQ",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-20 22:00",
+    "related_video": true
+   },
+   {
+    "title": "He Taught a Rifle to Fire Itself. Then He Lost His Trigger Finger",
+    "url": "https://youtube.com/shorts/Hm209HizvsY",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-21 00:30",
+    "related_video": true
+   }
+  ],
+  "pending": [],
+  "copied_formula": "cricket Short of 12-19 (756 views in ~6 h) -> 'They Landed the Same Soldiers...'; standalone = analyst rule 3 (no 3-10-day winner with 500+)",
+  "research_next": "agent/research/lady-be-good-1943.md"
  }
 ]
