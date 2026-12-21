@@ -649,6 +649,62 @@ function raft(it, t, lt) {   // rubber dinghy (default) or Carley life raft (car
   return `<g transform="translate(${x},${y}) scale(${(it.flip ? -1 : 1) * s},${s})">${oars}${ppl}${boat}</g>`;
 }
 
+function balsa(it, t, lt) {   // 1947 Kon-Tiki balsa raft, side view, bow left: 9-log bundle, bamboo cabin with leaf roof, A-frame mast, square sail with the bearded Kon-Tiki face, steering oar at the stern.
+  // sail: false; face: false; wreck: true (roof crushed, mast broken, sail down); roll (deg amplitude); tilt; dx/dxDur; lamp: true (oil lamp on the cabin)
+  const s = it.s || 1, st = it.roll ?? 1.5, x = (it.x || 640) + (it.dx || 0) * ease(clamp(lt / (it.dxDur || 6))), y = (it.y || 600) + Math.sin(t * 1.6 + (it.x || 0)) * 6;
+  const rot = (it.tilt || 0) + Math.sin(t * 1.2) * st;
+  const L = (x0, x1, y0, h, c) => `<rect x="${x0}" y="${y0}" width="${x1 - x0}" height="${h}" rx="${h / 2}" fill="${c}" stroke="${K}" stroke-width="${SW}"/>`;
+  let o = '';
+  // steering oar (behind the logs)
+  o += `<path d="M230 -150 L430 40" stroke="#6b4a2a" stroke-width="13" stroke-linecap="round"/><path d="M230 -150 L430 40" stroke="${K}" stroke-width="3" fill="none" opacity=".4"/><path d="M392 6 L470 46 L446 82 L372 40Z" fill="#a8763e" stroke="${K}" stroke-width="${SW}"/>`;
+  o += `<path d="M206 -170 L262 -130" stroke="#5a3a22" stroke-width="10"/>`;
+  // logs: back, middle, front
+  o += L(-280, 280, -58, 30, '#b8925a') + L(-300, 300, -44, 34, '#c9a46a') + L(-318, 312, -28, 40, '#d8b47a');
+  o += [[-318, -8, 20], [-300, -27, 17], [-280, -43, 15]].map(([cx, cy, r]) => `<circle cx="${cx + r}" cy="${cy}" r="${r}" fill="#e8cf9a" stroke="${K}" stroke-width="3"/><circle cx="${cx + r}" cy="${cy}" r="${r * .45}" fill="none" stroke="#b8925a" stroke-width="3"/>`).join('');
+  o += [-200, -60, 80, 220].map(xx => `<path d="M${xx} -58 L${xx + 6} 12" stroke="#8a6a3a" stroke-width="5"/>`).join('');   // rope lashings
+  // bamboo deck strip
+  o += `<path d="M-270 -60 L270 -60" stroke="#e2c98a" stroke-width="7"/><path d="M-270 -60 L270 -60" stroke="${K}" stroke-width="2" opacity=".5"/>`;
+  if (!it.wreck) {
+    // cabin
+    o += `<rect x="-30" y="-160" width="210" height="100" fill="#c9a65a" stroke="${K}" stroke-width="${SW}"/>` + Array.from({ length: 9 }, (_, i) => `<path d="M${-8 + i * 23} -158 L${-8 + i * 23} -62" stroke="#9a7a3a" stroke-width="4"/>`).join('');
+    o += `<rect x="40" y="-130" width="56" height="70" fill="#3a2a1c" stroke="${K}" stroke-width="4"/>`;
+    o += `<path d="M-56 -150 L75 -214 L206 -150Z" fill="#8f9a52" stroke="${K}" stroke-width="${SW}"/>` + [-30, 10, 50, 90, 130, 170].map(xx => `<path d="M${xx} ${-150 - (xx < 75 ? (xx + 56) * .45 : (206 - xx) * .45)} L${xx - 6} -146" stroke="#6f7a3a" stroke-width="4"/>`).join('');
+    if (it.lamp) o += `<g transform="translate(196,-150)"><path d="M0 0 L0 -26" stroke="${K}" stroke-width="3"/><rect x="-10" y="0" width="20" height="26" rx="5" fill="#ffd86a" stroke="${K}" stroke-width="3"/><circle cx="0" cy="13" r="${26 + Math.sin(t * 7) * 3}" fill="#ffd86a" opacity=".25"/></g>`;
+    // A-frame mast + yard
+    o += `<path d="M-170 -60 L-110 -470 L-50 -60" fill="none" stroke="#7a5232" stroke-width="16" stroke-linejoin="round"/><path d="M-170 -60 L-110 -470 L-50 -60" fill="none" stroke="${K}" stroke-width="3" opacity=".5"/><path d="M-158 -140 L-62 -140" stroke="#7a5232" stroke-width="9"/>`;
+    o += `<path d="M-110 -470 L-330 -200 M-110 -470 L240 -160" stroke="#8a6a44" stroke-width="3"/>`;
+    if (it.sail !== false) {
+      const b = Math.sin(t * 1.3) * 6;
+      o += `<path d="M-280 -430 L60 -430" stroke="#c9a46a" stroke-width="12" stroke-linecap="round"/>`;
+      o += `<path d="M-270 -424 L50 -424 Q${66 + b} -310 46 -190 L-266 -190 Q${-250 + b} -310 -270 -424Z" fill="#efe4c8" stroke="${K}" stroke-width="${SW}"/>`;
+      if (it.face !== false) {
+        const fx = -112, fy = -306;
+        o += `<g transform="translate(${fx},${fy})" stroke="#b8322a" stroke-width="7" fill="none" stroke-linecap="round">`
+          + Array.from({ length: 11 }, (_, i) => { const a = Math.PI * (1.1 + i * .08); return `<path d="M${Math.cos(a) * 62} ${Math.sin(a) * 62} L${Math.cos(a) * 92} ${Math.sin(a) * 92}"/>`; }).join('')
+          + `<circle r="56"/><path d="M-28 -12 Q-18 -22 -8 -12 M8 -12 Q18 -22 28 -12"/><circle cx="-18" cy="-6" r="5" fill="#b8322a"/><circle cx="18" cy="-6" r="5" fill="#b8322a"/><path d="M0 -4 L-6 16 L6 16"/><path d="M-20 28 Q0 38 20 28"/>`
+          + `<path d="M-46 30 Q-40 86 0 100 Q40 86 46 30"/><path d="M-22 48 L-18 84 M0 50 L0 94 M22 48 L18 84"/></g>`;
+      }
+    }
+  } else {
+    o += `<path d="M-40 -60 L10 -110 L120 -96 L200 -60Z" fill="#c9a65a" stroke="${K}" stroke-width="${SW}"/><path d="M-60 -64 L40 -130 L190 -112 L230 -66Z" fill="#8f9a52" stroke="${K}" stroke-width="${SW}" opacity=".95"/>`;
+    o += `<path d="M-170 -60 L-130 -250 M-50 -60 L-120 -240" stroke="#7a5232" stroke-width="16" stroke-linecap="round"/><path d="M-120 -245 L40 -170" stroke="#7a5232" stroke-width="14" stroke-linecap="round"/>`;
+    o += `<path d="M-60 -170 Q0 -110 80 -140 Q140 -100 200 -120 L190 -66 L-40 -66Z" fill="#efe4c8" stroke="${K}" stroke-width="${SW}"/>`;
+  }
+  return `<g transform="translate(${x},${y}) rotate(${rot}) scale(${(it.flip ? -1 : 1) * s},${s})">${o}</g>`;
+}
+function wshark(it, t, lt) {   // whale shark, side view, head left: broad flat head, white spots, pale stripes; dx/dxDur swim; under: true = semi-transparent (seen through the water)
+  const s = it.s || 1, x = (it.x || 640) + (it.dx || 0) * ease(clamp(lt / (it.dxDur || 8))), y = (it.y || 560) + Math.sin(t * .9) * 8, w = Math.sin(t * 2.2) * 14;
+  const sp = Array.from({ length: 34 }, (_, i) => { const px = -230 + rnd(i + 7) * 480, py = -50 + rnd(i + 19) * 70; return `<circle cx="${px}" cy="${py}" r="${5 + rnd(i) * 4}" fill="#e8eef0"/>`; }).join('');
+  const o = `<path d="M260 -6 L360 ${-90 + w} L330 ${-4 + w * .3} L370 ${70 + w} L258 16Z" fill="#4a6478" stroke="${K}" stroke-width="${SW}"/>`
+    + `<path d="M-330 -6 Q-330 -70 -220 -78 Q0 -96 180 -50 Q262 -26 270 4 Q200 60 0 60 Q-200 64 -300 40 Q-336 26 -330 -6Z" fill="#4a6478" stroke="${K}" stroke-width="${SW}"/>`
+    + `<path d="M-330 10 Q-200 40 0 44 Q160 40 262 8 Q200 60 0 60 Q-200 64 -300 40Z" fill="#d8e0e4" stroke="${K}" stroke-width="3"/>` + sp
+    + `<path d="M-60 -88 L0 -170 L50 -78Z" fill="#4a6478" stroke="${K}" stroke-width="${SW}"/><path d="M-140 30 L-80 100 L-60 34Z" fill="#4a6478" stroke="${K}" stroke-width="${SW}"/>`
+    + `<path d="M-334 2 L-250 4" stroke="${K}" stroke-width="6" stroke-linecap="round"/><circle cx="-268" cy="-24" r="7" fill="${K}"/>`
+    + [-215, -200, -185].map(gx => `<path d="M${gx} -30 Q${gx - 8} 0 ${gx} 26" stroke="${K}" stroke-width="3" fill="none"/>`).join('')
+    + (it.pilot ? [[-400, -20], [-440, 20], [-380, 40]].map(([px, py], i) => `<g transform="translate(${px + Math.sin(t * 3 + i) * 8},${py})"><path d="M-22 0 Q0 -14 22 0 Q0 14 -22 0Z" fill="#e8c14a" stroke="${K}" stroke-width="3"/><path d="M-8 -10 L-8 10 M4 -11 L4 11" stroke="${K}" stroke-width="3"/><path d="M22 0 L34 -10 L34 10Z" fill="#e8c14a" stroke="${K}" stroke-width="3"/></g>`).join('') : '');
+  return `<g opacity="${it.under ? .78 : 1}" transform="translate(${x},${y}) scale(${(it.flip ? -1 : 1) * s},${s})">${o}</g>`;
+}
+
 // ---------- backgrounds ----------
 function waves(t, y0, storm, col, n = 8) {
   const amp = 4 + storm * 9;
@@ -1288,6 +1344,8 @@ function items(v, t, lt) {
       case 'msub': return msub(it, t, ilt);
       case 'uboat': return uboat(it, t, ilt);
       case 'raft': return raft(it, t, ilt);
+      case 'balsa': return balsa(it, t, ilt);
+      case 'wshark': return wshark(it, t, ilt);
       case 'oilfire': return oilfire(it, t, ilt);
       case 'plane': return plane(it, t, ilt, st);
       case 'compass': { const x = it.x || 640, y = it.y || 360, s2 = it.s || 1, a = it.dead ? (40 * Math.sin(t * 1.7) + 90 * Math.sin(t * .6) + 20 * Math.sin(t * 5.3)) : (it.a || 0);
