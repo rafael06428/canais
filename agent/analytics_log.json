@@ -221,5 +221,124 @@
   ],
   "_top_cols": "title, views, stayed_to_watch_pct",
   "note": "analyst 2026-12-13 (YWTP part of the undelivered patch in Claude project claude/analista/2026-12-13-commit.patch.txt, applied by the daily agent 2026-12-14)"
+ },
+ {
+  "week_ending": "2026-12-19",
+  "period": "2026-12-13..2026-12-19",
+  "channel": {
+   "views": 1297,
+   "watch_hours": 3.8,
+   "subs_gained": 0,
+   "subs_total": 13,
+   "impressions": 2554,
+   "ctr_pct": 1.0,
+   "shorts_stayed_to_watch_pct": 14.2,
+   "avg_pct_viewed": 70.2,
+   "views_28d": 17312,
+   "subs_28d": 10,
+   "traffic_pct": {
+    "shorts_feed": 90.6,
+    "yt_search": 7.1,
+    "browse": 1.0,
+    "suggested": 0.5
+   },
+   "daily_views": {
+    "12-13": 259,
+    "12-14": 227,
+    "12-15": 178,
+    "12-16": 60,
+    "12-17": 51,
+    "12-18": 44,
+    "12-19": 478
+   },
+   "monetization_to_12_15": {
+    "subs": 13,
+    "long_form_hours_365d": 7,
+    "qualified_shorts_views_90d": 4000
+   }
+  },
+  "top_shorts": [
+   [
+    "2 Old Tins Kept This Rifle Firing After Every Soldier Had Left",
+    326,
+    4.6
+   ],
+   [
+    "She Wrote to the US President to Find Her Lost Husband",
+    71,
+    20.8
+   ],
+   [
+    "You Wait 6 Days at a Food Depot. Captain Scott Is 70 Miles Away",
+    69,
+    12.2
+   ],
+   [
+    "Your Treasure Ship Hits a Reef at Dawn. Swim, or Hold the Mast?",
+    67,
+    29.2
+   ],
+   [
+    "Found After 363 Years Off Key West: A Reef Made of Silver Bars",
+    62,
+    21.5
+   ]
+  ],
+  "best_stay_rate": [
+   [
+    "Ben Franklin Asked Why the Mail Ships Were 2 Weeks Late",
+    51,
+    36.4
+   ],
+   [
+    "Found Because of a Flat Tire: A 40-Foot T. Rex",
+    17,
+    31.6
+   ],
+   [
+    "Your Treasure Ship Hits a Reef at Dawn",
+    67,
+    29.2
+   ]
+  ],
+  "bottom_shorts_48h_plus": [
+   [
+    "You Have 6 Days of Food to Cross the Sierra Nevada in Winter, 1846",
+    4
+   ],
+   [
+    "Found in an 8-Year-Old's Dress: The Doll That Survived the Donner Party",
+    3
+   ],
+   [
+    "Rescuers Can Carry Out 23 People. You're Starving.",
+    0
+   ]
+  ],
+  "longs_week": {
+   "South Pole 1911": [
+    5,
+    537,
+    0.7
+   ],
+   "USS Cyclops 1918": [
+    2,
+    161,
+    0.0
+   ],
+   "Gallipoli 1915": [
+    4,
+    null,
+    null
+   ],
+   "Donner Party 1846": [
+    1,
+    null,
+    null
+   ]
+  },
+  "after_week_note": "20 Dec (Gallipoli Shorts day): 'They Played Cricket Under Shellfire to Hide 36,000 Men' 935 views, 'Found in an Empty Trench: Dinner for 4' 136 (Studio list, 20 Dec night)",
+  "_top_cols": "title, views, stayed_to_watch_pct; longs: views, impressions, ctr",
+  "note": "analyst 2026-12-20 (YWTP part of the undelivered patch, applied by the daily agent 2026-12-21)"
  }
 ]
