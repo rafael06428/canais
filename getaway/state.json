@@ -1,5 +1,5 @@
 {
- "last_long": "2026-12-20",
+ "last_long": "2026-12-21",
  "keep_media": [],
  "videos": [
   {
@@ -972,6 +972,51 @@
    "title": "POV: You Hit Logs Under Oak Island #Shorts",
    "url": "https://youtube.com/shorts/OaTW8VGiSTQ",
    "publish_at": "2026-12-21 12:00",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "voynich-manuscript",
+   "kind": "long",
+   "title": "Voynich Manuscript: Its Best Codebreaker Hid His Answer in Code",
+   "url": "https://youtu.be/iruJw6MsFh8",
+   "publish_at": "2026-12-21 15:00",
+   "thumb_ok": true
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "voynich-manuscript",
+   "kind": "short-native",
+   "title": "Voynich Manuscript Isn't a 1912 Fake. The Vellum Says 1404 #Shorts",
+   "url": "https://youtube.com/shorts/WFX9HoDHosI",
+   "publish_at": "2026-12-21 18:00",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "voynich-manuscript",
+   "kind": "cut",
+   "title": "Voynich Manuscript: \"An Artificial or Universal Language\" #Shorts",
+   "url": "https://youtube.com/shorts/hqBU2Uv2pQk",
+   "publish_at": "2026-12-21 21:00",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "voynich-manuscript",
+   "kind": "short-native",
+   "title": "Voynich Manuscript: 5 Facts That Sound Made Up #Shorts",
+   "url": "https://youtube.com/shorts/hYSKBYnIiJY",
+   "publish_at": "2026-12-22 09:00",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "voynich-manuscript",
+   "kind": "short-native",
+   "title": "POV: Voynich Manuscript, 1912. You Turn the First Page #Shorts",
+   "url": "https://youtube.com/shorts/KCLWJ0exSZs",
+   "publish_at": "2026-12-22 12:00",
    "style": "motion"
   }
  ]

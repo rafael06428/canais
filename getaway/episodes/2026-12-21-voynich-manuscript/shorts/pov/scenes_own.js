@@ -1,0 +1,18 @@
+// 0 hook: you open it
+scene(TX('h0', 70, 215, 90, 'POV:', 'color:#9dbccd') + TX('h1', 70, 320, 110, 'You open the<br>' + OR('Voynich manuscript')) + ICO('h2', 310, 590, I.vpage(440, 'h2', { seed: 7 })),
+  (t, w, s) => { hook(['h0', 'h1', 'h2'], t, 'h1'); sway('h2', t, 2, 1.6); sfx('hx', { t: .2, fx: 'thump' }); });
+// 1 1912 Jesuit college
+scene(YR('a0', 70, 215, '1912', '#ff6b3d', 140) + LBL('a1', 70, 380, 'A JESUIT COLLEGE NEAR ROME', 40) + ICO('a2', 70, 470, `<svg width="560" height="480" viewBox="0 0 440 380"><path d="M20 120 L220 30 L420 120Z" fill="#5d7486" stroke="#e6f1f6" stroke-width="6"/><rect x="40" y="120" width="360" height="240" fill="#c9b48a" stroke="#e6f1f6" stroke-width="6"/>${[0, 1, 2, 3].map(i => `<path d="M${70 + i * 84} 340 V220 Q${100 + i * 84} 180 ${130 + i * 84} 220 V340Z" fill="#3a2a18"/>`).join('')}</svg>`) + [...Array(12)].map((_, i) => `<div class="abs" id="a3${i}" style="left:${660 + (i % 4) * 90}px;top:${520 + Math.floor(i / 4) * 140}px;width:72px;height:110px;border-radius:6px;background:${i === 6 ? '#ff6b3d' : '#c9b48a'};border:4px solid #5a4a30"></div>`).join('') + CHIPR('a4', 70, 1040, 'You: a bookseller', '#7fd6ff', 70),
+  (t, w, s) => { pop('a0', t, s + .02, .3, 20); pop('a1', t, w('jesuit') - .2, .3, 10); pop('a2', t, w('college') - .3, .35, 40); for (let i = 0; i < 12; i++) pop('a3' + i, t, w('batch') - .2 + i * .06, .2, 30); pop('a4', t, w('bookseller') - .2, .3, 20); });
+// 2 small, calfskin, plants
+scene(ICO('b0', 70, 230, I.book(300)) + ROW('b1', 'Small', 430, 260, false, 80) + ROW('b2', 'Calfskin', 430, 380, false, 80) + ICO('b3', 300, 560, I.plantc(480, 17, 'b3p')) + LBL('b4', 70, 1120, "PLANTS YOU'VE NEVER SEEN", 40),
+  (t, w, s) => { pop('b0', t, s + .05, .35, 40); tk('b1', t, w('small')); tk('b2', t, w('calfskin')); pop('b3', t, w('plants') - .3, .35, 60); sway('b3', t, 2); pop('b4', t, w('never') - .1, .3, 10); });
+// 3 writing you can't read
+scene(ICO('c0', 70, 230, `<svg width="940" height="520" viewBox="0 0 940 520"><rect x="4" y="4" width="932" height="512" rx="10" fill="#e9dcb6" stroke="#a8915f" stroke-width="6"/>${[0, 1, 2, 3, 4, 5].map(r => GLINE(40, 90 + r * 76, 860, 26, 500 + r, '#4a3420', 4, 'c0l' + r)).join('')}</svg>`) + ST('c1', 70, 830, "Can't read one word", 92) + CHIPR('c2', 70, 1040, 'Nobody can', '#ff6b3d', 70),
+  (t, w, s) => { pop('c0', t, s + .02, .35, 30); for (let i = 0; i < 6; i++) op('c0l' + i, p(t, w('line') - .2 + i * .2, .2)); stp('c1', t, w('read') - .1, -3); pop('c2', t, w('nobody') - .1, .3, 20); });
+// 4 the letter, emperor, 600 ducats
+scene(ICO('d0', 70, 230, I.letter(440, 'd0')) + ICO('d1', 600, 260, I.crown(380)) + BIGN('d2', 70, 820, 'GOLD DUCATS, IT SAYS', '#e2bd4e', 150, 680) + [...Array(3)].map((_, i) => ICO('d3' + i, 780 + (i % 2) * 70, 800 + i * 110, I.ducat(120))).join(''),
+  (t, w, s) => { pop('d0', t, s + .05, .35, 40); for (let i = 0; i < 11; i++) op('d0l' + i, p(t, s + .2 + i * .1, .15)); pop('d1', t, w('emperor') - .3, .35, 40); pop('d2', t, w('six') - .3, .3, 30); cnt('d2n', t, w('six') - .2, .8, 0, 600); for (let i = 0; i < 3; i++) pop('d3' + i, t, w('gold') + i * .1, .25, -80); });
+// 5 your name
+scene(ICO('e0', 70, 260, I.book(360)) + TX('e1', 500, 300, 96, 'A century') + TX('e2', 500, 410, 96, 'later...') + ST('e3', 500, 560, 'Still unread', 80) + TX('e4', 70, 860, 110, 'It carries') + TX('e5', 70, 990, 130, OR('your name')),
+  (t, w, s) => { pop('e0', t, s + .05, .35, 40); glt('e1', t, w('century') - .3); glt('e2', t, w('later') - .2); stp('e3', t, w('either') - .2, -4); glt('e4', t, w('carries') - .3); glt('e5', t, w('name') - .3); });

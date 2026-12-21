@@ -228,6 +228,27 @@
    "kind": "crime",
    "angle": "a JCB digger, a speedboat on the Thames and a police sting waiting inside; the gang was convicted in 2002; name only the convicted",
    "note": "Analyst 2026-12-13 (project doc, not delivered to repo). Added by agent 2026-12-17."
+  },
+  {
+   "slug": "joyita-1955",
+   "topic": "The MV Joyita ghost ship (South Pacific, 1955)",
+   "kind": "mystery",
+   "angle": "found drifting and half-flooded with all 25 people gone, lifeboats missing; what the inquiry found (a corroded pipe, broken radio) and what is still unknown; no accusations",
+   "note": "Analyst 2026-12-20: ghost ships are the channel's best topic (Mary Celeste POV 177 views this week, Carroll A. Deering Shorts 25 and 23). Added by agent 2026-12-21."
+  },
+  {
+   "slug": "somerton-man",
+   "topic": "The Somerton Man / 'Tamam Shud' case (Adelaide, 1948)",
+   "kind": "mystery",
+   "angle": "the torn 'Tamam Shud' scrap, the code in a book, identified by DNA in 2022 as Carl 'Charles' Webb; what is now known and what is still not (how he died); no graphic detail",
+   "note": "Analyst 2026-12-20: famous mystery with a real twist ending (DNA 2022). Added by agent 2026-12-21."
+  },
+  {
+   "slug": "max-headroom-1987",
+   "topic": "The Max Headroom broadcast signal intrusion (Chicago, 22 November 1987)",
+   "kind": "mystery",
+   "angle": "a masked figure hijacked two TV stations' signals; the FCC and FBI never identified anyone; never name a suspect",
+   "note": "Analyst 2026-12-20: unsolved, no violence, strange visual hook. Added by agent 2026-12-21."
   }
  ]
 }

@@ -1,0 +1,1 @@
+E=/home/claude/canais/getaway/episodes; { sed -n 1,278p $E/2026-12-17-flight-19-1945/index.html | sed 's#CASE FILE · ATLANTIC · 5 DEC 1945#CASE FILE · BEINECKE MS 408 · c.1404-1438#'; cat $E/2026-12-19-irish-crown-jewels-1907/icj_icons.js vm_icons.js scenes_long.js; sed -n '/^\/\/ ---- build DOM/,$p' $E/2026-12-17-flight-19-1945/index.html; } > /home/claude/gc/index.html

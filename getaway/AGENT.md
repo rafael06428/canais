@@ -301,3 +301,11 @@ AI line, 3 hashtags (#Shorts #TrueCrime #<Topic>).
   `PIT(w,id,{logs,stone,tree,q,scale})` + `water(id,t,a,d,ft)`, island cross-section `ISX(id,{tun,lens,deep})`, carved slab with INVENTED marks (the published cipher is not copied), brochure, share certificate, chest, drill,
   chimney, boiler, dye flask, ox, salt. The Shorts' captions sit at y 1250: keep stamps/chips bottoms above ~1200. `vw.py` in 4 workers plus the Shorts' voices at once made voicing slow near the end (~5 min).
   Long 8:32 rendered in ~20 min at 2 workers with the 3 Shorts alongside.
+- 2026-12-21 (Voynich manuscript run): all 5 scheduled on the first try by ~9:15 (gcPrep -> screenshot -> gcFinish; next item via Criar > Enviar vídeos at (905,32) then (846,78); after the long and the first
+  Short the "Vídeo programado" dialog stays open: click Fechar at ~(706,535)). Question comment posted and pinned on the Oak Island long at ~8:20, Studio switched back right after. Applied the
+  getaway part of the analyst's undelivered 12-20 patch (insights.md rules + Joyita, Somerton Man, Max Headroom in topics.json). Took Voynich (rule 1: mysteries first). Icons in
+  `episodes/2026-12-21-voynich-manuscript/vm_icons.js`: INVENTED script `GL1/GWORD/GLINE` (not a copy of the real glyphs), herbal page `I.vpage(w,id,{seed})`, seeded `PLANT`, zodiac `I.zod`,
+  pools with simple figures `I.pools`, jars, recipe page with stars, 6-page foldout, letter with seal, ducat, flask, hieroglyph tablet, microscope, magnified letter with ink cracks `I.crack`,
+  punch card, cipher machine `I.purple`, sealed envelope `I.seal`, ruler strip, table + grille card, quills, bifolia. Long 8:10 rendered in ~21 min at 2 workers with the 3 Shorts alongside.
+  **Lesson: `finish.sh` started with plain nohup inside a tool call was killed by the 2-min tool timeout and left a 2:57 long.mp4: run the final ffmpeg with `setsid nohup ... & disown` and check ffprobe duration.**
+  The vpage's plant must leave the top 2 text lines clear (plant s≈400, roots ≤ .5·L), or the drawing covers the script.
