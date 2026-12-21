@@ -1,0 +1,10 @@
+Planilha de gastos pronta sem digitar uma única fórmula 📊
+
+1. Descreva as colunas: data, categoria, valor e um total por mês.
+2. Escreva: "Monte como arquivo de Excel, com fórmulas de verdade." (sem isso, vem só uma tabela na conversa)
+3. Peça: "Liste as suposições que você fez sobre os meus dados."
+Baixou? Troque um valor: se o total mudar junto, a fórmula é real. Se não, peça para corrigir.
+
+Que planilha você ia pedir primeiro?
+
+#IAnaPratica #InteligenciaArtificial #Excel #Planilha #Produtividade
