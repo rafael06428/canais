@@ -567,6 +567,7 @@ In the **built-in browser** (`mcp__remote-devices__Claude_Browser__*`), tab on `
 - Subtitles and the pinned comment were done in a second browser tab (`tabs_create`, then `tabs_select` to front it for real clicks) while the first tab's `finishShort()` waited for YouTube checks (~10 min per video today): it saved ~20 min.
 - Captions check without the Studio page: on the watch page, `ytInitialPlayerResponse.captions.playerCaptionsTracklistRenderer.captionTracks` lists a manual "en" track once the SRT is published.
 - Voice 100 scenes ~22 min; long render (2 workers) + 6 Shorts in parallel ~60 min.
+- Slow-checks day again (Shorts 3-6 took 30-75 min of "Verificação"): the 12-18 recipe worked (upload with `leave_open`, close with X, schedule each draft once the Avisos column shows "—"). Keep the standalone in slot 3/4 even when a later cut finishes checks first. `finishShort()` runs slower in a background tab (timers throttled): front the tab while it waits; re-run it when `__fin` is "timeout".
 
 The thumbnail upload is skipped automatically until the channel is phone-verified. Once it is verified, the custom thumbnail goes up with the long video.
 
