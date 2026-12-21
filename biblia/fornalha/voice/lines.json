@@ -1,0 +1,119 @@
+[
+ {
+  "id": "01",
+  "say": "Três homens, amarrados, foram lançados no fogo. Mas o rei viu quatro, andando soltos no meio das chamas.",
+  "sub": [
+   "3 homens, amarrados, foram lançados no fogo.",
+   "Mas o rei viu 4,",
+   "andando soltos no meio das chamas."
+  ],
+  "gap": 0.5
+ },
+ {
+  "id": "02",
+  "say": "O rei Nabucodonosor fez uma estátua de ouro, de sessenta côvados de altura, e a levantou no campo de Dura.",
+  "sub": [
+   "O rei Nabucodonosor fez uma estátua de ouro,",
+   "de 60 côvados de altura,",
+   "e a levantou no campo de Dura."
+  ],
+  "gap": 1.0
+ },
+ {
+  "id": "03",
+  "say": "E o arauto clamou: Ao som da trombeta, da flauta e da harpa, prostrai-vos e adorai a imagem de ouro.",
+  "sub": [
+   "E o arauto clamou: “Ao som da trombeta,",
+   "da flauta e da harpa,",
+   "prostrai-vos e adorai a imagem de ouro.”"
+  ],
+  "gap": 0.9
+ },
+ {
+  "id": "04",
+  "say": "Quem não se prostrar será lançado, na mesma hora, dentro da fornalha de fogo ardente.",
+  "sub": [
+   "“Quem não se prostrar será lançado, na mesma hora,",
+   "dentro da fornalha de fogo ardente.”"
+  ],
+  "gap": 0.6
+ },
+ {
+  "id": "05",
+  "say": "A música tocou, e todos os povos se prostraram. Menos três: Sadraque, Mesaque e Abede-Nego.",
+  "sub": [
+   "A música tocou, e todos os povos se prostraram.",
+   "Menos 3:",
+   "Sadraque, Mesaque e Abede-Nego."
+  ],
+  "gap": 1.1
+ },
+ {
+  "id": "06",
+  "say": "O rei, cheio de fúria, mandou trazê-los. E eles responderam: O nosso Deus pode nos livrar.",
+  "sub": [
+   "O rei, cheio de fúria, mandou trazê-los.",
+   "E eles responderam:",
+   "“O nosso Deus pode nos livrar.”"
+  ],
+  "gap": 1.0
+ },
+ {
+  "id": "07",
+  "say": "E, se não, fica sabendo, ó rei: não serviremos os teus deuses, nem adoraremos a estátua de ouro.",
+  "sub": [
+   "“E, se não, fica sabendo, ó rei:",
+   "não serviremos os teus deuses,",
+   "nem adoraremos a estátua de ouro.”"
+  ],
+  "gap": 0.8
+ },
+ {
+  "id": "08",
+  "say": "Então o rei mandou aquecer a fornalha sete vezes mais. E os três, amarrados, foram lançados no fogo.",
+  "sub": [
+   "Então o rei mandou aquecer a fornalha 7 vezes mais.",
+   "E os 3, amarrados, foram lançados no fogo."
+  ],
+  "gap": 1.2
+ },
+ {
+  "id": "09",
+  "say": "Mas o rei se levantou, espantado: Não lançamos três homens amarrados? Eu vejo quatro, soltos, andando no meio do fogo!",
+  "sub": [
+   "Mas o rei se levantou, espantado:",
+   "“Não lançamos 3 homens amarrados?",
+   "Eu vejo 4, soltos, andando no meio do fogo!”"
+  ],
+  "gap": 2.0
+ },
+ {
+  "id": "10",
+  "say": "E o aspecto do quarto é semelhante a um filho dos deuses.",
+  "sub": [
+   "“E o aspecto do 4º",
+   "é semelhante a um filho dos deuses.”"
+  ],
+  "gap": 1.0
+ },
+ {
+  "id": "11",
+  "say": "Eles saíram do fogo. Nem um cabelo foi queimado, nem cheiro de fogo havia neles.",
+  "sub": [
+   "Eles saíram do fogo.",
+   "Nem um cabelo foi queimado,",
+   "nem cheiro de fogo havia neles."
+  ],
+  "gap": 1.6
+ },
+ {
+  "id": "12",
+  "say": "E o rei disse: Bendito seja o Deus de Sadraque, Mesaque e Abede-Nego, que enviou o seu anjo e livrou os seus servos.",
+  "sub": [
+   "E o rei disse: “Bendito seja o Deus",
+   "de Sadraque, Mesaque e Abede-Nego,",
+   "que enviou o seu anjo e livrou os seus servos.”"
+  ],
+  "gap": 1.5
+ }
+]
