@@ -560,6 +560,14 @@ In the **built-in browser** (`mcp__remote-devices__Claude_Browser__*`), tab on `
 - Cuts NOT used from Gallipoli: 3 days of silence, the November storm, the 1 AM fire, Birdwood's storm, men arguing to be last.
 - Next longs: Mon 12-21 Lady Be Good (notes in `agent/research/lady-be-good-1943.md`), Wed 23, Thu 24, Fri 25 (dated queue) = 4, so **Sunday 12-27 becomes a Shorts day**.
 
+**Notes from 2026-12-21 (Kon-Tiki 1947, first item of the analyst's 12-20 queue; the 12-20 analyst patch was undelivered again and applied from the project doc):**
+- The analyst's 12-20 queue order (Kon-Tiki, Glacier Girl, Lady Be Good, Whydah) replaced the Lady Be Good plan of 12-20: Lady Be Good's research notes are still in `agent/research/lady-be-good-1943.md` for later (use its "found in 1958" angle, rule 1).
+- New pieces (engine.js): item `balsa` (Kon-Tiki raft side view, bow left: 9-log bundle, bamboo cabin with leaf roof, A-frame mast, square sail with the bearded red Kon-Tiki face; `sail: false`, `face: false`, `wreck: true` (roof crushed, mast broken), `roll` deg, `tilt`, `lamp`, `dx`/`dxDur`; on bg `sea` put it at y 600 so the front swell is the waterline) and `wshark` (whale shark side view, head left: `under: true` semi-transparent, `pilot: true` pilot fish, `dx`/`dxDur`, `flip`). List the shark BEFORE the raft so it swims under it.
+  Raw helpers in `episodes/2026-12-21-kon-tiki-1947.build.py`: `DECK()` (bamboo raft deck in front of the sea, optional cabin wall), Pacific `MAP(route, dot)`, `LOG`/`LOGS9`, `FLYF` (flying fish), `PAN`, `PARROT`, `COCO`, `CAN`/`CANS`, `PINE`/`PINES`, `SNAKEF`, `FINS()`, `HARP`, `RING` (lifebelt + line), `BAG`, `CRANK` (hand generator), `CANOE(n)`, `HOKU` (Hokule'a), `DNA()`, `BOOK`, `SAILF` (Kon-Tiki face sail), `REEFW` (breaking reef line), `ATOLL`; Chile mine pieces (`NOTE33`, `BIT`, `MINE()`, `RIG`, `TUNA`) in `*-kon-tiki-standalone.py`.
+- Subtitles and the pinned comment were done in a second browser tab (`tabs_create`, then `tabs_select` to front it for real clicks) while the first tab's `finishShort()` waited for YouTube checks (~10 min per video today): it saved ~20 min.
+- Captions check without the Studio page: on the watch page, `ytInitialPlayerResponse.captions.playerCaptionsTracklistRenderer.captionTracks` lists a manual "en" track once the SRT is published.
+- Voice 100 scenes ~22 min; long render (2 workers) + 6 Shorts in parallel ~60 min.
+
 The thumbnail upload is skipped automatically until the channel is phone-verified. Once it is verified, the custom thumbnail goes up with the long video.
 
 ### 5. Wrap up

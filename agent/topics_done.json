@@ -1434,5 +1434,69 @@
   "pending": [],
   "copied_formula": "cricket Short of 12-19 (756 views in ~6 h) -> 'They Landed the Same Soldiers...'; standalone = analyst rule 3 (no 3-10-day winner with 500+)",
   "research_next": "agent/research/lady-be-good-1943.md"
+ },
+ {
+  "date": "2026-12-21",
+  "slug": "kon-tiki-1947",
+  "title": "101 Days on a Raft Across the Pacific, 1947: Would You Have Survived?",
+  "long_url": "https://youtu.be/Oc3Q7mSRHVA",
+  "source": "analyst queue 2026-12-20 (first undated item)",
+  "copied_formula": "analyst 12-20 rule 2/3: '[ordinary object] did [impossible job]' + real note (no 3-10-day Short with 500+)",
+  "shorts": [
+   {
+    "title": "Your Raft Is About to Hit a Coral Reef. Jump, or Hold On?",
+    "url": "https://youtube.com/shorts/sVzpTwe0NEA",
+    "when": "2026-12-21 14:30",
+    "kind": "cut",
+    "style": "cartoon"
+   },
+   {
+    "title": "Your Friend Falls Off a Raft That Can't Turn Around",
+    "url": "https://youtube.com/shorts/wHXcVYiD3wE",
+    "when": "2026-12-21 18:00",
+    "kind": "cut",
+    "style": "cartoon"
+   },
+   {
+    "title": "The Whale Shark That Rubbed Its Back on a Tiny Raft",
+    "url": "https://youtube.com/shorts/7GopjCCqn0M",
+    "when": "2026-12-21 21:30",
+    "kind": "cut",
+    "style": "cartoon"
+   },
+   {
+    "title": "A Note Taped to a Drill Bit Saved 33 Men Trapped 2,300 Feet Down",
+    "url": "https://youtube.com/shorts/dDwOpaneovI",
+    "when": "2026-12-22 01:00",
+    "kind": "standalone",
+    "story": "Chile 33 miners note, 2010",
+    "style": "cartoon"
+   },
+   {
+    "title": "He Radioed the Heavy Water Raid, Then Dove Into the Pacific",
+    "url": "https://youtube.com/shorts/OGIaSzblCZw",
+    "when": "2026-12-22 04:30",
+    "kind": "cut",
+    "style": "cartoon"
+   },
+   {
+    "title": "He Crossed 4,300 Miles of Pacific on 9 Logs to Win an Argument",
+    "url": "https://youtube.com/shorts/FdjPfMgGaaE",
+    "when": "2026-12-22 08:00",
+    "kind": "cut",
+    "style": "cartoon"
+   }
+  ],
+  "unused_cuts": [
+   "flying fish breakfast",
+   "snake mackerel in the sleeping bag",
+   "657 cans of pineapple",
+   "July 2 three waves",
+   "the parrot Lorita",
+   "Angatau 'Good night!'",
+   "LI2B ham radio, all-well message",
+   "2020 DNA twist"
+  ],
+  "pending": []
  }
 ]
