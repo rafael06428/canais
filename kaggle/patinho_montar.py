@@ -13,7 +13,7 @@ for i in range(1, N+1):
     if not os.path.exists(mp3): urllib.request.urlretrieve(f'{RAW}/voz/f{i}.mp3', mp3)
     # corta silêncio do começo e do fim
     sh(f'ffmpeg -y -v error -i {mp3} -af "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse" -ar 48000 -ac 1 {wav}')
-    d = dur(wav); gap = 1.8 if i == N else 0.55
+    d = dur(wav); gap = 2.0 if i == N else 0.85
     segs.append((i, t, d)); t += d + gap
 total = t
 # áudio: falas posicionadas no tempo
@@ -36,7 +36,7 @@ sh(f'ffmpeg -y -v error -f concat -safe 0 -i {M}/lista.txt -c copy {M}/mudo.mp4'
 def ts(x): h = int(x//3600); m = int(x%3600//60); s = x%60; return f'{h}:{m:02d}:{s:05.2f}'
 ass = ['[Script Info]', 'ScriptType: v4.00+', 'PlayResX: 1080', 'PlayResY: 1920', '', '[V4+ Styles]',
        'Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding',
-       'Style: Cap,Anton,92,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,1,0,1,6,2,2,80,80,420,1',
+       'Style: Cap,Anton,108,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,1,0,1,6,2,2,80,80,420,1',
        'Style: Hook,Anton,120,&H0000E1FF,&H0000E1FF,&H00000000,&H64000000,0,0,0,0,100,100,1,0,1,8,3,8,60,60,260,1',
        '', '[Events]', 'Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text']
 ass.append(f'Dialogue: 1,{ts(0)},{ts(3.2)},Hook,,0,0,0,,{st.get("hook","")}')
