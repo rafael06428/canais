@@ -1,0 +1,11 @@
+[
+ {"say": "Essa planilha de gastos ficou pronta sem eu digitar uma única fórmula."},
+ {"say": "Abre o Claude: até no plano grátis, ele cria arquivo de Excel pra baixar.", "gap": 0.3},
+ {"say": "Descreve as colunas: data, categoria, valor, e um total por mês."},
+ {"say": "Detalhe: se você não pedir o arquivo, ele só cola uma tabela na conversa."},
+ {"say": "Então escreve: monte como arquivo de Excel, com fórmulas de verdade.", "gap": 0.3},
+ {"say": "E pede: liste as suposições que você fez sobre os meus dados."},
+ {"say": "Baixou? Troca um valor e confere se o total mudou junto.", "gap": 0.3},
+ {"say": "Mudou? A fórmula é real. Não mudou? Pede pra corrigir."},
+ {"say": "Salva esse vídeo: planilha pronta, sem você digitar uma única fórmula.", "gap": 0.5}
+]
