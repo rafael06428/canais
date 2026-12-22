@@ -1498,5 +1498,73 @@
    "2020 DNA twist"
   ],
   "pending": []
+ },
+ {
+  "date": "2026-12-22",
+  "kind": "shorts_day",
+  "cuts_from": "101 Days on a Raft Across the Pacific, 1947: Would You Have Survived?",
+  "long_url": "https://youtu.be/Oc3Q7mSRHVA",
+  "shorts": [
+   {
+    "title": "You Have 56 Cans of Water and 4,300 Miles of Ocean Ahead",
+    "url": "https://youtube.com/shorts/LzmncD7fHME",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-22 12:00",
+    "related_video": true
+   },
+   {
+    "title": "6 Men Filmed Their Raft Trip on One Small Camera. It Won an Oscar",
+    "url": "https://youtube.com/shorts/I6jc1gzaUG4",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-22 14:30",
+    "related_video": true
+   },
+   {
+    "title": "They Painted 2,300 Ships Like Zebras to Fool U-Boats",
+    "url": "https://youtube.com/shorts/hZeuOQ_Z8W8",
+    "style": "cartoon",
+    "kind": "standalone",
+    "publish_at": "2026-12-22 17:00",
+    "related_video": true,
+    "story": "WWI dazzle camouflage: painter and RNVR officer Norman Wilkinson (1917) painted ships with wild stripes so U-boat officers couldn't judge course and speed; 2,300+ British and 1,256 US ships; effect still debated",
+    "copied_formula": "cricket (1,111) / 2 old tins (611): 'They [absurd everyday action] to [fool/save a huge number]'"
+   },
+   {
+    "title": "Your Radio Is Soaked. Stay Silent 36 Hours, and a Rescue Mission Starts",
+    "url": "https://youtube.com/shorts/sCzR3E6mCMI",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-22 19:30",
+    "related_video": true
+   },
+   {
+    "title": "A Fish Nobody Had Seen Alive Landed Next to His Sleeping Bag",
+    "url": "https://youtube.com/shorts/vHiIM8uy648",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-22 22:00",
+    "related_video": true
+   },
+   {
+    "title": "Heard by a Stranger in California: 6 Men on a Raft in the Middle of the Pacific",
+    "url": "https://youtube.com/shorts/0JQPI3eHLmk",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-23 00:30",
+    "related_video": true
+   }
+  ],
+  "copied_formula": "standalone copies the 12-19/20 Gallipoli winners (cricket 1,111, 2 old tins 611)",
+  "unused_cuts": [
+   "the parrot Lorita",
+   "Angatau 'Good night!'",
+   "2020 DNA twist",
+   "657 cans of pineapple",
+   "July 2 three waves"
+  ],
+  "research_next": "agent/research/christmas-truce-1914.md",
+  "pending": []
  }
 ]

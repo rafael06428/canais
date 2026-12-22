@@ -579,6 +579,9 @@ In the **built-in browser** (`mcp__remote-devices__Claude_Browser__*`), tab on `
   and no `publish_at`) uploads, then a real click on X (948, 76) saves the draft. An `openDraft(title)` helper (click the row's "Editar rascunho", next ×3) +
   `gcSchedule` in the background + 3 screenshots + `finishShort()` scheduled each draft as soon as its Avisos column showed "—" (checks finish in random order;
   fill the earliest free slot, keep the standalone in slot 3). Reading Avisos: switch the Vídeos/Shorts tabs by JS click to refresh the list without losing helpers.
+- Three Shorts stayed at "Verificando…" for 75+ min. What finally worked: open the draft (`openDraft`), `gcSchedule`, then click `#done-button` (Programar) while the checks
+  were still running, with `finishShort()` running (it clicks the warning's Ok): the dialog showed "Vídeo programado" and the list showed Programado (Avisos still "Verificando…").
+  So on a slow-checks day, after ~15 min just schedule each draft this way instead of waiting. The JS tab switch does NOT refresh the Avisos column: reload the page in another tab.
 - A second tab (`tabs_create`) needs upload.js + helpers pasted again (CSP blocks eval, and localStorage can't carry functions). Front the tab whose `finishShort()` is waiting.
 - Related video: the picker lists only public videos, so the long stayed at row 2, tile 2 (316, 440 in a 1024x768 frame) on every Short; the box is at (850, 422) after JS scrollIntoView.
 - Shorts list (12-22): "They Played Cricket Under Shellfire..." 1,111 and "2 Old Tins Kept This Rifle Firing..." 611 (3 days old) = the only 500+ winners; the standalone copied
