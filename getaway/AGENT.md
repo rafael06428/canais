@@ -309,3 +309,11 @@ AI line, 3 hashtags (#Shorts #TrueCrime #<Topic>).
   punch card, cipher machine `I.purple`, sealed envelope `I.seal`, ruler strip, table + grille card, quills, bifolia. Long 8:10 rendered in ~21 min at 2 workers with the 3 Shorts alongside.
   **Lesson: `finish.sh` started with plain nohup inside a tool call was killed by the 2-min tool timeout and left a 2:57 long.mp4: run the final ffmpeg with `setsid nohup ... & disown` and check ffprobe duration.**
   The vpage's plant must leave the top 2 text lines clear (plant s≈400, roots ≤ .5·L), or the drawing covers the script.
+- 2026-12-22 (MV Joyita run): all 5 scheduled on the first try by ~9:10 (gcPrep -> screenshot -> gcFinish; next item via Criar > Enviar vídeos at (905,32) then the "Enviar vídeos" ref; the
+  Studio list showed right after each item, no dialog to close). Question comment posted and pinned on the Voynich long at ~8:35 (it had 0 views after 17 h), Studio switched back right after.
+  Took the Joyita (rule 1: mysteries first). Icons in `episodes/2026-12-22-joyita-1955/jy_icons.js`: side-view motor vessel `I.joy(w,{wreck,awning,lights,navy,id})` (awning group id+'aw',
+  lit windows id+'l1/3/5'), cork block + `corkDots`, corroded pipe with drips `I.pipe(w,id)` (id+'d0..2'), Carley raft with people, doctor's bag (open/closed), stethoscope, scalpel,
+  bandage roll, clock stopped at 10:25, radio dial `I.dial(w,id)` (digits id+'t', LED id+'led'), Sunderland flying boat, drum, medbox, timber, food sack, engine, mattress, gear, pump,
+  light switch, moon, book, life jacket, submarine, knife, memorial stone, atoll; backgrounds `NIGHTBG()`, `DECK()`; Pacific map `PMAP()`/vertical `PMV()` from world-atlas 10m.
+  **Map lesson: with `geoMercator().rotate([176,0])` (antimeridian) one country path came out as the whole frame (`M-60,-60L1980,-60...`) and painted every map land-coloured: filter paths
+  that start with the clip rectangle (`mapgen/map_gen.mjs`).** Long 8:08 rendered in ~35 min at 2 workers while the 3 Shorts voiced and rendered alongside.

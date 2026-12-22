@@ -1,0 +1,12 @@
+const op = (id, v) => { $(id).style.opacity = v; };
+const hook = (ids, t, main) => { ids.forEach(i => { $(i).style.opacity = 1; $(i).style.transform = ''; }); const k = .85 + .15 * eo(p(t, 0, .35)); $(main).style.transform = `scale(${k})`; $(main).style.transformOrigin = '0 0'; rgb(main, t < .3 ? 10 : 0); };
+const sway = (id, t, amp = 2, f = 1.1) => { $(id).style.transform += ` rotate(${Math.sin(t * f) * amp}deg)`; };
+const YR = (id, x, y, txt, col = '#ff6b3d', fs = 120) => `<div class="abs anton" id="${id}" style="left:${x}px;top:${y}px;font-size:${fs}px;color:${col};line-height:1">${txt}</div>`;
+const SVGV = (inner, ex = '') => `<svg class="abs" style="left:0;top:0;${ex}" width="1080" height="1920">${inner}</svg>`;
+const SEAV = (id, y0 = 900, n = 4) => SVGV(WAVES(id, y0, n, 1080, 55, '#0c3550', 1240));
+const ROTI = (id, deg) => { $(id).style.transform += ` rotate(${deg}deg)`; };
+const PV = PCV.pts;
+const PMV = (q, inner = '') => SVGV(`<rect x="0" y="180" width="1080" height="1060" fill="${SEAD}"/>` + PCV.d.map(d => `<path d="${d}" fill="${LANDD}" stroke="#5d8aa3" stroke-width="3"/>`).join('') + [PV.fakaofo, PV.nukunonu, PV.atafu].map(pt => `<circle cx="${pt[0]}" cy="${pt[1]}" r="14" fill="none" stroke="${SANDC}" stroke-width="5"/>`).join('') + inner);
+const RTV_PLAN = `M${PV.apia} Q${PV.apia[0] + 40} ${(PV.apia[1] + PV.fakaofo[1]) / 2} ${PV.fakaofo}`;
+const RTV_DRIFT = `M${PV.lost} Q${PV.lost[0] - 200} ${PV.lost[1] + 300} ${(PV.lost[0] + PV.found[0]) / 2} ${(PV.lost[1] + PV.found[1]) / 2 + 120} T${PV.found}`;
+const CORKX = (w = 940) => `<svg width="${w}" height="${w * .6}" viewBox="0 0 800 480"><path d="M40 30 H760 L700 400 Q400 470 100 400 Z" fill="${CORK}" stroke="#e6f1f6" stroke-width="6"/>${corkDots(60, 40, 680, 400, 140, 3)}<path d="M100 34 H700 L652 352 Q400 410 148 352 Z" fill="#0d2233"/><text x="400" y="210" text-anchor="middle" font-family="Anton" font-size="60" fill="#7fd6ff">HOLD</text><text x="400" y="428" text-anchor="middle" font-family="Anton" font-size="32" fill="#06131f">CORK</text></svg>`;
