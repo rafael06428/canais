@@ -23,5 +23,6 @@ Publicados:
 - 2026-12-19 Jesus anda sobre as águas (Mateus 14), 54 planos, passos de folha de ouro na água: https://youtu.be/f_lv8HR6pzI · Short https://youtube.com/shorts/OK8h5JxuggI (18:00)
 - 2026-12-20 As muralhas de Jericó (Josué 6), 55 planos, mapa visto de cima com 13 anéis de ouro, muro que cai pedra por pedra: https://youtu.be/ltccvIaluDk · Short https://youtube.com/shorts/DUDtnptdX1I (18:00)
 - 2026-12-21 A fornalha ardente (Daniel 3), 45 planos, fornalha aberta com o fogo em folha de ouro, o quarto homem pintado em camadas: https://youtu.be/AKhxuCYe5rc · Short https://youtube.com/shorts/a4lppoe7BCk (18:00)
+- 2026-12-22 O filho pródigo (Lucas 15:11–24), 41 planos, uma estrada em narração contínua, moedas da herança e o anel de ouro, o abraço acende as flores de ouro: https://youtu.be/NSMbVqLr3SM · Short https://youtube.com/shorts/D0crmGUD3vE (18:00)
 
 Agente: tarefa agendada "Escrituras Iluminadas: 3 histórias por semana" (todo dia 10:29), instruções em biblia/AGENT.md.

@@ -1,0 +1,112 @@
+[
+ {
+  "id": "01",
+  "say": "Ele ainda estava longe, quando o pai o viu. E o pai correu.",
+  "sub": [
+   "Ele ainda estava longe, quando o pai o viu.",
+   "E o pai correu."
+  ],
+  "gap": 0.5
+ },
+ {
+  "id": "02",
+  "say": "Um homem tinha dois filhos. E o mais moço disse: Pai, dá-me a parte dos bens que me pertence.",
+  "sub": [
+   "Um homem tinha 2 filhos.",
+   "E o mais moço disse:",
+   "“Pai, dá-me a parte dos bens que me pertence.”"
+  ],
+  "gap": 1.2
+ },
+ {
+  "id": "03",
+  "say": "O pai repartiu os bens. Poucos dias depois, o filho juntou tudo e partiu para uma terra distante.",
+  "sub": [
+   "O pai repartiu os bens.",
+   "Poucos dias depois, o filho juntou tudo",
+   "e partiu para uma terra distante."
+  ],
+  "gap": 0.8
+ },
+ {
+  "id": "04",
+  "say": "E ali desperdiçou todos os seus bens, vivendo dissolutamente.",
+  "sub": [
+   "E ali desperdiçou todos os seus bens,",
+   "vivendo dissolutamente."
+  ],
+  "gap": 0.7
+ },
+ {
+  "id": "05",
+  "say": "Depois de gastar tudo, houve uma grande fome naquela terra, e ele começou a passar necessidade.",
+  "sub": [
+   "Depois de gastar tudo,",
+   "houve uma grande fome naquela terra,",
+   "e ele começou a passar necessidade."
+  ],
+  "gap": 1.0
+ },
+ {
+  "id": "06",
+  "say": "Foi mandado ao campo, guardar porcos. E desejava encher o estômago com as alfarrobas que os porcos comiam. Mas ninguém lhe dava.",
+  "sub": [
+   "Foi mandado ao campo, guardar porcos.",
+   "E desejava encher o estômago",
+   "com as alfarrobas que os porcos comiam.",
+   "Mas ninguém lhe dava."
+  ],
+  "gap": 0.9
+ },
+ {
+  "id": "07",
+  "say": "Então, caindo em si, disse: Quantos empregados de meu pai têm pão com fartura, e eu aqui morro de fome!",
+  "sub": [
+   "Então, caindo em si, disse:",
+   "“Quantos empregados de meu pai têm pão com fartura,",
+   "e eu aqui morro de fome!”"
+  ],
+  "gap": 1.4
+ },
+ {
+  "id": "08",
+  "say": "Vou me levantar, irei ao meu pai, e lhe direi: Pai, pequei contra o céu e diante de ti. Já não sou digno de ser chamado teu filho.",
+  "sub": [
+   "“Vou me levantar, irei ao meu pai, e lhe direi:",
+   "Pai, pequei contra o céu e diante de ti.",
+   "Já não sou digno de ser chamado teu filho.”"
+  ],
+  "gap": 0.8
+ },
+ {
+  "id": "09",
+  "say": "E levantou-se, e foi. Ainda estava longe, quando o pai o viu, e encheu-se de compaixão. Correu, lançou-se ao seu pescoço, e o beijou.",
+  "sub": [
+   "E levantou-se, e foi.",
+   "Ainda estava longe, quando o pai o viu,",
+   "e encheu-se de compaixão.",
+   "Correu, lançou-se ao seu pescoço, e o beijou."
+  ],
+  "gap": 1.8
+ },
+ {
+  "id": "10",
+  "say": "E o pai disse aos servos: Trazei depressa a melhor roupa, e vesti-o. Ponde-lhe um anel no dedo, e sandálias nos pés. Façamos festa!",
+  "sub": [
+   "E o pai disse aos servos:",
+   "“Trazei depressa a melhor roupa, e vesti-o.",
+   "Ponde-lhe um anel no dedo, e sandálias nos pés.",
+   "Façamos festa!”"
+  ],
+  "gap": 2.0
+ },
+ {
+  "id": "11",
+  "say": "Porque este meu filho estava morto, e reviveu. Estava perdido, e foi achado.",
+  "sub": [
+   "“Porque este meu filho estava morto, e reviveu.",
+   "Estava perdido, e foi achado.”"
+  ],
+  "gap": 1.4
+ }
+]
