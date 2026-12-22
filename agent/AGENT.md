@@ -569,6 +569,21 @@ In the **built-in browser** (`mcp__remote-devices__Claude_Browser__*`), tab on `
 - Voice 100 scenes ~22 min; long render (2 workers) + 6 Shorts in parallel ~60 min.
 - Slow-checks day again (Shorts 3-6 took 30-75 min of "Verificação"): the 12-18 recipe worked (upload with `leave_open`, close with X, schedule each draft once the Avisos column shows "—"). Keep the standalone in slot 3/4 even when a later cut finishes checks first. `finishShort()` runs slower in a background tab (timers throttled): front the tab while it waits; re-run it when `__fin` is "timeout".
 
+**Notes from 2026-12-22 (sixth Shorts day: 5 new Kon-Tiki cuts + WWI dazzle-ship standalone):**
+- Builder: `episodes/2026-12-22-kon-tiki-shorts-day.py` (runpy pattern). New raw helpers: `DAZ(c2)` (dazzle-painted ship side view: stripes clipped to the hull with a
+  per-call `clipPath` id), `PLAINSHIP()`, `PERI` (periscope view), `BRUSH`, `CAMERA` (16 mm movie camera), `HAM` (ham radio operator look). Next long topic (dated, Wed 12-23)
+  researched in `agent/research/christmas-truce-1914.md`.
+- Voices: running the 6 `voice.py` Short jobs in parallel (own `voice_in.json` per Short, same format as cartoon.py's data step) took ~3 min instead of ~15;
+  then `cartoon.py <ep> data` only makes the music beds and data.js. Kill the data step's own voice.py child if you kill cartoon.py (it keeps running).
+- Slow-checks day again ("As verificações estão demorando mais que o esperado"): the 12-18 recipe worked. A `runDraft(i)` helper (ytUpload job with `leave_open: true`
+  and no `publish_at`) uploads, then a real click on X (948, 76) saves the draft. An `openDraft(title)` helper (click the row's "Editar rascunho", next ×3) +
+  `gcSchedule` in the background + 3 screenshots + `finishShort()` scheduled each draft as soon as its Avisos column showed "—" (checks finish in random order;
+  fill the earliest free slot, keep the standalone in slot 3). Reading Avisos: switch the Vídeos/Shorts tabs by JS click to refresh the list without losing helpers.
+- A second tab (`tabs_create`) needs upload.js + helpers pasted again (CSP blocks eval, and localStorage can't carry functions). Front the tab whose `finishShort()` is waiting.
+- Related video: the picker lists only public videos, so the long stayed at row 2, tile 2 (316, 440 in a 1024x768 frame) on every Short; the box is at (850, 422) after JS scrollIntoView.
+- Shorts list (12-22): "They Played Cricket Under Shellfire..." 1,111 and "2 Old Tins Kept This Rifle Firing..." 611 (3 days old) = the only 500+ winners; the standalone copied
+  the cricket/tins formula. Kon-Tiki cuts of 12-21 sat at 0-84 views after a day.
+
 The thumbnail upload is skipped automatically until the channel is phone-verified. Once it is verified, the custom thumbnail goes up with the long video.
 
 ### 5. Wrap up
