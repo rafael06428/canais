@@ -317,3 +317,11 @@ AI line, 3 hashtags (#Shorts #TrueCrime #<Topic>).
   light switch, moon, book, life jacket, submarine, knife, memorial stone, atoll; backgrounds `NIGHTBG()`, `DECK()`; Pacific map `PMAP()`/vertical `PMV()` from world-atlas 10m.
   **Map lesson: with `geoMercator().rotate([176,0])` (antimeridian) one country path came out as the whole frame (`M-60,-60L1980,-60...`) and painted every map land-coloured: filter paths
   that start with the clip rectangle (`mapgen/map_gen.mjs`).** Long 8:08 rendered in ~35 min at 2 workers while the 3 Shorts voiced and rendered alongside.
+- 2026-12-23 (Somerton Man run): all 5 scheduled on the first try by ~9:00 (gcPrep -> screenshot -> gcFinish; next item via Criar > Enviar vídeos at (905,32) then the "Enviar vídeos" ref;
+  close the long's "Processando vídeo" dialog with Fechar at ~(705,513) first). Studio was on a THIRD channel (UCOyB2ogAw7RDBAqeA7SqhMQ, Escrituras Iluminadas) at start: switch via the menu as usual.
+  Question comment posted and pinned on the Joyita long at ~8:35, Studio switched back right after. Took Somerton Man (rule 1: mysteries first); D+1 12:00 = open-question Short (Joyita had POV).
+  Icons in `episodes/2026-12-23-somerton-man/sm_icons.js` (shared by long and Shorts): beach + seawall `BEACHBG()/WALL()/bbwave`, seated silhouette `I.sman(w,id)` (cigarette ember id+'emb'), scrap `I.scrap`,
+  roll, trousers with fob pocket `I.trousers(w,id)` (id+'fob'), suitcase, comb, gum, cigs, striped tie, thread card, screwdriver, scissors, stencil brush, slippers, rotary phone `I.rotary(w,id)` (dial id+'d'),
+  plaster bust `I.bust(w,id)` (hair group id+'h'), hair strands, poison bottle, station, cloakroom lockers, Rubaiyat cover `I.rubai`, last page `I.lastpage(w,torn,id)`, INVENTED code card `I.code`,
+  grave, family tree `I.tree(w,id)` (nodes id+'n'k, edges id+'e'k); schematic Adelaide coast `AMAP()` + `AP` points. The 2022 DNA identification is not officially confirmed (said so in narration and description).
+  Long 8:23 rendered in ~25 min at 2 workers with the 3 Shorts alongside.
