@@ -587,6 +587,20 @@ In the **built-in browser** (`mcp__remote-devices__Claude_Browser__*`), tab on `
 - Shorts list (12-22): "They Played Cricket Under Shellfire..." 1,111 and "2 Old Tins Kept This Rifle Firing..." 611 (3 days old) = the only 500+ winners; the standalone copied
   the cricket/tins formula. Kon-Tiki cuts of 12-21 sat at 0-84 views after a day.
 
+**Notes from 2026-12-23 (Christmas Truce 1914, dated queue item, everything worked end to end in ~2 h 15 min):**
+- New engine hats: `pickel` (1914 German spiked helmet in a grey cover) and `feld` (round German field cap with red band). British 1914 = role `doughboy`
+  with `hat: "peak"` (khaki); a knit wool cap = `hat: None, cap: "knit"`. Raw helpers in `episodes/2026-12-23-christmas-truce-1914.build.py`: `NML()` (no man's land
+  over bg `plain`: frozen ground, far sandbag parapet with `lights`/`trees`, wire, shell holes, `fog`, `time`), `FIR()` (Christmas tree with candles), `MARY`
+  (Princess Mary tin), `CIGAR`, `BUTTON`, `BALL` (1914 football), `SCISS`, `STOOL`, `LETTER(lines)`, `PHOTO`, Western Front `MAPW()`. It reuses the Gallipoli
+  helpers via `runpy` (TIN, CROSSES, DUGOUT, BOOTS). Silent Night standalone (guitar, flooded church, organ) in `*-christmas-truce-standalone.py`.
+- Voice 88 scenes ~15 min; long render (2 workers) + 6 Shorts in parallel only ~25 min today. Publish (long + subs + 6 scheduled + pinned comment + related on 6) ~45 min.
+- `preview_start` again opened in the SAME tab and closed the long's upload dialog after the bytes were done: the long became a draft. Fix that worked:
+  do the subtitles on its Idiomas page, then the page's **Editar rascunho** banner → next ×3 → PUBLIC → `finishShort()` ("Vídeo publicado"). Next time do the
+  subtitles only after the long is published, or open them with `tabs_create` + `navigate` instead of `preview_start`.
+- Scheduled Shorts: clicking `#done-button` right after `ytUpload` returned (leave_open) + `finishShort()` gave "Vídeo programado" for all 6 on the first try,
+  even with checks still running (the dialog greys out for ~30 s while it saves: just wait). Criar = (907, 32), then `find "Enviar vídeos"`.
+- Related video: the edit page's box is at (880, 426) after a JS scrollIntoView of the exact text "Vídeo relacionado"; the long was the first tile; option ref ref_382/ref_386.
+
 The thumbnail upload is skipped automatically until the channel is phone-verified. Once it is verified, the custom thumbnail goes up with the long video.
 
 ### 5. Wrap up

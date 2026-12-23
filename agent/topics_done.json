@@ -1566,5 +1566,66 @@
   ],
   "research_next": "agent/research/christmas-truce-1914.md",
   "pending": []
+ },
+ {
+  "date": "2026-12-23",
+  "slug": "christmas-truce-1914",
+  "title": "Christmas 1914 in the Trenches: Would You Have Survived?",
+  "long_url": "https://youtu.be/aYwISU-u0UM",
+  "copied_formula": "cricket/2 tins (Gallipoli 12-19/20 winners) -> '[ordinary object] did [impossible job]': standalone 'A Village Guitar...' and cut 'Little Christmas Trees... Stopped the Shooting'",
+  "shorts": [
+   {
+    "title": "Little Christmas Trees on the Enemy's Trench Stopped the Shooting",
+    "kind": "cut",
+    "style": "cartoon",
+    "url": "https://youtube.com/shorts/mkd9AR1Lm2w",
+    "publish_at": "2026-12-23 14:00"
+   },
+   {
+    "title": "You're 30 Yards From the Enemy on Christmas Eve. Then They Start Singing",
+    "kind": "cut",
+    "style": "cartoon",
+    "url": "https://youtube.com/shorts/BcZnMjKZDxI",
+    "publish_at": "2026-12-23 17:30"
+   },
+   {
+    "title": "A Village Guitar Gave the World Its Most Famous Christmas Song",
+    "kind": "standalone",
+    "style": "cartoon",
+    "url": "https://youtube.com/shorts/lQi2U4lnOPQ",
+    "publish_at": "2026-12-23 21:00"
+   },
+   {
+    "title": "A Soldier Gave Enemy Soldiers Haircuts in No Man's Land for Cigarettes",
+    "kind": "cut",
+    "style": "cartoon",
+    "url": "https://youtube.com/shorts/eSbRp3cXICE",
+    "publish_at": "2026-12-24 00:30"
+   },
+   {
+    "title": "An Unarmed Enemy Walks Toward Your Trench on Christmas Morning",
+    "kind": "cut",
+    "style": "cartoon",
+    "url": "https://youtube.com/shorts/Gf1JlsapPJM",
+    "publish_at": "2026-12-24 04:00"
+   },
+   {
+    "title": "Two Enemy Armies Played Football on Christmas Day, 1914",
+    "kind": "cut",
+    "style": "cartoon",
+    "url": "https://youtube.com/shorts/HlZFfE75Q40",
+    "publish_at": "2026-12-24 07:30"
+   }
+  ],
+  "unused_cuts": [
+   "Arno Bohm identified in the truce photo in 2016",
+   "Princess Mary's brass tin",
+   "Esslemont Adams: 17 graves, Psalm 23 in two languages",
+   "Bairnsfather swaps buttons / 'not an atom of hate'",
+   "Clifford Lane's battalion fired at the lights",
+   "beer barrel rolled to the Welsh",
+   "'Tomorrow you no shoot, we no shoot'"
+  ],
+  "pending": []
  }
 ]
