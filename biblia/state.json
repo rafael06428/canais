@@ -57,16 +57,15 @@
    "date": "2026-12-22",
    "url": "https://youtu.be/NSMbVqLr3SM",
    "short_url": "https://youtube.com/shorts/D0crmGUD3vE"
-  }
- ],
- "last": "2026-12-22",
- "pending": [
+  },
   {
    "slug": "nascimento-jesus",
-   "date": "2026-12-23",
-   "files": "branch biblia: nascimento-jesus/video.mp4, vertical.mp4, thumb.jpg",
-   "why": "computador do dono offline (navegador embutido inacessivel); falta publicar no YouTube",
-   "title": "O nascimento de Jesus: a glória do Senhor sobre os pastores | Lucas 2"
+   "date": "2026-12-24",
+   "url": "https://youtu.be/ThuEOD5vyNA",
+   "short_url": "https://youtube.com/shorts/sWw-ytda3B4",
+   "note": "feito em 2026-12-23, publicado em 2026-12-24 (computador offline no dia 23)"
   }
- ]
+ ],
+ "last": "2026-12-24",
+ "pending": []
 }
