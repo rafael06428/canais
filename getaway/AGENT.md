@@ -325,3 +325,12 @@ AI line, 3 hashtags (#Shorts #TrueCrime #<Topic>).
   plaster bust `I.bust(w,id)` (hair group id+'h'), hair strands, poison bottle, station, cloakroom lockers, Rubaiyat cover `I.rubai`, last page `I.lastpage(w,torn,id)`, INVENTED code card `I.code`,
   grave, family tree `I.tree(w,id)` (nodes id+'n'k, edges id+'e'k); schematic Adelaide coast `AMAP()` + `AP` points. The 2022 DNA identification is not officially confirmed (said so in narration and description).
   Long 8:23 rendered in ~25 min at 2 workers with the 3 Shorts alongside.
+- 2026-12-24 (Mexico museum 1985 run, dated item on its anniversary): all 5 scheduled on the first try by ~9:07 (gcPrep -> screenshot -> gcFinish; next item via Criar > Enviar vídeos at (905,32) then the
+  "Enviar vídeos" ref; close the "Vídeo programado" dialog with Fechar at ~(705,538) when it stays open). Studio was on a FOURTH channel (UCpyHSgD9GlNJrTuVUdy4rOw) at start: switch via the menu as usual.
+  Question comment posted and pinned on the Somerton Man long at ~8:37, Studio switched back to You Were There POV until the render finished. Heist, so no "5 facts" (analyst rule 3): D+1 09:00 = real-quote
+  Short, D+1 12:00 = POV inside the empty hall. **The second suspect was never caught or tried: he is never named (rule 3).** Icons in `episodes/2026-12-24-mexico-museum-1985/mx_icons.js`
+  (shared by long, Shorts and thumbnail, all INVENTED drawings): seeded jade mosaic mask `I.jmask(w,id)`, bat god mask, obsidian monkey vessel, gold pectoral, glass case `I.vitrine(w,inner,id,empty)`
+  (object group id+'in') with `VIN.{mask,monkey,gold,bat}`, air duct with crawling figure `I.duct(w,id)` (id+'cr'), generic 80s car `I.vw`, Christmas tree `I.xtree` (lights class .xl), cookies+glasses
+  `I.party`, guard with cap, sports bag `I.sbag(w,open,id)` (bundles id+'b0..5', `bundles()` helper), wrapped bundle, schematic museum facade, fence, closet with doors id+'dl'/'dr', reel-to-reel
+  wiretap `I.wtap(w,id)`, pesos stack, calendar `I.cal(w,top,num,col)`, student, camera, sketch, ribbon; Mexico map `MMAP()` from world-atlas (mapgen/map_gen.mjs, MXH/MXV with cdmx/aca/gdl).
+  First voice pass was 7:58 (1,303 words): +75 words in 5 blocks = 8:23. Long render at 2 workers took ~20 min with the 3 Shorts rendering alongside; finish.sh with -preset veryfast ~2 min.

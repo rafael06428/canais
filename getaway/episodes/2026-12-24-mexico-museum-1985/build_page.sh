@@ -1,0 +1,2 @@
+E=/home/claude/canais/getaway/episodes; G=/home/claude/gc
+{ sed -n 1,278p $E/2026-12-17-flight-19-1945/index.html | sed 's#CASE FILE · ATLANTIC · 5 DEC 1945#CASE FILE · MEXICO CITY · 24 DEC 1985#'; grep -v "^const MG\b" $E/2026-12-18-carroll-deering-1921/deer_icons.js; cat $E/2026-12-22-joyita-1955/mapgen/map.js $E/2026-12-22-joyita-1955/jy_icons.js $E/2026-12-23-somerton-man/sm_icons.js $G/ep/map.js $G/ep/mx_icons.js $G/ep/scenes_long.js; sed -n '/^\/\/ ---- build DOM/,$p' $E/2026-12-17-flight-19-1945/index.html; } > $G/index.html

@@ -1,5 +1,5 @@
 {
- "last_long": "2026-12-23",
+ "last_long": "2026-12-24",
  "keep_media": [],
  "videos": [
   {
@@ -1105,6 +1105,54 @@
    "title": "Somerton Man Has a Name Now. So Why Is the Case Still Open? #Shorts",
    "url": "https://youtube.com/shorts/wCj4aHPUlLc",
    "publish_at": "2026-12-24 12:00",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "mexico-museum-1985",
+   "kind": "long",
+   "title": "Mexico Museum Heist 1985: 111 Treasures Wrapped in Toilet Paper",
+   "url": "https://youtu.be/8RxFr32dpIo",
+   "publish_at": "2026-12-24 15:00"
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "mexico-museum-1985",
+   "kind": "cut",
+   "title": "Mexico Museum Heist: Not Professionals. Two Vet Students #Shorts",
+   "url": "https://youtube.com/shorts/u5YBX8yraXo",
+   "publish_at": "2026-12-24 18:00",
+   "cut": "myth",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "mexico-museum-1985",
+   "kind": "cut",
+   "title": "Mexico Museum Heist: The Raid That Found 111 Treasures #Shorts",
+   "url": "https://youtube.com/shorts/xnq1_AIZp-w",
+   "publish_at": "2026-12-24 21:00",
+   "cut": "raid",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-25",
+   "slug": "mexico-museum-1985",
+   "kind": "cut",
+   "title": "\"A Piece of Our History\": Mexico's Christmas Eve Museum Heist #Shorts",
+   "url": "https://youtube.com/shorts/Fr1eLF3kIh4",
+   "publish_at": "2026-12-25 09:00",
+   "cut": "quote",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-25",
+   "slug": "mexico-museum-1985",
+   "kind": "cut",
+   "title": "POV: Mexico's Museum at 8 A.M., Christmas Day 1985 #Shorts",
+   "url": "https://youtube.com/shorts/TEggJkCaKc4",
+   "publish_at": "2026-12-25 12:00",
+   "cut": "pov",
    "style": "motion"
   }
  ]
