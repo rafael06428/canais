@@ -1,0 +1,11 @@
+[
+ {"say": "Essa apresentação de dez slides saiu de um pedido só, sem você desenhar nada."},
+ {"say": "Entra no Gamma: o plano grátis cria até dez slides por pedido.", "gap": 0.3},
+ {"say": "Clica em criar com IA, escolhe Gerar e descreve o assunto."},
+ {"say": "O segredo do pedido: diz pra quem é, o objetivo e quantos slides você quer.", "gap": 0.3},
+ {"say": "Antes de montar, revisa o roteiro: muda a ordem, apaga e acrescenta tópicos."},
+ {"say": "Já tem o texto? Cola com três traços entre as partes, e cada parte vira um slide.", "gap": 0.3},
+ {"say": "Depois troca o visual no botão Tema e ajusta qualquer slide no ícone de brilho."},
+ {"say": "No fim, exporta em PowerPoint, PDF ou Google Slides, até no plano grátis.", "gap": 0.3},
+ {"say": "Salva esse vídeo: dez slides saem de um pedido só, sem você desenhar nada.", "gap": 0.5}
+]
