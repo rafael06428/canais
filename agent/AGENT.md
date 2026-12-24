@@ -601,6 +601,22 @@ In the **built-in browser** (`mcp__remote-devices__Claude_Browser__*`), tab on `
   even with checks still running (the dialog greys out for ~30 s while it saves: just wait). Criar = (907, 32), then `find "Enviar vídeos"`.
 - Related video: the edit page's box is at (880, 426) after a JS scrollIntoView of the exact text "Vídeo relacionado"; the long was the first tile; option ref ref_382/ref_386.
 
+**Notes from 2026-12-24 (Juliane Koepcke / LANSA 508, 1971, dated queue item, everything worked end to end in ~1 h 50 min):**
+- No new engine pieces. Raw helpers in `episodes/2026-12-24-koepcke-1971.build.py`: `JUNGLE(time, water=None|"creek"|"river", seed)` (full-frame rainforest
+  over bg `plain`: trunks, vines, light shafts, leaf litter / creek / brown river with far tree line), `WF(y)` (river water band drawn AFTER a person so
+  they look waist-deep), `CANOPY(river)` (top-down "broccoli" rainforest), `CABIN(storm, gifts, fallen)` + `SIDESEAT(x)` (1970s airliner cabin with
+  presents in the racks; people with pose `sit` in front), `WINDOW`, `SEATROW()`/`FALLROW(angle)` (3-seat bench, optional mini girl), `SANDAL`
+  (top-down thong), `CANDYF(full)`, `GLASSES`, `WATCH`, `FROG` (dart frog), `HOATZIN`, `RAY`, `SNAKE`, `LEAVES`, `CAIMAN`, `BOAT` (outboard), `HUT`
+  (palm roof), `CAN` + `POUR`, `STATION` (Panguana), `MAPPE` (Peru), `DOWNSTREAM` (creek → river → people diagram), `CAMERA`, `FEATHER`.
+  1971 airliner = item `plane` with `liner: true, name: "LANSA"` (set `name: ""` for search planes); bg `airfield` takes `label` for the hangar.
+  NORAD Santa standalone (red `PHONE`, `SLEIGH`, plexiglass `BOARD`) in `*-koepcke-standalone.py`.
+- Role `langley` with `look {"dress", "hair", "glasses": 0|1}` = a 1970s teenage girl; `glasses: 0` removes them. Pose `sleep` draws only a lying head
+  at about y+40: give it y ≈ 520-540 or it sits under the captions.
+- Long render (2 workers) + 6 Shorts in parallel ≈ 16 min (fast day). Publish: long with `leave_open` + JS `#done-button` + `finishShort()` (it said
+  "Vídeo publicado" once the tab was fronted), subtitles in a second tab (`tabs_create` + `navigate`, NOT preview_start) while the long's dialog waited,
+  then 6 Shorts with the 12-23 recipe (Criar (907,32) → Enviar vídeos (846,78) → `runJob(i, when)` → screenshots → `__shot=true` → click `#done-button`
+  + `finishShort()`): all 6 "Programado" on the first try, no drafts. Related video: box (870,426) after scrollIntoView, wait 9 s, first tile (148,228).
+
 The thumbnail upload is skipped automatically until the channel is phone-verified. Once it is verified, the custom thumbnail goes up with the long video.
 
 ### 5. Wrap up
