@@ -171,5 +171,5 @@ ass.append(f'Dialogue: 1,{ts(TOT - 5.2)},{ts(TOT)},Title,,0,0,0,,{{\\fad(700,300
 ass.append(f'Dialogue: 1,{ts(TOT - 4.9)},{ts(TOT)},Ref,,0,0,0,,{{\\fad(700,300)\\pos(960,250)}}LUCAS 2')
 open('cap3.ass', 'w').write('\n'.join(ass) + '\n')
 sh(f'ffmpeg -y -v error -i v3_video.mp4 -i v3_mix_ln.wav -filter_complex "[0:v]subtitles=cap3.ass:fontsdir=.,fade=t=in:d=0.6,fade=t=out:st={TOT - .9:.2f}:d=0.9[v]" '
-   f'-map "[v]" -map 1:a -t {TOT:.2f} -c:v libx264 -preset medium -crf 20 -c:a aac -b:a 192k -movflags +faststart "Natal 3D v3.mp4"')
+   f'-map "[v]" -map 1:a -t {TOT:.2f} -c:v libx264 -pix_fmt yuv420p -profile:v high -preset medium -crf 20 -c:a aac -b:a 192k -movflags +faststart "Natal 3D v3.mp4"')
 print('ok', dur('Natal 3D v3.mp4'))
