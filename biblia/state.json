@@ -67,5 +67,23 @@
   }
  ],
  "last": "2026-12-24",
- "pending": []
+ "pending": [],
+ "extras": [
+  {
+   "slug": "nascimento-jesus-3d",
+   "date": "2026-12-24",
+   "url": "https://youtu.be/1NL3j9NLW7k",
+   "shorts": [
+    {
+     "url": "https://youtube.com/shorts/Leq5nZsD7iw",
+     "publish_at": "2026-12-25 12:00"
+    },
+    {
+     "url": "https://youtube.com/shorts/nm-TUQv0IMY",
+     "publish_at": "2026-12-25 19:00"
+    }
+   ],
+   "note": "teste do estilo 3D (Canva H3 Max) pedido pelo dono; personagens falam; fonte em testes/natal3d"
+  }
+ ]
 }
