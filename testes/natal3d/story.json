@@ -1,0 +1,34 @@
+{
+ "hook": "O NASCIMENTO DE JESUS",
+ "ref": "Lucas 2",
+ "scenes": [
+  {
+   "say": "Naquela noite, nos campos de Belém, havia pastores guardando o seu rebanho.",
+   "mov": "Night in the fields near Bethlehem. Three shepherds sit around a crackling campfire, the flames flicker and sparks rise, sheep rest nearby, stars twinkle over the lit hill town. The camera slowly pushes in toward the fire."
+  },
+  {
+   "say": "E um anjo do Senhor apareceu-lhes.",
+   "mov": "The three shepherds by the campfire slowly turn their heads and look up at the night sky in wonder; a soft golden light from above begins to glow on their faces; the fire flickers. The camera stays still."
+  },
+  {
+   "say": "A glória do Senhor os cercou de luz. E tiveram grande temor.",
+   "mov": "A radiant angel with large white wings descends slowly from the glowing clouds, golden rays of light spread across the night sky; the shepherds in the foreground lean back in awe and fear. The camera slowly tilts up."
+  },
+  {
+   "say": "Mas o anjo disse: Não temais! Eis que vos trago boas novas de grande alegria.",
+   "mov": "The glowing angel opens his arms wide toward the shepherds and speaks gently with a kind smile, his wings move softly, golden light and sparkles float in the air; the shepherds watch. The camera slowly pushes in."
+  },
+  {
+   "say": "Hoje vos nasceu um Salvador, que é Cristo, o Senhor.",
+   "mov": "The angel lifts his face and arms toward heaven, the golden light grows brighter and many tiny sparkles of light swirl around him like a choir of stars; the wings spread wider. The camera slowly pulls back."
+  },
+  {
+   "say": "Os pastores foram depressa, e acharam Maria, e José, e o menino deitado na manjedoura.",
+   "mov": "Inside a humble wooden stable at night, Mary in a blue veil gazes tenderly at the newborn baby glowing softly in the manger of straw, Joseph smiles and leans closer, the oil lamp flame flickers. The camera slowly pushes in."
+  },
+  {
+   "say": "Glória a Deus nas alturas, e paz na terra!",
+   "mov": "Mary gently touches the sleeping baby in the manger, warm golden light glows from the baby, Joseph rests his hand on his staff and smiles; dust motes float in the lamplight. The camera slowly pulls back."
+  }
+ ]
+}
