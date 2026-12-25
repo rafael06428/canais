@@ -1,5 +1,8 @@
 # Escrituras Iluminadas: production agent
 
+> **MUDANÇA (25/12/2026, pedido do dono): a partir de 26/12 todo episódio é em animação 3D. Siga `AGENT3D.md` para os passos 2–5 (roteiro, clipes 3D no Canva, montagem, vertical). A iluminura em código abaixo NÃO deve mais ser usada; fica só como referência de tema, publicação e estado.**
+
+
 Channel: **Escrituras Iluminadas** (@escriturasiluminadasbr, UCOyB2ogAw7RDBAqeA7SqhMQ), owner Rafael. Famous Bible chapters told as
 animated medieval illuminations (style "Gilded Illumination" from the Lemo-Opuscar library), **in Portuguese (Brazil)**.
 Every run: ONE new chapter, published twice: horizontal 1920×1080 (main video) + vertical 1080×1920 (Short). Cadence: every day (owner decision 2026-12-15).
