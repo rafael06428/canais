@@ -617,6 +617,18 @@ In the **built-in browser** (`mcp__remote-devices__Claude_Browser__*`), tab on `
   then 6 Shorts with the 12-23 recipe (Criar (907,32) → Enviar vídeos (846,78) → `runJob(i, when)` → screenshots → `__shot=true` → click `#done-button`
   + `finishShort()`): all 6 "Programado" on the first try, no drafts. Related video: box (870,426) after scrollIntoView, wait 9 s, first tile (148,228).
 
+**Notes from 2026-12-25 (Washington crosses the Delaware 1776, dated queue item, everything worked end to end in ~3 h 45 min):**
+- New engine hat `mitre` (1776 Hessian grenadier cap, `hatc` = brass/silver front). Raw helpers in `episodes/2026-12-25-delaware-1776.build.py`: `DURHAM(n, poles, ice)`
+  (60-ft Durham boat with standing men + polers), `MINI` (small standing soldier), `FLOES(seed, y0, n, y1=)` (ice floes), `GUN` (field cannon with wheels, nose right),
+  `HORSE`, `TOWNROW(snow, night)` (1776 Trenton street), `SLIP` ("Victory or Death" paper), `HATPAPER`, `FOLDED` (sealed note), `RAGS`/`FEET`, `PRINTS` (footprints),
+  `FIFE`, `DRUM`, `CRISIS()` (Paine pamphlet), `MAPD(stage)` (Delaware map), `FLAG13`, `PAINTING(flag, cross)` (Leutze frame), `ORCH`, `COLORS`, `SHOES`, `COIN`.
+  Roles: "you" = `byron` look, Washington = `baynes` (`wig`), Knox = `byron` s 1.35, Marblehead men = `bulkeley` (`capc`), Hessians = `byron` + hat `mitre`, Rall = `king41`
+  in blue. Snowy riverbank = bg `maine` (shoreY 580); snowy road = `maine` `road: True`. Princeton campfires standalone in `*-delaware-standalone.py`.
+- Slow render container: long (2 workers) + 6 Shorts in parallel took ~75 min (~2 fps per worker); Shorts ~13 min each while the long rendered.
+- The long's dialog stayed open waiting for checks (~10 min); subtitles and all 6 Shorts were done meanwhile in a second tab (`tabs_create` + `navigate`, re-paste
+  upload.js + helpers there). All 6 "Programado" on the first try with the 12-23 recipe; the upload dialog's "Elementos do vídeo" step now has a "Vídeo relacionado" row.
+- Related video: edit page -> JS scrollIntoView of "Vídeo relacionado" -> click (880, 426) -> wait 8 s -> first tile (148, 228) -> JS save: worked on all 6.
+
 The thumbnail upload is skipped automatically until the channel is phone-verified. Once it is verified, the custom thumbnail goes up with the long video.
 
 ### 5. Wrap up
