@@ -26,5 +26,6 @@ Publicados:
 - 2026-12-22 O filho pródigo (Lucas 15:11–24), 41 planos, uma estrada em narração contínua, moedas da herança e o anel de ouro, o abraço acende as flores de ouro: https://youtu.be/NSMbVqLr3SM · Short https://youtube.com/shorts/D0crmGUD3vE (18:00)
 - 2026-12-24 O nascimento de Jesus (Lucas 2:1–19), feito em 23/12 e publicado na véspera de Natal: https://youtu.be/ThuEOD5vyNA · Short https://youtube.com/shorts/sWw-ytda3B4 (18:00)
 - 2026-12-24 TESTE 3D: O nascimento de Jesus em 3D (Canva, personagens falando): https://youtu.be/1NL3j9NLW7k · cortes https://youtube.com/shorts/Leq5nZsD7iw (25/12 12:00) e https://youtube.com/shorts/nm-TUQv0IMY (25/12 19:00)
+- 2026-12-25 Elias e os profetas de Baal (1 Reis 18:20–39), 44 planos, dois altares no Carmelo, o céu se abre e o fogo cai sobre as 12 pedras: https://youtu.be/fMmC9zGh-a8 · Short https://youtube.com/shorts/WmSzaGBwIfw (18:00)
 
 Agente: tarefa agendada "Escrituras Iluminadas: 3 histórias por semana" (todo dia 10:29), instruções em biblia/AGENT.md.

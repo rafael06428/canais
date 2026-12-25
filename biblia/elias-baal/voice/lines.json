@@ -1,0 +1,117 @@
+[
+ {
+  "id": "01",
+  "say": "Quatrocentos e cinquenta profetas de Baal, de um lado. Do outro, um homem só: Elias.",
+  "sub": [
+   "450 profetas de Baal, de um lado.",
+   "Do outro, um homem só: Elias."
+  ],
+  "gap": 0.5
+ },
+ {
+  "id": "02",
+  "say": "No monte Carmelo, ele disse ao povo: Até quando vocês vão mancar entre dois lados? Se o Senhor é Deus, sigam o Senhor.",
+  "sub": [
+   "No monte Carmelo, ele disse ao povo:",
+   "“Até quando vão mancar entre dois lados?",
+   "Se o Senhor é Deus, sigam o Senhor."
+  ],
+  "gap": 0.9
+ },
+ {
+  "id": "03",
+  "say": "Se é Baal, sigam Baal. Mas o povo não respondeu nada.",
+  "sub": [
+   "Se é Baal, sigam Baal.”",
+   "Mas o povo não respondeu nada."
+  ],
+  "gap": 0.5
+ },
+ {
+  "id": "04",
+  "say": "Então Elias propôs: dois novilhos sobre a lenha, e nenhum fogo.",
+  "sub": [
+   "Então Elias propôs: dois novilhos sobre a lenha,",
+   "e nenhum fogo."
+  ],
+  "gap": 1.0
+ },
+ {
+  "id": "05",
+  "say": "O deus que responder com fogo, esse é Deus.",
+  "sub": [
+   "“O deus que responder com fogo,",
+   "esse é Deus.”"
+  ],
+  "gap": 0.6
+ },
+ {
+  "id": "06",
+  "say": "Os profetas de Baal clamaram da manhã até o meio-dia: Ó Baal, responde-nos! Mas não houve voz, nem resposta.",
+  "sub": [
+   "Os profetas de Baal clamaram da manhã ao meio-dia:",
+   "“Ó Baal, responde-nos!”",
+   "Mas não houve voz, nem resposta."
+  ],
+  "gap": 1.0
+ },
+ {
+  "id": "07",
+  "say": "Elias zombava: Gritem mais alto, talvez ele esteja dormindo! Eles gritaram até a tarde. Ninguém respondeu.",
+  "sub": [
+   "Elias zombava: “Gritem mais alto,",
+   "talvez ele esteja dormindo!”",
+   "Gritaram até a tarde. Ninguém respondeu."
+  ],
+  "gap": 0.8
+ },
+ {
+  "id": "08",
+  "say": "Então Elias refez o altar do Senhor com doze pedras, uma para cada tribo de Israel.",
+  "sub": [
+   "Então Elias refez o altar do Senhor com 12 pedras,",
+   "uma para cada tribo de Israel."
+  ],
+  "gap": 1.4
+ },
+ {
+  "id": "09",
+  "say": "Cavou uma valeta em volta, e mandou derramar água sobre a oferta. Uma vez. Duas vezes. Três vezes.",
+  "sub": [
+   "Cavou uma valeta em volta,",
+   "e mandou derramar água sobre a oferta.",
+   "Uma vez. Duas vezes. Três vezes."
+  ],
+  "gap": 0.8
+ },
+ {
+  "id": "10",
+  "say": "Na hora do sacrifício da tarde, Elias orou: Responde-me, Senhor, responde-me, para que este povo saiba que tu és Deus.",
+  "sub": [
+   "Na hora do sacrifício da tarde, Elias orou:",
+   "“Responde-me, Senhor, responde-me,",
+   "para que este povo saiba que tu és Deus.”"
+  ],
+  "gap": 1.3
+ },
+ {
+  "id": "11",
+  "say": "Então caiu fogo do Senhor. E consumiu a oferta, a lenha, as pedras, o pó, e até a água da valeta.",
+  "sub": [
+   "Então caiu fogo do Senhor.",
+   "E consumiu a oferta, a lenha, as pedras, o pó,",
+   "e até a água da valeta."
+  ],
+  "gap": 2.2
+ },
+ {
+  "id": "12",
+  "say": "Quando o povo viu, todos caíram com o rosto em terra, e disseram: O Senhor é Deus! O Senhor é Deus!",
+  "sub": [
+   "Quando o povo viu, caíram com o rosto em terra:",
+   "“O Senhor é Deus!",
+   "O Senhor é Deus!”"
+  ],
+  "gap": 1.6
+ }
+]
