@@ -1,0 +1,34 @@
+[
+ {
+  "say": "Seu WhatsApp pode responder cliente sozinho, até de madrugada."
+ },
+ {
+  "say": "Primeiro, baixa o WhatsApp Business: é grátis e usa o seu número.",
+  "gap": 0.2
+ },
+ {
+  "say": "Pede pra IA as dez perguntas que seus clientes mais fazem, com respostas curtas."
+ },
+ {
+  "say": "Salva cada resposta em Ferramentas, Respostas rápidas, com um atalho tipo barra preço.",
+  "gap": 0.2
+ },
+ {
+  "say": "Na conversa, digita a barra e a resposta pronta aparece na hora."
+ },
+ {
+  "say": "Em Mensagem de saudação, cola o oi que a IA escreveu pra quem chama pela primeira vez.",
+  "gap": 0.2
+ },
+ {
+  "say": "Em Mensagem de ausência, escolhe fora do horário, e ninguém fica no vácuo de madrugada."
+ },
+ {
+  "say": "Se aparecer o agente de IA em Ferramentas, ele responde pelo catálogo, e você assume quando quiser.",
+  "gap": 0.2
+ },
+ {
+  "say": "Salva esse vídeo: seu WhatsApp pode responder cliente sozinho, até de madrugada.",
+  "gap": 0.4
+ }
+]
