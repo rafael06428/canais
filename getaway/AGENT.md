@@ -334,3 +334,11 @@ AI line, 3 hashtags (#Shorts #TrueCrime #<Topic>).
   `I.party`, guard with cap, sports bag `I.sbag(w,open,id)` (bundles id+'b0..5', `bundles()` helper), wrapped bundle, schematic museum facade, fence, closet with doors id+'dl'/'dr', reel-to-reel
   wiretap `I.wtap(w,id)`, pesos stack, calendar `I.cal(w,top,num,col)`, student, camera, sketch, ribbon; Mexico map `MMAP()` from world-atlas (mapgen/map_gen.mjs, MXH/MXV with cdmx/aca/gdl).
   First voice pass was 7:58 (1,303 words): +75 words in 5 blocks = 8:23. Long render at 2 workers took ~20 min with the 3 Shorts rendering alongside; finish.sh with -preset veryfast ~2 min.
+- 2026-12-25 (Max Headroom signal hijacking 1987 run): all 5 scheduled on the first try by ~9:05 (gcPrep -> screenshot -> gcFinish; next item via Criar > Enviar vídeos at (905,32) then the
+  "Enviar vídeos" ref; close the "Vídeo programado" dialog with Fechar at ~(705,535) when it stays open). Question comment posted and pinned on the Mexico museum long at ~8:28, Studio switched back right after.
+  Took Max Headroom (rule 1: mysteries first): it was the **last mystery in the queue** (9 crime/fiction items left; add mysteries when the analyst or the queue allows). Nobody named (the 2010 online "two brothers" claim
+  is mentioned without initials or names). The TV character is never drawn: `episodes/2026-12-25-max-headroom-1987/hh_icons.js` has a GENERIC masked figure `I.masked(w,id)` (sway with `sway(id,t)`), sliding ridged
+  backdrop `I.ridges(w,h,id)` + `ridge(id,t)`, CRT set `I.tv(w,inner,ch,id)` with the pirate screen `PIR(w,id)`/`pirT(id,t)`, per-frame TV static `I.noise` + `staticT(id,t)`, microwave dish, schematic skyscrapers
+  `I.sky(h,'tap'|'step',id)` (antenna light id+'a'), master control `I.console(w,id)` (alarm id+'l'), news desk, soda can (no brand), glove, flyswatter, VHS, satellite, roll-down door, tape-on-cardboard, football,
+  lighthouse, signal waves `I.waves(w,id)` + `wvs(id,t,a)`, digital bits, padlock. `type()` sets textContent: for line breaks use white-space:pre-line + "\n" (not <br>). ARW is (id,x1,y1,x2,y2) + `draw()`, not pop.
+  1,585 words = 9:18. Long render at 2 workers took ~30 min with the 3 Shorts rendering alongside; finish.sh with -preset veryfast ~3 min.

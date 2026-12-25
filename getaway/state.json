@@ -1,5 +1,5 @@
 {
- "last_long": "2026-12-24",
+ "last_long": "2026-12-25",
  "keep_media": [],
  "videos": [
   {
@@ -1153,6 +1153,54 @@
    "url": "https://youtube.com/shorts/TEggJkCaKc4",
    "publish_at": "2026-12-25 12:00",
    "cut": "pov",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-25",
+   "slug": "max-headroom-1987",
+   "kind": "long",
+   "title": "Max Headroom Hijack: The Chicago TV Pirate Nobody Ever Caught",
+   "url": "https://youtu.be/uhN0R1Pt0Fk",
+   "publish_at": "2026-12-25 15:00"
+  },
+  {
+   "date": "2026-12-25",
+   "slug": "max-headroom-1987",
+   "kind": "cut",
+   "title": "Max Headroom Hijack Wasn't a Computer Hack #Shorts",
+   "url": "https://youtube.com/shorts/ExDq14rin7s",
+   "publish_at": "2026-12-25 18:00",
+   "cut": "myth",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-25",
+   "slug": "max-headroom-1987",
+   "kind": "cut",
+   "title": "\"So Am I\": Max Headroom Hijack Hits Chicago's Nine O'Clock News #Shorts",
+   "url": "https://youtube.com/shorts/auUB3nSVptg",
+   "publish_at": "2026-12-25 21:00",
+   "cut": "roan",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-26",
+   "slug": "max-headroom-1987",
+   "kind": "cut",
+   "title": "Max Headroom Hijack: 5 Facts That Sound Made Up #Shorts",
+   "url": "https://youtube.com/shorts/q3JQb4o1MvQ",
+   "publish_at": "2026-12-26 09:00",
+   "cut": "facts",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-26",
+   "slug": "max-headroom-1987",
+   "kind": "cut",
+   "title": "Max Headroom Hijack: Who Was Behind the Mask? #Shorts",
+   "url": "https://youtube.com/shorts/nXaw4Xmumpw",
+   "publish_at": "2026-12-26 12:00",
+   "cut": "open",
    "style": "motion"
   }
  ]
