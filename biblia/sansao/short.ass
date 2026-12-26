@@ -1,0 +1,37 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Anton,74,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,1,0,1,6,2,2,70,70,430,1
+Style: Fala,Anton,74,&H0000D7FF,&H0000D7FF,&H00000000,&H64000000,0,0,0,0,100,100,1,0,1,6,2,2,70,70,430,1
+Style: Title,Anton,104,&H0000D7FF,&H0000D7FF,&H00000000,&H64000000,0,0,0,0,100,100,2,0,1,8,3,5,40,40,0,1
+Style: Ref,Anton,70,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,2,0,1,6,2,5,40,40,0,1
+Style: Hook,Anton,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,2,0,1,8,3,8,60,60,250,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.80,0:00:02.22,Cap,,0,0,0,,ELA O FEZ DORMIR SOBRE OS
+Dialogue: 0,0:00:02.22,0:00:04.03,Cap,,0,0,0,,SEUS JOELHOS, E CORTARAM AS SETE
+Dialogue: 0,0:00:04.03,0:00:05.28,Cap,,0,0,0,,TRANÇAS DO SEU CABELO.
+Dialogue: 0,0:00:09.10,0:00:10.72,Cap,,0,0,0,,E O SENHOR SE RETIROU DELE.
+Dialogue: 0,0:00:11.50,0:00:13.71,Cap,,0,0,0,,OS FILISTEUS O PRENDERAM, FURARAM-LHE OS
+Dialogue: 0,0:00:13.71,0:00:15.04,Cap,,0,0,0,,OLHOS E O PUSERAM A MOER
+Dialogue: 0,0:00:15.04,0:00:15.64,Cap,,0,0,0,,NO CÁRCERE.
+Dialogue: 0,0:00:18.30,0:00:19.74,Cap,,0,0,0,,MAS O CABELO DA SUA CABEÇA
+Dialogue: 0,0:00:19.74,0:00:21.18,Cap,,0,0,0,,COMEÇOU A CRESCER DE NOVO.
+Dialogue: 0,0:00:22.00,0:00:23.92,Cap,,0,0,0,,NUM GRANDE BANQUETE AO DEUS DAGOM,
+Dialogue: 0,0:00:23.92,0:00:25.84,Cap,,0,0,0,,TROUXERAM SANSÃO PARA ZOMBAR DELE.
+Dialogue: 0,0:00:41.80,0:00:43.34,Cap,,0,0,0,,ASSIM, OS QUE MORRERAM NA SUA
+Dialogue: 0,0:00:43.34,0:00:44.73,Cap,,0,0,0,,MORTE FORAM MAIS DO QUE OS
+Dialogue: 0,0:00:44.73,0:00:45.95,Cap,,0,0,0,,QUE MATARA NA SUA VIDA.
+Dialogue: 0,0:00:46.20,0:00:48.43,Cap,,0,0,0,,SANSÃO JULGOU ISRAEL VINTE ANOS.
+Dialogue: 0,0:00:27.70,0:00:30.45,Fala,,0,0,0,,SENHOR DEUS, LEMBRA-TE DE MIM!
+Dialogue: 0,0:00:30.50,0:00:32.85,Fala,,0,0,0,,FORTALECE-ME SÓ ESTA VEZ!
+Dialogue: 0,0:00:33.70,0:00:37.45,Fala,,0,0,0,,MORRA EU COM OS FILISTEUS!
+Dialogue: 1,0:00:45.50,0:00:50.10,Title,,0,0,0,,{\fad(700,300)\pos(540,330)}SANSÃO\NE DALILA
+Dialogue: 1,0:00:45.80,0:00:50.10,Ref,,0,0,0,,{\fad(700,300)\pos(540,520)}JUÍZES 16
+Dialogue: 1,0:00:00.00,0:00:02.60,Hook,,0,0,0,,{\fad(0,250)}O SEGREDO\NDE SANSÃO

@@ -1,0 +1,26 @@
+{
+ "hook": "SANSÃO E DALILA",
+ "ref": "Juízes 16",
+ "scenes": [
+  {"id": "c1", "say": "Sansão era o homem mais forte de Israel. Nenhuma corda o prendia. Até o dia em que ele contou o seu segredo.",
+   "mov": "Samson walks alone along a rocky ridge above a green valley at golden late afternoon, wind lifting his seven long braids; he stops, grips a fallen cedar log with both hands and lifts it easily onto his shoulder. The camera tracks beside him then slowly pushes in to his face."},
+  {"id": "c2", "say": "Os chefes dos filisteus pagaram Dalila para descobrir de onde vinha a sua força.",
+   "fala": "(com doçura, insistente) Declara-me, peço-te, em que consiste a tua grande força!",
+   "mov": "Evening inside Delilah's house of stone with oil lamps and woven rugs; Delilah sits beside Samson on cushions, touches his arm and asks him sweetly, leaning closer; Samson smiles and looks away. The camera slowly pushes in."},
+  {"id": "c3", "fala": "(alarmada) Os filisteus vêm sobre ti, Sansão!",
+   "mov": "Same lamplit room: Samson lies tied with new thick ropes on the cushions; Delilah stands and shouts the warning toward the door; Samson sits up and snaps the ropes like threads, the pieces fall to the floor. The camera stays still at medium distance."},
+  {"id": "c4", "say": "Ela o importunava todos os dias. Até que ele abriu todo o seu coração.",
+   "fala": "(cansado, sincero) Nunca passou navalha pela minha cabeça, porque sou nazireu de Deus. Se eu for rapado, a minha força se irá.",
+   "mov": "Late night in the same room by a single oil lamp; Samson sits tired on the cushions, his seven braids in his hands, and speaks quietly to Delilah, who listens closely with a hidden glint in her eyes. The camera slowly pushes in."},
+  {"id": "c5", "say": "Ela o fez dormir sobre os seus joelhos, e cortaram as sete tranças do seu cabelo. E o Senhor se retirou dele.",
+   "mov": "Dark room, one oil lamp: Samson sleeps with his head on Delilah's lap; she signals, and a hooded man kneels and cuts the long braids one by one with a bronze knife; the braids fall onto the rug and the lamp flame shrinks. The camera slowly pulls back."},
+  {"id": "c6", "say": "Os filisteus o prenderam, furaram-lhe os olhos e o puseram a moer no cárcere. Mas o cabelo da sua cabeça começou a crescer de novo.",
+   "mov": "A dark stone prison: the captive Samson, eyes covered by a grey cloth band, shackled, pushes the heavy wooden beam of a great millstone around in a slow circle; a single shaft of light falls from a high window on his short hair. The camera slowly pushes in to his face."},
+  {"id": "c7", "say": "Num grande banquete ao deus Dagom, trouxeram Sansão para zombar dele. Ele pediu para tocar nas colunas do templo.",
+   "fala": "(clamando a Deus) Senhor Deus, lembra-te de mim! Fortalece-me só esta vez!",
+   "mov": "Inside a huge Philistine temple with two enormous central stone pillars and a crowded festive hall behind; the captive Samson stands between the two pillars, places one hand on each, lifts his blindfolded face upward and prays aloud. The camera slowly tilts up the pillars."},
+  {"id": "c8", "say": "E os que morreram na sua morte foram mais do que os que matara na sua vida. Sansão julgou Israel vinte anos.",
+   "fala": "(com toda a força) Morra eu com os filisteus!",
+   "mov": "Samson cries out and pushes the two great stone pillars apart with all his strength; the pillars crack and lean, dust and stones pour from the roof and the great temple begins to collapse in clouds of golden dust. The camera slowly pulls back."}
+ ]
+}
