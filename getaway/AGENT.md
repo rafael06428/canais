@@ -342,3 +342,12 @@ AI line, 3 hashtags (#Shorts #TrueCrime #<Topic>).
   `I.sky(h,'tap'|'step',id)` (antenna light id+'a'), master control `I.console(w,id)` (alarm id+'l'), news desk, soda can (no brand), glove, flyswatter, VHS, satellite, roll-down door, tape-on-cardboard, football,
   lighthouse, signal waves `I.waves(w,id)` + `wvs(id,t,a)`, digital bits, padlock. `type()` sets textContent: for line breaks use white-space:pre-line + "\n" (not <br>). ARW is (id,x1,y1,x2,y2) + `draw()`, not pop.
   1,585 words = 9:18. Long render at 2 workers took ~30 min with the 3 Shorts rendering alongside; finish.sh with -preset veryfast ~3 min.
+- 2026-12-26 (Victor Lustig run): all 5 scheduled on the first try by ~9:05 (gcPrep -> screenshot -> gcFinish, same tab, next item via Criar > Enviar vídeos at (905,32) then the "Enviar vídeos" ref;
+  close the "Vídeo programado" dialog with Fechar at ~(705,535)). Question comment posted and pinned on the Max Headroom long at ~8:20, Studio switched back right after. No mysteries left in the queue,
+  so took the next item (Victor Lustig, con): no "5 facts" (analyst rule 3), D+1 09:00 = twist Short (death certificate "apprentice salesman"), D+1 12:00 = POV. Twist: the Eiffel Tower sale was never tried
+  in any court and comes from a 1961 book by ex-Secret Service agent James F. Johnson; the documented crime is the 1935 counterfeiting case (locker key, $51,000), escape, Alcatraz no. 300.
+  Icons in `episodes/2026-12-26-victor-lustig/lu_icons.js` (shared by long, Shorts and thumbnail, all INVENTED): lattice tower `I.eiffel(h,id,col)` (top light id+'lt'), forged letterhead `I.letter(w,id)`
+  (seal id+'sl', key line id+'k'), generic banknote `I.bill(w,v,id,fake)`, money box `I.mbox(w,id)` (rollers id+'r0/r1' turned with `rot()`, bill in/out id+'bi'/'bo', hidden bill id+'hd', LED id+'led'),
+  copper plate, jail facade with bed-sheet rope `I.jailwin(w,id)` (rope id+'rope', figure id+'fig'), island prison `I.island`, death certificate `I.cert(w,id)` (highlight id+'hl'), fedora silhouette `I.conman(w,id)`
+  (scar id+'sc'), hotel, scrap iron, passport, locker key with tag `I.lkey(w,n)`. voice.json merged "No French court" into one token: use `w('no french')`.
+  First voice pass was 7:53 (1,378 words): +59 words in 6 blocks = 8:14. Long render at 2 workers took ~20 min with the 3 Shorts rendering alongside.

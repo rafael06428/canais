@@ -1,5 +1,5 @@
 {
- "last_long": "2026-12-25",
+ "last_long": "2026-12-26",
  "keep_media": [],
  "videos": [
   {
@@ -1201,6 +1201,54 @@
    "url": "https://youtube.com/shorts/nXaw4Xmumpw",
    "publish_at": "2026-12-26 12:00",
    "cut": "open",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-26",
+   "slug": "victor-lustig",
+   "kind": "long",
+   "title": "Victor Lustig \"Sold\" the Eiffel Tower. A Locker Key Caught Him",
+   "url": "https://youtu.be/8IcnN0o515Q",
+   "publish_at": "2026-12-26 15:00"
+  },
+  {
+   "date": "2026-12-26",
+   "slug": "victor-lustig",
+   "kind": "cut",
+   "title": "Victor Lustig Was Never Tried for Selling the Eiffel Tower #Shorts",
+   "url": "https://youtube.com/shorts/Ma5hDzLmSWs",
+   "publish_at": "2026-12-26 18:00",
+   "cut": "myth",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-26",
+   "slug": "victor-lustig",
+   "kind": "cut",
+   "title": "\"Well, Boys, Here I Am\": Victor Lustig's Last Escape Ends #Shorts",
+   "url": "https://youtube.com/shorts/jSCY57_sU9w",
+   "publish_at": "2026-12-26 21:00",
+   "cut": "hereiam",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-27",
+   "slug": "victor-lustig",
+   "kind": "cut",
+   "title": "Victor Lustig's Death Certificate: \"Apprentice Salesman\" #Shorts",
+   "url": "https://youtube.com/shorts/VhFd-6Z5N1c",
+   "publish_at": "2026-12-27 09:00",
+   "cut": "cert",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-27",
+   "slug": "victor-lustig",
+   "kind": "cut",
+   "title": "Victor Lustig POV: You're Invited to Buy the Eiffel Tower #Shorts",
+   "url": "https://youtube.com/shorts/QMfTsaGIa5Q",
+   "publish_at": "2026-12-27 12:00",
+   "cut": "pov",
    "style": "motion"
   }
  ]

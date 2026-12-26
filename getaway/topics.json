@@ -1,5 +1,5 @@
 {
- "note": "Fila do The Getaway Case. O agente pega o primeiro item que não está em state.json videos. Prioridade = assuntos famosos (pedido do dono, 26/11/2026). O dono pode reordenar ou incluir itens com notes.",
+ "note": "Fila do The Getaway Case. O agente pega o primeiro item que não está em state.json videos. Prioridade = assuntos famosos (pedido do dono, 26/11/2026). O dono pode reordenar ou incluir itens com notes. Agent 2026-12-26: no mystery items left in the queue (analyst rule 1); add mysteries when the analyst or owner can.",
  "queue": [
   {
    "slug": "db-cooper",
