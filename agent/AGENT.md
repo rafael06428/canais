@@ -629,6 +629,20 @@ In the **built-in browser** (`mcp__remote-devices__Claude_Browser__*`), tab on `
   upload.js + helpers there). All 6 "Programado" on the first try with the 12-23 recipe; the upload dialog's "Elementos do vídeo" step now has a "Vídeo relacionado" row.
 - Related video: edit page -> JS scrollIntoView of "Vídeo relacionado" -> click (880, 426) -> wait 8 s -> first tile (148, 228) -> JS save: worked on all 6.
 
+**Notes from 2026-12-26 (seventh Shorts day: 5 new Delaware cuts + WWII Ghost Army standalone, everything worked in ~1 h 15 min):**
+- Builder: `episodes/2026-12-26-delaware-shorts-day.py` (runpy pattern). New raw helpers: `CAL(day, month)` (tear-off calendar), `DROPS` (water drops),
+  `TANK(rubber)` (M4 Sherman side view, nose right; `rubber=True` adds seams + valve/hose), `BIKE`, `SPEAKER()` (sound truck with loudspeaker horn + sound rings),
+  `PUMP`; WWII GIs = role `soldier42`, 1940s Frenchmen = `gent2` with `hat: None`. Next long (Mon 12-28, Glacier Girl) researched in `agent/research/glacier-girl-1942.md`.
+- 9:16 crop is only ~405 px of the 1280 world: tanks/cannons/coins at s ≥ 1 get cut; GUN s .85, COIN s .95, TANK s .4-.52, overlay words of 9+ letters at fs 40-44.
+- Voices: 6 `voice.py` jobs in parallel (~3 min); fake long voice.json from `fake_voice.py` is enough for `cartoon.py <ep> data`/`shorts`; a second shell loop rendering
+  Shorts 5 and 4 while cartoon.py did 0-3: all 6 rendered in ~12 min. 92 words at +12% = 34.7 s (standalone), 87-91 words at +8% = 31-33.5 s.
+- Shorts list (12-26): only 3-10-day winners with 500+ = cricket (1,113) and 2 old tins (610) → standalone copied their formula (rubber tanks).
+- Publish: paste upload.js + helpers once; per Short: Criar (907,32) → `find "Enviar vídeos"` → click ref → `runJob(i, when)` → screenshots at 5/9/13/22 s → screenshot +
+  `__shot = true` + 3 screenshots → `__res` = link → JS `#done-button` click + `finishShort()` → 'done'. All 6 "Programado" on the first try. Close a leftover "Vídeo programado"
+  dialog (`ytcp-video-share-dialog #close-button`) before the next Criar click.
+- Related video: picker lists public videos only; the long was row 2, tile 2 at (316, 415) in a 1024x768 frame (box (880,426) after scrollIntoView, wait 8 s). One save needed a second JS click.
+- Never chain `cmd && ... || fallback` in the repo dir: a failed `ls` once ran the fallback in the repo root (stray files had to be removed before committing).
+
 The thumbnail upload is skipped automatically until the channel is phone-verified. Once it is verified, the custom thumbnail goes up with the long video.
 
 ### 5. Wrap up

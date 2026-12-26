@@ -1731,5 +1731,66 @@
    }
   ],
   "pending": []
+ },
+ {
+  "date": "2026-12-26",
+  "kind": "shorts_day",
+  "cuts_from": "Christmas Night With Washington, 1776: Would You Have Survived?",
+  "long_url": "https://youtu.be/tFbM42RrkrM",
+  "shorts": [
+   {
+    "title": "Your Enlistment Ends in 6 Days. Do You Still Cross the Ice?",
+    "url": "https://youtube.com/shorts/vLTgUrlkCJs",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-26 12:00",
+    "related_video": true
+   },
+   {
+    "title": "A Boston Bookseller Got 18 Cannons Across a River of Ice",
+    "url": "https://youtube.com/shorts/6tra3RxLaY0",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-26 14:30",
+    "related_video": true
+   },
+   {
+    "title": "1,100 Soldiers Blew Up Rubber Tanks to Look Like 30,000",
+    "url": "https://youtube.com/shorts/zLnhmMxrCo4",
+    "style": "cartoon",
+    "kind": "standalone",
+    "publish_at": "2026-12-26 17:00",
+    "related_video": true,
+    "story": "WWII Ghost Army (23rd Headquarters Special Troops): 1,100 artists, designers and sound engineers faked whole divisions with inflatable tanks, sound trucks and fake radio; French cyclists saw 4 GIs lift a 40-ton Sherman; Rhine deception March 1945 (30th/79th divisions, 600 dummies); secret for decades",
+    "copied_formula": "12-20 cricket Short (1,113 views, 6 days old) and 2 old tins (610): 'They [absurd action] to [hide/fake a huge number]' (analyst 12-20 rule 2)"
+   },
+   {
+    "title": "Your Musket Is Soaked and Won't Fire. Charge, or Take Cover?",
+    "url": "https://youtube.com/shorts/zr-B10Hknyk",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-26 19:30",
+    "related_video": true
+   },
+   {
+    "title": "10 Dollars Kept Washington's Army From Going Home",
+    "url": "https://youtube.com/shorts/2bI9qfFYq4s",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-26 22:00",
+    "related_video": true
+   },
+   {
+    "title": "A Regiment of Fishermen Rowed Washington Across the Delaware",
+    "url": "https://youtube.com/shorts/3veAadbPEtY",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-27 00:30",
+    "related_video": true
+   }
+  ],
+  "copied_formula": "12-20 cricket Short (1,113 views, 6 days old) and 2 old tins (610): 'They [absurd action] to [hide/fake a huge number]' (analyst 12-20 rule 2)",
+  "next_long_research": "agent/research/glacier-girl-1942.md",
+  "pending": []
  }
 ]
