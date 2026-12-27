@@ -1,5 +1,5 @@
 {
- "last_long": "2026-12-26",
+ "last_long": "2026-12-27",
  "keep_media": [],
  "videos": [
   {
@@ -1249,6 +1249,54 @@
    "url": "https://youtube.com/shorts/QMfTsaGIa5Q",
    "publish_at": "2026-12-27 12:00",
    "cut": "pov",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-27",
+   "slug": "louvre-2025",
+   "kind": "long",
+   "title": "Louvre Jewel Heist: They Dropped the Crown and Kept the Rest",
+   "url": "https://youtu.be/FaYZ4FtIFA8",
+   "publish_at": "2026-12-27 15:00"
+  },
+  {
+   "date": "2026-12-27",
+   "slug": "louvre-2025",
+   "kind": "cut",
+   "title": "Louvre Jewel Thieves Weren't Masterminds: They Dropped the Crown #Shorts",
+   "url": "https://youtube.com/shorts/4-XPwVuL9ME",
+   "publish_at": "2026-12-27 18:00",
+   "cut": "myth",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-27",
+   "slug": "louvre-2025",
+   "kind": "cut",
+   "title": "Louvre Heist Prosecutor: \"There's Still Time to Give Them Back\" #Shorts",
+   "url": "https://youtube.com/shorts/MZ-Xwz-Th_Q",
+   "publish_at": "2026-12-27 21:00",
+   "cut": "giveback",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-28",
+   "slug": "louvre-2025",
+   "kind": "cut",
+   "title": "Louvre's Video Password Was Once Reportedly \"LOUVRE\" #Shorts",
+   "url": "https://youtube.com/shorts/eaBpwDPKKNs",
+   "publish_at": "2026-12-28 09:00",
+   "cut": "pass",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-28",
+   "slug": "louvre-2025",
+   "kind": "cut",
+   "title": "Louvre Crown Jewels: Where Are They Now? #Shorts",
+   "url": "https://youtube.com/shorts/zi770F9wuZY",
+   "publish_at": "2026-12-28 12:00",
+   "cut": "where",
    "style": "motion"
   }
  ]

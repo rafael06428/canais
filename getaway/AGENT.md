@@ -351,3 +351,12 @@ AI line, 3 hashtags (#Shorts #TrueCrime #<Topic>).
   copper plate, jail facade with bed-sheet rope `I.jailwin(w,id)` (rope id+'rope', figure id+'fig'), island prison `I.island`, death certificate `I.cert(w,id)` (highlight id+'hl'), fedora silhouette `I.conman(w,id)`
   (scar id+'sc'), hotel, scrap iron, passport, locker key with tag `I.lkey(w,n)`. voice.json merged "No French court" into one token: use `w('no french')`.
   First voice pass was 7:53 (1,378 words): +59 words in 6 blocks = 8:14. Long render at 2 workers took ~20 min with the 3 Shorts rendering alongside.
+- 2026-12-27 (Louvre 2025 run): all 5 scheduled on the first try by ~9:02 (gcPrep -> screenshot -> gcFinish, same tab, next item via Criar > Enviar vídeos at (905,32) then the "Enviar vídeos" ref;
+  the list showed right after each item). Question comment posted and pinned on the Victor Lustig long at ~8:25, Studio switched back right after. No mysteries left: took the next item (Louvre 2025, heist):
+  D+1 09:00 = twist Short (the 2014-audit password "LOUVRE"), D+1 12:00 = open question (yesterday was POV). **Nobody convicted (five charged, awaiting trial): no suspect named, "presumed innocent" said
+  in narration and description; jewels still missing as of Oct-Dec 2026 reports.** Icons in `episodes/2026-12-27-louvre-2025/lv_icons.js` (all INVENTED): imperial crown `I.crown(w,id,crushed)` (eagle id+'eg';
+  crushed = bent arches + dashed "EAGLE MISSING"), tiaras `I.tiara(w,'pearl'|'sapph',id)` (sparkles id+'sp' with `SPK`), necklace, bow/round brooch, earring, big diamond `I.regent`, disc cutter `I.cutter(w,id)`
+  (disc id+'d' spun via style.transform, sparks id+'sp'), helmet, vest, blowtorch, jerrycan, blanket, scooter, camera with cone `I.ccam`, server login `I.login(w,id)` (password box id+'pw'), Interpol globe,
+  loose stones, furnace, monitor, glass case `I.gcase(w,inner,id)` (`INS(svg,x,y)` nests an icon inside); river-side palace wall `QUAY(id,w)` with balcony, west-facing camera, lift truck (`liftK(id,k)` raises the basket),
+  fire id+'fire'; schematic Paris map `LPMAP(id)`. **Name clash lesson: `GLD`/`PMAP` already exist in older icon files (const redeclare kills the page): prefix new globals (LGD, LPMAP).**
+  1,393 words = 8:18. Long render at 2 workers took ~27 min with the 3 Shorts rendering alongside; finish.sh with -preset veryfast ~3 min.
