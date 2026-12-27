@@ -1,0 +1,62 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Anton,62,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,1,0,1,4,2,2,160,160,60,1
+Style: Fala,Anton,62,&H0000D7FF,&H0000D7FF,&H00000000,&H64000000,0,0,0,0,100,100,1,0,1,4,2,2,160,160,60,1
+Style: Title,Anton,110,&H0000D7FF,&H0000D7FF,&H00000000,&H64000000,0,0,0,0,100,100,2,0,1,7,3,5,60,60,0,1
+Style: Ref,Anton,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,2,0,1,5,2,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:01.96,Cap,,0,0,0,,UM FOGO QUE ARDIA, E NÃO
+Dialogue: 0,0:00:01.96,0:00:02.59,Cap,,0,0,0,,QUEIMAVA.
+Dialogue: 0,0:00:02.80,0:00:05.20,Cap,,0,0,0,,FAZIA QUARENTA ANOS QUE MOISÉS PASTOREAVA
+Dialogue: 0,0:00:05.20,0:00:06.78,Cap,,0,0,0,,AS OVELHAS DO SEU SOGRO, NO
+Dialogue: 0,0:00:06.78,0:00:07.25,Cap,,0,0,0,,DESERTO.
+Dialogue: 0,0:00:07.50,0:00:09.21,Cap,,0,0,0,,UM DIA, ELE LEVOU O REBANHO
+Dialogue: 0,0:00:09.21,0:00:10.73,Cap,,0,0,0,,ATÉ O HOREBE, O MONTE DE
+Dialogue: 0,0:00:10.73,0:00:11.04,Cap,,0,0,0,,DEUS.
+Dialogue: 0,0:00:11.30,0:00:12.78,Cap,,0,0,0,,NO MEIO DE UMA SARÇA ARDIA
+Dialogue: 0,0:00:12.78,0:00:13.80,Cap,,0,0,0,,UMA CHAMA DE FOGO.
+Dialogue: 0,0:00:14.50,0:00:16.15,Cap,,0,0,0,,E A SARÇA NÃO SE CONSUMIA.
+Dialogue: 0,0:00:52.40,0:00:54.38,Cap,,0,0,0,,E MOISÉS ESCONDEU O ROSTO, PORQUE
+Dialogue: 0,0:00:54.38,0:00:56.13,Cap,,0,0,0,,TEVE MEDO DE OLHAR PARA DEUS.
+Dialogue: 0,0:01:09.30,0:01:11.07,Cap,,0,0,0,,MOISÉS ERA SÓ UM PASTOR.
+Dialogue: 0,0:01:32.80,0:01:34.58,Cap,,0,0,0,,E MOISÉS VOLTOU PARA O EGITO,
+Dialogue: 0,0:01:34.58,0:01:35.86,Cap,,0,0,0,,COM A VARA DE DEUS NA
+Dialogue: 0,0:01:35.86,0:01:36.11,Cap,,0,0,0,,MÃO.
+Dialogue: 0,0:00:18.60,0:00:21.15,Fala,,0,0,0,,VOU CHEGAR MAIS PERTO E VER
+Dialogue: 0,0:00:21.15,0:00:22.85,Fala,,0,0,0,,ESTA GRANDE VISÃO.
+Dialogue: 0,0:00:23.75,0:00:25.12,Fala,,0,0,0,,POR QUE A SARÇA NÃO SE
+Dialogue: 0,0:00:25.12,0:00:25.55,Fala,,0,0,0,,QUEIMA?
+Dialogue: 0,0:00:26.00,0:00:29.65,Fala,,0,0,0,,MOISÉS! MOISÉS!
+Dialogue: 0,0:00:29.80,0:00:33.25,Fala,,0,0,0,,EIS-ME AQUI.
+Dialogue: 0,0:00:35.30,0:00:36.85,Fala,,0,0,0,,NÃO TE CHEGUES PARA CÁ.
+Dialogue: 0,0:00:37.55,0:00:39.86,Fala,,0,0,0,,TIRA AS SANDÁLIAS DOS TEUS PÉS,
+Dialogue: 0,0:00:39.86,0:00:41.66,Fala,,0,0,0,,PORQUE O LUGAR EM QUE TU
+Dialogue: 0,0:00:41.66,0:00:43.15,Fala,,0,0,0,,ESTÁS É TERRA SANTA.
+Dialogue: 0,0:00:44.75,0:00:46.70,Fala,,0,0,0,,EU SOU O DEUS DE TEU
+Dialogue: 0,0:00:46.70,0:00:49.03,Fala,,0,0,0,,PAI, O DEUS DE ABRAÃO, O
+Dialogue: 0,0:00:49.03,0:00:51.27,Fala,,0,0,0,,DEUS DE ISAQUE E O DEUS
+Dialogue: 0,0:00:51.27,0:00:52.05,Fala,,0,0,0,,DE JACÓ.
+Dialogue: 0,0:00:56.65,0:00:58.49,Fala,,0,0,0,,EU VI A AFLIÇÃO DO MEU
+Dialogue: 0,0:00:58.49,0:01:00.33,Fala,,0,0,0,,POVO NO EGITO E OUVI O
+Dialogue: 0,0:01:00.33,0:01:01.25,Fala,,0,0,0,,SEU CLAMOR.
+Dialogue: 0,0:01:02.80,0:01:05.08,Fala,,0,0,0,,VEM AGORA, E EU TE ENVIAREI
+Dialogue: 0,0:01:05.08,0:01:07.18,Fala,,0,0,0,,A FARAÓ, PARA QUE TIRES O
+Dialogue: 0,0:01:07.18,0:01:08.70,Fala,,0,0,0,,MEU POVO DO EGITO.
+Dialogue: 0,0:01:12.40,0:01:14.22,Fala,,0,0,0,,QUEM SOU EU, PARA IR A
+Dialogue: 0,0:01:14.22,0:01:16.29,Fala,,0,0,0,,FARAÓ E TIRAR DO EGITO OS
+Dialogue: 0,0:01:16.29,0:01:17.70,Fala,,0,0,0,,FILHOS DE ISRAEL?
+Dialogue: 0,0:01:18.30,0:01:21.30,Fala,,0,0,0,,CERTAMENTE EU SEREI CONTIGO.
+Dialogue: 0,0:01:21.60,0:01:23.89,Fala,,0,0,0,,E SE ME PERGUNTAREM O TEU
+Dialogue: 0,0:01:23.89,0:01:24.35,Fala,,0,0,0,,NOME?
+Dialogue: 0,0:01:24.90,0:01:26.45,Fala,,0,0,0,,EU SOU O QUE SOU.
+Dialogue: 0,0:01:26.85,0:01:30.64,Fala,,0,0,0,,DIRÁS: EU SOU ME ENVIOU A
+Dialogue: 0,0:01:30.64,0:01:31.25,Fala,,0,0,0,,VÓS.
+Dialogue: 1,0:01:38.30,0:01:43.50,Title,,0,0,0,,{\fad(700,300)\pos(960,150)}A SARÇA ARDENTE
+Dialogue: 1,0:01:38.60,0:01:43.50,Ref,,0,0,0,,{\fad(700,300)\pos(960,250)}ÊXODO 3

@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Anton,74,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,1,0,1,6,2,2,70,70,430,1
+Style: Fala,Anton,74,&H0000D7FF,&H0000D7FF,&H00000000,&H64000000,0,0,0,0,100,100,1,0,1,6,2,2,70,70,430,1
+Style: Title,Anton,104,&H0000D7FF,&H0000D7FF,&H00000000,&H64000000,0,0,0,0,100,100,2,0,1,8,3,5,40,40,0,1
+Style: Ref,Anton,70,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,2,0,1,6,2,5,40,40,0,1
+Style: Hook,Anton,104,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,2,0,1,8,3,2,60,60,640,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:08.10,0:00:10.08,Cap,,0,0,0,,E MOISÉS ESCONDEU O ROSTO, PORQUE
+Dialogue: 0,0:00:10.08,0:00:11.83,Cap,,0,0,0,,TEVE MEDO DE OLHAR PARA DEUS.
+Dialogue: 0,0:00:25.00,0:00:26.77,Cap,,0,0,0,,MOISÉS ERA SÓ UM PASTOR.
+Dialogue: 0,0:00:48.50,0:00:50.28,Cap,,0,0,0,,E MOISÉS VOLTOU PARA O EGITO,
+Dialogue: 0,0:00:50.28,0:00:51.56,Cap,,0,0,0,,COM A VARA DE DEUS NA
+Dialogue: 0,0:00:51.56,0:00:51.81,Cap,,0,0,0,,MÃO.
+Dialogue: 0,0:00:00.45,0:00:02.40,Fala,,0,0,0,,EU SOU O DEUS DE TEU
+Dialogue: 0,0:00:02.40,0:00:04.73,Fala,,0,0,0,,PAI, O DEUS DE ABRAÃO, O
+Dialogue: 0,0:00:04.73,0:00:06.97,Fala,,0,0,0,,DEUS DE ISAQUE E O DEUS
+Dialogue: 0,0:00:06.97,0:00:07.75,Fala,,0,0,0,,DE JACÓ.
+Dialogue: 0,0:00:12.35,0:00:14.19,Fala,,0,0,0,,EU VI A AFLIÇÃO DO MEU
+Dialogue: 0,0:00:14.19,0:00:16.03,Fala,,0,0,0,,POVO NO EGITO E OUVI O
+Dialogue: 0,0:00:16.03,0:00:16.95,Fala,,0,0,0,,SEU CLAMOR.
+Dialogue: 0,0:00:18.50,0:00:20.78,Fala,,0,0,0,,VEM AGORA, E EU TE ENVIAREI
+Dialogue: 0,0:00:20.78,0:00:22.88,Fala,,0,0,0,,A FARAÓ, PARA QUE TIRES O
+Dialogue: 0,0:00:22.88,0:00:24.40,Fala,,0,0,0,,MEU POVO DO EGITO.
+Dialogue: 0,0:00:28.10,0:00:29.92,Fala,,0,0,0,,QUEM SOU EU, PARA IR A
+Dialogue: 0,0:00:29.92,0:00:31.99,Fala,,0,0,0,,FARAÓ E TIRAR DO EGITO OS
+Dialogue: 0,0:00:31.99,0:00:33.40,Fala,,0,0,0,,FILHOS DE ISRAEL?
+Dialogue: 0,0:00:34.00,0:00:37.00,Fala,,0,0,0,,CERTAMENTE EU SEREI CONTIGO.
+Dialogue: 0,0:00:37.30,0:00:39.59,Fala,,0,0,0,,E SE ME PERGUNTAREM O TEU
+Dialogue: 0,0:00:39.59,0:00:40.05,Fala,,0,0,0,,NOME?
+Dialogue: 0,0:00:40.60,0:00:42.15,Fala,,0,0,0,,EU SOU O QUE SOU.
+Dialogue: 0,0:00:42.55,0:00:46.34,Fala,,0,0,0,,DIRÁS: EU SOU ME ENVIOU A
+Dialogue: 0,0:00:46.34,0:00:46.95,Fala,,0,0,0,,VÓS.
+Dialogue: 1,0:00:54.00,0:00:59.20,Title,,0,0,0,,{\fad(700,300)\pos(540,330)}A SARÇA\NARDENTE
+Dialogue: 1,0:00:54.30,0:00:59.20,Ref,,0,0,0,,{\fad(700,300)\pos(540,520)}ÊXODO 3
+Dialogue: 1,0:00:00.00,0:00:02.60,Hook,,0,0,0,,{\fad(0,250)}A VOZ\NNO FOGO

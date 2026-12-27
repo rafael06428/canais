@@ -28,5 +28,6 @@ Publicados:
 - 2026-12-24 TESTE 3D: O nascimento de Jesus em 3D (Canva, personagens falando): https://youtu.be/1NL3j9NLW7k · cortes https://youtube.com/shorts/Leq5nZsD7iw (25/12 12:00) e https://youtube.com/shorts/nm-TUQv0IMY (25/12 19:00)
 - 2026-12-25 Elias e os profetas de Baal (1 Reis 18:20–39), 44 planos, dois altares no Carmelo, o céu se abre e o fogo cai sobre as 12 pedras: https://youtu.be/fMmC9zGh-a8 · Short https://youtube.com/shorts/WmSzaGBwIfw (18:00)
 - 2026-12-26 Sansão e Dalila (Juízes 16), primeiro episódio em animação 3D (Canva H3 Max, 8 clipes, personagens falando): https://youtu.be/8yEtUaQbSzM · Short https://youtube.com/shorts/Lb8MOFm1ybQ (18:00)
+- 2026-12-27 A sarça ardente (Êxodo 3), 3D (Canva H3 Max, 9 clipes; Deus só como voz do fogo, Moisés fala em cena): https://youtu.be/VmN1fmsHOb8 · Short https://youtube.com/shorts/x707IvEYQmQ (18:00)
 
 Agente: tarefa agendada "Escrituras Iluminadas: 3 histórias por semana" (todo dia 10:29), instruções em biblia/AGENT.md.

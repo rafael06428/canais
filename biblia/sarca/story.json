@@ -1,0 +1,25 @@
+{
+ "hook": "A SARÇA ARDENTE",
+ "ref": "Êxodo 3",
+ "scenes": [
+  {"id": "c1", "say": "Um fogo que ardia e não queimava. Fazia quarenta anos que Moisés pastoreava as ovelhas do seu sogro no deserto. Um dia, ele levou o rebanho até o Horebe, o monte de Deus.",
+   "mov": "Close-up of a small thorny desert bush on a rocky mountain slope wrapped in bright golden flames, the leaves untouched; then wide: old Moses in a red tunic leads a flock of sheep up the slope at golden late afternoon; he stops and stares at the glow above him."},
+  {"id": "c2", "say": "No meio da sarça ardia uma chama de fogo. E a sarça não se consumia.",
+   "fala": "(maravilhado) Vou até lá ver esta grande visão. Por que a sarça não se queima?",
+   "mov": "Moses climbs toward the burning bush, shading his eyes, the flames reflected in his eyes; he speaks in wonder; the bush keeps burning with green leaves intact."},
+  {"id": "c3", "fala": "DEUS (voz do fogo): Moisés! Moisés! / MOISÉS (assustado): Eis-me aqui.",
+   "mov": "A voice calls from the fire; Moses freezes, then answers."},
+  {"id": "c4", "fala": "DEUS: Não te chegues para cá. Tira as sandálias dos teus pés, porque o lugar em que tu estás é terra santa.",
+   "mov": "Moses unties his sandals, sets them aside and kneels barefoot on the rock before the fire."},
+  {"id": "c5", "say": "E Moisés escondeu o rosto, porque teve medo de olhar para Deus.",
+   "fala": "DEUS: Eu sou o Deus de teu pai, o Deus de Abraão, o Deus de Isaque e o Deus de Jacó.",
+   "mov": "Kneeling Moses lifts his mantle and covers his face before the bright fire."},
+  {"id": "c6", "fala": "DEUS: Eu vi a aflição do meu povo no Egito e ouvi o seu clamor. Vem agora, e eu te enviarei a Faraó, para que tires o meu povo do Egito.",
+   "mov": "Moses slowly lowers the mantle and looks up into the fire, his face lit gold, tears in his eyes."},
+  {"id": "c7", "fala": "(humilde, com medo) Quem sou eu, para ir a Faraó e tirar do Egito os filhos de Israel?",
+   "mov": "Moses, still kneeling, opens his empty hands and speaks humbly to the fire."},
+  {"id": "c8", "say": "E Moisés voltou para o Egito, com o cajado de Deus na mão.",
+   "fala": "DEUS: Certamente eu serei contigo. / MOISÉS: E se me perguntarem o teu nome? / DEUS: EU SOU O QUE SOU. Dirás: EU SOU me enviou a vós.",
+   "mov": "Moses rises, grips his staff, and turns toward the horizon, the fire glowing behind him."}
+ ]
+}
