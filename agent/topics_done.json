@@ -1792,5 +1792,67 @@
   "copied_formula": "12-20 cricket Short (1,113 views, 6 days old) and 2 old tins (610): 'They [absurd action] to [hide/fake a huge number]' (analyst 12-20 rule 2)",
   "next_long_research": "agent/research/glacier-girl-1942.md",
   "pending": []
+ },
+ {
+  "date": "2026-12-27",
+  "kind": "shorts_day",
+  "cuts_from": "You Fell 2 Miles Into the Amazon, 1971: Would You Have Survived?",
+  "long_url": "https://youtu.be/sj-Pq7BHWwU",
+  "why_not_latest_long": "The 11 Delaware Shorts (12-25/26) sat at 2-24 views; analyst 12-20: a weak story's cuts for another day flop. Koepcke (12-24) had the best recent long cuts (sandal 210) and unused moments.",
+  "shorts": [
+   {
+    "title": "You're Starving, Lost in the Amazon. Do You Eat This Frog?",
+    "url": "https://youtube.com/shorts/6YlQ9LMWcO8",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-27 12:00",
+    "related_video": true
+   },
+   {
+    "title": "A Croaking Bird Showed a Lost Girl the Way Out of the Amazon",
+    "url": "https://youtube.com/shorts/-ZEo2nMVE4A",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-27 14:30",
+    "related_video": true
+   },
+   {
+    "title": "They Hid a Warplane Factory Under Trees Made of Chicken Feathers",
+    "url": "https://youtube.com/shorts/BpH6fJzxAGw",
+    "style": "cartoon",
+    "kind": "standalone",
+    "publish_at": "2026-12-27 17:00",
+    "related_video": true,
+    "story": "WWII: Col. John F. Ohmer and Hollywood set designers (Disney, Paramount, Fox) hid Lockheed's Burbank warplane plant under a canopy of chicken wire, netting and painted canvas made to look like a suburb; trees of spray-painted chicken feathers; lots painted like alfalfa fields; workers hung laundry; a general flying over at 5,000 ft saw only houses",
+    "copied_formula": "12-20 cricket Short (1,113 views, 7 days old) and 12-19 2 old tins (610): 'They [absurd action] to hide [something huge]' (analyst 12-20 rule 2)"
+   },
+   {
+    "title": "Thorns on the Bank, Caimans in the River. Which Way Do You Go?",
+    "url": "https://youtube.com/shorts/FZBK0xYiK4c",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-27 19:30",
+    "related_video": true
+   },
+   {
+    "title": "3 Forest Workers Came Back and Found a Lost Girl in Their Hut",
+    "url": "https://youtube.com/shorts/Y7ryXxtWxl0",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-27 22:00",
+    "related_video": true
+   },
+   {
+    "title": "A Small Bag of Christmas Sweets Was Her Only Food in the Amazon",
+    "url": "https://youtube.com/shorts/8roX90_rp9Y",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-28 00:30",
+    "related_video": true
+   }
+  ],
+  "copied_formula": "12-20 cricket Short (1,113 views, 7 days old) and 12-19 2 old tins (610): 'They [absurd action] to hide [something huge]' (analyst 12-20 rule 2)",
+  "next_long_research": "agent/research/whydah-1717.md",
+  "pending": []
  }
 ]

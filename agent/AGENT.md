@@ -643,6 +643,20 @@ In the **built-in browser** (`mcp__remote-devices__Claude_Browser__*`), tab on `
 - Related video: picker lists public videos only; the long was row 2, tile 2 at (316, 415) in a 1024x768 frame (box (880,426) after scrollIntoView, wait 8 s). One save needed a second JS click.
 - Never chain `cmd && ... || fallback` in the repo dir: a failed `ls` once ran the fallback in the repo root (stray files had to be removed before committing).
 
+**Notes from 2026-12-27 (eighth Shorts day: 5 new Koepcke cuts + Lockheed feather-trees standalone, everything worked in ~1 h 30 min):**
+- Cuts came from **Koepcke (12-24), not Delaware** (the most recent long): the 11 Delaware Shorts of 12-25/26 sat at 2-24 views, and the analyst's 12-20 data
+  says a weak story's cuts flop again on the next day. When the most recent long's Shorts are all under ~25 views after a day, take the cuts from the
+  recent long whose Shorts did best and still has unused moments, and log `why_not_latest_long` in topics_done.
+- Builder: `episodes/2026-12-27-koepcke-shorts-day.py` (runpy pattern). New raw helpers: `FTREE` (fake tree of feather tufts on wire), `SUBURB()` (top-down
+  fake suburb: roofs, trees, streets, green "alfalfa" fields), `LAUNDRY` (clothesline), `P38` (twin-boom fighter from above, unused). Next long topic researched
+  in `agent/research/whydah-1717.md` (Mon 12-28 Glacier Girl and Wed 12-30 Lady Be Good already have notes).
+- Voices: 6 `voice.py` jobs in parallel (~4 min), then `cartoon.py <ep> data` with the fake long voice.json; two shell loops (`render.cjs short` + ffmpeg, 3 Shorts each)
+  rendered all 6 in ~6 min. 89-94 words at +8-10% = 31.3-34.6 s.
+- Publish: all 6 "Programado" on the first try, no drafts, with one browser_batch per step: (Criar (907,32) → `find "Enviar vídeos"`), (click ref → `runJob(i, when)` →
+  screenshots at 5/9/13/22 s), (screenshot → `__shot = true` → 3 screenshots → a JS step that waits for `__res`, clicks `#done-button` and starts `finishShort()`).
+  Set `window.__LONG` to the newest long only for the standalone job, back to the cut source's long for the others.
+- Related video: `find "<long title start>"` in the picker; the option ref stayed `ref_439` for Koepcke on all 5 cuts.
+
 The thumbnail upload is skipped automatically until the channel is phone-verified. Once it is verified, the custom thumbnail goes up with the long video.
 
 ### 5. Wrap up
