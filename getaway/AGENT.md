@@ -360,3 +360,12 @@ AI line, 3 hashtags (#Shorts #TrueCrime #<Topic>).
   loose stones, furnace, monitor, glass case `I.gcase(w,inner,id)` (`INS(svg,x,y)` nests an icon inside); river-side palace wall `QUAY(id,w)` with balcony, west-facing camera, lift truck (`liftK(id,k)` raises the basket),
   fire id+'fire'; schematic Paris map `LPMAP(id)`. **Name clash lesson: `GLD`/`PMAP` already exist in older icon files (const redeclare kills the page): prefix new globals (LGD, LPMAP).**
   1,393 words = 8:18. Long render at 2 workers took ~27 min with the 3 Shorts rendering alongside; finish.sh with -preset veryfast ~3 min.
+- 2026-12-28 (Kaspar Hauser run): all 5 scheduled on the first try by ~9:05 (gcPrep -> screenshot -> gcFinish; next item via Criar > Enviar vídeos at (905,32) then the "Enviar vídeos" ref;
+  close the "Processando/Vídeo programado" dialog with Fechar at ~(705,512-541)). Question comment posted and pinned on the Louvre long at ~8:15, Studio switched back right after. `add_repo` was not in
+  the tool list, but the clone pushed fine. Applied the getaway part of the analyst's undelivered 12-27 patch (insights.md, analytics_log, Kaspar Hauser + Dancing Plague in topics.json) and took Kaspar Hauser
+  (rule 2: mysteries first); D+1 09:00 = "5 Facts" with fact 1 = the two letters big at frame 0 (rule 4), D+1 12:00 = POV (yesterday open question). The 1833 death is told in one non-graphic line
+  (wound, court suspected self-infliction, never solved). Icons in `episodes/2026-12-28-kaspar-hauser/kh_icons.js` (all INVENTED): sealed letter `I.khlet(w,id,label)` (seal id+'s'), boy silhouette with letter
+  `I.khboy`, wooden toy horse `I.whorse`, bread, jug, candle `I.candle(w,id)` (flame id+'f'), pendulum clock `I.pclock(w,id)` (pendulum id+'p'), round tower `I.ltower`, dark cell cross-section `I.cell(w,id)`
+  (dark overlay id+'dk'), violet purse `I.purse`, Latin gravestone `I.khgrave`, hooded figure `I.hood`, cradle, quill, horse head `I.hhead`, cloth with trace mark, small glass case `I.khcase(w,inner)`;
+  `KHNOTE(id,x,y,w,lines)` mirror-written note + `flipKH(id,t,a)` turns it readable; schematic Bavaria map `KHMAP(id)` + `KHM` points. Long 8:16 rendered in ~20 min at 2 workers with the 3 Shorts alongside.
+  First voice pass was 7:59 (1,438 words): +46 words in 4 blocks = 8:15.
