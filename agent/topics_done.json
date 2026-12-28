@@ -1854,5 +1854,76 @@
   "copied_formula": "12-20 cricket Short (1,113 views, 7 days old) and 12-19 2 old tins (610): 'They [absurd action] to hide [something huge]' (analyst 12-20 rule 2)",
   "next_long_research": "agent/research/whydah-1717.md",
   "pending": []
+ },
+ {
+  "date": "2026-12-28",
+  "slug": "poon-lim-1942",
+  "title": "133 Days Alone on a Raft, 1942: Would You Have Survived?",
+  "long_url": "https://youtu.be/s3sgr8JWrIU",
+  "topic_source": "analyst 2026-12-27 rule 1 (lone survivor; next undated pick: Poon Lim)",
+  "copied_formula": "analyst 12-27 rule 2: famous anchor + absurd fact (cricket under shellfire 1,068, guitar 301), calendar anchor New Year's Eve -> Times Square ball standalone",
+  "shorts": [
+   {
+    "title": "You Have 10 Gallons of Water and No Idea When Rescue Comes",
+    "url": "https://youtube.com/shorts/aZBBBpxiPW0",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-28 14:00",
+    "related_video": true
+   },
+   {
+    "title": "A Flashlight Spring Kept This Man Alive for 133 Days at Sea",
+    "url": "https://youtube.com/shorts/8Jyc1UY56aM",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-28 17:30",
+    "related_video": true
+   },
+   {
+    "title": "New York Couldn't Have Fireworks, So It Dropped a 700-Pound Ball",
+    "url": "https://youtube.com/shorts/rLmRTDt0uf0",
+    "style": "cartoon",
+    "kind": "standalone",
+    "publish_at": "2026-12-28 21:00",
+    "related_video": true,
+    "story": "1907 first Times Square ball drop: after the city stopped the New York Times' rooftop fireworks, Adolph Ochs had metalworker Jacob Starr build a 700-lb iron-and-wood ball with 100 bulbs, lowered at midnight; borrowed from ships' time balls; skipped in the 1942-43 wartime dimout"
+   },
+   {
+    "title": "A Shark Kept Bumping His Raft, So He Caught It on a Bent Nail",
+    "url": "https://youtube.com/shorts/20G5dT1p7c8",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-29 00:30",
+    "related_video": true
+   },
+   {
+    "title": "A Navy Plane Found His Raft. Then a Storm Hid Him Again",
+    "url": "https://youtube.com/shorts/xsbUqAiQWnw",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-29 04:00",
+    "related_video": true
+   },
+   {
+    "title": "The King Gave Him a Medal. The US Navy Rejected Him for Flat Feet",
+    "url": "https://youtube.com/shorts/NtB-RauBCBQ",
+    "style": "cartoon",
+    "kind": "cut",
+    "publish_at": "2026-12-29 07:30",
+    "related_video": true
+   }
+  ],
+  "unused_cuts": [
+   "Christmas alone on the raft (day 33)",
+   "the freighter that turned away",
+   "the gull trap with a seaweed nest",
+   "rain caught in the life-jacket cover / never drinking sea water",
+   "Zaandam raft, 83 days (Basil Izzi)",
+   "the sea turns green: 750 miles to the Amazon mouth",
+   "three Brazilian fishermen, no common language",
+   "quota full, Senator Magnuson, citizen 1952",
+   "'I hope no one will ever have to break that record'"
+  ],
+  "pending": []
  }
 ]

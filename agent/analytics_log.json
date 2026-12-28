@@ -340,5 +340,113 @@
   "after_week_note": "20 Dec (Gallipoli Shorts day): 'They Played Cricket Under Shellfire to Hide 36,000 Men' 935 views, 'Found in an Empty Trench: Dinner for 4' 136 (Studio list, 20 Dec night)",
   "_top_cols": "title, views, stayed_to_watch_pct; longs: views, impressions, ctr",
   "note": "analyst 2026-12-20 (YWTP part of the undelivered patch, applied by the daily agent 2026-12-21)"
+ },
+ {
+  "week_ending": "2026-12-26",
+  "channel": {
+   "views_week": 3208,
+   "watch_hours_week": 6.9,
+   "subs_gained_week": 0,
+   "subs_total": 13,
+   "impressions_week": 3539,
+   "ctr_pct": 1.1,
+   "stayed_to_watch_pct": 16.7,
+   "avg_pct_viewed": 39.5,
+   "traffic": {
+    "shorts_feed": 92.2,
+    "yt_search": 5.4,
+    "suggested": 0.9
+   },
+   "daily_views": [
+    1486,
+    332,
+    89,
+    466,
+    378,
+    194,
+    263
+   ]
+  },
+  "monetization": {
+   "subs": 13,
+   "long_hours_365d": 7,
+   "shorts_views_90d": 5300,
+   "as_of": "2026-12-22"
+  },
+  "top_shorts": [
+   [
+    "They Played Cricket Under Shellfire to Hide 36,000 Men Leaving",
+    1068,
+    18.5
+   ],
+   [
+    "A Village Guitar Gave the World Its Most Famous Christmas Song",
+    301,
+    9.7
+   ],
+   [
+    "2 Old Tins Kept This Rifle Firing After Every Soldier Had Left",
+    285,
+    8.1
+   ],
+   [
+    "Two Enemy Armies Played Football on Christmas Day, 1914",
+    277,
+    19.4
+   ],
+   [
+    "You Have One Sandal and 11 Days to Walk Out of the Amazon",
+    213,
+    24.0
+   ]
+  ],
+  "best_loop": [
+   "You Have 56 Cans of Water and 4,300 Miles of Ocean Ahead",
+   50,
+   "426% viewed, 47.4% stayed"
+  ],
+  "bottom_shorts_48h_plus": [
+   [
+    "He Crossed 4,300 Miles of Pacific on 9 Logs to Win an Argument",
+    3
+   ],
+   [
+    "A Regiment of Fishermen Rowed Washington Across the Delaware",
+    3
+   ],
+   [
+    "You Have 9 Hours to Cross a River of Ice in the Dark",
+    4
+   ]
+  ],
+  "longs_week": {
+   "Koepcke 1971": [
+    22,
+    705,
+    1.8
+   ],
+   "Washington 1776": [
+    18,
+    91,
+    3.3
+   ],
+   "Kon-Tiki 1947": [
+    7,
+    182,
+    1.1
+   ],
+   "Gallipoli 1915": [
+    5,
+    390,
+    0.8
+   ],
+   "Christmas 1914": [
+    4,
+    103,
+    0.0
+   ]
+  },
+  "_cols": "top: title, views, stayed%; longs: views, impressions, ctr",
+  "note": "analyst 2026-12-27 (YWTP part of the undelivered patch, applied by the daily agent 2026-12-28)"
  }
 ]

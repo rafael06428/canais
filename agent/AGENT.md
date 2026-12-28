@@ -657,6 +657,19 @@ In the **built-in browser** (`mcp__remote-devices__Claude_Browser__*`), tab on `
   Set `window.__LONG` to the newest long only for the standalone job, back to the cut source's long for the others.
 - Related video: `find "<long title start>"` in the picker; the option ref stayed `ref_439` for Koepcke on all 5 cuts.
 
+**Notes from 2026-12-28 (Poon Lim 1942-43, analyst 12-27 rule 1 "lone survivor"; the 12-27 analyst patch was undelivered again and applied from the project doc):**
+- Topic: the analyst's 12-27 rule 1 named Poon Lim as the next undated pick (ahead of the queue's first item, Glacier Girl, which stays first in topic_queue.json).
+- No new engine pieces. Raw helpers in `episodes/2026-12-28-poon-lim-1942.build.py`: `RAFTSVG(canopy, water, tilt, dry)` (8-ft wooden raft on two floats, 4 poles + tarp
+  canopy, `dry` = fish strips on the canopy edge, `water` = full-width wavy sea band in front, None underwater), `RAFT()/RSEA(who, ...)` (person on the raft; pose `sleep`
+  is lifted so the head shows), `RR()` (raft only), `SWIM(x, y)` (person + sea band at chest height = swimming), `BAND(y)`, `seac(time, storm)` (sea colours of engine.js),
+  South Atlantic `MAPA(stage)`, `TORCH`, `SPRING`, `HOOK`, `NAIL`, `PLANKS`, `BISC`, `CHOC`, `FLARE`, `SUPPLIES`, `NEST`, `SHARK`, `CANVAS`, `DROPS`, `BUOY`, `FBOAT(n)`
+  (sailing fishing boat), `MANUAL`, `SOLE` (book), `FEET`, `STAMP`. Times Square ball helpers (`BALL`, `TOWER`, `BURSTS`, `TIMEBALL`) in `*-poon-lim-standalone.py`.
+- The `tilt` of a raw raft rotates only the raft, not the person on it: don't tilt rafts with people; use `storm` instead.
+- Shorts rendered in a scratch copy (fake long voice.json + the real Short voices, `cartoon.py <scratch> data`, two `render.cjs short` loops) while the long voice was still
+  running, then short.mp4 copied into the ep dir: Shorts were ready before the long render started. A long hyphenated word ("seven-hundred-pound") overflows the 9:16 caption: write "700-pound".
+- Voice 99 scenes ≈ 35 min today (slow Edge service); 6 Short voices in parallel ≈ 2 min.
+- Publish (long + subtitles in a second tab + 6 scheduled Shorts + pinned comment + related video on all 6) ≈ 45 min, all on the first try, no drafts: the 12-27 recipe; upload.js + helpers pasted in one javascript_tool call (with `await loadUp(...)` at the end). Long render (2 workers) ≈ 45 min after the Shorts finished.
+
 The thumbnail upload is skipped automatically until the channel is phone-verified. Once it is verified, the custom thumbnail goes up with the long video.
 
 ### 5. Wrap up

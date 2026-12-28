@@ -1,38 +1,48 @@
 # Weekly insights: You Were There POV
 
-**Updated:** 2026-12-20 by the weekly analyst (Studio data 13-19 Dec 2026, plus the 20 Dec Shorts list). The owner's rules in `agent/AGENT.md` always win over this file.
-Delivered to the repo by the daily agent on 2026-12-21 (the analyst's own push was refused; full patch in Claude project `claude/analista/2026-12-20-commit.patch.txt`).
-**Sample warning:** the channel is 5 weeks old and most Shorts get 5-70 views. Anything marked "hypothesis" needs another week.
+**Updated:** 2026-12-27 by the weekly analyst (Studio data 20-26 Dec 2026). The owner's rules in `agent/AGENT.md` always win over this file.
+Delivered to the repo by the daily agent on 2026-12-28 (the analyst's own push was refused; full patch in Claude project `claude/analista/2026-12-27-commit.patch.txt`).
+**Sample warning:** 6 weeks old; most Shorts get 3-300 views. "Hypothesis" = needs another week.
 
 ## Key numbers
-- Week 13-19 Dec: **1,297 views** (prev. week 5,057, **-74%**), 3.8 h watch time (prev. 8.4 h), **0 new subscribers** (13 in total), 2,554 impressions, CTR 1.0%.
-- Daily views: 259 (13 Dec), 227, 178, then **60 / 51 / 44 (16-18 Dec, Donner Party long + Donner Shorts day + Cyclops)**, back to 478 on 19 Dec (Gallipoli).
-- **20 Dec (Gallipoli Shorts day, after the period):** "They Played Cricket Under Shellfire to Hide 36,000 Men Leaving" **935 views in one day**, "2 Old Tins Kept This Rifle Firing After Every Soldier Had Left" 566 lifetime, "Found in an Empty Trench: Dinner for 4 and a Note" 136.
-- "Stayed to watch" (Shorts feed): **14.2%** (prev. week 15.0%; November winners 34-47%). The first-second rule did not move it yet.
-- Traffic: Shorts feed 90.6%, YouTube search 7.1%. Longs: South Pole 5 views from 537 impressions (CTR 0.7%), Cyclops 2 from 161, Gallipoli 4, Donner 1.
-- Monetization (Studio, data to 15 Dec): 13/1,000 subs, 7/4,000 long-form h (365 d), 4k/10M qualified Shorts views (90 d). From 2027-02-01: 8,000 h or 20M.
+- Week 20-26 Dec: **3,208 views** (prev. week 1,297, **+147%**), 6.9 h watch time (prev. 3.8 h), **0 new subscribers** (13 total, unchanged for 2 weeks), 3,539 impressions, CTR 1.1%, stayed to watch **16.7%** (prev. 14.2%).
+- Daily views: **1,486 (20 Dec, Gallipoli Shorts day)**, 332, 89, 466 (23 Dec, Christmas Truce), 378, 194, 263.
+- Traffic: Shorts feed 92.2%, search 5.4%, suggested 0.9%.
+- Monetization (Studio, data to 22 Dec): 13/1,000 subs, 7/4,000 long-form h, 5.3k/10M Shorts views (90 d). From 2027-02-01: 8,000 h or 20M.
+
+## Best and worst (20-26 Dec)
+| Short | Views | Stayed | % viewed |
+|---|---|---|---|
+| They Played Cricket Under Shellfire to Hide 36,000 Men Leaving | **1,068** | 18.5% | 73% |
+| A Village Guitar Gave the World Its Most Famous Christmas Song | 301 | 9.7% | 33% |
+| 2 Old Tins Kept This Rifle Firing After Every Soldier Had Left | 285 | 8.1% | 26% |
+| Two Enemy Armies Played Football on Christmas Day, 1914 | 277 | 19.4% | 44% |
+| You Have One Sandal and 11 Days to Walk Out of the Amazon | 213 (+183 in the last 48 h) | **24.0%** | 50% |
+| You Have 56 Cans of Water and 4,300 Miles of Ocean Ahead | 50 | **47.4%** | **426%** (1.3 h = 19% of the week's watch time) |
+- Weakest (48 h+): Kon-Tiki cuts ("They Painted 2,300 Ships Like Zebras" 7, "Heard by a Stranger in California" 6, "9 Logs" 3), Delaware cuts ("9 Hours to Cross a River of Ice" 4, "No Shoes and 9 Miles of Ice" 6, "Fishermen Rowed Washington" 3).
+- Longs: **Koepcke 22 views (705 impressions, CTR 1.8%), the most-watched long of the week**, Washington 1776 18 (3.3% CTR, 6.8% viewed), Kon-Tiki 7 (1.1%), Christmas 1914 4, Gallipoli 5.
 
 ## What works
-- **A clever trick or object that fooled someone, with no deaths on screen:** the Gallipoli evacuation Shorts (cricket under shellfire 935, self-firing rifle 566, empty-trench dinner 136). Same family as November's winners (revolving door, little doors).
-- **Best stay rates of the week were curious everyday mechanisms:** Ben Franklin and the whaler (36.4%), T. Rex found because of a flat tire (31.6%), treasure ship on a reef "swim or hold the mast?" (29.2%), teenagers' cave (25%).
-- **A personal letter/plea:** "She Wrote to the US President to Find Her Lost Husband" 71 views but **1,491% average viewed** (people rewatched it ~15 times) and 2.1 h of watch time, more than half the channel's week.
+- **A famous anchor + one absurd concrete fact** (cricket under shellfire, Silent Night's guitar, football in no man's land): 4 of the top 4.
+- **A lone survivor with one body detail** (Juliane Koepcke, "One Sandal"): best stay rate among 200+ view Shorts and the most-watched long. Group journeys did not work (Kon-Tiki 3-138, Delaware 3-19).
+- **Loop endings**: "56 Cans of Water" was rewatched 4 times on average (426%).
 
-## What doesn't work
-- **Grim starvation/cannibalism stories:** the Donner Party week (long 1 view, Shorts 0-18 views) was the worst 3 days the channel has had. The feed barely tested them.
-- **Long videos:** CTR 0-0.7% and almost no views; Shorts remain the engine.
-- **Repeating one story's Shorts for 2 days when the first day is weak** (Donner, South Pole cuts: 3-69 views).
+## What doesn't
+- Group expeditions/crossings told as a list of hardships (Kon-Tiki, Delaware): weakest week items.
+- Still **0 subscribers in 2 weeks** despite 3k views: viewers don't get a reason to follow (see rule 4).
 
 ## Rules for next week (daily agent: follow these, max 5)
-1. **Topic filter for undated long days: survival you can win, no grim end.** Prefer stories where people escape, are rescued or trick their way out (Kon-Tiki, Glacier Girl, Whydah survivors, Lady Be Good only through the 'found in 1958' discovery angle). Avoid starvation, cannibalism and mass-death endings as the main story; when the topic is dark, its Shorts use the strangest object or trick, never the suffering.
-   *Evidence: Donner 16-18 Dec 44-60 views/day vs Gallipoli evacuation Shorts 935 and 566.* (hypothesis)
-2. **Standalone Short formula this week:** copy "[absurd everyday action] to [hide/save a huge number]" ("They Played Cricket Under Shellfire to Hide 36,000 Men") or "[ordinary object] did [impossible job]" ("2 Old Tins Kept This Rifle Firing"). Keep the owner's loop and first-second rules.
-3. **One 'letter/plea' Short per week:** a real letter, note or message from an ordinary person (with the source), first person, ending on the line that loops back to the start.
-   *Evidence: "She Wrote to the US President…" 1,491% viewed, 20.8% stayed.* (hypothesis)
-4. **First second (kept from last week):** block 1 shows the title's object big and centred (≤ 3-word overlay). Stay rate is flat (14.2%), so also cut any word before the object in the first spoken sentence ("In 1915…" goes after the object, not before).
-5. **Queue:** dated items stay locked (Christmas Truce 23 Dec, Koepcke 24 Dec, Delaware 25 Dec, Molasses Flood 15 Jan). Undated order: Kon-Tiki, Glacier Girl, Lady Be Good, Whydah.
+1. **Long-day topic: one person against nature, who lives** (Koepcke pattern). Next undated pick: **Poon Lim (133 days alone on a raft)**, then Glacier Girl; dated Molasses Flood (15 Jan) and **Vesna Vulović (26 Jan)** stay locked. Group journeys go after them.
+   *Evidence: Koepcke long 22 views at CTR 1.8% from 705 impressions vs Kon-Tiki 7 views at 1.1%; 'One Sandal' 24% stayed vs Kon-Tiki cuts 3-89 views.* (hypothesis)
+2. **Standalone Short: famous anchor + absurd fact.** Pattern "[famous thing] + [one impossible detail]" ("They Played Cricket Under Shellfire…", "A Village Guitar Gave the World Its Most Famous Christmas Song"). Use the calendar: New Year (1 Jan), Epiphany/Twelfth Night (6 Jan) are fair anchors this week.
+   *Evidence: 1,068 / 301 / 277 views vs 3-50 for undated mechanism Shorts.*
+3. **Every Shorts day: at least one cut built as a loop** whose last line leads back to the first frame ("56 Cans of Water" 426% viewed). Keep the owner's audio-loop rule as is.
+4. **Last line of every Short's on-screen text/voice gives a reason to follow** in ≤ 6 words tied to the story ("Tomorrow: the girl who walked out" / "Full story on the channel"), never a generic "subscribe". Keep it inside the loop line.
+   *Evidence: 0 new subs for 2 weeks with 3,208 views.* (hypothesis)
+5. **Kept:** first second shows the title's object big; no word before the object in the first sentence.
 
 ## Changes this week
-- New: survival-you-can-win topic filter (1), cricket/tins formula (2), weekly letter Short (3), first-sentence tweak (4).
-- Dropped: "wonder over war" as worded (Gallipoli, a war story, won because it was a trick with no deaths on screen); "discovery" formula is still fine but no longer the top signal.
-- Queue: added Kon-Tiki 1947, Glacier Girl 1942 (undated) and the Boston Molasses Flood (15 Jan). Nothing removed.
-- Setup done by the analyst on 20 Dec: 43 Shorts (14-20 Dec) added to "Strange True History in 30 Seconds" (now 150), South Pole, Donner, Cyclops and Gallipoli added to "Full Episodes" (28), Cyclops to "Shipwrecks and Lost Ships" (11); pinned channel comments on the cricket and rifle Shorts pointing to the Gallipoli episode.
+- New: lone-survivor topic filter (1, replaces last week's broader "survival you can win"), calendar anchors (2), loop cut every Shorts day (3), follow reason in the last line (4).
+- Dropped: weekly "letter" Short (no new evidence; optional).
+- Queue: added Vesna Vulović (26 Jan 2027, 55th anniversary) and Poon Lim (undated). Nothing removed or moved. (Daily agent 2026-12-28: Poon Lim was made that day, so only Vesna Vulović was added to topic_queue.json.)
+- Setup done by the analyst on 27 Dec: 42 Shorts (21-27 Dec) added to "Strange True History in 30 Seconds" (now 192); Kon-Tiki, Christmas 1914, Koepcke and Washington 1776 added to "Would You Have Survived? Full Episodes" (now 32).
