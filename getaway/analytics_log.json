@@ -48,5 +48,44 @@
    "DB Cooper": 20.0
   },
   "note": "condensed from the 2026-12-07 analyst run"
+ },
+ {
+  "week_ending": "2026-12-26",
+  "channel": {
+   "views_week": 335,
+   "watch_hours_week": 0.3,
+   "subs_total": 0,
+   "impressions_week": 1388,
+   "ctr_pct": 0.7,
+   "stayed_to_watch_pct": 9.0,
+   "traffic": {
+    "shorts_feed": 86.0,
+    "yt_search": 12.5,
+    "suggested": 0.6
+   }
+  },
+  "best": [
+   [
+    "Irish Crown Jewels: 5 Facts That Sound Made Up",
+    200
+   ],
+   [
+    "POV: You Board the MV Joyita Ghost Ship, Nov 10, 1955",
+    42
+   ],
+   [
+    "Max Headroom Hijack: 5 Facts That Sound Made Up",
+    26
+   ]
+  ],
+  "longs_week": {
+   "Voynich": 2,
+   "Max Headroom": 2,
+   "MV Joyita": 1,
+   "Victor Lustig": 1,
+   "Somerton Man": 0,
+   "Mexico museum 1985": 0
+  },
+  "note": "analyst 2026-12-27 (getaway part of the undelivered patch, applied by the daily agent 2026-12-28)"
  }
 ]

@@ -1,38 +1,30 @@
 # Weekly insights: The Getaway Case
 
-**Updated:** 2026-12-20 by the weekly analyst (Studio data 13-19 Dec 2026). The owner's rules in `getaway/AGENT.md` always win over this file.
-Delivered to the repo by the daily agent on 2026-12-21 (the analyst's own push was refused; full patch in Claude project `claude/analista/2026-12-20-commit.patch.txt`).
-**Sample warning:** most videos have under 25 views. Everything below is a hypothesis to test, not a law.
+**Updated:** 2026-12-27 by the weekly analyst (Studio data 20-26 Dec 2026). The owner's rules in `getaway/AGENT.md` always win over this file.
+Delivered to the repo by the daily agent on 2026-12-28 (the analyst's own push was refused; full patch in Claude project `claude/analista/2026-12-27-commit.patch.txt`).
+**Sample warning:** most videos get 0-5 views; one Short made 60% of the week.
 
 ## Key numbers
-- Week 13-19 Dec: **391 views** (prev. week 370, +6%), 1.7 h, 3,588 impressions, CTR 0.8%, **0 subscribers** (still 0 in total).
-- "Stayed to watch" (Shorts feed): 9.5%. Traffic: Shorts feed 82%, suggested 8% (but **65% of watch time**), search 8%.
-- Best: "POV: You Board the Mary Celeste Ghost Ship" (cartoon) **177**, "\"I'll Get the Captain\": Carroll A. Deering's Last Voyage" 25, "Carroll A. Deering: 5 Ghost Ship Facts That Sound Made Up" 23, "Flight 19: 5 Facts That Sound Made Up" 21, "Irish Crown Jewels: Nobody Broke Into the Safe" 17 (71.5% viewed).
-- Longs: **Dyatlov Pass 17 views, 26% average viewed, mostly from suggested videos**; Carroll A. Deering 4 (50.6% viewed); Flight 19 6 (2.7%); Great Train Robbery 4; $70M tunnel 3; Flannan Isles 0.
-- Cartoon style test (9-15 Dec): Mary Celeste cartoon POV ~360 lifetime, but the other cartoon POVs got 0-42 (Roanoke 0, Earhart 3, vault 42). Motion POVs this week 2-7. **Verdict: the ghost-ship topic explains the hit more than the style.**
+- Week 20-26 Dec: **335 views** (prev. 391, -14%), 0.3 h, 1,388 impressions, CTR 0.7%, stayed to watch 9.0%, **0 subscribers (still 0 total after 149 uploads)**.
+- Traffic: Shorts feed 86%, search 12.5%, suggested 0.6%.
+- Best: **"Irish Crown Jewels: 5 Facts That Sound Made Up" 200** (40% viewed), "POV: You Board the MV Joyita Ghost Ship" 42, "Max Headroom Hijack: 5 Facts That Sound Made Up" 26 (82% viewed, 21.7% stayed), "Oak Island: 5 Facts" 9.
+- Longs this week: Voynich 2, Max Headroom 2, MV Joyita 1, Victor Lustig 1, Somerton Man 0, Mexico museum 0 (70-138 impressions each, CTR 0-1.4%).
 
 ## What works (hypotheses)
-- **Ghost ships and impossible disappearances:** Mary Celeste and Carroll A. Deering took 3 of the top 4 spots; Dyatlov is the only long that suggested videos keep pushing.
-- **"5 Facts That Sound Made Up" for a mystery** (Deering 23, Flight 19 21) but not for heists/cons (Gardner, Mona Lisa, El Chapo 0-2).
-- **A real line of dialogue in the title** ("I'll Get the Captain" 25) and the case name first.
-- Short loops: "No Guns: The Great Train Robbery Began With a Glove" 1,628% viewed (12 views): the loop works when people stay.
-
-## What doesn't work (hypotheses)
-- **Heist and con Shorts:** Train robbery, Fortaleza tunnel, Mona Lisa, Gardner, Madoff: 0-12 views each.
-- **Long-video openings that are not a physical clue:** Flight 19 kept 2.7%, Great Train Robbery 7.7%; Dyatlov (tent cut from the inside) 26%, Deering (3 cats, 11 men gone) 50.6%.
-- Posting 4 Shorts of the same weak story: most get 1-7 views.
+- **"5 Facts That Sound Made Up"**: 3 of the top 4 this week, also last week (Deering 23, Flight 19 21).
+- **Ghost-ship POV** (Joyita 42, Mary Celeste 177 the week before).
+## What doesn't
+- Quote Shorts and "how it worked" Shorts: 1-5 views. Longs: 0-2 views each.
 
 ## Rules for next week (daily agent: follow these, max 5)
-1. **Topic order: mysteries first.** Take the first `kind: "mystery"` item in the queue (Voynich, then the new Joyita ghost ship, Somerton Man, Max Headroom) before crimes and fiction; dated items still go on their date (Mexico museum 24 Dec). Owner items keep their place.
-   *Evidence: ghost ships 3 of the top 4 Shorts; heist Shorts 0-12 views.*
-2. **Long cold open = a physical clue in the first 5 s** (the cut tent, the cats on the empty ship, the half-eaten meal), shown big while the voice says the impossible fact. No map or date card first.
-   *Evidence: Dyatlov 26% and Deering 50.6% viewed vs Flight 19 2.7%.*
-3. **"5 Facts That Sound Made Up" only for mysteries;** for heists/cons use the real-quote Short or the POV Short in that slot.
-4. **POV Short style: motion (owner rule after 15 Dec) unless the owner says otherwise;** for a ghost ship or abandoned-place story, the POV starts inside the empty place ("You step aboard…"), the format of the Mary Celeste hit.
-5. **Titles:** case name in the first 3 words; never start a Short with "The…" or "Did…" (kept from 13 Dec).
+1. **"5 Facts That Sound Made Up" is the format that works: make it for every mystery and every unsolved theft** (Irish Crown Jewels, never solved, is the best of the week; solved heists/cons still got 0-2 with it in early December), in its usual owner slot (D+1 09:00; slots and cadence stay as the owner set them). *Evidence: 200 / 26 / 9 views vs 1-5 for the other formats.*
+2. **Mysteries first (kept):** take the first `kind: "mystery"` item (Kaspar Hauser and the Dancing Plague were added at the end); dated items on their date; owner items keep their place.
+3. **Ghost ship / empty place POV opens inside the empty place (kept).**
+4. **"5 Facts" fact #1 must be the strangest physical object** (the empty box mailed back, the mask, the code page), shown big in the first second.
+5. **Titles: case name in the first 3 words (kept).**
 
 ## Changes this week
-- New: mysteries-first rule (1), physical-clue cold open (2), POV inside the empty place (4).
-- Reversed: last week's idea to replace "5 Facts" everywhere: it works for mysteries, so it stays there (3).
-- Queue: added MV Joyita 1955, Somerton Man, Max Headroom 1987 at the end (kind: mystery). Nothing removed or moved.
-- Setup done by the analyst on 20 Dec: Oak Island, Carroll A. Deering, Flight 19 and Flannan Isles added to "Unsolved Mysteries" (now 12); Irish Crown Jewels, Fortaleza tunnel and Great Train Robbery to "Famous Heists" (6).
+- New: 5 Facts extended from mysteries to unsolved thefts (1), physical object as fact #1 (4).
+- Kept: mysteries first, POV inside the empty place, case-name-first titles. Dropped: the cold-open rule for longs (no long got enough views to judge).
+- Queue: added Kaspar Hauser and the Dancing Plague of 1518 at the end. Nothing removed or moved.
+- Setup done by the analyst on 27 Dec: Voynich, MV Joyita, Somerton Man, Max Headroom added to "Unsolved Mysteries"; Mexico museum 1985 and Louvre 2025 to "Famous Heists"; Victor Lustig to "Cons and Fake Identities".
