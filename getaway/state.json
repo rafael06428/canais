@@ -1,5 +1,5 @@
 {
- "last_long": "2026-12-28",
+ "last_long": "2026-12-29",
  "keep_media": [],
  "videos": [
   {
@@ -1345,6 +1345,54 @@
    "url": "https://youtube.com/shorts/7mnfLlyPDuo",
    "publish_at": "2026-12-29 12:00",
    "cut": "pov",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-29",
+   "slug": "dancing-plague-1518",
+   "kind": "long",
+   "title": "Dancing Plague of 1518: The Deaths That Aren't in the Records",
+   "url": "https://youtu.be/ZugOwhe9eDs",
+   "publish_at": "2026-12-29 15:00"
+  },
+  {
+   "date": "2026-12-29",
+   "slug": "dancing-plague-1518",
+   "kind": "cut",
+   "title": "Dancing Plague 1518: Did They Really Dance to Death? #Shorts",
+   "url": "https://youtube.com/shorts/654B8_mKe-Q",
+   "publish_at": "2026-12-29 18:00",
+   "cut": "myth",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-29",
+   "slug": "dancing-plague-1518",
+   "kind": "cut",
+   "title": "Dancing Plague 1518: The City's Cure Was More Music #Shorts",
+   "url": "https://youtube.com/shorts/Rp2XC3Lgkbc",
+   "publish_at": "2026-12-29 21:00",
+   "cut": "band",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-30",
+   "slug": "dancing-plague-1518",
+   "kind": "cut",
+   "title": "Dancing Plague 1518: 5 Facts That Sound Made Up #Shorts",
+   "url": "https://youtube.com/shorts/XfM7iDdondA",
+   "publish_at": "2026-12-30 09:00",
+   "cut": "facts",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-30",
+   "slug": "dancing-plague-1518",
+   "kind": "cut",
+   "title": "Dancing Plague 1518: Why Couldn't They Stop? Nobody Knows #Shorts",
+   "url": "https://youtube.com/shorts/sRVgU8jcIAQ",
+   "publish_at": "2026-12-30 12:00",
+   "cut": "ask",
    "style": "motion"
   }
  ]

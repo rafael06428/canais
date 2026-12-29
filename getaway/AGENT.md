@@ -369,3 +369,11 @@ AI line, 3 hashtags (#Shorts #TrueCrime #<Topic>).
   (dark overlay id+'dk'), violet purse `I.purse`, Latin gravestone `I.khgrave`, hooded figure `I.hood`, cradle, quill, horse head `I.hhead`, cloth with trace mark, small glass case `I.khcase(w,inner)`;
   `KHNOTE(id,x,y,w,lines)` mirror-written note + `flipKH(id,t,a)` turns it readable; schematic Bavaria map `KHMAP(id)` + `KHM` points. Long 8:16 rendered in ~20 min at 2 workers with the 3 Shorts alongside.
   First voice pass was 7:59 (1,438 words): +46 words in 4 blocks = 8:15.
+- 2026-12-29 (Dancing Plague of 1518 run): all 5 scheduled on the first try by ~9:10 (gcPrep -> screenshot -> gcFinish; next item via Criar > Enviar vídeos at (905,32) then the "Enviar vídeos" ref;
+  close the "Vídeo programado" dialog with Fechar at ~(705,538) when it stays open). Question comment posted and pinned on the Kaspar Hauser long at ~8:25, Studio switched back right after. Took the Dancing Plague
+  (rule 2: mysteries first; it was the last mystery in the queue). Twist: the 1518 Strasbourg council records mention no deaths; "15 a day" comes from later accounts. D+1 09:00 = "5 Facts" with fact 1 = the red shoes
+  big at frame 0 (rule 4), D+1 12:00 = open question (yesterday POV). Icons in `episodes/2026-12-29-dancing-plague-1518/dp_icons.js` (all INVENTED): generic dancer `I.dpd(w,id,col,red,skirt)` with limb groups
+  id+'aL/aR/lL/lR' animated by `DPDANCE(id,t,ph,amp,f)` (svg carries the id: pop the ICO wrapper, dance the svg), red shoe with holy-oil cross `I.rshoe(w,id)` (cross id+'x', glow id+'g'), drum `I.dpdrum`,
+  tambourine, fiddle, flute, wooden stage `I.stage`, wagon with wheels id+'w0/w1' (rotate via setAttribute transform), chapel on a hill `I.shrine`, carved saint `I.saint(w,id)` (halo id+'h'), oil flask, rye with ergot
+  spurs id+'e0..2', walled skyline with spire, physician `I.dpdoc`, sun, record book `I.ledger(w,id,rows)` (rows id+'r'k, opacity 0 until shown), `DPSTREET()` 16:9 street, schematic Alsace map `DPMAP(id)` + `DPM`;
+  vertical `VSTREET/VCROWD/vdance` in shorts/vcommon.js. 1,425 words = 8:25. Long render at 2 workers took ~25 min with the 3 Shorts rendering alongside.
