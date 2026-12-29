@@ -670,6 +670,18 @@ In the **built-in browser** (`mcp__remote-devices__Claude_Browser__*`), tab on `
 - Voice 99 scenes ≈ 35 min today (slow Edge service); 6 Short voices in parallel ≈ 2 min.
 - Publish (long + subtitles in a second tab + 6 scheduled Shorts + pinned comment + related video on all 6) ≈ 45 min, all on the first try, no drafts: the 12-27 recipe; upload.js + helpers pasted in one javascript_tool call (with `await loadUp(...)` at the end). Long render (2 workers) ≈ 45 min after the Shorts finished.
 
+**Notes from 2026-12-29 (ninth Shorts day: 5 new Gallipoli cuts + Julius Caesar 445-day-year standalone, everything worked in ~1 h 30 min):**
+- Cuts came from **Gallipoli (12-19)**, not Poon Lim (12-28): Poon Lim's 6 Shorts sat at 0-7 views after up to ~20 h, and Gallipoli holds the only 500+ Shorts
+  of the last 10 days (12-27 rule). Builder: `episodes/2026-12-29-gallipoli-shorts-day.py` (runpy pattern; Caesar raw helpers `CAL(day, month, fs)`, `LAUREL`, `WHEAT`, `CZ()` = Caesar
+  (role `modern`, white coat + red sash + laurel)). Gallipoli moments still unused: mule drivers from India, the full moon + mist, men building their own drip rifles, Kitchener's visit.
+  Next long research: `agent/research/molasses-flood-1919.md` (dated 15 Jan).
+- 9:16 calendars: put `CAL` at y 330, s .8 so the big number sits above the caption (at y 430 the caption covered it). 94 words at +12% = 36.1 s: cut to 91 (34.7 s).
+- Shorts render: two `render.cjs short` + ffmpeg shell loops (3 Shorts each) ≈ 25 min today. Cut descriptions had `{LONG_URL}` pre-filled in the publish dir's episode.json
+  (cuts -> Gallipoli long, standalone -> newest long), so `window.__LONG` was not needed.
+- Scheduling on today's date: the first Short's time didn't stick (`gcSchedule` threw "schedule did not stick", time 00:00): real triple-click on the time field (340, 560 in a
+  1024x768 frame), type, Return, click outside, then JS `#done-button` + `finishShort()`. The other 5 stuck on the first try. All 6 "Programado".
+- Related video: the picker no longer showed the Gallipoli long among the first tiles; its search box (click (400, 136), type "Gallipoli", Return, `find` the title) worked for all 6.
+
 The thumbnail upload is skipped automatically until the channel is phone-verified. Once it is verified, the custom thumbnail goes up with the long video.
 
 ### 5. Wrap up

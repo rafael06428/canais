@@ -1925,5 +1925,67 @@
    "'I hope no one will ever have to break that record'"
   ],
   "pending": []
+ },
+ {
+  "date": "2026-12-29",
+  "kind": "shorts_day",
+  "cuts_from": "The Last Night at Gallipoli, 1915: Would You Have Survived?",
+  "long_url": "https://youtu.be/8XxYFQq_t8s",
+  "why_not_latest_long": "The 6 Poon Lim Shorts (12-28/29) sat at 0-7 views after up to ~20 h and the 12-27 third-day Koepcke cuts got 0-10; Gallipoli has the only 500+ Shorts of the last 10 days (cricket 1,113, 2 old tins 610) and unused moments (silent stunt, snow/frostbite, 1 AM fire, the last 2,000, Birdwood's storm).",
+  "copied_formula": "analyst 12-27 rule 2: famous anchor + absurd fact (cricket 1,113, tins 610), calendar anchor New Year's Day -> Julius Caesar's 445-day year; loop cut (rule 3) = SILENCE",
+  "next_long_research": "agent/research/molasses-flood-1919.md (Glacier Girl, Lady Be Good and Whydah already had notes)",
+  "shorts": [
+   {
+    "kind": "cut",
+    "publish_at": "2026-12-29 12:00",
+    "related_video": true,
+    "style": "cartoon",
+    "title": "An Entire Army Stopped Shooting for 3 Days. Nobody Told Them Why",
+    "url": "https://youtube.com/shorts/KSQb1Dj1IjY"
+   },
+   {
+    "kind": "cut",
+    "publish_at": "2026-12-29 14:30",
+    "related_video": true,
+    "style": "cartoon",
+    "title": "One Day Later, a Storm Would Have Trapped 3,000 Men on This Beach",
+    "url": "https://youtube.com/shorts/FrCMIG8ApF8"
+   },
+   {
+    "kind": "standalone",
+    "publish_at": "2026-12-29 17:00",
+    "related_video": true,
+    "style": "cartoon",
+    "title": "Julius Caesar Made One Year Last 445 Days",
+    "url": "https://youtube.com/shorts/qpJXa4SwRDQ",
+    "story": "46 BC, 'year of confusion': to bring Rome's drifting calendar back in line with the seasons before the Julian calendar (365 days + leap day every 4 years, astronomer Sosigenes of Alexandria) began on 1 January 45 BC, Julius Caesar added two extra months between November and December; the year lasted 445 days (15 months, per Suetonius)",
+    "copied_formula": "analyst 12-27 rule 2: famous anchor + absurd fact (cricket under shellfire 1,113, 9 days old; 2 old tins 610), calendar anchor New Year's Day"
+   },
+   {
+    "kind": "cut",
+    "publish_at": "2026-12-29 19:30",
+    "related_video": true,
+    "style": "cartoon",
+    "title": "2,000 Men Had to Pretend to Be an Army. Would You Stay Behind?",
+    "url": "https://youtube.com/shorts/_2NMh6WUWLk"
+   },
+   {
+    "kind": "cut",
+    "publish_at": "2026-12-29 22:00",
+    "related_video": true,
+    "style": "cartoon",
+    "title": "1 AM: A Fire Lights Up the Beach You're Secretly Escaping From",
+    "url": "https://youtube.com/shorts/8JNDbeY-Iac"
+   },
+   {
+    "kind": "cut",
+    "publish_at": "2026-12-30 00:30",
+    "related_video": true,
+    "style": "cartoon",
+    "title": "It Snowed at Gallipoli, and 16,000 Men Were Treated for Frostbite",
+    "url": "https://youtube.com/shorts/UiHoe2cX9hg"
+   }
+  ],
+  "pending": []
  }
 ]
