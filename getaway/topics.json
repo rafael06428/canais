@@ -1,5 +1,5 @@
 {
- "note": "Fila do The Getaway Case. O agente pega o primeiro item que não está em state.json videos. Prioridade = assuntos famosos (pedido do dono, 26/11/2026). O dono pode reordenar ou incluir itens com notes. Agent 2026-12-26: no mystery items left in the queue (analyst rule 1); add mysteries when the analyst or owner can. Agent 2026-12-29: Dancing Plague 1518 (last mystery) done; queue has no mystery items left (8 crime/fiction items).",
+ "note": "Fila do The Getaway Case. O agente pega o primeiro item que não está em state.json videos. Prioridade = assuntos famosos (pedido do dono, 26/11/2026). O dono pode reordenar ou incluir itens com notes. Agent 2026-12-26: no mystery items left in the queue (analyst rule 1); add mysteries when the analyst or owner can. Agent 2026-12-29: Dancing Plague 1518 (last mystery) done; queue has no mystery items left (8 crime/fiction items). Agent 2026-12-30: Brink's 1950 done; still no mystery items (6 left: crime/fiction).",
  "queue": [
   {
    "slug": "db-cooper",
@@ -143,7 +143,7 @@
    "topic": "The Great Brink's Robbery (Boston, 1950)",
    "kind": "crime",
    "angle": "11 men, 2 years of rehearsal, $2.7M in about 30 minutes, solved days before the statute of limitations; convicted 1956",
-   "note": "Analyst 2026-12-07: classic US heist, anniversary 17 Jan."
+   "note": "Analyst 2026-12-07: classic US heist, anniversary 17 Jan. Agent 2026-12-30: done (no mysteries left in the queue; took the next item). Twist: solved 5 days before the 6-year deadline, but >$1.15M in cash never found."
   },
   {
    "slug": "baker-street-1971",

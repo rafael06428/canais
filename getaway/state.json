@@ -1,5 +1,5 @@
 {
- "last_long": "2026-12-29",
+ "last_long": "2026-12-30",
  "keep_media": [],
  "videos": [
   {
@@ -1393,6 +1393,54 @@
    "url": "https://youtube.com/shorts/sRVgU8jcIAQ",
    "publish_at": "2026-12-30 12:00",
    "cut": "ask",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-30",
+   "slug": "brinks-1950",
+   "kind": "long",
+   "title": "Brink's Robbery 1950: The $1.1 Million That Was Never Found",
+   "url": "https://youtu.be/ADYw5QTUeoo",
+   "publish_at": "2026-12-30 15:00"
+  },
+  {
+   "date": "2026-12-30",
+   "slug": "brinks-1950",
+   "kind": "cut",
+   "title": "Brink's Robbery 1950: An Inside Job? The Record Says No #Shorts",
+   "url": "https://youtube.com/shorts/KQMI-ZEEiiI",
+   "publish_at": "2026-12-30 18:00",
+   "cut": "myth",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-30",
+   "slug": "brinks-1950",
+   "kind": "cut",
+   "title": "Brink's Robbery 1950: The Cash Hidden in an Office Wall #Shorts",
+   "url": "https://youtube.com/shorts/kNl26oXkWCo",
+   "publish_at": "2026-12-30 21:00",
+   "cut": "cooler",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-31",
+   "slug": "brinks-1950",
+   "kind": "cut",
+   "title": "Brink's Robbery 1950: 5 Facts That Sound Made Up #Shorts",
+   "url": "https://youtube.com/shorts/4dBAm-x7LkA",
+   "publish_at": "2026-12-31 09:00",
+   "cut": "facts",
+   "style": "motion"
+  },
+  {
+   "date": "2026-12-31",
+   "slug": "brinks-1950",
+   "kind": "cut",
+   "title": "POV: You Buzz the Door During the Brink's Robbery (1950) #Shorts",
+   "url": "https://youtube.com/shorts/FinE-HnsFIo",
+   "publish_at": "2026-12-31 12:00",
+   "cut": "pov",
    "style": "motion"
   }
  ]
