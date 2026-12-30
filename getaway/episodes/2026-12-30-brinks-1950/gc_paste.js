@@ -104,3 +104,23 @@ window.gcFinish = async (when) => {
 'ready';
 window.gcRun = async (k) => { const u = JSON.parse(localStorage.getItem('gcU')); const it = Object.assign({}, u.items[k]); if (localStorage.getItem('gcLong')) it.description = it.description.replace('{LONG_URL}', localStorage.getItem('gcLong')); return window.gcPrep(it); };
 'ready2';
+// 2026-12-30: resume helper when gcPrep throws "title did not stick" (dialog open, file already set): click inside the title box first, then gcResume2(k)
+window.gcResume2 = async (k) => {
+  const s = ms => new Promise(r => setTimeout(r, ms)); const st = x => { window.__state = x; };
+  const u = JSON.parse(localStorage.getItem('gcU')); const job = Object.assign({}, u.items[k]); job.description = job.description.replace('{LONG_URL}', localStorage.getItem('gcLong'));
+  const d = document.querySelector('ytcp-uploads-dialog'); st('details');
+  const boxes = [...d.querySelectorAll('#textbox[contenteditable=true]')];
+  const set = (el, t) => { el.focus(); const r = document.createRange(); r.selectNodeContents(el); const sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(r); document.execCommand('insertText', false, t); el.dispatchEvent(new Event('input', { bubbles: true })); sel.removeAllRanges(); };
+  for (let k2 = 0; k2 < 3; k2++) { set(boxes[0], job.title.slice(0, 100)); set(boxes[1], job.description.slice(0, 4900)); await s(1500); if (boxes[0].innerText.trim() === job.title.trim() && boxes[1].innerText.trim().length > 10) break; }
+  d.querySelector('tp-yt-paper-radio-button[name=VIDEO_MADE_FOR_KIDS_NOT_MFK]')?.click();
+  if (!d.querySelector('tp-yt-paper-radio-button[name=VIDEO_HAS_ALTERED_CONTENT_YES]')?.offsetParent) { d.querySelector('#toggle-button')?.click(); await s(1500); }
+  for (const n of ['VIDEO_HAS_ALTERED_CONTENT_YES', 'VIDEO_PAID_PRODUCT_PLACEMENT_NO']) d.querySelector(`tp-yt-paper-radio-button[name=${n}]`)?.click();
+  await s(500);
+  if (boxes[0].innerText.trim() !== job.title.trim()) throw 'title did not stick: ' + boxes[0].innerText;
+  const ar = d.querySelector('tp-yt-paper-radio-button[name=VIDEO_HAS_ALTERED_CONTENT_YES]'); window.__alt = ar ? ar.getAttribute('aria-checked') : 'none';
+  st('steps'); for (let i = 0; i < 3; i++) { d.querySelector('#next-button').click(); await s(1800); }
+  window.__d = d; window.__link = [...d.querySelectorAll('a')].map(a => a.href).find(h => /shorts\/|youtu\.be\//.test(h)) || '';
+  if (!d.querySelector('ytcp-visibility-scheduler')?.offsetParent) { d.querySelector('#second-container-expand-button')?.click(); await s(1200); }
+  d.querySelector('ytcp-visibility-scheduler #datepicker-trigger ytcp-dropdown-trigger').click(); await s(1200);
+  st('cal'); return window.__link;
+};
