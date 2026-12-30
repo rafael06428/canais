@@ -1333,7 +1333,10 @@ function items(v, t, lt) {
           ${bags}${drops}
           <path d="M-82 26 L-64 ${76 + sag} M-106 ${106 + sag} L-64 ${76 + sag} L-22 ${106 + sag}" stroke="#f3e6c0" stroke-width="5" fill="none"/>
           <g transform="translate(-64,${106 + sag})">${tin(84, 70, '#c9a86a')}<rect x="-39" y="${66 - 56 * fill}" width="78" height="${4 + 56 * fill}" fill="#5fb4dc" opacity=".75"/></g>${flash}</g>`; }
-      case 'raw': return it.svg || '';
+      case 'raw': {   // raw SVG; optional dx/dy (+dxDur) slide and bob (vertical float amplitude)
+        if (!it.dx && !it.dy && !it.bob) return it.svg || '';
+        const k = ease(clamp(ilt / (it.dxDur || 4))), by = it.bob ? Math.sin(t * 1.6 + (it.dx || 0)) * it.bob : 0;
+        return `<g transform="translate(${(it.dx || 0) * k},${(it.dy || 0) * k + by})">${it.svg || ''}</g>`; }
       case 'volcano': return volcano(it, t, ilt);
       case 'swell': return swell(it, t, ilt);
       case 'surge': return surge(it, t, ilt);

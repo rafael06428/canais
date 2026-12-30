@@ -682,6 +682,19 @@ In the **built-in browser** (`mcp__remote-devices__Claude_Browser__*`), tab on `
   1024x768 frame), type, Return, click outside, then JS `#done-button` + `finishShort()`. The other 5 stuck on the first try. All 6 "Programado".
 - Related video: the picker no longer showed the Gallipoli long among the first tiles; its search box (click (400, 136), type "Gallipoli", Return, `find` the title) worked for all 6.
 
+**Notes from 2026-12-30 (Lost Squadron / Glacier Girl 1942, queue item 1, from `agent/research/glacier-girl-1942.md`):**
+- Engine: `raw` items now accept `dx`/`dy` (+`dxDur`) slides and `bob` (vertical float), so raw planes can fly/land/drop.
+- Raw helpers in `episodes/2026-12-30-glacier-girl-1942.build.py`: `P38S(c, gear)` (P-38 side view, nose right), `P38FLIP()` (on its back in snow), `P38TOP(s)`,
+  `B17(name, hotel=..., snow)` (B-17 side view with a "HOTEL ..." sign), `CLOUDS`/`PUFFS`/`FOG` + `AIR()` (flying above a cloud deck), `COCKPIT(who, ...)`
+  ("you" from the chest up between canopy struts with a panel in front: use it instead of a person standing on clouds), `BASE()` (BW-8 gravel strip,
+  brown hills, huts), Greenland/Iceland `MAPG(stage)`, `SWAP` (two weather reports), `HEATER`, `FOOD`, `CHUTE()`/`SILK`, `CREVASSE(w)`, `SLED(n)` (+ engine
+  `dog` items), `LAUNCH`, `ICECLIFF`, `ROPELINE(xs)`, `LAYERS(n)` (planes buried under snow layers), `SHAFT(depth)` (ice cross-section with the 268-ft shaft),
+  `GOPHER`, `ICECAVE()`, `HANGAR()`, `RADAR`, `WHEEL`, `PAINTER`. Ellis Island/Annie Moore pieces (`ELLIS`, `BOOK`, `WRONG`, `COIN`) in `*-glacier-girl-standalone.py`.
+  Greenland coast = bg `andes` (no pine trees: bg `maine` has forests). Ice cap = bg `ice`.
+- Raw items ignore `thumb_dx`: the thumbnail was made in a scratch copy whose scene 0 had the plane at x 960 + a fuel gauge at (1090, 190).
+- Workflow that kept the run short: real long voice in the background (94 scenes ≈ 8 min today) while the fake-voice contact sheets and 9:16 block frames
+  (`render.cjs sshots`) were checked; 6 Short voices in parallel (~2 min); Shorts rendered from a scratch copy whose `shorts/K` are symlinks to the ep dir.
+
 The thumbnail upload is skipped automatically until the channel is phone-verified. Once it is verified, the custom thumbnail goes up with the long video.
 
 ### 5. Wrap up
