@@ -695,6 +695,16 @@ In the **built-in browser** (`mcp__remote-devices__Claude_Browser__*`), tab on `
 - Workflow that kept the run short: real long voice in the background (94 scenes ≈ 8 min today) while the fake-voice contact sheets and 9:16 block frames
   (`render.cjs sshots`) were checked; 6 Short voices in parallel (~2 min); Shorts rendered from a scratch copy whose `shorts/K` are symlinks to the ep dir.
 
+**Notes from 2026-12-31 (tenth Shorts day: 5 new Glacier Girl cuts + 1902 Rose Bowl chariot-races standalone, everything worked in ~1 h 15 min):**
+- Builder: `episodes/2026-12-31-glacier-girl-shorts-day.py` (runpy pattern; it also loads the Delaware builder for `HORSE`). New raw helpers: `HORSES(n)`, `CHARIOT()`,
+  `TEAM()` (four-horse chariot, keep s .4-.5 in 9:16), `ELEPHANT`, `CAMEL`, `OSTRICH`, `SCORE(a, b)` (Michigan-Stanford scoreboard); 1902 football players = role
+  `modern` in team colours, referee = `easton`. bg `stadium` (+ `cheer: True`) works for any crowd/sports scene. Next long researched in `agent/research/ada-blackjack-1921.md`.
+- Shorts list (12-31): no Short 3-10 days old with 500+; Glacier Girl's "Found Under 268 Feet" had 45 in < 1 day, so the cuts stayed on the newest long.
+- 92-93 words at +8-10% = 28-34.5 s; the standalone at 87 words/+10% was 36.4 s: cut to 82 words at +12% (34.4 s).
+- Scheduling: only the first Short (today's date, 12:00) lost its time (00:00): real triple-click on the time field (340, 561), ctrl+a, type, Return, click (500, 230),
+  check the scheduler `model`, then JS `#done-button` + `finishShort()`. The other 5 stuck on the first try. All 6 "Programado", no drafts.
+- Related video: box (870, 424) after JS scrollIntoView; the Glacier Girl long was row 2, tile 2 (316, 440); one batch per Short, all 6 saved on the first try.
+
 The thumbnail upload is skipped automatically until the channel is phone-verified. Once it is verified, the custom thumbnail goes up with the long video.
 
 ### 5. Wrap up

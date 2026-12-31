@@ -2040,5 +2040,66 @@
   "pending": [],
   "copied_formula": "no new 3-10-day 500+ winner (only cricket 12-20); standalone = analyst 12-27 rule 2 famous anchor + absurd fact (New Year's Day 1892, Ellis Island)",
   "notes": "queue item 1 (Glacier Girl); subtitles published (manual en track), pinned comment, related video set on all 6 Shorts"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "shorts_day",
+  "cuts_from": "Forced Down on the Greenland Ice Cap, 1942: Would You Have Survived?",
+  "long_url": "https://youtu.be/FETu4F8J8BM",
+  "copied_formula": "no Short 3-10 days old with 500+ (best: One Sandal 212, Football 1914 277, Guitar 301); analyst 12-27 rule 2: famous anchor + absurd fact, calendar anchor New Year's Day -> the 1902 Rose Bowl and its chariot races; loop cut (rule 3) = 10 MILES",
+  "next_long_research": "agent/research/ada-blackjack-1921.md (Lady Be Good and Whydah already had notes)",
+  "shorts": [
+   {
+    "kind": "cut",
+    "publish_at": "2026-12-31 12:00",
+    "related_video": true,
+    "style": "cartoon",
+    "title": "The Coast Is 10 Miles Away. Walk for It, or Stay With the Planes?",
+    "url": "https://youtube.com/shorts/dbKKZvTPaRA"
+   },
+   {
+    "kind": "cut",
+    "publish_at": "2026-12-31 14:30",
+    "related_video": true,
+    "style": "cartoon",
+    "title": "You Have 17 Miles of Crevasses to Cross on Foot",
+    "url": "https://youtube.com/shorts/3Nf7gTfXQLQ"
+   },
+   {
+    "kind": "standalone",
+    "publish_at": "2026-12-31 17:00",
+    "related_video": true,
+    "style": "cartoon",
+    "title": "The First Rose Bowl Was So Lopsided They Switched to Chariot Races",
+    "url": "https://youtube.com/shorts/Oy9Ja8Di9ls",
+    "story": "1 January 1902: the Tournament of Roses' first East-West football game (now counted as the first Rose Bowl), Michigan 49 Stanford 0, Stanford's captain asked to stop with 8 minutes left; no football again until 1916; after a year of polo, Roman chariot races (four-horse teams, after Ben-Hur) ran every New Year's Day 1904-1915, plus a 1913 ostrich race and a camel-vs-elephant race (the elephant won)",
+    "copied_formula": "analyst 12-27 rule 2: famous anchor + absurd fact (no Short 3-10 days old with 500+ today), calendar anchor New Year's Day / Rose Bowl"
+   },
+   {
+    "kind": "cut",
+    "publish_at": "2026-12-31 19:30",
+    "related_video": true,
+    "style": "cartoon",
+    "title": "2 Weather Reports Got Switched, and 8 Warplanes Got Lost",
+    "url": "https://youtube.com/shorts/4WyOGjYfgn4"
+   },
+   {
+    "kind": "cut",
+    "publish_at": "2026-12-31 22:00",
+    "related_video": true,
+    "style": "cartoon",
+    "title": "He Flipped His Fighter on the Ice in 1942. 50 Years Later, He Came Back",
+    "url": "https://youtube.com/shorts/bgVBv7IqM1E"
+   },
+   {
+    "kind": "cut",
+    "publish_at": "2027-01-01 00:30",
+    "related_video": true,
+    "style": "cartoon",
+    "title": "Found Under the Greenland Ice: A B-17 Bomber Crushed Flat",
+    "url": "https://youtube.com/shorts/ugDeBjZ_w5s"
+   }
+  ],
+  "pending": []
  }
 ]
